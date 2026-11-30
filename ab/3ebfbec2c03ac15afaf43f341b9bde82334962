@@ -1,0 +1,23 @@
+skills/engineering/deliver-spec/RECOVERY.md
+  s_7b6c491da795b6::t_86c8c2224cfa55 51
+skills/engineering/deliver-spec/CORRECTIONS.md
+  s_7b6c491da795b6::t_86c8c2224cfa55 19-20,25
+skills/engineering/to-tickets/SKILL.md
+  s_7b6c491da795b6::t_86c8c2224cfa55 40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ab3ebfbec2c03ac15afaf43f341b9bde82334962",
+  "prompts": {},
+  "sessions": {
+    "s_7b6c491da795b6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b8a-9d34-7813-af16-be8149b988e5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
