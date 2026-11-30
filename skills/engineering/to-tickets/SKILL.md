@@ -37,6 +37,7 @@ Break the work into **tracer bullet** tickets.
 - Carry every source Implementation Decision and architecture decision relevant to the slice inside What to build
 - Carry every source Testing Decision relevant to the slice, including its settled seams, selected test approaches, and nearest prior art
 - Carry source acceptance criteria under the [shared criterion contract](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#acceptance-criteria). When a criterion spans slices, state each slice's contribution and assign the remaining end-to-end acceptance to an identified delivery ticket before publication. A partial slice does not satisfy the whole criterion.
+- When an accepted prototype defines behavior whose end-to-end check moves to another ticket, name the acceptance owner in the receiving ticket. In its acceptance criterion, cite the exact approved prototype state and specify the user action and observable expected result. Include the viewport or other starting conditions only when they affect acceptance.
 </vertical-slice-rules>
 
 Give each ticket its **blocking edges** — the other tickets that must complete before it can start. A ticket with no blockers can start immediately.
