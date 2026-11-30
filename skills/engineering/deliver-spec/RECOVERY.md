@@ -48,4 +48,4 @@ Apply [Authority evidence](references/bundled/federated-workflow/DELIVERY-RECORD
 
 For confirmed merges, retain the historical validated source and provider-confirmed result relationship. Squash or rebase commit IDs alone do not prove changed content; prove the accepted combination is represented. Unrelated later target advancement does not reopen a completed ticket. A missing relationship or a semantic conflict enters the human boundary.
 
-Recheck the full evidence set and actual proposal source/target/head state before reporting final readiness. A stale result is pending refresh, never a current pass.
+In the specification checkpoint, distinguish checks whose passing evidence still has valid dependencies, earlier passes that need a targeted rerun and why, and checks that have yet to pass. For each check that has yet to pass, state why it failed or remains pending. Recheck the full evidence set and actual proposal source/target/head state before reporting final readiness.
