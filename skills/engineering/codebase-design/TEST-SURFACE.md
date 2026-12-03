@@ -6,4 +6,17 @@ Exercise a module only through its interface at its seam. Assert behavior observ
 
 Acceptance criteria, domain invariants, and credible failures determine the required cases. A past bug may motivate a regression test, but the test names and asserts the behavior that must hold rather than the historical implementation mistake.
 
-For an effectful module, invoke its interface and observe the resulting state or message through a stand-in for the declared external system.
+## Tiers and stand-ins
+
+Prove each rule once, at the cheapest seam that faithfully exercises it; keep database, process, and end-to-end tests for wiring plus a representative journey. For an effectful module, invoke its interface and observe the resulting state or message through a stand-in for the declared external system. A stand-in for a real adapter passes the same contract tests as that adapter; tests do not assert the stand-in itself. Use an injected clock instead of real waits.
+
+## Suite shape
+
+Every new case, including a regression case, goes into the suite that owns the behavior under current ownership and extends that suite's fixtures, setup, or case table. No file, `describe`, or test name records which fix introduced a case. When a case is added for one member of a peer family (tools sharing a helper, routes of one service, lifecycle states), check the whole family against the same invariant and prefer one table-driven case set. Before returning, reread each touched suite as a whole; it is done when its structure would not reveal the change order. This is [Final state](SKILL.md#final-state) applied to tests.
+
+## Test smells
+
+- **Cannot fail for its claim**: an echo or round-trip of the input (`parse(x)` equals `x`), an expected value recomputed the way the code computes it, assertions on the test double or on a hand-maintained copy of production data, reading source text, type or existence checks, absence of retired code, or assertions that also pass on an error response. Take expected values from an independent source of truth: a known-good literal, a worked example, the spec.
+- **Pins incidental detail**: exact copy, styling, animation, layout indices, or wording that no acceptance criterion or contract fixes.
+- **Duplicate proof**: the same invariant asserted at several tiers without a tier-specific risk.
+- **Change-shaped or uneven suite**: a suite that breaks [Suite shape](#suite-shape).

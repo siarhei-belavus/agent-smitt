@@ -56,7 +56,7 @@ Ad hoc validation is allowed. Keep one-off validation code outside the committed
 
 Establish a **Clean delivery state** before final validation: every assignment-owned change is committed and the worktree is clean. Isolate unrelated or uncommitted content safely, or return a blocker with the exact status. Validation from a dirty worktree is not attributable to `HEAD`.
 
-Run the full repository-owned validation suite after implementation. Record every command, outcome, and relevant limitation against the exact commit it validated. Resolve the Exact local HEAD and clean-worktree status after validation. A changed head or worktree makes prior validation evidence stale and requires a refresh.
+Run the full repository-owned validation suite after implementation. Record every command, outcome, and relevant limitation against the exact commit it validated. For each changed test file, record whether it ran and its passed, failed, and skipped counts. A test skipped for a missing environment variable or prerequisite is unverified; record the missing prerequisite as a limitation. Name the CI job that runs each new suite, or record its absence as a limitation for review and handoff. Resolve the Exact local HEAD and clean-worktree status after validation. A changed head or worktree makes prior validation evidence stale and requires a refresh.
 
 Return one **Repository Delivery result** for each writable entry with:
 
@@ -65,7 +65,7 @@ Return one **Repository Delivery result** for each writable entry with:
 - changed, unchanged, or blocked outcome;
 - Clean delivery state;
 - focused commits;
-- repository validation commands and outcomes;
+- repository validation commands, outcomes, per-test-file counts, and limitations;
 - remaining blockers or Material contradiction details.
 
 **Complete when:** every authorized Repository Delivery satisfies its assignment's completion requirements and the requested result has been returned.

@@ -23,11 +23,12 @@ Before writing tests, record which seams and test approaches are under test. Tes
 
 ## Anti-patterns
 
-- **Tautological** — the assertion recomputes the expected value the way the code does (`expect(add(a, b)).toBe(a + b)`, a snapshot derived by hand the same way, a constant asserted equal to itself), so it passes by construction and can never disagree with the code. Expected values must come from an independent source of truth — a known-good literal, a worked example, the spec.
+Avoid the shared [test smells](references/bundled/codebase-design/TEST-SURFACE.md#test-smells) and this loop-specific one:
+
 - **Horizontal slicing** — writing all tests first, then all implementation. Bulk tests verify _imagined_ behavior: you test the _shape_ of things rather than user-facing behavior, the tests go insensitive to real changes, and you commit to test structure before understanding the implementation. Work in **vertical slices** instead — one test → one implementation → repeat, each test a **tracer bullet** that responds to what the last cycle taught you.
 
 ## Rules of the loop
 
 - **Red before green.** Write the failing test first, then only enough code to pass it. Don't anticipate future tests or add speculative features.
 - **One slice at a time.** One seam, one test, one minimal implementation per cycle.
-- **Refactoring is not part of the loop.** It belongs to the review stage (see the `code-review` skill), not the red → green implementation cycle.
+- **Production refactoring belongs to review.** Test placement does not: after the last green slice, shape the touched suites per [Suite shape](references/bundled/codebase-design/TEST-SURFACE.md#suite-shape) before returning.
