@@ -1,0 +1,33 @@
+skills/engineering/code-review/SPEC-REVIEWER.md
+  s_c0af1e43d7961a::t_86ed5e72b65278 5
+skills/engineering/code-review/STANDARDS-REVIEWER.md
+  s_c0af1e43d7961a::t_b07ce2e73c76b4 22
+skills/engineering/code-review/references/bundled/codebase-design/TEST-SURFACE.md
+  s_c0af1e43d7961a::t_bec23bf5e70c50 15
+skills/engineering/codebase-design/TEST-SURFACE.md
+  s_c0af1e43d7961a::t_1afd582570167c 15
+skills/engineering/deliver-spec/references/bundled/codebase-design/TEST-SURFACE.md
+  s_c0af1e43d7961a::t_8636c805a7d56c 15
+skills/engineering/tdd/SKILL.md
+  s_c0af1e43d7961a::t_79eea10095cf00 20
+skills/engineering/tdd/references/bundled/codebase-design/TEST-SURFACE.md
+  s_c0af1e43d7961a::t_75f30a242e0efa 15
+skills/engineering/to-spec/references/bundled/codebase-design/TEST-SURFACE.md
+  s_c0af1e43d7961a::t_72b47439b35914 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8e7cb804fe313d132320542612d7342674d11b6e",
+  "prompts": {},
+  "sessions": {
+    "s_c0af1e43d7961a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c0af1e43d7961a",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
