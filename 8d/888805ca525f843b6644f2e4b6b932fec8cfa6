@@ -1,0 +1,93 @@
+skills/engineering/code-review/SKILL.md
+  s_3d4d2e2c983ead::t_a70dd54686f1a4 79
+skills/engineering/code-review/SPEC-REVIEWER.md
+  s_3d4d2e2c983ead::t_434ebee0cc74c1 5
+skills/engineering/code-review/STANDARDS-REVIEWER.md
+  s_3d4d2e2c983ead::t_603903004b9495 22-23
+skills/engineering/code-review/references/bundled/codebase-design/TEST-SURFACE.md
+  s_3d4d2e2c983ead::t_dcd893df877f1b 9-22
+skills/engineering/codebase-design/TEST-SURFACE.md
+  s_3d4d2e2c983ead::t_ce26917a4c39cf 9-22
+skills/engineering/deliver-spec/CORRECTIONS.md
+  s_3d4d2e2c983ead::t_5cb86510ce2eff 19
+skills/engineering/deliver-spec/references/bundled/codebase-design/DEEPENING.md
+  s_3d4d2e2c983ead::t_cd39142752dfb5 1-33
+skills/engineering/deliver-spec/references/bundled/codebase-design/DESIGN-IT-TWICE.md
+  s_3d4d2e2c983ead::t_fdea257184154c 1-40
+skills/engineering/deliver-spec/references/bundled/codebase-design/SKILL.reference.md
+  s_3d4d2e2c983ead::t_6f02f757e75b5d 1-150
+skills/engineering/deliver-spec/references/bundled/codebase-design/TEST-SURFACE.md
+  s_3d4d2e2c983ead::t_f649c2a926b5e9 1-22
+skills/engineering/deliver-spec/references/bundled/domain-modeling/ADR-FORMAT.md
+  s_3d4d2e2c983ead::t_9d3c03fd16b540 1-27
+skills/engineering/deliver-spec/references/bundled/domain-modeling/CONTEXT-FORMAT.md
+  s_3d4d2e2c983ead::t_e5ddbb3adee027 1-31
+skills/engineering/deliver-spec/references/bundled/domain-modeling/CONTEXT-MAP-FORMAT.md
+  s_3d4d2e2c983ead::t_36be662fb6d57f 1-29
+skills/engineering/deliver-spec/references/bundled/domain-modeling/SKILL.reference.md
+  s_3d4d2e2c983ead::t_f59ccec483f00b 1-59
+skills/engineering/implement/SKILL.md
+  s_3d4d2e2c983ead::t_c91d719dc89049 59,68
+skills/engineering/tdd/SKILL.md
+  s_3d4d2e2c983ead::t_fae54f25b40cd3 26-27,34
+skills/engineering/tdd/mocking.md
+  s_3d4d2e2c983ead::t_9b5d3def7d681c 10-11
+skills/engineering/tdd/references/bundled/codebase-design/DEEPENING.md
+  s_3d4d2e2c983ead::t_b544bbb7d6eca7 1-33
+skills/engineering/tdd/references/bundled/codebase-design/DESIGN-IT-TWICE.md
+  s_3d4d2e2c983ead::t_03a5ad51f3c297 1-40
+skills/engineering/tdd/references/bundled/codebase-design/SKILL.reference.md
+  s_3d4d2e2c983ead::t_f352fc106ce66c 1-150
+skills/engineering/tdd/references/bundled/codebase-design/TEST-SURFACE.md
+  s_3d4d2e2c983ead::t_ee22edad35c1a1 9-22
+skills/engineering/tdd/references/bundled/domain-modeling/ADR-FORMAT.md
+  s_3d4d2e2c983ead::t_30b3e22c3e1c4e 1-27
+skills/engineering/tdd/references/bundled/domain-modeling/CONTEXT-FORMAT.md
+  s_3d4d2e2c983ead::t_c937dbce202503 1-31
+skills/engineering/tdd/references/bundled/domain-modeling/CONTEXT-MAP-FORMAT.md
+  s_3d4d2e2c983ead::t_61937b266f00b8 1-29
+skills/engineering/tdd/references/bundled/domain-modeling/DOMAIN-MODEL-DELTA.md
+  s_3d4d2e2c983ead::t_86be4db39cf657 1-7
+skills/engineering/tdd/references/bundled/domain-modeling/SKILL.reference.md
+  s_3d4d2e2c983ead::t_81e5bd6d9c39f4 1-59
+skills/engineering/tdd/references/bundled/federated-workflow/DOMAIN-FEDERATION.md
+  s_3d4d2e2c983ead::t_391242ae303387 1-43
+skills/engineering/tdd/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_3d4d2e2c983ead::t_d78afd51eb90a2 1-48
+skills/engineering/tdd/references/bundled/federated-workflow/REPOSITORY-IDENTITY.md
+  s_3d4d2e2c983ead::t_be9aae580b5023 1-3
+skills/engineering/to-spec/SKILL.md
+  s_3d4d2e2c983ead::t_a232fcde14a6c6 29
+skills/engineering/to-spec/references/bundled/codebase-design/DEEPENING.md
+  s_3d4d2e2c983ead::t_f551874c41be8e 1-33
+skills/engineering/to-spec/references/bundled/codebase-design/DESIGN-IT-TWICE.md
+  s_3d4d2e2c983ead::t_fe2e30e3c0c4c5 1-40
+skills/engineering/to-spec/references/bundled/codebase-design/SKILL.reference.md
+  s_3d4d2e2c983ead::t_ee33130b7a38ce 1-150
+skills/engineering/to-spec/references/bundled/codebase-design/TEST-SURFACE.md
+  s_3d4d2e2c983ead::t_a5f559c762537d 1-22
+skills/engineering/to-spec/references/bundled/domain-modeling/ADR-FORMAT.md
+  s_3d4d2e2c983ead::t_409cff29ca1e95 1-27
+skills/engineering/to-spec/references/bundled/domain-modeling/CONTEXT-FORMAT.md
+  s_3d4d2e2c983ead::t_1fcc3a7ad4b816 1-31
+skills/engineering/to-spec/references/bundled/domain-modeling/CONTEXT-MAP-FORMAT.md
+  s_3d4d2e2c983ead::t_3fdab01bf0ae61 1-29
+skills/engineering/to-spec/references/bundled/domain-modeling/SKILL.reference.md
+  s_3d4d2e2c983ead::t_f4a2ff568e823e 1-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8d888805ca525f843b6644f2e4b6b932fec8cfa6",
+  "prompts": {},
+  "sessions": {
+    "s_3d4d2e2c983ead": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a15d7c2b-745c-4e9e-902e-762448e6b108",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
