@@ -12,7 +12,7 @@ Prove each rule once, at the cheapest seam that faithfully exercises it; keep da
 
 ## Suite shape
 
-Every new case, including a regression case, goes into the suite that owns the behavior under current ownership and extends that suite's fixtures, setup, or case table. No file, `describe`, or test name records which fix introduced a case. When a case is added for one member of a peer family (tools sharing a helper, routes of one service, lifecycle states), check the whole family against the same invariant and prefer one table-driven case set. Before returning, reread each touched suite as a whole; it is done when its structure would not reveal the change order. This is [Final state](SKILL.md#final-state) applied to tests.
+Every new case, including a regression case, goes into the suite that owns the behavior under current ownership and extends that suite's fixtures, setup, or case table. No file, `describe`, or test name records which fix introduced a case. When a case is added for one member of a peer family (tools sharing a helper, routes of one service, lifecycle states), check the whole family against the same invariant and prefer one table-driven case set. Before returning, reread each touched suite as a whole; it is done when its structure would not reveal the change order. This is the `codebase-design` Final state rule applied to tests.
 
 ## Test smells
 
