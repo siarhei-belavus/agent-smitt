@@ -1,0 +1,27 @@
+skills/engineering/code-review/references/bundled/codebase-design/TEST-SURFACE.md
+  s_4f52cf4fbde5df::t_0df88c43d4f866 11
+skills/engineering/codebase-design/TEST-SURFACE.md
+  s_4f52cf4fbde5df::t_5bcd40f0ba5a12 11
+skills/engineering/deliver-spec/references/bundled/codebase-design/TEST-SURFACE.md
+  s_4f52cf4fbde5df::t_ccc88e692ceddb 11
+skills/engineering/tdd/references/bundled/codebase-design/TEST-SURFACE.md
+  s_4f52cf4fbde5df::t_b25d20c9f89500 11
+skills/engineering/to-spec/references/bundled/codebase-design/TEST-SURFACE.md
+  s_4f52cf4fbde5df::t_31a5b3fca0bd42 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8a76ac522ba9214c9642509026dec4586a31fe1e",
+  "prompts": {},
+  "sessions": {
+    "s_4f52cf4fbde5df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_4f52cf4fbde5df",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
