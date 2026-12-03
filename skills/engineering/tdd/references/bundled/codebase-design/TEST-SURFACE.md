@@ -8,7 +8,7 @@ Acceptance criteria, domain invariants, and credible failures determine the requ
 
 ## Tiers and stand-ins
 
-Prove each rule once, at the cheapest seam that faithfully exercises it; keep database, process, and end-to-end tests for wiring plus a representative journey. For an effectful module, invoke its interface and observe the resulting state or message through a stand-in for the declared external system. A stand-in for a real adapter passes the same contract tests as that adapter; tests do not assert the stand-in itself. Use an injected clock instead of real waits.
+Prove each rule once, at the cheapest seam that faithfully exercises it; keep database, process, and end-to-end tests for wiring plus a representative journey. For an effectful module, invoke its interface and observe the resulting state or message through a stand-in for the declared external system. A stand-in for a real adapter passes the same contract tests as that adapter; tests do not assert the stand-in itself. Control time the module owns through an injected clock or an event-based wait, and poll with a bound only a real external system that gives no completion signal.
 
 ## Suite shape
 
