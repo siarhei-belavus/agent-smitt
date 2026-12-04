@@ -76,6 +76,7 @@ Choose the Standards reviewer's design reading from the whole target diff. Recor
 
 - When code introduces or reshapes a module, interface, seam, adapter, ownership, physical decomposition, or contract, assign the full [codebase-design skill](references/bundled/codebase-design/SKILL.reference.md). Also assign it when a document proposes a structural redesign or the design question remains unclear after checking the governing sources.
 - For a change to a documented guarantee that external callers rely on, assign [Clean breaks](references/bundled/codebase-design/SKILL.reference.md#clean-breaks). When the review concerns consistency across current documents, assign [Final state](references/bundled/codebase-design/SKILL.reference.md#final-state). Assign both sections when both questions apply.
+- When the target diff adds or changes tests, assign [Test surface](references/bundled/codebase-design/TEST-SURFACE.md).
 - A meaning-preserving edit needs only the Standards baseline. For a factual claim about existing behavior or ownership, supply the implementation or governing decision that the reviewer should check.
 
 A full read covers the section assignments for the same target.
