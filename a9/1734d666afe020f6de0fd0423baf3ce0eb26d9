@@ -1,0 +1,37 @@
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_c67b5805085967::t_1233df6af39b4b 58
+skills/engineering/code-review/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_c67b5805085967::t_59a1bbe2725370 58
+skills/engineering/deliver-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_c67b5805085967::t_213bbb0a1cc3d8 58
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_c67b5805085967::t_816eef79946d1e 58
+skills/engineering/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_c67b5805085967::t_05ffe78805c731 58
+skills/engineering/implement/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_c67b5805085967::t_825eb839ce8570 58
+skills/engineering/review-feedback/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_c67b5805085967::t_7af7fdcf386863 58
+skills/engineering/to-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_c67b5805085967::t_2d841cf9217064 58
+skills/engineering/to-tickets/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_c67b5805085967::t_04394f6987a5ee 58
+skills/engineering/triage/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_c67b5805085967::t_f338aa814fb77a 58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a91734d666afe020f6de0fd0423baf3ce0eb26d9",
+  "prompts": {},
+  "sessions": {
+    "s_c67b5805085967": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c67b5805085967",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
