@@ -1,0 +1,35 @@
+skills/engineering/code-review/STANDARDS-REVIEWER.md
+  s_19b73ae2ad54db::t_bd60360da75ead 22
+skills/engineering/code-review/references/bundled/codebase-design/TEST-SURFACE.md
+  s_19b73ae2ad54db::t_66b2485d483b93 11-17,27
+skills/engineering/codebase-design/TEST-SURFACE.md
+  s_19b73ae2ad54db::t_723d82a79c3c35 11-17,27
+skills/engineering/deliver-spec/references/bundled/codebase-design/TEST-SURFACE.md
+  s_19b73ae2ad54db::t_76f07a213f084d 11-17,27
+skills/engineering/diagnosing-bugs/SKILL.md
+  s_19b73ae2ad54db::t_61ca371c83c27a 112-113
+skills/engineering/tdd/mocking.md
+  s_19b73ae2ad54db::t_72740e13e8362e 10
+skills/engineering/tdd/references/bundled/codebase-design/TEST-SURFACE.md
+  s_19b73ae2ad54db::t_4ee1f9dee5a9e2 11-17,27
+skills/engineering/to-spec/SKILL.md
+  s_19b73ae2ad54db::t_eef8b4c28528a8 29
+skills/engineering/to-spec/references/bundled/codebase-design/TEST-SURFACE.md
+  s_19b73ae2ad54db::t_86a464bd1234e2 11-17,27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2f35f8b04aaa1e59306f8d6bc5e7e8c7354f51f1",
+  "prompts": {},
+  "sessions": {
+    "s_19b73ae2ad54db": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_19b73ae2ad54db",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
