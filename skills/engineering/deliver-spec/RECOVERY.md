@@ -8,7 +8,7 @@ A specification checkpoint is an orchestration snapshot, not a ticket Execution 
 
 | Group | Contents |
 | --- | --- |
-| Authority and ownership | Permanent Specification reference, checkpoint identity and predecessor, agreed ticket references, effective authority references and accepted changes, Workflow Revision, writable repository union, current coordinator execution reference, its scope, and ownership evidence. |
+| Authority and ownership | Permanent Specification reference, checkpoint identity and predecessor, agreed ticket references, effective authority references and accepted changes, writable repository union, current coordinator execution reference, its scope, and ownership evidence. |
 | Repositories | Repository References, specification branch and final target, immutable launch commits, current review bases and exact source heads, attributable adopted results, preserved worktree ownership, and confirmed merge source/result revisions. |
 | Ticket execution | Ticket-to-execution references and their scopes, observed liveness, latest ticket checkpoint or human request references, confirmed completion and outstanding closeout or cleanup actions. Detailed delivery state remains in the ticket. |
 | Overall result | Final proposals, correction assignments and their feedback references, validation and review evidence with exact revision and authority dependencies, invalidated or pending evidence. |

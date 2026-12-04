@@ -42,7 +42,7 @@ An Execution Checkpoint is the current durable snapshot of a Delivery Bundle. In
 | Group | Required contents |
 | --- | --- |
 | Identity and authority | Checkpoint and ticket references, Execution Attempt ID, trigger, provider timestamp, ticket/routing/claim snapshot, resolved dependencies and authority. |
-| Execution choices | Target Branch per writable Repository ID, configured Base Branch, Automatic merge permission as `allowed` or `disabled`, Workflow Revision, and the instruction or response authorizing those choices. |
+| Execution choices | Target Branch per writable Repository ID, configured Base Branch, Automatic merge permission as `allowed` or `disabled`, and the instruction or response authorizing those choices. |
 | Repository state | Each delivery's immutable launch commit, current Fixed Review Base, source branch, exact Published Delivery Head, Review Proposal, preserved worktree state, and outcome. |
 | Merge state | Per repository: unattempted, pending/unconfirmed, failed, or confirmed merged; exact proposal/source/observed-target pair; operation reference when available. A confirmed merge also records its selected target, provider merge reference, original source, exact result revision, and applicable evidence. |
 | Evidence | Exact repository-backed Validation Source commits; repository, Standards, cross-repository, and Bundle Spec results with their required revision bindings; preserved, invalidated, and pending evidence. |
