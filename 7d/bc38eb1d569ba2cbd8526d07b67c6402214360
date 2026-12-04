@@ -1,0 +1,81 @@
+docs/workflow.md
+  s_2a3690f7d000de::t_433d27b8b4b963 136
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_2a3690f7d000de::t_40d87f35a331a9 51-59
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_2a3690f7d000de::t_5d8d02b5320ba1 45
+skills/engineering/code-review/SKILL.md
+  s_2a3690f7d000de::t_68f63a24b6df0f 92-93
+skills/engineering/code-review/references/bundled/codebase-design/TEST-SURFACE.md
+  s_2a3690f7d000de::t_77a63b97a9c578 28-29
+skills/engineering/code-review/references/bundled/federated-workflow/DELIVERY-RECORDS.md
+  s_2a3690f7d000de::t_a3afa4c34c771a 1-11
+skills/engineering/code-review/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_2a3690f7d000de::t_ed3be84dbff8a9 51-59
+skills/engineering/code-review/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_2a3690f7d000de::t_31521aa934e7e2 1-51
+skills/engineering/codebase-design/TEST-SURFACE.md
+  s_2a3690f7d000de::t_8a31561d77a691 28-29
+skills/engineering/deliver-spec/RECOVERY.md
+  s_2a3690f7d000de::t_5b3ae9264b8e9e 11
+skills/engineering/deliver-spec/SKILL.md
+  s_2a3690f7d000de::t_a6898156aa9809 21,47
+skills/engineering/deliver-spec/references/bundled/codebase-design/TEST-SURFACE.md
+  s_2a3690f7d000de::t_79ed54c9ae583b 28-29
+skills/engineering/deliver-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_2a3690f7d000de::t_43448552e641a7 51-59
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_2a3690f7d000de::t_9bbfbefd7132c6 45
+skills/engineering/deliver-ticket/SKILL.md
+  s_2a3690f7d000de::t_85fbd8d8634fc5 12,42,70,72,80
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_2a3690f7d000de::t_02f60fa8e2e2a4 51-59
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_2a3690f7d000de::t_9c1206ef9baa6e 45
+skills/engineering/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_2a3690f7d000de::t_b9d09155875a83 51-59
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_2a3690f7d000de::t_b5bbacdea4fa3a 45
+skills/engineering/implement/SKILL.md
+  s_2a3690f7d000de::t_895992911659bf 47-54,76
+skills/engineering/implement/references/bundled/domain-modeling/DOMAIN-MODEL-DELTA.md
+  s_2a3690f7d000de::t_03ef8c58bf2a67 1-7
+skills/engineering/implement/references/bundled/federated-workflow/DELIVERY-RECORDS.md
+  s_2a3690f7d000de::t_b3ec84abbac64e 1-11
+skills/engineering/implement/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_2a3690f7d000de::t_d8dc6a2cca6e49 51-59
+skills/engineering/implement/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_2a3690f7d000de::t_75fcd26349d88d 1-51
+skills/engineering/review-feedback/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_2a3690f7d000de::t_25676420872056 51-59
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_2a3690f7d000de::t_33bd9e823ad5b6 45
+skills/engineering/tdd/references/bundled/codebase-design/TEST-SURFACE.md
+  s_2a3690f7d000de::t_63ce35198404a5 28-29
+skills/engineering/to-spec/SKILL.md
+  s_2a3690f7d000de::t_017b478210cfdd 109
+skills/engineering/to-spec/references/bundled/codebase-design/TEST-SURFACE.md
+  s_2a3690f7d000de::t_4d38d96652e67d 28-29
+skills/engineering/to-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_2a3690f7d000de::t_0412f5a8e6e0ac 51-59
+skills/engineering/to-tickets/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_2a3690f7d000de::t_cdb1299c1bb0c4 51-59
+skills/engineering/triage/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_2a3690f7d000de::t_e86433106ed7f2 51-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7dbc38eb1d569ba2cbd8526d07b67c6402214360",
+  "prompts": {},
+  "sessions": {
+    "s_2a3690f7d000de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_2a3690f7d000de",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
