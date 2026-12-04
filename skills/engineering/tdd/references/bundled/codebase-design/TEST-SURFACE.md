@@ -8,7 +8,13 @@ Acceptance criteria, domain invariants, and credible failures determine the requ
 
 ## Tiers and stand-ins
 
-Prove each rule once, at the cheapest seam that faithfully exercises it; keep database, process, and end-to-end tests for wiring plus a representative journey. For an effectful module, invoke its interface and observe the resulting state or message through a stand-in for the declared external system. A stand-in for a real adapter passes the same contract tests as that adapter; tests do not assert the stand-in itself. Control time the module owns through an injected clock or an event-based wait, and poll with a bound only a real external system that gives no completion signal.
+Prove each rule once, at the cheapest seam that faithfully exercises it; keep database, process, and end-to-end tests for wiring plus a representative journey. For an effectful module, invoke its interface and observe the resulting state or message through a stand-in for the declared external system. A stand-in for a real adapter passes the same contract tests as that adapter; tests do not assert the stand-in itself.
+
+### Time
+
+Tests control time instead of spending it. Drive time the module owns (polls, retries, debounce, expiry, animation) through a clock or scheduler seam in its interface, and wait for the observable event that ends each step. When the module offers no such seam, add one. Poll with a bound only a real external system that gives no completion signal.
+
+Real time is an exception: a race that only real scheduling exposes, or that external system. Mark it next to the wait with `Real time: <race or system>; <why a controlled clock or event cannot prove it>`. Timeouts per test and per wait stay at the runner defaults; a raised timeout is the same exception and carries the same note.
 
 ## Suite shape
 
@@ -18,5 +24,6 @@ Every new case, including a regression case, goes into the suite that owns the b
 
 - **Cannot fail for its claim**: an echo or round-trip of the input (`parse(x)` equals `x`), an expected value recomputed the way the code computes it, assertions on the test double or on a hand-maintained copy of production data, reading source text, type or existence checks, absence of retired code, or assertions that also pass on an error response. Take expected values from an independent source of truth: a known-good literal, a worked example, the spec.
 - **Pins incidental detail**: exact copy, styling, animation, layout indices, or wording that no acceptance criterion or contract fixes.
+- **Spends real time**: a sleep, a wait whose bound derives from a production interval, a stand-in polled at production cadence, or a raised timeout, without a `Real time:` note naming an admissible reason from [Time](#time).
 - **Duplicate proof**: the same invariant asserted at several tiers without a tier-specific risk.
 - **Change-shaped or uneven suite**: a suite that breaks [Suite shape](#suite-shape).
