@@ -1,0 +1,19 @@
+AGENTS.md
+  s_19c0a7effabc1c::t_ea7243b88fc221 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c937c6e4364a5ce068c9b70632d4307206261d09",
+  "prompts": {},
+  "sessions": {
+    "s_19c0a7effabc1c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_19c0a7effabc1c",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
