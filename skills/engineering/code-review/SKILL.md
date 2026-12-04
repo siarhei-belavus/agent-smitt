@@ -89,6 +89,8 @@ Done when each selected Standards target has an attributable source set, applica
 
 Start each reviewer, including every repeat review, with a fresh context without the parent conversation. Supply its role file and readable source references, rather than the preparation and aggregation instructions in this skill.
 
+For a repeat review, also supply the previous round's findings with their dispositions. The reviewer checks that each prior Blocking finding is resolved, then reviews the complete diff as usual. Prior findings are inputs to check, not a limit on scope.
+
 For the Standards axis, start one fresh Standards Reviewer per selected Repository Target using [Standards reviewer](STANDARDS-REVIEWER.md). Supply only its captured target, commit list, repository-local standards, reading assignment and supporting sources, authoritative seam context, accepted Authority input, and validation claims.
 
 For the Spec axis, start one fresh Bundle Spec Reviewer over the complete selected target set using [Spec reviewer](SPEC-REVIEWER.md). Supply all captured targets and diffs, accepted Authority inputs, authoritative sources, settled seams, and repository and cross-repository validation evidence.

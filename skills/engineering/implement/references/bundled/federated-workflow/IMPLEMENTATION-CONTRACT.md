@@ -48,6 +48,15 @@ A Validation Obligation is an authority-backed behavior claim that one named own
 
 When proving acceptance criteria, identify their source and criterion identifiers where assigned. Keep the obligation's required fields explicit and consistent with those criteria; a reference does not replace the behavior claim, scenario, or expected result.
 
+When the behavior depends on a nondeterministic component, such as an LLM provider, the obligation also records:
+
+- the exact model or deployment;
+- the number of runs;
+- the pass criterion, such as 3 of 3, or at least 2 of 3 with no critical failure;
+- the failure artifacts every failed run keeps: request trace, raw reply, and parsed result.
+
+An obligation missing any of these is incomplete: return it to its planning owner or the user before implementation instead of choosing the values.
+
 A Validation Source is the exact repository revision or identified external harness or environment used to produce that evidence. An unchanged repository may be a read-only Validation Source. Creating or changing its validation entrypoint, assertions, or setup requires a Repository Scope entry for that repository.
 
 A cross-repository Validation Obligation uses the same record when its affected Repository Deliveries or Validation Source span repositories.
