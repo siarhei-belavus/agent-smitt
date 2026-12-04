@@ -106,7 +106,7 @@ A list of testing decisions that were made. Include:
 - A description of what makes a good test (only test external behavior, not implementation details)
 - Every repository-local and cross-repository Settled Seam record
 
-Connect every acceptance criterion to its verification through the existing Settled Seams and Validation Obligations. Identify automated, manual, or combined verification only as established by accepted testing decisions. Retain their complete contracts, owners, methods, prerequisites, prior art, and required evidence. Keep run-specific build references, environment instances, and results in verification requests and evidence; accepted environment constraints remain here.
+Connect every acceptance criterion to its verification through the existing Settled Seams and Validation Obligations. Identify automated, manual, or combined verification only as established by accepted testing decisions. Retain their complete contracts, owners, methods, prerequisites, prior art, and required evidence, including the model, run count, pass criterion, and failure artifacts for nondeterministic behavior. Keep run-specific build references, environment instances, and results in verification requests and evidence; accepted environment constraints remain here.
 
 This is the sole specification section that owns settled seams. Do not add Repository Scope or a separate Cross-Repository Seams section to a specification.
 

@@ -44,6 +44,14 @@ Use the authorized isolated writable checkout. Classify existing changes against
 
 Treat each task as an increment to the application's accumulated invariants. Accepted task decisions authorize adding, changing, or removing specific invariants; existing ones otherwise remain in force. Before removing or weakening behavior whose purpose is unclear, investigate the invariant it protects through surrounding code, tests, and relevant commit history. Long-standing code warrants extra scrutiny, though age does not prove correctness. If its purpose remains unclear or conflicts with the task, preserve it and escalate with evidence and the concrete tradeoff. Proceed when an accepted decision authorizes the change or evidence establishes an implementation error within scope. Satisfying the new requirement alone does not justify erasing an existing invariant.
 
+Before the first slice, list the acceptance scenarios that prove every acceptance criterion in scope:
+
+- the normal case;
+- each named exception;
+- each mixed case where one call combines inputs with different outcomes, such as found and not-found items in one request.
+
+Map every scenario to a planned test or a Validation Obligation.
+
 Work in vertical slices. Use the `tdd` skill with the authoritative sources and complete Settled Seam records, including each seam's owning module, caller-visible interface, location, status, observable behavior, test approach, and nearest prior art.
 
 Run focused tests and typechecking during the work. After each coherent green iteration, commit focused changes to that delivery's branch. Each commit contains changes from one repository only.
@@ -65,6 +73,7 @@ Return one **Repository Delivery result** for each writable entry with:
 - changed, unchanged, or blocked outcome;
 - Clean delivery state;
 - focused commits;
+- acceptance scenarios with their mapped tests or Validation Obligations;
 - repository validation commands, outcomes, per-test-file counts, and limitations;
 - remaining blockers or Material contradiction details.
 

@@ -133,7 +133,7 @@ The coordinator:
 2. Consumes the published executable contract and records the chosen targets and merge permission.
 3. Resolves the repositories needed for the next implementation, pins selected-target commits, and prepares their isolated worktrees. Read-only sources needed only for later validation are resolved at that stage.
 4. Starts `implement` for each ready repository delivery while independent preparation continues. Each receives the accepted Context Pack entry and linked sources, its own scope, and instruction pointers. The implementer reads applicable domain context and ADRs before decisions that depend on them.
-5. Runs fresh Standards reviews against the exact changed heads and corrects in-scope blocking findings.
+5. Reviews each changed head, first for standards with a preliminary spec check and then for standards only, and corrects in-scope blocking findings.
 6. Publishes one draft PR or MR per changed repository and verifies the remote revisions.
 7. Runs the declared cross-repository validation and a Spec review of the complete bundle. A changed input invalidates the evidence that depends on it.
 8. Hands verified proposals to the human or completes authorized merges, records the result and remaining actions, changes the ticket to `ready-for-human`, and releases its claim.
