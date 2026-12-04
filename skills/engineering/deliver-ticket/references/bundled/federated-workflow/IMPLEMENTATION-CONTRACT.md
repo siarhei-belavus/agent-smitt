@@ -55,7 +55,7 @@ When the behavior depends on a nondeterministic component, such as an LLM provid
 - the pass criterion, such as 3 of 3, or at least 2 of 3 with no critical failure;
 - the failure artifacts every failed run keeps: request trace, raw reply, and parsed result.
 
-An obligation missing any of these is incomplete and returns to the [Source authority](PLANNING-ARTIFACTS.md#source-authority) boundary before implementation.
+An obligation missing any of these is incomplete: return it to its planning owner or the user before implementation instead of choosing the values.
 
 A Validation Source is the exact repository revision or identified external harness or environment used to produce that evidence. An unchanged repository may be a read-only Validation Source. Creating or changing its validation entrypoint, assertions, or setup requires a Repository Scope entry for that repository.
 
