@@ -19,6 +19,6 @@ Apply the following Fowler smell baseline from *Refactoring*, ch. 3, unless an a
 
 Use the assigned design reading. If inspection uncovers a broader design question, expand the reading to cover it and identify the evidence that warranted the change.
 
-Apply the assigned test-surface smells to changed tests. A test that cannot fail for the behavior it claims to verify is **Blocking**; report its validation claim as unverified.
+Apply the assigned test-surface smells to changed tests. A test that cannot fail for the behavior it claims to verify is **Blocking**; report its validation claim as unverified. A test that spends real time without an admissible `Real time:` note is **Blocking**.
 
 Report all material Standards findings per file and hunk. Cite the violated rule or name the relevant heuristic. Label a finding **Blocking** only for a mandatory-standard violation or a structural flaw with a credible future bug or material change-pressure path; label other material findings **Advisory**. Omit mechanical issues reliably enforced by configured tooling.

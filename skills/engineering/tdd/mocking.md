@@ -7,7 +7,7 @@ Choose a mock only for these external dependencies:
 - Time/randomness
 - File system (sometimes)
 
-Verify each stand-in and control time as [Tiers and stand-ins](references/bundled/codebase-design/TEST-SURFACE.md#tiers-and-stand-ins) requires.
+Verify each stand-in as [Tiers and stand-ins](references/bundled/codebase-design/TEST-SURFACE.md#tiers-and-stand-ins) requires, and control time as [Time](references/bundled/codebase-design/TEST-SURFACE.md#time) requires.
 
 ## Test-double shape
 
