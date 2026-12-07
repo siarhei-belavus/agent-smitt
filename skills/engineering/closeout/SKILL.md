@@ -12,7 +12,7 @@ Use the conversation and existing delivery records to resolve the task. Reuse th
 
 ## 1. Establish scope and completion
 
-Read the applicable project instructions and Work Tracker, Code Host, and routing-label bindings. Use their configured providers and authentication. Read operational runbooks when checking build or deployment systems.
+Read the applicable project instructions and Work Tracker, Code Host, and routing-label bindings. Use their configured providers and authentication. Without a Code Host binding, read merge state with the host's own authenticated CLI for the `origin` remote, such as `gh` or `glab`, read-only. Read operational runbooks when checking build or deployment systems.
 
 Identify the delivery ticket, repositories, final MR or PR revisions, deployment evidence where required, and acceptance. Include follow-up fixes and throwaway prototypes from this task. Interpret "all worktrees and branches" within this task's scope unless the user explicitly names a broader scope.
 
@@ -24,7 +24,7 @@ Done when every scoped delivery has a supported completion decision and every re
 
 ## 2. Inventory cleanup candidates
 
-For each repository, inspect worktrees, local branches, exact remote branch heads, and task-owned running processes. Record each candidate's path, branch, head SHA, and ownership evidence from the task or delivery record. A name prefix alone is insufficient ownership evidence.
+For each repository, inspect worktrees, local branches, exact remote branch heads, and task-owned running processes. Record each candidate's path, branch, head SHA, and ownership evidence from the task or delivery record. Without a delivery record, branches and worktrees created in this conversation or named by the user as the task's are owned; ask about any other candidate. A name prefix alone is insufficient ownership evidence.
 
 Inspect each candidate worktree's tracked and untracked changes. Account for ignored files that removal would also delete. Known generated dependencies are disposable; retain unknown files and human edits. Preserve the user's main checkout, its current branch, unrelated worktrees, and specification-owned integration branches and worktrees during ticket closeout. A ticket's Target Branch is not its disposable source branch.
 
