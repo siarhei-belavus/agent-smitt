@@ -1,0 +1,16 @@
+evals/history/collect.py
+  h_bc87c8dce3742c 159-162
+tests/test_history_collect.py
+  h_bc87c8dce3742c 183-191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fad32871ec7cbaaec551bb7f89bbdfc77ac0520c",
+  "prompts": {},
+  "humans": {
+    "h_bc87c8dce3742c": {
+      "author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
