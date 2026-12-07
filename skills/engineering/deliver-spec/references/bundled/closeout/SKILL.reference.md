@@ -40,7 +40,7 @@ Use the tracker's available completion transitions and required fields. Choose t
 
 Preserve historical coordination comments. A new acceptance record can resolve an earlier request for human verification. Remove the delivery's Routing Label and release this task's agent claim as the project binding describes; a closed ticket carries no Routing Label. Preserve unrelated labels and human ownership.
 
-Done when the completion record is readable and a fresh tracker read confirms the intended status and resolution, or the exact blocker is recorded. If closure fails, retain any resources needed to retry it.
+Done when the completion record is readable and a fresh tracker read confirms the intended status and resolution, or the exact blocker is recorded. Without a tracker, this step is done when the completion record is preserved. If closure fails, retain any resources needed to retry it.
 
 ## 4. Remove task resources
 
@@ -58,6 +58,6 @@ Done when every safe candidate has been removed or has a recorded removal failur
 
 Verify removed worktree paths and registrations are absent, deleted local and remote branch refs are absent, and the ticket remains complete. On repeated invocation, perform only missing work without duplicating comments or transitions.
 
-Report the ticket link and final status, counts of removed worktrees and branches, and any retained resources with reasons. If an action was blocked, distinguish completed closure from incomplete cleanup. Archive the conversation only when the user requests it.
+Report the ticket link and final status when a tracker applies, counts of removed worktrees and branches, and any retained resources with reasons. If an action was blocked, distinguish completed closure from incomplete cleanup. Archive the conversation only when the user requests it.
 
 Done when every scoped resource has a verified outcome and the user has the concise closeout result.

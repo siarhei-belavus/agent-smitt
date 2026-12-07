@@ -39,15 +39,15 @@ Confirm that every target resolves and has a non-empty change set. A bad ref or 
 
 ## 2. Identify authority and seams
 
-Use the Authority input and sources supplied with the targets. Without them, find non-Work-Tracker authority in this order: a local specification or resolved decision the user supplied; a matching file under `docs/`, `specs/`, or `.scratch/`; and, only when the Spec axis is selected and nothing was found, a question to the user. An issue reference in a commit message is a provenance clue and triggers no provider lookup.
+Use the Authority input and sources supplied with the targets. Without them, find non-Work-Tracker authority in this order: a local specification or resolved decision the user supplied; a matching file under `docs/`, `specs/`, or `.scratch/`; and otherwise the intent stated in the user's request, the PR or MR description, and the commit messages, which the Spec reviewer then checks the change against. Report which source the Spec axis used. Ask the user only when none of these states an intent. An issue reference in a commit message is a provenance clue and triggers no provider lookup.
 
-Start from the supplied seam records and check each against current authority. Explicit current user direction, specifications, and resolved decisions outrank earlier sources and existing public interfaces. A source conflict is a Spec finding. A seam no source settles is marked unsettled; reviewers assess its shape against the `codebase-design` baseline without choosing a design.
+Start from the supplied seam records, or, when none are supplied, from the interfaces the diff adds or changes. Check each against current authority. Explicit current user direction, specifications, and resolved decisions outrank earlier sources and existing public interfaces. A source conflict is a Spec finding. A seam no source settles is marked unsettled; reviewers assess its shape against the `codebase-design` baseline without choosing a design.
 
 **Complete when:** every target has one accepted Authority input, and every seam is settled, explicitly conflicting, or marked unsettled.
 
 ## 3. Start the reviewers
 
-Start each reviewer, including every repeat review, as a fresh agent. Give it the path of its role file and readable references to its inputs; it does not need this file.
+Start each reviewer, including every repeat review, as a fresh agent, or review in place under the fallback above. Give it the path of its role file and readable references to its inputs; it does not need this file.
 
 - **Standards:** one reviewer per selected Repository Target, with [Standards reviewer](STANDARDS-REVIEWER.md). Supply the captured target, commit list, seam context, Authority input, and validation claims. The reviewer discovers the repository's standards and chooses its own design reading.
 - **Spec:** one reviewer over the complete selected target set, with [Spec reviewer](SPEC-REVIEWER.md). Supply all captured targets and diffs, Authority inputs, authoritative sources, Settled Seams, and repository and cross-repository validation evidence. Say so when the review is preliminary and some Validation Obligations have no evidence yet.

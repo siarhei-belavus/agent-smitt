@@ -6,6 +6,8 @@ These records describe executable work. Planning writes them into tickets, a coo
 
 A Repository Reference makes one repository resolvable. It contains the Repository ID, remote, and Base Branch. The Repository ID is the repository's portable identity; a local path never identifies it. A reference grants no write authority.
 
+A repository without a Code Host binding still has these fields: its Repository ID is the repository name from its `origin` remote, or its directory name when it has no remote, and its Base Branch is the branch the user names, or otherwise the remote's default branch.
+
 ## Repository Scope
 
 A Repository Scope entry authorizes writes to exactly one referenced Repository ID and produces one Repository Delivery. It records:
