@@ -34,7 +34,7 @@ The default least-privilege envelope permits read/fetch, publishing a delivery h
 
 ### Conditional merge capability
 
-In Review Proposals and Workflow Identity permissions, state whether explicitly authorized automatic merge is supported. A binding that does not support it remains valid for ordinary human handoff. Existing bindings that prohibit merge or lack the required operations cannot authorize this mode; surface the gap for explicit binding reconciliation without silently changing the binding or falling back to a different completion mode.
+In Review Proposals and Workflow Identity permissions, state whether explicitly authorized automatic merge is supported. A binding that does not support it remains valid: a delivery under it ends in an ordinary human handoff, and the workflow reports the gap without changing the binding.
 
 A supporting binding provides provider-native instructions to read mergeability, source and target revisions, required approvals/checks, actionable blocking feedback, pending operations, and confirmed merge results. It describes the allowed merge strategy, revision guards, asynchronous operation lookup, and retrieval of historical source/result revisions after merge, including squash and rebase. It prevents source-branch deletion by this operation.
 

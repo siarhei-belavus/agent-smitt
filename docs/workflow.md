@@ -125,7 +125,7 @@ Use deliver-ticket to take the next eligible ticket.
 
 One invocation owns at most one ticket. An empty frontier finishes successfully. A supplied reference selects that ticket only.
 
-For a new delivery, the configured Base Branch and human merge are the defaults. Invocation instructions can select an existing target per writable repository, such as `Target Branch: api=spec/catalog`, and independently allow `Automatic merge: allowed`. See [deliver-ticket](../skills/engineering/deliver-ticket/SKILL.md) for execution options and their contract.
+For a new delivery, the configured Base Branch and human merge are the defaults. Invocation instructions can select an existing target per writable repository, such as `Target Branch: api=spec/catalog`, and independently allow `Automatic merge: allowed`. When the Code Host offers no automatic merge, the delivery still runs and ends in the ordinary human handoff, reporting the gap. See [deliver-ticket](../skills/engineering/deliver-ticket/SKILL.md) for execution options and their contract.
 
 The coordinator:
 
