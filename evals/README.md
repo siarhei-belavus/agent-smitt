@@ -36,3 +36,5 @@ most severe first.
 A scenario fails when the answer contradicts its Expected line or when the agent reports a contradiction or impossible requirement in the text. Reported ambiguities are findings even when the answer is right. For comparisons between two versions, run the same set against both checkouts with the same model.
 
 When a skill's intended behavior changes, update the Expected lines in the same change.
+
+Record each gate run in [`results/`](results/), one file per change, without private project data.
