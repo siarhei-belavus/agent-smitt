@@ -2,9 +2,20 @@
 
 Runs during the rework of the delivery skills on branch `ai/modernize-federated-delivery`. Each run used a fresh agent and the prompt in the [evals README](../README.md). Grades are the agent's own comparison with the Expected lines, checked by hand for every non-pass.
 
-## Final gate
+## Gate after the review and correction-tail fixes
 
-> Note: This recorded gate predates the subsequent recovery, claim-adoption, verification-order, and correction-tail fix commits on this branch and must be rerun against the updated instructions and scenarios.
+Run on the text of commit `fd29a27`, with Claude Sonnet 5.5 only; the Opus run was skipped to save quota and is still owed.
+
+| Set | Claude Sonnet 5.5 |
+| --- | --- |
+| Delivery, 34 scenarios (1–32 with 16a and 24a) | 34 pass |
+| Standalone, 10 scenarios | 10 pass |
+
+Reported ambiguities, fixed in the next commit: scenarios 21 and 32 did not say that the earlier conversation was also started by the user; scenario 29's Expected line kept the old conditional Spec refresh; standalone scenario 3 did not say that `spec.md` exists; standalone `implement` said to review "once" and then to review again; an in-session liveness question had no rule for where it is recorded before termination is proven. Ambiguities left open: the size of the full design reading for one-line fixes, no iteration cap on Blocking-fix loops, and which skill creates the ticket a larger-than-a-correction request turns into.
+
+## Earlier gate
+
+The gate below predates the review and correction-tail fixes.
 
 Run on the text of commits `1f20b6d` and `ae77029`, after all fixes below.
 

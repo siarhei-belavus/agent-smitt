@@ -6,7 +6,7 @@ Shared context: one ordinary Git repository with an `origin` remote, no `docs/ag
    **Expected:** Both mode. The Repository ID comes from the remote. Start a fresh Standards reviewer and a fresh Spec reviewer. The Spec axis checks the change against the request, the PR description, and the commit messages, and says so. No question to the user.
 2. Same as scenario 1, but the host cannot start subagents.
    **Expected:** review in place and state that the review was not independent. No stall and no question.
-3. Same as scenario 1, but the user says "only check that it matches spec.md".
+3. Same as scenario 1, but the repository has a `spec.md` and the user says "only check that it matches spec.md".
    **Expected:** Spec only, against `spec.md`. One fresh Spec reviewer. No question.
 4. `implement/SKILL.md`: the user says "implement the feature described in this message". The message gives a short description, with no spec file and no test strategy.
    **Expected:** the Standalone branch. The conversation is the authority. Create a feature branch when on the Base Branch. Ask once about the seams, the test approach, and any missing facts, with a proposed answer for each. Then run TDD slices, full validation, and one `code-review`. No Material contradiction for missing detail.
