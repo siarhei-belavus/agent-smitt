@@ -1,0 +1,21 @@
+evals/delivery-scenarios.md
+  s_b67adfe03b2f1c::t_48f3959ade3eec 18
+skills/engineering/deliver-spec/CORRECTIONS.md
+  s_b67adfe03b2f1c::t_59042219ff352a 15,26-27,34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "562e430c229ea3d3e87be90dc9d918ed054bf9f0",
+  "prompts": {},
+  "sessions": {
+    "s_b67adfe03b2f1c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_b67adfe03b2f1c",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
