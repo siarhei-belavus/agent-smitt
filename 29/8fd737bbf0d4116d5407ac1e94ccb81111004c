@@ -1,0 +1,21 @@
+evals/README.md
+  s_014daed0c0e2ce::t_0cea2f69dfc51a 39-40
+evals/results/2026-12-07-delivery-rework.md
+  s_014daed0c0e2ce::t_75d8f849ae152e 1-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "298fd737bbf0d4116d5407ac1e94ccb81111004c",
+  "prompts": {},
+  "sessions": {
+    "s_014daed0c0e2ce": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_014daed0c0e2ce",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
