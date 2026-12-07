@@ -1,0 +1,37 @@
+evals/delivery-scenarios.md
+  s_540a5cfadcb72c::t_cf69469f5c746f 68-78
+skills/engineering/deliver-spec/CORRECTIONS.md
+  s_540a5cfadcb72c::t_764a368d5ef825 3-9,13,15,17,19,21-22,24,26,28,30,32-35,37
+skills/engineering/deliver-spec/RECOVERY.md
+  s_540a5cfadcb72c::t_c91484abe2c1f5 23
+skills/engineering/deliver-spec/SKILL.md
+  s_540a5cfadcb72c::t_919484fa7fbe9b 42,82,92
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/EXECUTION-PREPARATION.md
+  s_540a5cfadcb72c::t_7645a29cd2e785 1-47
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/HUMAN-BOUNDARY.md
+  s_540a5cfadcb72c::t_c14a0640fa9f63 1-43
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/VALIDATION-INDETERMINACY.md
+  s_540a5cfadcb72c::t_af2fc7a6882b0d 1-9
+skills/engineering/deliver-ticket/AUTOMATIC-MERGE.md
+  s_540a5cfadcb72c::t_b6e5d0c3957c15 9
+skills/engineering/deliver-ticket/RUNTIME-TERMINATION.md
+  s_540a5cfadcb72c::t_674723aa578036 6-7
+skills/engineering/deliver-ticket/SKILL.md
+  s_540a5cfadcb72c::t_5728f0e6dae7fe 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2d623b3ed02c41018eed90d8886f895d23469d5d",
+  "prompts": {},
+  "sessions": {
+    "s_540a5cfadcb72c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_540a5cfadcb72c",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
