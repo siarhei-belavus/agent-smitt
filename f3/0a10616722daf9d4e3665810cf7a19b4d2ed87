@@ -1,0 +1,27 @@
+evals/README.md
+  s_c65ccd72bbfa75::t_0ea973d9770b60 11
+evals/history/README.md
+  s_c65ccd72bbfa75::t_0fd4208573a107 1-99
+evals/history/collect.py
+  s_c65ccd72bbfa75::t_102e797dbb51a6 1-960
+evals/history/compare.py
+  s_c65ccd72bbfa75::t_c938cad0e36f4d 1-133
+tests/test_history_collect.py
+  s_c65ccd72bbfa75::t_371ceecab660f8 1-182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f30a10616722daf9d4e3665810cf7a19b4d2ed87",
+  "prompts": {},
+  "sessions": {
+    "s_c65ccd72bbfa75": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c65ccd72bbfa75",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
