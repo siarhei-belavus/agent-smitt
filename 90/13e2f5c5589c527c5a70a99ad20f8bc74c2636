@@ -1,0 +1,38 @@
+docs/workflow.md
+  h_bc87c8dce3742c 173
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  h_bc87c8dce3742c 13,48
+skills/engineering/deliver-spec/RECOVERY.md
+  h_bc87c8dce3742c 21,23
+skills/engineering/deliver-spec/SKILL.md
+  h_bc87c8dce3742c 17,59-60,65
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/HUMAN-BOUNDARY.md
+  h_bc87c8dce3742c 17-18
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  h_bc87c8dce3742c 13,48
+skills/engineering/deliver-ticket/HUMAN-BOUNDARY.md
+  h_bc87c8dce3742c 17-18
+skills/engineering/deliver-ticket/RECOVERY.md
+  h_bc87c8dce3742c 27,39
+skills/engineering/deliver-ticket/RUNTIME-TERMINATION.md
+  h_bc87c8dce3742c 3,6
+skills/engineering/deliver-ticket/SKILL.md
+  h_bc87c8dce3742c 6,40-45
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  h_bc87c8dce3742c 13,48
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  h_bc87c8dce3742c 13,48
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  h_bc87c8dce3742c 13,48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9013e2f5c5589c527c5a70a99ad20f8bc74c2636",
+  "prompts": {},
+  "humans": {
+    "h_bc87c8dce3742c": {
+      "author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
