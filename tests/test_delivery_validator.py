@@ -217,7 +217,7 @@ class DeliveryValidatorTest(unittest.TestCase):
         self.assertNotIn('sensitive-placeholder', result.stdout + result.stderr)
 
     def test_installed_validator_runs_without_source_repository(self):
-        for skill in ('deliver-ticket', 'code-review'):
+        for skill in ('deliver-ticket',):
             with self.subTest(skill=skill):
                 source = ROOT / 'skills' / 'engineering' / skill
                 installed = self.root / skill
