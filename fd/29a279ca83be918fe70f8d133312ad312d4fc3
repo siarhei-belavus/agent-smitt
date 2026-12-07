@@ -1,0 +1,47 @@
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/EVIDENCE.md
+  s_7d28d30274bd16::t_74563dc4e910f9 26,39
+skills/engineering/code-review/references/bundled/federated-workflow/EVIDENCE.md
+  s_7d28d30274bd16::t_1d4797cf6552c5 26,39
+skills/engineering/deliver-spec/CORRECTIONS.md
+  s_7d28d30274bd16::t_cbef7d40d4a72c 38-39
+skills/engineering/deliver-spec/SKILL.md
+  s_7d28d30274bd16::t_9ec1f48bbf2692 86
+skills/engineering/deliver-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_7d28d30274bd16::t_1ed0562a8ce22e 26,39
+skills/engineering/deliver-ticket/SKILL.md
+  s_7d28d30274bd16::t_c3c13e314f2feb 111
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/EVIDENCE.md
+  s_7d28d30274bd16::t_88553822ff026a 26,39
+skills/engineering/federated-workflow/EVIDENCE.md
+  s_7d28d30274bd16::t_5dbf954c09ecfc 26,39
+skills/engineering/implement/references/bundled/federated-workflow/EVIDENCE.md
+  s_7d28d30274bd16::t_72cf55051a7c17 26,39
+skills/engineering/review-feedback/references/bundled/federated-workflow/EVIDENCE.md
+  s_7d28d30274bd16::t_dd2efee5651d88 26,39
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/EVIDENCE.md
+  s_7d28d30274bd16::t_ebfdb2c6c4991e 26,39
+skills/engineering/to-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_7d28d30274bd16::t_6e84fb365eab5f 26,39
+skills/engineering/to-tickets/references/bundled/federated-workflow/EVIDENCE.md
+  s_7d28d30274bd16::t_d38b247f717025 26,39
+skills/engineering/triage/references/bundled/federated-workflow/EVIDENCE.md
+  s_7d28d30274bd16::t_de61597b4f643f 26,39
+skills/engineering/wayfinder/references/bundled/federated-workflow/EVIDENCE.md
+  s_7d28d30274bd16::t_8e07fddbf799d0 26,39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fd29a279ca83be918fe70f8d133312ad312d4fc3",
+  "prompts": {},
+  "sessions": {
+    "s_7d28d30274bd16": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_7d28d30274bd16",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
