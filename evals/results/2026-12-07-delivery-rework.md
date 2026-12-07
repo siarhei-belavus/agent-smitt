@@ -4,6 +4,8 @@ Runs during the rework of the delivery skills on branch `ai/modernize-federated-
 
 ## Final gate
 
+> Note: This recorded gate predates the subsequent recovery, claim-adoption, verification-order, and correction-tail fix commits on this branch and must be rerun against the updated instructions and scenarios.
+
 Run on the text of commits `1f20b6d` and `ae77029`, after all fixes below.
 
 | Set | Claude Sonnet 5.5 | Claude Opus 5.5 |
