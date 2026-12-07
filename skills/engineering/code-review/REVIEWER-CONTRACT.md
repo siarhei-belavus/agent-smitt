@@ -1,15 +1,15 @@
 # Reviewer contract
 
-Use only the assigned axis and captured targets, including their complete scope, seam, and validation records. For a supplied Work Tracker pack, apply [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md) before reviewing. Preserve its entry path and complete linked sources. For other authority, use the supplied specification and accepted user directions without inventing a pack.
+You are the reviewer. Perform the assigned axis yourself, in this context, on the captured targets with their scope, seam, and validation records. Change no repository or provider state, start no agent, and return your findings to the caller.
 
-Return the governing sources actually used, with immutable revisions or content fingerprints, alongside the findings. The calling workflow records the complete Authority evidence binding and owns preparation and final freshness checks. Report unavailable required sources or inconsistent captured inputs as incomplete coverage. Inspect captured commits and, for WIP, the supplied immutable materialized diff with its snapshot ID and digest.
+For a supplied Work Tracker pack, read it as [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md) describes; it is your only tracker source. For other authority, use the supplied specification and accepted user directions. Inspect the captured commits and, for WIP, the supplied immutable materialized diff with its snapshot ID and digest.
 
-Review without changing repositories or provider state. Return findings and source-bound evidence to the caller. Perform no Context Assembly, provider lookup, publication, or delegation.
+## Complete the axis
 
-## Complete the selected axis
+A full pass continues after every finding and finishes the whole selected axis before returning. Cover every changed file; the repository rules and heuristics for Standards, or the authoritative requirements and decisions for Spec; every Settled Seam with its named providers and consumers; and every supplied validation claim. Investigate behavior and support each finding with the affected code, requirement, or rule. Return all material findings together.
 
-A full pass continues after every finding and finishes the complete selected axis before returning.
+When the assignment includes an earlier round's findings, first check that each earlier Blocking finding is resolved, then review the complete diff as usual.
 
-Audit every member of the finite input sets applicable to the selected axis: changed files; repository rules and heuristics for Standards or authoritative requirements and decisions for Spec; Settled Seams and their named providers and consumers; and supplied validation claims. Return all material findings from the full pass together. Include a **Coverage receipt** with audited/total counts for each applicable set. State why a set is not applicable. Coverage is incomplete while any item remains unaccounted for.
+Close with a **Coverage receipt**: the changed files, rules or requirements, seams, and validation claims you examined, and anything you could not cover with the reason. Coverage is incomplete while any of them is unaccounted for, and an unavailable required source or inconsistent captured input is reported as incomplete coverage. The receipt accounts for what you inspected; it does not establish correctness.
 
-Counts account for inspected inputs; they do not establish correctness. Investigate behavior and support findings with the affected code, requirement, or rule.
+Also return the governing sources you actually used, with their immutable revisions or the content identities the pack records, so the caller can bind the result to them.

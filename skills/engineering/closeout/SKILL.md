@@ -38,7 +38,7 @@ Before deleting local evidence, publish a concise completion record through the 
 
 Use the tracker's available completion transitions and required fields. Choose the normal completion path and resolution. For Jira, inspect transitions and required fields at the current status rather than hardcoding IDs. A validator may require a comment even when transition metadata omits it. Read validation errors and correct the specific payload. After an uncertain write response, re-read state before retrying.
 
-Preserve historical coordination comments. A new acceptance record can resolve an earlier request for human verification. Remove obsolete routing labels and release this task's agent claim only as the project binding requires. Preserve unrelated labels and human ownership.
+Preserve historical coordination comments. A new acceptance record can resolve an earlier request for human verification. Remove the delivery's Routing Label and release this task's agent claim as the project binding describes; a closed ticket carries no Routing Label. Preserve unrelated labels and human ownership.
 
 Done when the completion record is readable and a fresh tracker read confirms the intended status and resolution, or the exact blocker is recorded. If closure fails, retain any resources needed to retry it.
 

@@ -1,8 +1,10 @@
 # Provider bindings
 
-Read [Work Tracker context assembly](WORK-TRACKER-CONTEXT-ASSEMBLY.md) when configuring a Work Tracker's artifact roles, authority reads, Resolution succession, or reconciliation operations.
+When configuring a Work Tracker binding, read the [planning artifact model](ARTIFACT-MODEL.md) for artifact roles, Resolution succession, and reconciliation, and [Work Tracker context assembly](WORK-TRACKER-CONTEXT-ASSEMBLY.md) for what an authority read must acquire.
 
 Every configured Git repository owns `docs/agents/code-host.md`. Only a human-confirmed Ticket Origin Repository owns `docs/agents/issue-tracker.md` and `docs/agents/triage-labels.md`. `AGENTS.md` or `CLAUDE.md` indexes only the bindings that repository owns.
+
+A binding states project facts and provider operations: locators, identities, commands, formats, mappings, and the capabilities this provider does or does not offer. Workflow rules belong to the skills. Do not restate them in a binding, because a restated rule drifts from its source and every agent then reads it twice.
 
 ## Code Host
 
@@ -69,7 +71,7 @@ Describe the operational sections as ordinary instructions an agent can read:
 
 - `## Ticket operations` gives provider-native create, read, list, comment, label, assign, transition, and close operations. It requires an authoritative re-read after each mutation.
 - `## Artifact mapping` maps Map, Decision Ticket, Specification, Delivery Ticket, standalone Task, and standalone Bug to provider artifacts and relationships. It states which delivery role requires a parent and how every role and Authority Source is proven by permanent reference.
-- `## Context assembly` gives one complete provider-native acquisition and deterministic translation procedure for each public profile and permanent root. It owns every command, operation, credential use, relationship traversal, pagination rule, and authorized fallback. The procedure preserves exact bodies and permanent references, removes credentials and irrelevant transport metadata, and emits technical and structural diagnostics without judging semantic agreement in arbitrary prose. Describe indexed source output when available, including its entry path and complete linked files; acquisition does not itself grant semantic acceptance. Record the exact invocation for any preferred optional helper beside its complete manual fallback. If neither procedure can produce the requested profile, it must report the gap so the dedicated Context Assembly Agent returns `Incomplete`; no consumer invents another access path.
+- `## Context assembly` gives one complete provider-native acquisition and deterministic translation procedure for each public profile and permanent root. It owns every command, operation, credential use, relationship traversal, pagination rule, and authorized fallback. The procedure preserves exact bodies and permanent references, removes credentials and irrelevant transport metadata, and emits technical and structural diagnostics without judging semantic agreement in arbitrary prose. Describe indexed source output when available, including its entry path and complete linked files; acquisition does not itself grant semantic acceptance. Name the authorized procedure: a deterministic helper with its exact invocation, a complete manual recipe, or both, and say whether the manual recipe is an allowed fallback. When no authorized procedure can produce the requested profile, it reports the gap so the Context Assembly Agent returns `Incomplete`; no consumer invents another access path.
 - `## Resolution succession and reconciliation` maps every read and mutation required by the shared procedures to provider-native operations or durable fallbacks.
 - `## Routing` points to `docs/agents/triage-labels.md` as the sole mapping for `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, and `wontfix`. Provider events may narrow a read, but they are hints.
 - `## Dependencies` uses native blocking relationships when available and names any provider-required fallback. It normalizes provider direction to `blocker -> blocked`, defines complete relationship pagination and the provider's open or resolved state mapping, and bases decisions on current blocker state.
@@ -81,8 +83,8 @@ Describe the operational sections as ordinary instructions an agent can read:
 - `## Workflow Identity permissions` grants least-privilege ticket and dependency reads, coordination comments, Routing Label transitions, and the identity's own claims. It excludes administration and records no credentials.
 - `## Binding validation` reads the locator, tickets, comments, labels, assignees, dependencies, exposed Workflow Identity, and provider capability metadata. It creates no probe or other mutation.
 
-Base every provider decision on an authoritative re-read. Context Assembly freshness comes from a new invocation only where a workflow contract requires that re-read; the binding does not poll. Keep the binding as prose, without an executable Markdown schema or a project-specific adapter. Validate every mapped Routing Label. Create a missing label only after preview and confirmation; preserve existing labels.
+Base every provider decision on an authoritative re-read. Context Assembly freshness comes from a new invocation only where a workflow contract requires that re-read; the binding does not poll. Keep the binding itself as prose, without an executable Markdown schema. A project may back a procedure with a deterministic helper; the binding then names its invocation. Validate every mapped Routing Label. Create a missing label only after preview and confirmation; preserve existing labels.
 
 Use native provider mechanisms when they preserve the shared semantics. Durable body and comment conventions are valid fallbacks. Reject a mapping that cannot implement the shared read and mutation contracts. Create no probe artifact.
 
-Local Markdown is a provider representation governed by the shared [read recipe](WORK-TRACKER-CONTEXT-ASSEMBLY.md#local-markdown-read-recipe). Define no consumer-specific substitute.
+Local Markdown is a provider representation governed by the shared [read recipe](WORK-TRACKER-CONTEXT-ASSEMBLY.md#local-markdown). Define no consumer-specific substitute.

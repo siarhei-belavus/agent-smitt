@@ -1,51 +1,53 @@
 # Planning artifact contracts
 
-Read [delivery records](DELIVERY-RECORDS.md), [provider concepts](PROVIDER-CONCEPTS.md), and [domain orientation](DOMAIN-ORIENTATION.md) before applying these contracts.
+What a published Specification, executable ticket, or Agent Brief must contain. Before authoring one, read the [planning artifact model](ARTIFACT-MODEL.md) for artifact roles, Authority Sources, and Resolutions, and the [implementation contract](IMPLEMENTATION-CONTRACT.md) for Repository References, Repository Scope, Settled Seams, and Validation Obligations.
 
-Every record must be verifiable through the published artifact and resulting Work Tracker state. Prior chat, hidden invocation history, checkout layout, and private prompt structure are not authority.
+Every record must be verifiable from the published artifact and the resulting Work Tracker state. Prior chat, hidden invocation history, checkout layout, and private prompt structure are not authority.
 
 ## Source authority
 
-Read `docs/agents/issue-tracker.md` and `docs/agents/domain.md` when present. They select the Work Tracker, Domain Orientation, canonical sources, and artifact owners; never infer those authorities from Git remotes or checkout layout.
+`docs/agents/issue-tracker.md` and `docs/agents/domain.md`, when present, select the Work Tracker, [Domain Orientation](DOMAIN-ORIENTATION.md), canonical sources, and artifact owners. Git remotes and checkout layout select none of them.
 
-Transform only repositories, contexts, seams, validation methods, and decisions present in supplied conversation, accepted planning Resolutions, canonical context, ADRs, configured bindings, or another authoritative source artifact. A missing material record or unsettled choice returns to discovery, planning, or the user instead of being invented.
+Transform only the repositories, contexts, seams, validation methods, and decisions present in the supplied conversation, accepted Resolutions, canonical context, ADRs, configured bindings, or another authoritative source artifact. A missing material record or an unsettled choice goes back to discovery, planning, or the user instead of being invented.
 
 ## Planning records
 
 ### Acceptance criteria
 
-When authoring a Specification, executable ticket, or Agent Brief, state acceptance behavior in its Acceptance criteria section. Use stable criterion identifiers such as `AC-1`. Reuse source identifiers when available; otherwise assign them in the artifact being authored without requiring a source rewrite. Qualify references across artifacts with the permanent source reference, since different sources may use the same identifier. Reordering preserves identifiers.
+A Specification, executable ticket, or Agent Brief states acceptance behavior in its Acceptance criteria section, under stable identifiers such as `AC-1`. Reuse source identifiers when they exist; otherwise assign them in the artifact being authored, without requiring a source rewrite. Qualify a reference to another artifact's criterion with that artifact's permanent reference, since different sources may use the same identifier. Reordering preserves identifiers.
 
-Write each criterion in plain language with the relevant starting conditions, action, and observable expected result. Include roles, data, errors, boundaries, and exceptions where they affect acceptance. Group by user-visible or caller-visible behavior. Use short prose; add concrete examples or reproducible manual steps beside the criterion only when needed to make an already authorized check unambiguous. Missing material expectations or validation choices return to the Source authority boundary above.
+Write each criterion in plain language with its starting conditions, action, and observable expected result. Include roles, data, errors, boundaries, and exceptions where they affect acceptance. Group criteria by user-visible or caller-visible behavior. Use short prose, and add a concrete example or reproducible manual steps beside a criterion only when an already authorized check would otherwise be ambiguous.
 
-Keep derived criteria self-contained: carry the complete applicable behavior, exceptions, and declared manual procedure, together with source identifiers and provenance. A reference alone does not replace instructions needed to perform the check. These are faithful excerpts of the governing authority, not independently revised requirements.
+Derived criteria are self-contained, faithful excerpts of the governing authority: they carry the complete applicable behavior, exceptions, and declared manual procedure, with source identifiers and provenance. A reference alone does not replace the instructions needed to perform the check.
 
 ### Context Scope
 
-Context Scope contains the complete artifact-relevant set of:
+Context Scope is the complete artifact-relevant set of:
 
 - Repository-qualified Context Pointers; and
 - accepted [Domain Model Deltas](../domain-modeling/DOMAIN-MODEL-DELTA.md) that govern the artifact.
 
-Every pointer and delta owner resolves through a Repository Reference. Use `None — <reason>` only when no canonical context applies; never use it to bypass unresolved product language.
+Every pointer and delta owner resolves through a Repository Reference. Write `None — <reason>` only when no canonical context applies, never to bypass unresolved product language.
 
-Effective planning language is the ordered combination of oriented Canonical Context Documents and accepted Domain Model Deltas from the current effort. Promote every relevant delta without semantic reduction.
+Effective planning language is the oriented Canonical Context Documents plus the accepted Domain Model Deltas of the current effort, in that order. Promote every relevant delta without reducing its meaning.
 
-Before publication or revision, use `domain-modeling` in output-only mode for accepted domain-language or architecture decisions whose documentation destination is unresolved, including decisions supplied as conversation prose rather than a Delta. Carry resulting canonical documentation obligations through the existing Delta routes and composition invariants. This classifies accepted decisions; it grants no new design authority or canonical write authority during planning. Ordinary implementation choices do not require a canonical record.
+Before publication or revision, use `domain-modeling` in output-only mode for accepted domain-language or architecture decisions whose documentation destination is unresolved, including decisions supplied as conversation prose. Carry the resulting documentation obligations through the Delta routes and the composition invariants below. This classifies accepted decisions; it grants no design authority and no canonical write authority during planning. Ordinary implementation choices need no canonical record.
 
 ### Dependency
 
-A dependency is a durable Work Tracker reference represented through the configured native blocking relationship or fallback. When an artifact requires the field but has no dependency, use its artifact-specific `None — <reason>` form rather than omitting it.
+A dependency is a durable Work Tracker reference represented through the configured native blocking relationship or its fallback. When an artifact requires the field and has no dependency, write its `None — <reason>` form.
 
 ## Composition invariants
 
 - A specification carries the complete confirmed solution-level Repository References, grants no write authority, and has no Repository Scope. Its Testing Decisions are the sole owner of all repository-local and cross-repository Settled Seams.
 - An executable ticket or Agent Brief carries the minimal complete Repository References required by its writable scope, Context Scope, repository-backed Validation Sources, and explicit read-only authorities.
-- Ticket creation narrows Context Scope and Settled Seams from source authority; it does not perform new discovery or design.
-- Every relevant requirement, constraint, exception, accepted decision and rationale, Domain Model Delta, architecture decision, Settled Seam, Validation Obligation, and provenance record survives transformation at full fidelity. A Delta's route survives with it; exactly one executable ticket owns each unapplied canonical route.
+- Ticket creation narrows Context Scope and Settled Seams from source authority. It performs no new discovery or design.
+- Every relevant requirement, constraint, exception, accepted decision and rationale, Domain Model Delta, architecture decision, Settled Seam, Validation Obligation, and provenance record survives transformation at full fidelity. A Delta's route survives with it, and exactly one executable ticket owns each unapplied canonical route.
 - Portable repository descriptors, Repository-qualified Context Pointers, canonical artifact pointers, and Settled Seam locations are durable contract data, not stale implementation-path guidance.
-- A Routing Label that asserts execution readiness may be applied only after the complete public executable artifact and dependency state satisfy these invariants.
+- A Routing Label that asserts execution readiness is applied only after the complete public executable artifact and its dependency state satisfy these invariants.
 
-The publishing or revising workflow owns this readiness proof. Execution reads the prepared contract and checks current eligibility and the prerequisites of its next action; it does not repeat the planning preservation audit. Readiness does not excuse a discovered missing requirement, conflicting authority, or unsafe execution state. The workflow accepting changed authority owns reconciliation and removal of stale readiness before affected execution continues.
+## Readiness is proven at publication
 
-Before publication or revision, check preservation in both directions: account for every applicable source fact in the output, and ground every output requirement and decision in accepted authority. Concise stories and summaries do not replace complete criteria or technical records. Use effective decisions from the existing authority-resolution procedure, preserve their provenance and history, and reconcile superseded wording only within the authorized revision scope. Return missing or conflicting authority to clarification. This check requires no additional published artifact or coverage matrix.
+The publishing or revising workflow owns the readiness proof. Before publication or revision, check preservation in both directions: account for every applicable source fact in the output, and ground every output requirement and decision in accepted authority. Concise stories and summaries do not replace complete criteria or technical records. Use effective decisions, keep their provenance and history, and reconcile superseded wording only within the authorized revision scope. This check produces no extra published artifact or coverage matrix.
+
+Execution then works from the prepared contract. It checks current eligibility and the prerequisites of its next action without repeating this audit, and it still reports any missing requirement, conflicting authority, or unsafe state it discovers. The workflow that accepts changed authority owns [reconciliation](ARTIFACT-MODEL.md#reconcile-affected-work) and the removal of stale readiness before affected execution continues.

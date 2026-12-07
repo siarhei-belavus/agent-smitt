@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 Synthesize a specification from accepted planning authority and codebase understanding. Planning authority may be the current conversation, a supplied Wayfinder map reference, or both. Do not interview the user; use only what the selected sources establish.
 
-Read [planning artifact contracts](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md) and [Work Tracker context assembly](references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md) before producing the specification.
+Read [planning artifact contracts](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md) before producing the specification. Wherever a step invokes Context Assembly, run it through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md).
 Use the configured Work Tracker and Domain Orientation when their bindings exist; preserve standalone behavior when they do not.
 
 ## Process
@@ -95,9 +95,9 @@ Record the accepted implementation decisions. This can include:
 Identify the owning Repository ID for every repository-owned decision.
 Preserve applicable accepted architecture rationale and rejected alternatives in full.
 
-Do NOT include specific file paths or code snippets. They may end up being outdated very quickly.
+Leave out specific file paths and code snippets; they go stale quickly.
 
-Exception: if a prototype produced a snippet that encodes a decision more precisely than prose can (state machine, reducer, schema, type shape), inline it within the relevant decision and note briefly that it came from a prototype. Trim to the decision-rich parts — not a working demo, just the important bits.
+Exception: if a prototype produced a snippet that encodes a decision more precisely than prose can (state machine, reducer, schema, type shape), inline it within the relevant decision and note briefly that it came from a prototype. Trim it to the decision-rich parts instead of a working demo.
 
 ## Testing Decisions
 

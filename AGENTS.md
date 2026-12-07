@@ -10,6 +10,7 @@ its rules for conditional context pointers.
   tree.
 - Give every skill a unique `name` in its `SKILL.md` front matter.
 - When a skill starts new subagents or delegated chats, require fresh contexts without the parent conversation and self-contained assignments with readable source references. Keep runtime-specific launch parameters in the runtime's instructions.
+- State a shared delivery rule once, in its owning contract under `skills/engineering/federated-workflow/`, and link to it from the skills that apply it. Give each role only the files it needs: a caller passes another role's contract by path instead of reading it.
 - Keep `implement` and `tdd` focused on implementation. Do not copy reviewer rule sets into them, such as the smell baseline or Blocking criteria in `code-review`; a long rule list distracts the Implementation Agent. Reduce review rounds through review and planning inputs instead.
 - Put stable engineering skills under `skills/engineering` and stable personal
   workflow skills under `skills/productivity`. Keep experiments and private

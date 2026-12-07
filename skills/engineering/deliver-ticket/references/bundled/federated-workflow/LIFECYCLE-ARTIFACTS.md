@@ -1,81 +1,70 @@
-# Durable lifecycle artifact contracts
+# Lifecycle records
 
-Read [delivery records](DELIVERY-RECORDS.md) and [provider concepts](PROVIDER-CONCEPTS.md) before applying these records.
+Delivery state that must outlive a session is published to the Work Tracker coordination log as append-only records. A fresh context must be able to continue from these records and current provider state alone. Each record therefore carries canonical ticket references, permanent provider identifiers, exact revisions, and a stable record ID. A local path, a Context Pack path or payload, or a secret never enters a record: worktrees are identified by Repository Delivery, branch, base, exact Git state, and provenance, and authority by its [identity](EVIDENCE.md#authority-identity).
 
-Publish delivery lifecycle records through the configured Work Tracker coordination log using permanent provider identifiers, canonical ticket references, exact revisions, and stable record IDs.
+An **Execution Attempt** is one interval of delivery work between activation or resumption and the next durable completion or human boundary.
 
-An Execution Attempt is one interval of delivery work between activation or resumption and the next durable completion or human boundary.
+## Snapshots and progress notes
 
-## Comment presentation
+An **Execution Checkpoint** is a complete snapshot of the Delivery Bundle. Write one at the points where another context may have to take over: when execution choices are first resolved, at a human boundary or other interruption, and at the handoff.
 
-Apply this presentation to every agent-authored lifecycle record, including reconstructed checkpoints, successor requests, delegated Resumption Plans, and final handoffs. Presentation changes neither record identity nor lifecycle authority; reuse an existing valid record regardless of its formatting.
+A **progress note** records what changed since the latest checkpoint inside one Execution Attempt: a prepared delivery with its branch and launch commit, a published head and proposal, a passed or failed gate with the revisions it is bound to, or a pending operation. Append one when a resumed attempt would otherwise have to rediscover or redo that state. It carries its own ID, the checkpoint it extends, and only the changed facts. The current state is the latest checkpoint plus the progress notes after it.
 
-Write each record as one comment with a human-readable opening followed by recovery details. These are parts of the same record, not separate summary and technical comments.
+Write what applies. A group or field with nothing to report is omitted, and its absence means none; do not add statements about what was left out. A field that is expected and not yet established is recorded as pending, never as an invented value. Pending and absent fields grant no permission.
 
-- Lead with a short title stating the result, reason for stopping, or next action. Keep record types and IDs in the recovery details.
-- Write the opening in short paragraphs using the record-specific emphasis below. Use descriptive links to proposals, requests, and evidence. Use a compact table when several repositories or results need comparison.
-- Keep blockers, material limitations, and required human actions visible in the opening. When action is required, include the owner, response instructions, completion criteria, and what the response enables as defined by the Human Action Request contract. State when no human action is currently needed.
-- Follow with a `Recovery details` section containing the remaining contract data, grouped by delivery, evidence, and lifecycle relationships as applicable. Use labeled fields or tables for exact commits, branches, record IDs, routing and claim snapshots, and provenance. Use the provider's supported disclosure format to collapse only this section when its full contents remain readable through the configured coordination-log operation. Otherwise use an ordinary Markdown section.
+## Writing a record
 
-Every required contract fact must remain explicit in the comment. Keep full exact revisions and evidence dependency sets wherever the contract requires them. A readable link label or shortened hash never replaces that data.
+Write each record as one comment: a human-readable opening followed by a `Recovery details` section. Both are parts of the same record.
 
-Before publishing, verify that the opening agrees with the recorded evidence and distinguishes observed state from pending transitions. After publication, re-read the entire comment, including recovery details, through the provider. Verify required fields and relationships, and that the opening exposes every required human action and material limitation. Recovery readers consume the whole record regardless of its visual presentation.
+- Open with a short title that states the result, the reason for stopping, or the next action, then a few short paragraphs with the emphasis its record type names below. Link proposals, requests, and evidence descriptively. Use a compact table when several repositories or results need comparison. Write for a reader who has not followed the work.
+- Keep blockers, material limitations, and required human actions in the opening. For a required action, give its owner, how to respond, the completion criteria, and what the response enables.
+- Put the remaining contract data in `Recovery details`, as labeled fields or tables grouped by delivery, evidence, and lifecycle relationships. Record types, IDs, full revisions, and evidence dependencies stay explicit there; a link label or shortened hash never replaces them. Collapse only this section, and only when the provider's disclosure format leaves it readable through the configured coordination-log operation.
 
-## Record invariants
+Before publishing, check that the opening agrees with the recorded evidence and separates observed state from pending transitions. After publishing, read the comment back through the provider and verify its fields and relationships. A reader recovering from a record consumes all of it, and reuses an existing valid record whatever its formatting.
 
-- Every record ID is unique and every relationship resolves bidirectionally to the named record.
-- One current Execution Checkpoint has at most one active Human Action Request and one linked free-form Human Response.
-- Repository evidence names its repository and exact head. Review evidence also names its Fixed Review Base. Cross-repository evidence names its complete influencing delivery-head set and every repository-backed Validation Source with its recorded exact source commit. Bundle Spec evidence names the complete bundle head set, review bases, and the cross-repository evidence with those source commits. A mismatch is stale evidence.
-- Runtime termination evidence names the provider record, the [execution reference](EXECUTION-HOST.md#capabilities) and its scope when available, the checkpoint, and the observed termination outcome. The runtime reference supports observability and liveness diagnosis; it establishes neither the claim nor recovery authority. Elapsed time is not evidence.
-- Durable records identify preserved Execution Worktrees by Repository Delivery, branch, base, exact Git state, and provenance disposition. Local paths remain execution-host inputs and never enter a checkpoint, request, response, Resumption Record, or handoff.
-- A runtime-local Context Pack entry and its linked sources remain activation state and never enter a checkpoint, request, response, Resumption Record, or handoff. Durable records identify authority through [Authority evidence](DELIVERY-RECORDS.md#authority-evidence), never by retaining the pack or its local path. Content identity permits reuse after reacquisition; operational timestamps do not prove unchanged requirements.
-- Append-only successors preserve history and identify the current record.
+## Invariants
+
+- Every record ID is unique, and every relationship resolves in both directions.
+- Successors are appended; history stays, and the current record is identifiable.
+- One current Execution Checkpoint has at most one active Human Action Request and one linked Human Response.
+- Evidence names the inputs it depends on, as [evidence](EVIDENCE.md#dependencies) defines. A mismatch with current state is stale evidence.
+- Runtime termination evidence names the provider record, the [execution reference](EXECUTION-HOST.md#capabilities) and its scope when available, the checkpoint, and the observed outcome. A runtime reference supports liveness diagnosis only; it establishes neither a claim nor recovery authority.
 
 ## Execution Checkpoint
 
-Open with where work stopped, why, what was verified and preserved, and what permits the next step. For a final handoff, distinguish proposals ready for human review/merge from confirmed merged results, link the proposals, summarize verification results, and state remaining acceptance, explicit closeout, or rollout actions in their required order.
+Open with where work stopped, why, what was verified and preserved, and what permits the next step. After partial success the snapshot still covers every repository.
 
-The opening may focus on changes since the previous record; the complete checkpoint, including a final handoff, carries a current snapshot rather than a delta requiring reconstruction from earlier comments.
-
-An Execution Checkpoint is the current durable snapshot of a Delivery Bundle. Include all of these field groups:
-
-| Group | Required contents |
+| Group | Contents |
 | --- | --- |
-| Identity and authority | Checkpoint and ticket references, Execution Attempt ID, trigger, provider timestamp, ticket/routing/claim snapshot, resolved dependencies and authority. |
-| Execution choices | Target Branch per writable Repository ID, configured Base Branch, Automatic merge permission as `allowed` or `disabled`, and the instruction or response authorizing those choices. |
-| Repository state | Each delivery's immutable launch commit, current Fixed Review Base, source branch, exact Published Delivery Head, Review Proposal, preserved worktree state, and outcome. |
-| Merge state | Per repository: unattempted, pending/unconfirmed, failed, or confirmed merged; exact proposal/source/observed-target pair; operation reference when available. A confirmed merge also records its selected target, provider merge reference, original source, exact result revision, and applicable evidence. |
-| Evidence | Exact repository-backed Validation Source commits; repository, Standards, cross-repository, and Bundle Spec results with their required revision bindings; preserved, invalidated, and pending evidence. |
-| Continuation | Affected and preserved deliveries, active request ID or explicit absence, local-only exclusions, runtime execution reference and its scope when available, limitations, and next permissible step with prerequisites. |
+| Identity and authority | Checkpoint and ticket references, Execution Attempt ID, trigger, authority identity, and human decisions accepted during the attempt with their source. |
+| Execution choices | Target Branch per writable Repository ID, configured Base Branch, Automatic merge permission as `allowed` or `disabled`, and the instruction or response authorizing them. |
+| Repository state | Each delivery's launch commit, current Fixed Review Base, source branch, exact Published Delivery Head, Review Proposal, preserved worktree state, and outcome. |
+| Merge state | Only when automatic merge is allowed or a merge exists. Per repository: unattempted, pending or unconfirmed, failed, or confirmed merged; the exact source and observed-target pair, with its proposal; the operation reference when available. A confirmed merge also records its selected target, provider merge reference, original source, exact result revision, and applicable evidence. |
+| Evidence | Exact Validation Source commits; repository, Standards, cross-repository, and Spec results with their dependencies; preserved, invalidated, and pending evidence. |
+| Continuation | Affected and preserved deliveries, the active request ID, local-only exclusions, the runtime execution reference and scope when available, limitations, and the next permissible step with its prerequisites. |
 
-Before a field can be established, mark it pending rather than inventing a value. If ticket authority or option resolution is incomplete, preserve the supplied option instructions and mark resolution pending. The workflow must resolve them against accepted scope before preparation. Pending or absent fields grant no merge permission. Partial success retains the full snapshot for every repository.
+Record the authority identity in the first checkpoint and again only when it changes. Ticket routing and claim state are read live when needed and are not snapshotted. When ticket authority or option resolution is incomplete, keep the supplied option instructions and mark their resolution pending.
+
+A **handoff** is the final Execution Checkpoint. Its opening separates proposals ready for human review and merge from confirmed merged results, links the proposals, summarizes verification, and lists the remaining human actions in their required order: merge, rollout, acceptance, and closeout.
 
 ## Human Action Request
 
-Open with the action and response instructions. For planned verification, keep the complete verification procedure defined below visible too. A successor explains what the previous response left unresolved.
+A durable request for one accountable human action. Open with the action and how to respond. Record the request ID, status (`active`, `completed`, or `superseded`), reason, checkpoint, ticket, accountable owner, required action, response location, completion criteria, and next routing transition. Complete or supersede the current request before activating a successor; a successor explains what the previous response left unresolved and records both IDs.
 
-A Human Action Request is a durable request for one accountable human action. Record the request ID, status (`active`, `completed`, or `superseded`), reason, checkpoint, ticket, accountable owner, required action, response location, completion criteria, and next routing transition. Planned verification also records prerequisites, reproducible steps, pass/fail criteria, and expected evidence. Escalation also records its trigger, observed evidence, affected decisions and deliveries, authoritative pointers, and required reconciliation. A Validation Indeterminacy successor records predecessor and successor IDs.
+An escalation also records its trigger, observed evidence, affected decisions and deliveries, authoritative pointers, and the reconciliation required.
 
-For planned verification, read the [acceptance criteria contract](PLANNING-ARTIFACTS.md#acceptance-criteria). Derive the request from the applicable criteria and settled Validation Obligations, retaining source references and criterion identifiers where assigned. Carry the declared manual procedure and expected results into the request, then supply verified build and environment details where the declared method requires them. Link existing QA cases when supplied. Missing prerequisites remain visible limitations, not invented setup or changed acceptance behavior.
-
-Complete or supersede the current request before activating its successor.
+A planned verification also records prerequisites, reproducible steps, pass and fail criteria, and expected evidence, and keeps the complete procedure in the opening. Derive it from the applicable [acceptance criteria](PLANNING-ARTIFACTS.md#acceptance-criteria) and settled Validation Obligations, keeping source references and criterion identifiers. Carry the declared manual procedure and expected results into the request, add verified build and environment details where the method needs them, and link supplied QA cases. A missing prerequisite stays a visible limitation; it is not invented setup or changed acceptance behavior.
 
 ## Human Response
 
-A Human Response is one durable reply from the accountable human through the request's Work Tracker surface. Its prose has no provider-specific schema. Record its permanent provider ID and exact request relationship, then reconcile it against the requested action and completion criteria. Record whether it completes, supersedes, or leaves the request indeterminate and identify accepted authority and evidence.
+One durable reply from the accountable human. On an unattended host it arrives on the request's Work Tracker surface. In an interactive session the human may answer in the conversation; record that answer as the response, with its source, before acting on it. Its prose has no schema. Record its permanent provider ID and the request it answers, reconcile it against the requested action and completion criteria, and record whether it completes, supersedes, or leaves the request indeterminate, with the authority and evidence it accepts.
 
 ## Resumption Plan
 
-Open with the accepted plan, how it changes the remaining work, and what existing work and evidence it retains or replaces.
-
-A Resumption Plan is a human-produced or explicitly delegated execution-ready plan for `replan`. Record its ID, authority, source response, accepted intent, affected and preserved deliveries, treatment of checkpoint worktrees/heads/proposals/evidence, next executable work, settled boundaries, and completion criteria.
+A human-produced or explicitly delegated execution-ready plan for `replan`. Open with the accepted plan, how it changes the remaining work, and what existing work and evidence it keeps or replaces. Record its ID, authority, source response, accepted intent, affected and preserved deliveries, treatment of checkpoint worktrees, heads, proposals, and evidence, next executable work, settled boundaries, and completion criteria.
 
 ## Resumption Record
 
-Open with the source authorizing resumption, where work will restart, what is reused, and which checks must run again and why.
+The durable result of a successful Resume Gate, published and read back before the Execution Attempt it names. Open with the source authorizing resumption, where work restarts, what is reused, and which checks run again and why.
 
-A Resumption Record is the durable gate result written before a resumed Execution Attempt. Record its ID, ticket, next Execution Attempt ID, exactly one response/feedback/runtime source, `continue` or `replan`, checkpoint, plan when applicable, affected and preserved deliveries, previous and launch exact delivery heads and repository-backed Validation Source commits, reused proposals, invalidated evidence, preserved unchanged-dependency evidence, required refresh, re-read routing/claim state, next step, and limitations.
-
-Carry the restored execution choices, current review bases, and per-repository merge states from the checkpoint, including any explicit reconciliation of changed options. A merge result does not replace the required response, feedback, or runtime source.
-
-Publish and re-read this record after a successful Resume Gate and before the named Execution Attempt. Verify its launch heads against provider truth.
+Record its ID, ticket, next Execution Attempt ID, the single response, feedback, or runtime source, `continue` or `replan`, checkpoint, plan when applicable, affected and preserved deliveries, previous and launch delivery heads and Validation Source commits, reused proposals, invalidated and preserved evidence, required refresh, next step, and limitations. Carry over the restored execution choices, current review bases, and per-repository merge states, including any explicit reconciliation of changed options. Verify the launch heads against provider state. A merge result never stands in for the required source.

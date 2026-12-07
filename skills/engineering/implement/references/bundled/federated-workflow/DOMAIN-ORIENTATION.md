@@ -1,14 +1,12 @@
 # Domain orientation
 
-Read [repository identity](REPOSITORY-IDENTITY.md) before resolving repository identities.
-
 Domain Orientation is a repository-owned routing table to the canonical domain sources and ADR owners an agent must use.
 
 A Canonical Context Document is the routed `CONTEXT.md` that owns one context's domain language. A Context Map is the canonical topology of contexts and their relationships; each context entry routes to its Canonical Context Document.
 
 An External System is an independently owned system outside the mapped product boundary. A Context Relationship is a domain handoff from one mapped context to another context or an External System.
 
-A Repository-qualified Context Pointer identifies a canonical document as `<Repository ID>:<repo-relative path>`. Resolve its Repository ID through the configured portable repository identity.
+A Repository-qualified Context Pointer identifies a canonical document as `<Repository ID>:<repo-relative path>`. The Repository ID is the repository's portable identity from its Code Host binding; resolve it through that configuration, never through a local path.
 
 Every configured repository owns `docs/agents/domain.md` with this shape:
 

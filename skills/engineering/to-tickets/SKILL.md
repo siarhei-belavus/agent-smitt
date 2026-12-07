@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Break a plan, spec, or conversation into a set of **tickets** — tracer-bullet vertical slices, each declaring the tickets that **block** it.
 
-Read [planning artifact contracts](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md) and [Work Tracker context assembly](references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md) first.
+Read [planning artifact contracts](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md) first. Wherever a step invokes Context Assembly, run it through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md).
 Use the configured Work Tracker, Routing Label mapping, and Domain Orientation when their bindings exist; preserve standalone Local Markdown behavior when they do not.
 
 ## Process
@@ -31,10 +31,10 @@ Break the work into **tracer bullet** tickets.
 
 <vertical-slice-rules>
 
-- Each slice cuts a narrow but COMPLETE path through every layer (schema, API, UI, tests) — vertical, NOT a horizontal slice of one layer
+- Each slice cuts a narrow but complete path through every layer (schema, API, UI, tests): a vertical slice, not a horizontal slice of one layer
 - A completed slice is demoable or verifiable on its own
-- Each slice is sized to fit in a single fresh context window
-- Carry every source Implementation Decision and architecture decision relevant to the slice inside What to build
+- Each slice is small enough for one agent to implement and verify in a single focused session
+- Carry every source Implementation Decision and architecture decision relevant to the slice inside What to build. A decision that constrains only other slices stays in the Specification, which the ticket names as its Authority Source
 - Carry every source Testing Decision relevant to the slice, including its settled seams, selected test approaches, and nearest prior art
 - Carry source acceptance criteria under the [shared criterion contract](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#acceptance-criteria). When a criterion spans slices, state each slice's contribution and assign the remaining end-to-end acceptance to an identified delivery ticket before publication. A partial slice does not satisfy the whole criterion.
 - When an accepted prototype defines behavior whose end-to-end check moves to another ticket, name the acceptance owner in the receiving ticket. In its acceptance criterion, cite the exact approved prototype state and specify the user action and observable expected result. Include the viewport or other starting conditions only when they affect acceptance.
@@ -79,7 +79,7 @@ Publish the approved tickets in dependency order:
 - **Local Markdown** → write one file per ticket under `.scratch/<feature-slug>/issues/<NN>-<slug>.md`, numbered from `01` in dependency order (blockers first). Prepend `# <NN> — <Ticket title>` to the body. Its Blocked by section names the numbers/titles it depends on. Invoke fresh shared Context Assembly with the repository, `Delivery Context`, and the exact permanent Local Markdown reference, then add `**Status:** ready-for-agent` only when the returned file says `Complete`.
 - **Configured Work Tracker** → publish one mapped artifact per ticket in dependency order so blocking edges can reference durable identifiers. Use the configured native relationships and documented fallbacks. Invoke fresh shared Context Assembly with the Ticket Origin Repository, `Delivery Context`, and each exact permanent artifact reference. Apply the mapped `ready-for-agent` Routing Label only when the returned file says `Complete`.
 
-Do NOT close or modify any parent issue.
+Leave the parent issue open and unmodified.
 
 <ticket-body-template>
 
@@ -121,6 +121,6 @@ Do NOT close or modify any parent issue.
 
 </ticket-body-template>
 
-Avoid additional implementation file paths or code snippets. If a prototype produced a snippet that encodes a decision more precisely than prose can (state machine, reducer, schema, type shape), inline it and note briefly that it came from a prototype. Trim to the decision-rich parts — not a working demo, just the important bits.
+Avoid additional implementation file paths or code snippets. If a prototype produced a snippet that encodes a decision more precisely than prose can (state machine, reducer, schema, type shape), inline it and note briefly that it came from a prototype. Trim it to the decision-rich parts instead of a working demo.
 
 Publishing the validated tickets completes this planning skill and establishes their prepared contracts. Each eligible ticket may proceed through `deliver-ticket` or a directly authorized `implement` assignment without reconstructing planning history. Execution still verifies current eligibility and the prerequisites of its next action. Revisions preserve this publication gate and reconcile affected readiness.

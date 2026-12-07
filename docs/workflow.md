@@ -138,15 +138,17 @@ The coordinator:
 7. Runs the declared cross-repository validation and a Spec review of the complete bundle. A changed input invalidates the evidence that depends on it.
 8. Hands verified proposals to the human or completes authorized merges, records the result and remaining actions, changes the ticket to `ready-for-human`, and releases its claim.
 
+The coordinator stops for a human only at named boundaries: an environment it cannot prepare, contradictory or missing authority, a design alternative that would reopen a settled decision, planned human verification, or durable state that contradicts itself. It records a full checkpoint where another context may have to take over, and short progress notes in between.
+
 The ticket stays open for acceptance and explicit `closeout`. All required checks and intermediate human checkpoints apply to both merge modes. Repositories used only for context or validation stay outside product write scope.
 
 The same startup applies to direct calls and specification assignments. Keep context snapshots outside worktrees and immutable while consumers use them. Reuse explicitly passed matching packs; independent runs need no shared cache. Acquisition can preserve the full related source set without placing every body in every agent's context. Read current tracker and Code Host state before claims, publication, and merge; a local snapshot does not replace those checks.
 
 ### Role-specific instructions and mechanical checks
 
-The coordinator owns pack acquisition and retention, provider operations, lifecycle state, and freshness decisions. Implementers read the implementation contract and consumer reading rules. Standards and Spec reviewers receive their own role instructions and captured inputs; the review caller owns preparation, freshness checks, and aggregation. Validation agents receive their assigned obligations and the consumer reading rules. Every consumer still reads the active artifact and applicable accepted decisions in full, together with required repository instructions, domain sources, and ADRs.
+The coordinator owns pack acquisition and retention, provider operations, lifecycle state, and freshness decisions. Implementers read the implementation contract and consumer reading rules. Standards and Spec reviewers are started with their own role file and captured inputs and perform the review themselves; the Standards reviewer discovers the repository's standards and chooses its design reading. The review caller pins the targets, checks freshness, and aggregates. Validation agents receive their assigned obligations and the consumer reading rules. Every consumer still reads the active artifact and applicable accepted decisions in full, together with required repository instructions, domain sources, and ADRs.
 
-The optional [delivery validator](../skills/engineering/federated-workflow/MECHANICAL-VALIDATION.md) checks local Git results and declared evidence dependencies using Python 3.10 or later. It ships inside the skills that use it and requires no Python packages or provider connection. It returns mechanical consistency, discrepancies, or unknown facts. The coordinator still establishes scope, complete dependency coverage, accepted authority, provider state, and the next authorized action. Missing Python or an unavailable helper retains the existing manual check path. A reported mismatch must be resolved on either path.
+One [evidence contract](../skills/engineering/federated-workflow/EVIDENCE.md) defines what each validation and review result depends on and what a change invalidates; every skill refers to it. The optional [delivery validator](../skills/engineering/federated-workflow/MECHANICAL-VALIDATION.md) can compare recorded dependencies with current observations using Python 3.10 or later, with no packages or provider connection. The coordinator still establishes scope, complete dependency coverage, accepted authority, provider state, and the next authorized action, and a reported mismatch must be resolved whether or not the helper is used.
 
 ### Example across repositories
 
@@ -166,7 +168,7 @@ Federation describes durable domain ownership. A Delivery Bundle describes the r
 
 Use `change-walkthrough` to explore a change through end-to-end scenarios. Use `review-feedback` to draft actionable feedback and publish it when authorized. Returning a ticket for correction is an explicit review-feedback operation.
 
-For Standards review, `code-review` explicitly discovers applicable `CODING_STANDARDS.md`, `CONTRIBUTING.md`, and linked or directory-specific rules. The reviewer receives their identified source versions. Proposed changes to standards govern the review only when the supplied authority accepts them.
+For Standards review, the reviewer discovers the applicable `CODING_STANDARDS.md`, `CONTRIBUTING.md`, and linked or directory-specific rules, and reports the source versions it used. Proposed changes to standards govern the review only when the supplied authority accepts them.
 
 Resume an interrupted delivery by invoking `deliver-ticket` with the same ticket reference. It inspects existing claims, checkpoints, proposals, feedback, and revision-bound evidence before deciding which work remains valid. An old assignment does not automatically count as a newly acquired claim.
 

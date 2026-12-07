@@ -1,6 +1,6 @@
 # Test surface
 
-Read [module vocabulary](MODULE-VOCABULARY.md) before applying this contract.
+Module, Interface, and Seam are used as the [module vocabulary](MODULE-VOCABULARY.md) defines them.
 
 Exercise a module only through its interface at its seam. Assert behavior observable to a caller, not private state, internal ports, collaborator calls, call sequences, or implementation structure. A good test reads like a specification and survives changes to private decomposition.
 
