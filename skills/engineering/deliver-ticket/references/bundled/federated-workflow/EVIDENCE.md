@@ -41,4 +41,4 @@ Merges across repositories are not atomic. A merged repository stays merged: its
 
 ## Mechanical comparison
 
-Comparing recorded dependencies with current observations is mechanical once you have established the complete dependency set. The bundled [delivery validator](MECHANICAL-VALIDATION.md) can do that comparison. It is optional, and its `consistent` report replaces neither scope and completeness checks nor review. Open its guide only when you choose to use it.
+Comparing recorded dependencies with current observations is mechanical once you have established the complete dependency set. The optional delivery validator that `deliver-ticket` bundles can do that comparison; its `consistent` report replaces neither scope and completeness checks nor review.

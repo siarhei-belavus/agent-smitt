@@ -24,7 +24,7 @@ A child that is still running, or whose termination is unknown, is an unresolved
 
 ## Preserve the work
 
-Publish each recoverable changed head when that is authorized and safe. A confirmed unmerged delivery with no pending merge operation gets its single draft Review Proposal created or updated to the recorded Target Branch before the boundary; when publication is blocked, record the exact limitation. Record local-only work as local-only, never as a Published Delivery Head.
+Publish each recoverable changed head when that is authorized and safe. A confirmed unmerged delivery with no pending merge operation gets its single draft Review Proposal created or updated to the recorded Target Branch before the boundary, unless it will merge by fast-forward publication, where its published delivery branch is enough; when publication is blocked, record the exact limitation. Record local-only work as local-only, never as a Published Delivery Head.
 
 Confirmed merged proposals keep their source and result revisions; leave their draft state alone and do not republish or reuse them for corrections. While a merge is queued or uncertain, only read and record its operation until the outcome is established: no draft-state change, new head, or resubmission.
 

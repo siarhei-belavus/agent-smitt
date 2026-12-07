@@ -6,13 +6,13 @@ Read [lifecycle records](references/bundled/federated-workflow/LIFECYCLE-ARTIFAC
 
 ## Read the recorded execution
 
-Read the current checkpoint and its linked active requests, responses, feedback, and pending operations, and check that chain against the [record invariants](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#invariants). Consult predecessors only when a link is missing or contradictory. Reconcile the ticket's current eligibility and claim, the relevant proposals and heads, and the evidence the proposed next action needs.
+Read the current state, the latest checkpoint plus the progress notes after it, with its linked active requests, responses, feedback, and pending operations, and check that chain against the [record invariants](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#invariants). Consult predecessors only when a link is missing or contradictory. Reconcile the ticket's current eligibility and claim, the relevant proposals and heads, and the evidence the proposed next action needs.
 
 Durable provider state must suffice for a fresh context; memory of an earlier session supplies no missing fact. Local-only dirty work is preserved and stays outside authority until a human establishes its provenance.
 
 ## Restore execution choices
 
-Before applying invocation defaults or classifying a handoff, restore the selected targets, launch commits, current Fixed Review Bases, and merge permission from the latest complete checkpoint. Omitted arguments keep those choices. Conflicting arguments go to the [human boundary](HUMAN-BOUNDARY.md) and change nothing: only a Human Response, with a Resumption Plan when one is required, authorizes a change.
+Before applying invocation defaults or classifying a handoff, restore the selected targets, launch commits, current Fixed Review Bases, and merge permission from the latest complete checkpoint and the progress notes after it, so a later note's branch, launch commit, or `disabled` merge permission wins. Omitted arguments keep those choices. Conflicting arguments go to the [human boundary](HUMAN-BOUNDARY.md) and change nothing: only a Human Response, with a Resumption Plan when one is required, authorizes a change.
 
 A checkpoint whose option resolution is pending keeps its supplied instructions. After the Resume Gate resolves its authority boundary, finish resolving them against the accepted ticket scope before preparation; they are not legacy defaults. A legacy record without choices keeps its historical configured target and disabled merge permission only when proposal targets and recorded provenance agree. Missing or contradictory historical target evidence needs reconciliation, not a guess from today's configuration.
 
@@ -44,7 +44,7 @@ Review Feedback and runtime termination resume as `continue`. A completed Human 
 
 ## Decide what is still valid
 
-Compare every recorded result's dependencies with current provider revisions under [evidence](references/bundled/federated-workflow/EVIDENCE.md), and refresh exactly what a change invalidated. Confirmed merged repositories follow its merged-results rules: they are preserved through partial success, which grants neither rollback authority nor whole-bundle completion. A moved target before an outstanding automatic merge returns to target synchronization and evidence refresh.
+Compare every recorded result's dependencies with current provider revisions under [evidence](references/bundled/federated-workflow/EVIDENCE.md), and refresh exactly what a change invalidated. For the mechanical part of that comparison, the optional [delivery validator](references/bundled/federated-workflow/MECHANICAL-VALIDATION.md) can help; it does not authorize a Resume Gate. Confirmed merged repositories follow its merged-results rules: they are preserved through partial success, which grants neither rollback authority nor whole-bundle completion. A moved target before an outstanding automatic merge returns to target synchronization and evidence refresh.
 
 Authority follows [Context Pack freshness](references/bundled/federated-workflow/CONTEXT-PACK.md#freshness): reuse a usable accepted pack, or acquire one once when the next action needs it. A human response, Review Feedback, or a new chat does not by itself invalidate authority, and a terminal handoff or handoff-only continuation does not require rebuilding planning history.
 
