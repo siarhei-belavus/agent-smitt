@@ -1,0 +1,23 @@
+docs/workflow.md
+  s_38cfeafc3ba728::t_ffdb6ceb6599a1 149
+evals/delivery-scenarios.md
+  s_38cfeafc3ba728::t_ccd6c7a2a652a1 49-50
+skills/engineering/code-review/STANDARDS-REVIEWER.md
+  s_38cfeafc3ba728::t_6b15f93da09972 11,13,15,17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "eabd1b040122f96b7fdee477ad86dfef6fa6a484",
+  "prompts": {},
+  "sessions": {
+    "s_38cfeafc3ba728": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_38cfeafc3ba728",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
