@@ -10,7 +10,7 @@ An **Execution Attempt** is one interval of delivery work between activation or 
 
 An **Execution Checkpoint** is a complete snapshot of the Delivery Bundle. Write one at the points where another context may have to take over: when execution choices are first resolved, at a human boundary or other interruption, and at the handoff.
 
-A **progress note** records what changed since the latest checkpoint inside one Execution Attempt: a prepared delivery with its branch and launch commit, a published head and proposal, a passed or failed gate with the revisions it is bound to, or a pending operation. Append one when a resumed attempt would otherwise have to rediscover or redo that state. It carries its own ID, the checkpoint it extends, and only the changed facts. The current state is the latest checkpoint plus the progress notes after it.
+A **progress note** records what changed since the latest checkpoint inside one Execution Attempt, with its own ID, the checkpoint it extends, and only the changed facts. Append one where the workflow names it: a prepared delivery with its branch and launch commit, published heads and proposals with the gate results bound to them, a pending merge or publication operation, and a question asked in the session with its answer. A question and answer recorded this way are the Human Action Request and Human Response, and keep their IDs and status. The current state is the latest checkpoint plus the progress notes after it.
 
 Write what applies. A group or field with nothing to report is omitted, and its absence means none; do not add statements about what was left out. A field that is expected and not yet established is recorded as pending, never as an invented value. Pending and absent fields grant no permission.
 

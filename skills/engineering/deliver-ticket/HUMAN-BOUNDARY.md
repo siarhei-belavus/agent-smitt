@@ -40,4 +40,4 @@ Planned human verification uses the complete request contract. When its response
 
 Once every child is settled, read the final checkpoint and request back, transition the open ticket to exactly `ready-for-human`, release the Workflow Identity claim, verify that the ticket is unassigned, and end the Execution Attempt. A claim this activation did not acquire or adopt stays as it is: record the request and leave the ticket's assignment and routing unchanged.
 
-**Complete when:** all dispatched children are terminal, one current checkpoint and exactly one active request are durable, safe work is preserved, and the ticket is open, unassigned, and exactly `ready-for-human`. Unknown child termination leaves an explicit ownership blocker, not a completed boundary.
+**Complete when:** all dispatched children are terminal, one current checkpoint and exactly one active request are durable, safe work is preserved, and the ticket is open, unassigned, and exactly `ready-for-human`, or, for a claim this activation did not acquire or adopt, its assignment and routing are unchanged. Unknown child termination leaves an explicit ownership blocker, not a completed boundary.

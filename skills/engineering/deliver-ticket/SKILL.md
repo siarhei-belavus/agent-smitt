@@ -109,7 +109,7 @@ Assign every mandatory cross-repository Validation Obligation to exactly one Val
 
 One-off validation code stays out of the committed delivery; a check that belongs in the proposal becomes a regular test.
 
-Once every mandatory obligation has current passing evidence, run `code-review` in **Spec only** mode over the complete changed target set, again as its caller. Every Repository Target carries the Authority input with all seams, evidence, and proposals. Route Blocking findings as in step 6; a changed head goes back through repository validation and a fresh Standards review. Rerun the obligations the change invalidated with fresh Validation Agents before another full-bundle Spec review. Repeat until no Blocking finding remains or an authority boundary applies.
+Once every mandatory obligation has current passing evidence, run `code-review` in **Spec only** mode over the complete changed target set, again as its caller. Every Repository Target carries the Authority input with all seams, evidence, and proposals. Route Blocking findings as in step 6; a changed head goes back through repository validation and a fresh Standards review and is published again as in step 7. Rerun the obligations the change invalidated with fresh Validation Agents before another full-bundle Spec review. Repeat until no Blocking finding remains or an authority boundary applies.
 
 **Complete when:** every declared obligation and a fresh Bundle Spec result pass against one current set of exact delivery heads, Validation Source commits, and accepted authority; or planned human verification entered the human boundary.
 
