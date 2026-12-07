@@ -1,0 +1,357 @@
+skills/productivity/writing-for-agents/SKILL.md
+  s_12618f92e53647::t_428eb2ef99cf93 78-86
+AGENTS.md
+  s_8053a90b34190f::t_ea65959b9eba3a 13
+docs/workflow.md
+  s_8053a90b34190f::t_3b2d0eb0dfd445 141-142,149,151,171
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8053a90b34190f::t_3e132db2cc2f44 1,3,5,7,10,13,15,28,30,32,34,36-37,39,41,43,45,47-48,50,52,54,56-58,60,62,64,66-69
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_8053a90b34190f::t_4181e22d059be6 3,5,9,11-14,16,18-24
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_8053a90b34190f::t_5d197338a14bdc 9
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/EVIDENCE.md
+  s_8053a90b34190f::t_6587ad0bda905e 1-44
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/EXECUTION-HOST.md
+  s_8053a90b34190f::t_56017fd3f62531 15-16
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_8053a90b34190f::t_0cad0b59f78c10 3,5,7,9,11,13-15,17,19,21,23-27,31,39,47,51,53,59,62,64
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_8053a90b34190f::t_40f411f370ea68 1,3,5,7,9,11,13,15,17,19-21,23,25,27-31,33,35,37,39-44,46,48,50,52,54,56,60,64,68,70
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/MECHANICAL-VALIDATION.md
+  s_8053a90b34190f::t_a7b873014adebc 1-68
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_8053a90b34190f::t_8718a06707c096 3,5,9,11,17,19,21,25,30,32,34,38,44-45,47,49,51-53
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_8053a90b34190f::t_7202abd5c48b33 3,5,7,9,11,15-19
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/scripts/validate_delivery.py
+  s_8053a90b34190f::t_4a6d16cde600b6 1-212
+skills/engineering/closeout/SKILL.md
+  s_8053a90b34190f::t_32be8b4e7e1ae5 41
+skills/engineering/code-review/REVIEWER-CONTRACT.md
+  s_8053a90b34190f::t_41bfdfd95e86f3 3,5,7,9,11,13,15
+skills/engineering/code-review/SKILL.md
+  s_8053a90b34190f::t_1506ef76bc0166 6,8,10-11,13,15,17,19-24,26,28,30,32,34,36,38,40,42,44,46,48,50,52-53,55,57,59,61,63,65,69
+skills/engineering/code-review/SPEC-REVIEWER.md
+  s_8053a90b34190f::t_11dc9ef71eb5e8 3,5,7-9
+skills/engineering/code-review/STANDARDS-REVIEWER.md
+  s_8053a90b34190f::t_54c23ba1388457 3,5,7,9,11,13-43
+skills/engineering/code-review/references/bundled/codebase-design/SKILL.reference.md
+  s_8053a90b34190f::t_dbd1ae49207d3c 10
+skills/engineering/code-review/references/bundled/codebase-design/TEST-SURFACE.md
+  s_8053a90b34190f::t_ad0ecb74e10ea4 3
+skills/engineering/code-review/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8053a90b34190f::t_388af6190bc7af 1,3,5,7,10,13,15,28,30,32,34,36-37,39,41,43,45,47-48,50,52,54,56-58,60,62,64,66-69
+skills/engineering/code-review/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_8053a90b34190f::t_d2951c5f39973d 1,3,5,7,9-11,13,15-19,21-29,33,35
+skills/engineering/code-review/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_8053a90b34190f::t_f006988e59c63e 3,5,9,11-14,16,18-24
+skills/engineering/code-review/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_8053a90b34190f::t_55d10d0ebaf0be 9
+skills/engineering/code-review/references/bundled/federated-workflow/EVIDENCE.md
+  s_8053a90b34190f::t_a2785fdeb7bab3 1-44
+skills/engineering/code-review/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_8053a90b34190f::t_a579bb593c7bc3 3,5,7,9,11,13-15,17,19,21,23-27,31,39,47,51,53,59,62,64
+skills/engineering/code-review/references/bundled/federated-workflow/MECHANICAL-VALIDATION.md
+  s_8053a90b34190f::t_69ab72ec499ed3 32
+skills/engineering/code-review/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_8053a90b34190f::t_7dc18f7cb50da3 3,5,7,9,11,13,15,17-22,24,26,28,30,32,34,40,48,50,56-58,61,63,65,69,71-73,75,77,79,81,83-87,89,91,93,95,97-101,103,105,107,109
+skills/engineering/codebase-design/SKILL.md
+  s_8053a90b34190f::t_2b856c9f254581 10
+skills/engineering/codebase-design/TEST-SURFACE.md
+  s_8053a90b34190f::t_d4142f08dfb1d7 3
+skills/engineering/codebase-design/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_8053a90b34190f::t_bf6026eb775042 9
+skills/engineering/deliver-spec/RECOVERY.md
+  s_8053a90b34190f::t_629e3e91a28f07 5,7,17,46,48
+skills/engineering/deliver-spec/SKILL.md
+  s_8053a90b34190f::t_bc978f17a5beb8 7,9,11-19,23-25,27,29,31,37,39,41,43,45,47,51-53,55-59,61,63,65,67,69,73,75,77,79,81,87,89,91,93
+skills/engineering/deliver-spec/references/bundled/closeout/SKILL.reference.md
+  s_8053a90b34190f::t_0339341e1d189b 41
+skills/engineering/deliver-spec/references/bundled/codebase-design/TEST-SURFACE.md
+  s_8053a90b34190f::t_429c6a56bb2120 3
+skills/engineering/deliver-spec/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8053a90b34190f::t_83d084f70c23c7 1-69
+skills/engineering/deliver-spec/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_8053a90b34190f::t_81b0f968afa184 1,3,5,7,9-11,13,15-19,21-29,33,35
+skills/engineering/deliver-spec/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_8053a90b34190f::t_167b5af5d8b7cf 3,5,9,11-14,16,18-24
+skills/engineering/deliver-spec/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_8053a90b34190f::t_72bd903bcb353a 9
+skills/engineering/deliver-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_8053a90b34190f::t_9a1b276134e617 1-44
+skills/engineering/deliver-spec/references/bundled/federated-workflow/EXECUTION-HOST.md
+  s_8053a90b34190f::t_ef8e5ba4b3ea76 15-16
+skills/engineering/deliver-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_8053a90b34190f::t_a278459220d688 3,5,7,9,11,13-15,17,19,21,23-27,31,39,47,51,53,59,62,64
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_8053a90b34190f::t_94d3afc1d699b1 1,3,5,7,9,11,13,15,17,19-21,23,25,27-31,33,35,37,39-44,46,48,50,52,54,56,60,64,68,70
+skills/engineering/deliver-spec/references/bundled/federated-workflow/MECHANICAL-VALIDATION.md
+  s_8053a90b34190f::t_a78d2968fdea77 1-68
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_8053a90b34190f::t_c1e167e86f19a2 3,5,9,11,17,19,21,25,30,32,34,38,44-45,47,49,51-53
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_8053a90b34190f::t_f8fc21de3a404b 3,5,7,9,11,15-19
+skills/engineering/deliver-spec/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_8053a90b34190f::t_4779f1fd727b9a 3,5,7,9,11,13,15,17-22,24,26,28,30,32,34,40,48,50,56-58,61,63,65,69,71-73,75,77,79,81,83-87,89,91,93,95,97-101,103,105,107,109
+skills/engineering/deliver-spec/references/bundled/federated-workflow/scripts/validate_delivery.py
+  s_8053a90b34190f::t_03be68c7051c25 1-212
+skills/engineering/deliver-ticket/AUTOMATIC-MERGE.md
+  s_8053a90b34190f::t_998d3d19a0085b 3,5,7,9,15,17-21,23,25,29,31,33
+skills/engineering/deliver-ticket/EXECUTION-PREPARATION.md
+  s_8053a90b34190f::t_3304ec28a4391a 3,5,7,9,11,13-15,17,19,21,23,25-43
+skills/engineering/deliver-ticket/HANDOFF-ONLY.md
+  s_8053a90b34190f::t_65de12a32fd9d3 1,3
+skills/engineering/deliver-ticket/HUMAN-BOUNDARY.md
+  s_8053a90b34190f::t_7f0788072181d9 1,3,5-7,9,11,13,15,17,19-41
+skills/engineering/deliver-ticket/RECOVERY.md
+  s_8053a90b34190f::t_c629f02f1d2760 3,5,7,9,11,13,15,17,19,21,23,25,27,29,31,33,35-37,39,41,43,45,47-55
+skills/engineering/deliver-ticket/RUNTIME-TERMINATION.md
+  s_8053a90b34190f::t_f564c11823cf97 1,3,5-7,9,11-13
+skills/engineering/deliver-ticket/SKILL.md
+  s_8053a90b34190f::t_b342e0a0d917c6 6,8,10,12,14-23,27-29,31,33-34,36,38,40-44,46,48,52,54,56,58,60,62,66,68,70,72,76,78,82,84,86,88,92,94-98,102,104,108,110,112,114,116,120,122,124,126
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8053a90b34190f::t_8af8672530c398 1-69
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_8053a90b34190f::t_001507476dc35c 1,3,5,7,9-11,13,15-19,21-29,33,35
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_8053a90b34190f::t_8d036968581510 3,5,9,11-14,16,18-24
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_8053a90b34190f::t_eb1cb3a2e0ce62 9
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/EVIDENCE.md
+  s_8053a90b34190f::t_aeb793e93b7cf0 1-44
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/EXECUTION-HOST.md
+  s_8053a90b34190f::t_a2350f9026e52a 15-16
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_8053a90b34190f::t_aa8bdc4545cd1c 3,5,7,9,11,13-15,17,19,21,23-27,31,39,47,51,53,59,62,64
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_8053a90b34190f::t_ab4d9b6a99743d 1,3,5,7,9,11,13,15,17,19-21,23,25,27-31,33,35,37,39-44,46,48,50,52,54,56,60,64,68,70
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/MECHANICAL-VALIDATION.md
+  s_8053a90b34190f::t_20c77b219bda3a 32
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_8053a90b34190f::t_d8a4bcd4bcb898 3,5,9,11,17,19,21,25,30,32,34,38,44-45,47,49,51-53
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_8053a90b34190f::t_0256f0a3bdc216 3,5,7,9,11,15-19
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_8053a90b34190f::t_3f236de75c9597 3,5,7,9,11,13,15,17-22,24,26,28,30,32,34,40,48,50,56-58,61,63,65,69,71-73,75,77,79,81,83-87,89,91,93,95,97-101,103,105,107,109
+skills/engineering/domain-modeling/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_8053a90b34190f::t_43419bad69603a 9
+skills/engineering/federated-workflow/ARTIFACT-MODEL.md
+  s_8053a90b34190f::t_6e39b51dc78b1a 1-69
+skills/engineering/federated-workflow/CONTEXT-PACK.md
+  s_8053a90b34190f::t_b8e9089b7b4819 1,3,5,7,9-11,13,15-19,21-29,33,35
+skills/engineering/federated-workflow/CONTEXT-READING.md
+  s_8053a90b34190f::t_bf32d19b4b7c22 3,5,9,11-14,16,18-24
+skills/engineering/federated-workflow/DOMAIN-ORIENTATION.md
+  s_8053a90b34190f::t_39a05c741700a0 9
+skills/engineering/federated-workflow/EVIDENCE.md
+  s_8053a90b34190f::t_1cd9283bdc1f5f 1-44
+skills/engineering/federated-workflow/EXECUTION-HOST.md
+  s_8053a90b34190f::t_9b486b98ca647d 15-16
+skills/engineering/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_8053a90b34190f::t_f49c69c03e848f 3,5,7,9,11,13-15,17,19,21,23-27,31,39,47,51,53,59,62,64
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_8053a90b34190f::t_56a1b894c4d784 1,3,5,7,9,11,13,15,17,19-21,23,25,27-31,33,35,37,39-44,46,48,50,52,54,56,60,64,68,70
+skills/engineering/federated-workflow/MECHANICAL-VALIDATION.md
+  s_8053a90b34190f::t_2014070cca744a 32
+skills/engineering/federated-workflow/PLANNING-ARTIFACTS.md
+  s_8053a90b34190f::t_f178c6ef3428d5 3,5,9,11,17,19,21,25,30,32,34,38,44-45,47,49,51-53
+skills/engineering/federated-workflow/PROVIDER-BINDINGS.md
+  s_8053a90b34190f::t_34e54a2cd875f2 3,7-8,74,86,90
+skills/engineering/federated-workflow/PROVIDER-CONCEPTS.md
+  s_8053a90b34190f::t_f6e765043648b3 3,5,7,9,11,15-19
+skills/engineering/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_8053a90b34190f::t_77c1cc55c8b74d 3,5,7,9,11,13,15,17-22,24,26,28,30,32,34,40,48,50,56-58,61,63,65,69,71-73,75,77,79,81,83-87,89,91,93,95,97-101,103,105,107,109
+skills/engineering/implement/COORDINATOR-NARROWED.md
+  s_8053a90b34190f::t_204beced34ccde 3,5,7,9
+skills/engineering/implement/SKILL.md
+  s_8053a90b34190f::t_1679c45261d0ea 6,10,13,15,22,25,27,31,33,35,37-39,43,48,53,59,61,63,68,73
+skills/engineering/implement/STANDALONE.md
+  s_8053a90b34190f::t_27c65980d46ae0 3,5,7,9,11,13,15,17
+skills/engineering/implement/references/bundled/codebase-design/TEST-SURFACE.md
+  s_8053a90b34190f::t_0f3300155a166d 1-31
+skills/engineering/implement/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8053a90b34190f::t_b8cfd9dab07471 1-69
+skills/engineering/implement/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_8053a90b34190f::t_e184b17b33a1bc 1,3,5,7,9-11,13,15-19,21-29,33,35
+skills/engineering/implement/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_8053a90b34190f::t_3f2316b64d9be8 3,5,9,11-14,16,18-24
+skills/engineering/implement/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_8053a90b34190f::t_fae43235da90eb 9
+skills/engineering/implement/references/bundled/federated-workflow/EVIDENCE.md
+  s_8053a90b34190f::t_41a6fd916bf31d 1-44
+skills/engineering/implement/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_8053a90b34190f::t_557fa6099d405d 3,5,7,9,11,13-15,17,19,21,23-27,31,39,47,51,53,59,62,64
+skills/engineering/implement/references/bundled/federated-workflow/MECHANICAL-VALIDATION.md
+  s_8053a90b34190f::t_8f8c63e9ff3cfa 1-68
+skills/engineering/implement/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_8053a90b34190f::t_287321e668d276 3,5,7,9,11,15-19
+skills/engineering/implement/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_8053a90b34190f::t_fa1b419b61d085 3,5,7,9,11,13,15,17-22,24,26,28,30,32,34,40,48,50,56-58,61,63,65,69,71-73,75,77,79,81,83-87,89,91,93,95,97-101,103,105,107,109
+skills/engineering/implement/references/bundled/federated-workflow/scripts/validate_delivery.py
+  s_8053a90b34190f::t_7da99b354fa9b5 1-212
+skills/engineering/implement/references/bundled/tdd/SKILL.reference.md
+  s_8053a90b34190f::t_2b91188ecdf5aa 1-34
+skills/engineering/implement/references/bundled/tdd/mocking.md
+  s_8053a90b34190f::t_e68fd76e6bcf23 1-56
+skills/engineering/implement/references/bundled/tdd/tests.md
+  s_8053a90b34190f::t_2fc95356fd8e30 1-56
+skills/engineering/resolving-merge-conflicts/SKILL.md
+  s_8053a90b34190f::t_00f7bf04672b8c 11
+skills/engineering/retro/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_8053a90b34190f::t_12e1ee3fbb63ce 3,5,7,9,11,15-19
+skills/engineering/review-feedback/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8053a90b34190f::t_ded314aa7407f9 1-69
+skills/engineering/review-feedback/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_8053a90b34190f::t_a41e14d60adc4c 3,5,9,11-14,16,18-24
+skills/engineering/review-feedback/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_8053a90b34190f::t_b56d3a09ebf071 9
+skills/engineering/review-feedback/references/bundled/federated-workflow/EVIDENCE.md
+  s_8053a90b34190f::t_9b17fd10a0aea2 1-44
+skills/engineering/review-feedback/references/bundled/federated-workflow/EXECUTION-HOST.md
+  s_8053a90b34190f::t_56d21d69f3a07d 15-16
+skills/engineering/review-feedback/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_8053a90b34190f::t_70aa6477ba2070 3,5,7,9,11,13-15,17,19,21,23-27,31,39,47,51,53,59,62,64
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_8053a90b34190f::t_4bb2672b2026b0 1,3,5,7,9,11,13,15,17,19-21,23,25,27-31,33,35,37,39-44,46,48,50,52,54,56,60,64,68,70
+skills/engineering/review-feedback/references/bundled/federated-workflow/MECHANICAL-VALIDATION.md
+  s_8053a90b34190f::t_562521d4ccdd4d 1-68
+skills/engineering/review-feedback/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_8053a90b34190f::t_237362b8d9eb3d 3,5,9,11,17,19,21,25,30,32,34,38,44-45,47,49,51-53
+skills/engineering/review-feedback/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_8053a90b34190f::t_87df2fb11c818a 3,5,7,9,11,15-19
+skills/engineering/review-feedback/references/bundled/federated-workflow/scripts/validate_delivery.py
+  s_8053a90b34190f::t_289cea54a8b0be 1-212
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8053a90b34190f::t_c4045aa0b5db4c 1-69
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_8053a90b34190f::t_7599534c900049 1,3,5,7,9-11,13,15-19,21-29,33,35
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_8053a90b34190f::t_99b9feb6170fdc 3,5,9,11-14,16,18-24
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_8053a90b34190f::t_57884a59d2c6b9 9
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/EVIDENCE.md
+  s_8053a90b34190f::t_5191b71eaaff34 1-44
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/MECHANICAL-VALIDATION.md
+  s_8053a90b34190f::t_b755aecadb9735 1-68
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_8053a90b34190f::t_3d18979ff4338e 3,7-8,74,86,90
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_8053a90b34190f::t_c69aa00af30a5c 3,5,7,9,11,15-19
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_8053a90b34190f::t_1e55d32ec4da0c 3,5,7,9,11,13,15,17-22,24,26,28,30,32,34,40,48,50,56-58,61,63,65,69,71-73,75,77,79,81,83-87,89,91,93,95,97-101,103,105,107,109
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/scripts/validate_delivery.py
+  s_8053a90b34190f::t_f883d67a0a33db 1-212
+skills/engineering/tdd/references/bundled/codebase-design/TEST-SURFACE.md
+  s_8053a90b34190f::t_faf5e126bc9b80 3
+skills/engineering/to-spec/SKILL.md
+  s_8053a90b34190f::t_8f9995628cde6b 9,98,100
+skills/engineering/to-spec/references/bundled/codebase-design/TEST-SURFACE.md
+  s_8053a90b34190f::t_e9e854cf00b932 3
+skills/engineering/to-spec/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8053a90b34190f::t_e9c89b1074ac4d 1-69
+skills/engineering/to-spec/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_8053a90b34190f::t_b9f055b75c9e34 1,3,5,7,9-11,13,15-19,21-29,33,35
+skills/engineering/to-spec/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_8053a90b34190f::t_8848a91ab228b0 3,5,9,11-14,16,18-24
+skills/engineering/to-spec/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_8053a90b34190f::t_2a2e76c9dc3628 9
+skills/engineering/to-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_8053a90b34190f::t_18facf6823ac96 1-44
+skills/engineering/to-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_8053a90b34190f::t_fb9df96a1f7d0a 3,5,7,9,11,13-15,17,19,21,23-27,31,39,47,51,53,59,62,64
+skills/engineering/to-spec/references/bundled/federated-workflow/MECHANICAL-VALIDATION.md
+  s_8053a90b34190f::t_6443ef42936a91 1-68
+skills/engineering/to-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_8053a90b34190f::t_e07aa823bf8ebc 3,5,9,11,17,19,21,25,30,32,34,38,44-45,47,49,51-53
+skills/engineering/to-spec/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_8053a90b34190f::t_e940454db29d98 3,5,7,9,11,13,15,17-22,24,26,28,30,32,34,40,48,50,56-58,61,63,65,69,71-73,75,77,79,81,83-87,89,91,93,95,97-101,103,105,107,109
+skills/engineering/to-spec/references/bundled/federated-workflow/scripts/validate_delivery.py
+  s_8053a90b34190f::t_48edf3c0dac584 1-212
+skills/engineering/to-tickets/SKILL.md
+  s_8053a90b34190f::t_1ac0c6145535b3 11,34,36-37,82,124
+skills/engineering/to-tickets/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8053a90b34190f::t_057a4c52bc5848 1-69
+skills/engineering/to-tickets/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_8053a90b34190f::t_5aa997250b0caa 1,3,5,7,9-11,13,15-19,21-29,33,35
+skills/engineering/to-tickets/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_8053a90b34190f::t_5c5de11391c03e 3,5,9,11-14,16,18-24
+skills/engineering/to-tickets/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_8053a90b34190f::t_56f66a25a03e0c 9
+skills/engineering/to-tickets/references/bundled/federated-workflow/EVIDENCE.md
+  s_8053a90b34190f::t_d1664d6cf01724 1-44
+skills/engineering/to-tickets/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_8053a90b34190f::t_9fd6218d7b2555 3,5,7,9,11,13-15,17,19,21,23-27,31,39,47,51,53,59,62,64
+skills/engineering/to-tickets/references/bundled/federated-workflow/MECHANICAL-VALIDATION.md
+  s_8053a90b34190f::t_9a4c7c93683c93 1-68
+skills/engineering/to-tickets/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_8053a90b34190f::t_7a950c68f775f7 3,5,9,11,17,19,21,25,30,32,34,38,44-45,47,49,51-53
+skills/engineering/to-tickets/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_8053a90b34190f::t_329135873d0895 3,5,7,9,11,13,15,17-22,24,26,28,30,32,34,40,48,50,56-58,61,63,65,69,71-73,75,77,79,81,83-87,89,91,93,95,97-101,103,105,107,109
+skills/engineering/to-tickets/references/bundled/federated-workflow/scripts/validate_delivery.py
+  s_8053a90b34190f::t_875a9886a48c95 1-212
+skills/engineering/triage/SKILL.md
+  s_8053a90b34190f::t_9fcaf1ce74f63b 9,13,96
+skills/engineering/triage/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8053a90b34190f::t_b4a50135ba49a3 1-69
+skills/engineering/triage/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_8053a90b34190f::t_aca8fe92dfa848 1,3,5,7,9-11,13,15-19,21-29,33,35
+skills/engineering/triage/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_8053a90b34190f::t_a55608fe6322b4 3,5,9,11-14,16,18-24
+skills/engineering/triage/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_8053a90b34190f::t_2f69a01fbbf557 9
+skills/engineering/triage/references/bundled/federated-workflow/EVIDENCE.md
+  s_8053a90b34190f::t_6f65f2f6b4b67d 1-44
+skills/engineering/triage/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_8053a90b34190f::t_32e8295ccb8d98 3,5,7,9,11,13-15,17,19,21,23-27,31,39,47,51,53,59,62,64
+skills/engineering/triage/references/bundled/federated-workflow/MECHANICAL-VALIDATION.md
+  s_8053a90b34190f::t_0a03cab2976d96 1-68
+skills/engineering/triage/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_8053a90b34190f::t_77deb72a51c121 3,5,9,11,17,19,21,25,30,32,34,38,44-45,47,49,51-53
+skills/engineering/triage/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_8053a90b34190f::t_97e772c734c0a1 3,5,7,9,11,13,15,17-22,24,26,28,30,32,34,40,48,50,56-58,61,63,65,69,71-73,75,77,79,81,83-87,89,91,93,95,97-101,103,105,107,109
+skills/engineering/triage/references/bundled/federated-workflow/scripts/validate_delivery.py
+  s_8053a90b34190f::t_00d64fbb69e227 1-212
+skills/engineering/wayfinder/SKILL.md
+  s_8053a90b34190f::t_f2e6e6abfd5740 7,39,73,121,133,143,145
+skills/engineering/wayfinder/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8053a90b34190f::t_ef97d2ed526bc1 1-69
+skills/engineering/wayfinder/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_8053a90b34190f::t_21e5cebea8bdda 1,3,5,7,9-11,13,15-19,21-29,33,35
+skills/engineering/wayfinder/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_8053a90b34190f::t_2bea76fc70cc0c 3,5,9,11-14,16,18-24
+skills/engineering/wayfinder/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_8053a90b34190f::t_9962f6de7bd4c4 9
+skills/engineering/wayfinder/references/bundled/federated-workflow/EVIDENCE.md
+  s_8053a90b34190f::t_c428a4df5833e5 1-44
+skills/engineering/wayfinder/references/bundled/federated-workflow/MECHANICAL-VALIDATION.md
+  s_8053a90b34190f::t_7889ef7c104c91 1-68
+skills/engineering/wayfinder/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_8053a90b34190f::t_e4076f2dcfbb22 3,5,7,9,11,13,15,17-22,24,26,28,30,32,34,40,48,50,56-58,61,63,65,69,71-73,75,77,79,81,83-87,89,91,93,95,97-101,103,105,107,109
+skills/engineering/wayfinder/references/bundled/federated-workflow/scripts/validate_delivery.py
+  s_8053a90b34190f::t_125820deeb49ba 1-212
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9ce0fb824cb1e03b0b4108635fd9a09199c345ea",
+  "prompts": {},
+  "sessions": {
+    "s_12618f92e53647": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2518c-d46c-7af0-97db-017a2843dc07",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    },
+    "s_8053a90b34190f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_8053a90b34190f",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
