@@ -1,0 +1,57 @@
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/EVIDENCE.md
+  s_cc3276d21e4e59::t_5fec21cf1ba82e 44
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_cc3276d21e4e59::t_7ab427ba22c129 62
+skills/engineering/code-review/references/bundled/federated-workflow/EVIDENCE.md
+  s_cc3276d21e4e59::t_a1bad29ab22510 44
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/HUMAN-BOUNDARY.md
+  s_cc3276d21e4e59::t_61a089ca870eba 27
+skills/engineering/deliver-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_cc3276d21e4e59::t_ded2abdce0ee82 44
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_cc3276d21e4e59::t_af2afdb39d2c52 62
+skills/engineering/deliver-ticket/HUMAN-BOUNDARY.md
+  s_cc3276d21e4e59::t_2be01c23db326f 27
+skills/engineering/deliver-ticket/RECOVERY.md
+  s_cc3276d21e4e59::t_77b0a00a8c3096 9,15,47
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/EVIDENCE.md
+  s_cc3276d21e4e59::t_9bb9cd148971aa 44
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_cc3276d21e4e59::t_0d4144968be49e 62
+skills/engineering/federated-workflow/EVIDENCE.md
+  s_cc3276d21e4e59::t_d62281bf57fc40 44
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_cc3276d21e4e59::t_fdcd04da6bef3f 62
+skills/engineering/implement/references/bundled/federated-workflow/EVIDENCE.md
+  s_cc3276d21e4e59::t_021ebc24e4e078 44
+skills/engineering/review-feedback/references/bundled/federated-workflow/EVIDENCE.md
+  s_cc3276d21e4e59::t_32a24c8c7c03cd 44
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_cc3276d21e4e59::t_f2338294575fb6 62
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/EVIDENCE.md
+  s_cc3276d21e4e59::t_137743b860ff32 44
+skills/engineering/to-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_cc3276d21e4e59::t_1edbae7f9ee9ae 44
+skills/engineering/to-tickets/references/bundled/federated-workflow/EVIDENCE.md
+  s_cc3276d21e4e59::t_64869433ad4858 44
+skills/engineering/triage/references/bundled/federated-workflow/EVIDENCE.md
+  s_cc3276d21e4e59::t_9bfac4dd7e520b 44
+skills/engineering/wayfinder/references/bundled/federated-workflow/EVIDENCE.md
+  s_cc3276d21e4e59::t_e68f5f66f80a6c 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4ae83f16169cd7a705513fc6fe12988c8b3f7211",
+  "prompts": {},
+  "sessions": {
+    "s_cc3276d21e4e59": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_cc3276d21e4e59",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
