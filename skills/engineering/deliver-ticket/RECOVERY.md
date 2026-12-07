@@ -24,7 +24,7 @@ An accessible Execution Worktree is reusable host state, not recovery authority.
 
 ## Terminal handoff
 
-Classify an existing handoff before the Resume Gate. The delivery is terminal when the handoff matches: its ticket, per-repository exact source heads, execution choices, proposal states, and evidence equal provider state, and no lifecycle record is unresolved. With automatic merge allowed, it also requires every changed delivery's confirmed merge result. Compare recorded source and result revisions, not the current target tip. With merge disabled, a matching handoff stays terminal after a human merges its proposals. For a terminal delivery, report the existing handoff and return: no new request, claim, Resume Gate, or mutation.
+Classify an existing handoff before runtime termination and before the Resume Gate. The delivery is terminal when the handoff matches: its ticket, per-repository exact source heads, execution choices, proposal states, and evidence equal provider state, and no lifecycle record is unresolved. With automatic merge allowed, it also requires every changed delivery's confirmed merge result. Compare recorded source and result revisions, not the current target tip. With merge disabled, a matching handoff stays terminal after a human merges its proposals or assigns the ticket to themselves for review. For a terminal delivery, report the existing handoff and return: no new request, claim, Resume Gate, or mutation.
 
 When the delivery results are complete and only the handoff note or its final effects are missing, continue through the Resume Gate, normally with runtime termination as its source, and then read [handoff-only recovery](HANDOFF-ONLY.md). A contradictory handoff goes to the human boundary.
 
@@ -36,7 +36,7 @@ The Resume Gate proves that exactly one durable source authorizes the next Execu
 - [actionable Review Feedback](REVIEW-FEEDBACK.md) after a completed review round; or
 - [runtime-proven termination](RUNTIME-TERMINATION.md) plus a reconstructed Execution Checkpoint.
 
-For the last two, read the linked branch to qualify the source, then continue here. An unresolved escalation request takes precedence over any other source. Mixed sources, multiple active requests, incomplete chains, contradictory revisions, missing records, or unreconciled local-only work go to the human boundary.
+For the last two, read the linked branch to qualify the source, then continue here. An unresolved escalation request takes precedence over any other source, except when runtime termination recovers a session that ended with an unanswered in-session question: resume through runtime termination and settle that question through the [human boundary](HUMAN-BOUNDARY.md#ask-in-the-session-first). Mixed sources, multiple active requests, incomplete chains, contradictory revisions, missing records, or unreconciled local-only work go to the human boundary.
 
 The ticket must be open and explicitly returned to exactly `ready-for-agent`. Keep a claim this activation already acquired and verified; otherwise require the ticket unassigned, then acquire and verify the Workflow Identity claim. A foreign or interrupted claim qualifies only through runtime termination.
 

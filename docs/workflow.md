@@ -170,7 +170,7 @@ Use `change-walkthrough` to explore a change through end-to-end scenarios. Use `
 
 For Standards review, the reviewer discovers the applicable `CODING_STANDARDS.md`, `CONTRIBUTING.md`, and linked or directory-specific rules, and reports the source versions it used. Proposed changes to standards govern the review only when the supplied authority accepts them.
 
-Resume an interrupted delivery by invoking `deliver-ticket` with the same ticket reference. It inspects existing claims, checkpoints, proposals, feedback, and revision-bound evidence before deciding which work remains valid. An old assignment does not automatically count as a newly acquired claim.
+Resume an interrupted delivery by invoking `deliver-ticket` with the same ticket reference. It inspects existing claims, checkpoints, proposals, feedback, and revision-bound evidence before deciding which work remains valid. An assignment carrying earlier lifecycle records or an execution reference is an interrupted activation, not a fresh claim; an assignment to the Workflow Identity with neither is a standing claim that the activation adopts and records with a short claim note.
 
 Resume first identifies the next action from durable execution state, restores recorded choices, and reconciles progress, including partial merges. It reacquires context only when that action needs unavailable authority. Review evidence records governing source content identity, so a new context-file path does not force another review. Changed or unverifiable dependencies require affected checks again. Matching terminal handoffs and missing final effects do not restart implementation. Conflicting instructions or feedback requiring changes to merged code need explicit reconciliation.
 

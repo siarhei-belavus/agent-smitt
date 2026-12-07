@@ -3,7 +3,7 @@ name: deliver-ticket
 description: "Deliver or resume one prepared ticket through implementation, review, optional automatic merge, and human handoff. Use directly or for a ticket assigned by deliver-spec."
 ---
 
-Coordinate one prepared ticket from claim to human handoff. You coordinate; delegated agents assemble context, implement, validate, and review. One activation selects or resumes at most one ticket and owns only a claim it acquired and verified itself.
+Coordinate one prepared ticket from claim to human handoff. You coordinate; delegated agents assemble context, implement, validate, and review. One activation selects or resumes at most one ticket and owns only a claim it acquired or adopted and verified itself.
 
 `/deliver-ticket [<ticket reference>]`: a supplied reference selects exactly that ticket; without one, claim at most one ticket from the configured Delivery frontier. Direct calls and `deliver-spec` assignments follow the same path.
 
@@ -37,11 +37,12 @@ For the selected ticket, read the dependencies, routing, assignee, coordination 
 
 Classify what you found before any mutation, taking the first case that applies:
 
-1. **Assigned, with lifecycle records or a recorded execution reference.** An earlier activation claimed the ticket, even when the assignee is the Workflow Identity. Read [runtime termination](RUNTIME-TERMINATION.md).
-2. **Assigned to the Workflow Identity, with neither.** This is the identity's standing claim, for example a human working under the same account who named this ticket. It needs no new assignment: confirm that the claim is verified as defined below and continue with step 2.
-3. **Unassigned, with an earlier checkpoint, request, response, Resumption Record, Review Proposal, or handoff.** Read [recovery](RECOVERY.md).
-4. **Unassigned and eligible, with none of these.** Claim the ticket: resolve the Workflow Identity, read the ticket's Routing Labels, assignees, and dependencies again immediately before claiming, assign only the Workflow Identity, and read the state back.
-5. **Anything else,** such as an assignment to another identity or an ineligible ticket with no earlier record. A named ticket takes the human boundary.
+1. **Matching terminal handoff.** A handoff matches provider state with no unresolved lifecycle record ([recovery](RECOVERY.md#terminal-handoff)), even if a human later assigned the ticket to themselves. Report it and return without mutation.
+2. **Assigned to the Workflow Identity, with lifecycle records or a recorded execution reference.** An earlier activation claimed the ticket. Read [runtime termination](RUNTIME-TERMINATION.md).
+3. **Assigned to the Workflow Identity, with neither.** A standing claim (for example, a human on the same account naming this ticket). Adopt it without reassigning: verify the claim below, append a short claim progress note with this activation's execution reference and trigger so it is not mistaken for a standing claim again, and continue with step 2.
+4. **Unassigned, with an earlier checkpoint, request, response, Resumption Record, Review Proposal, or handoff.** Read [recovery](RECOVERY.md).
+5. **Unassigned and eligible, with none of these.** Claim the ticket: resolve the Workflow Identity, recheck Routing Labels, assignees, and dependencies immediately before claiming, assign only the Workflow Identity, read back, and append a short claim progress note with this activation's execution reference and trigger.
+6. **Anything else,** such as an assignment to another identity without a matching terminal handoff, or an ineligible ticket with no earlier record. A named ticket takes the human boundary.
 
 A claim is verified when the ticket is open, unblocked, exactly `ready-for-agent`, and the Workflow Identity is its sole assignee. When the state changed before the claim, or the claim does not verify, a frontier activation recomputes the frontier from current state and tries again until one claim verifies. A named ticket goes to the human boundary instead.
 

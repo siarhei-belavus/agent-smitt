@@ -14,7 +14,7 @@ These hold in every step.
 
 - **User directions.** An explicit direction from the user outranks this skill's defaults, within the authority the user holds. Record it on the Specification and pass it to the ticket coordinators it affects.
 - **Provider state.** Every provider operation goes through repository-owned bindings, under the read-before-deciding and read-back-after-writing rule in [provider concepts](references/bundled/federated-workflow/PROVIDER-CONCEPTS.md). Host protections, unrelated work, and intermediate human decisions are preserved.
-- **Records.** Specification progress lives in [specification checkpoints](RECOVERY.md#specification-checkpoint) on the Specification. Detailed ticket execution stays in the ticket's own records.
+- **Records.** Specification progress lives in [specification checkpoints](RECOVERY.md#specification-checkpoint) and the progress notes after the latest checkpoint on the Specification. Detailed ticket execution stays in the ticket's own records.
 - **Stops.** A blocker pauses the work that depends on it. Independent work continues, and newly unblocked tickets start at once, unless the human asks for a full stop. Changed requirements, new tickets, or additional writable repositories need explicit reconciliation with the human before the affected work continues.
 - **Evidence.** [Evidence](references/bundled/federated-workflow/EVIDENCE.md) defines what each validation and review result depends on and what a change invalidates.
 - **Long runs.** After a context compaction, or when continuing in a new session, read this skill again before acting. Give the human one short update at each phase change: what finished, what is running, and what waits on whom.
@@ -56,12 +56,13 @@ Start each new ticket coordinator in a fresh context without your conversation a
 - the explicit ticket reference and the Ticket Origin Repository;
 - `Automatic merge: allowed`;
 - a `Target Branch` entry for each repository in that ticket's published Repository Scope, naming the recorded specification integration branch and identifying it as one;
-- relevant orchestration decisions, human directions, and resource ownership; and
+- relevant orchestration decisions, human directions, and resource ownership;
+- the human-question mode: when a human is reachable here, state that you relay questions and continue the coordinator with the answer; when nobody is watching, state that nobody is reachable so it must use the durable boundary; and
 - a request to report back to you when its activation ends, at a handoff, human boundary, or blocker.
 
 Pass an already accepted matching ticket pack with its complete directory when you have one; do not acquire one merely to dispatch. The ticket coordinator owns everything inside the ticket: live eligibility and its claim, its Delivery Context, target synchronization and conflicts, validation, review, merges into the integration branch, handoff, and ticket recovery. Your scheduling state does not replace its pre-claim check.
 
-Observe or continue running executions through their recorded references. When a ticket reaches a human boundary, keep the ticket's request as the response location, link it from the Specification, and surface the required action. The response resumes through `deliver-ticket`'s own gate. A specification-level question belongs on the Specification, with the affected work, required decision, owner, response location, and completion condition.
+Observe or continue running executions through their recorded references. When a ticket coordinator sends a relayed question while a human is reachable here, surface it to the human and continue that coordinator with the answer; no routing change or Resume Gate is needed. When a ticket reaches a durable human boundary, keep the ticket's request as the response location, link it from the Specification, and surface the required action; once answered, resume the ticket through `deliver-ticket` so its Resume Gate validates the response. A specification-level question belongs on the Specification, with the affected work, required decision, owner, response location, and completion condition.
 
 After a ticket's handoff with confirmed merges, fast-forward publications, or valid no-change results, check that ticket's actual completion criteria. When they pass, apply the [closeout procedure](references/bundled/closeout/SKILL.reference.md) with exact revision evidence, scoped to that ticket's disposable resources; the specification integration branches and worktrees are retained shared resources. A merge alone supplies neither missing acceptance nor required deployment evidence, so a ticket that still needs them keeps its human boundary.
 

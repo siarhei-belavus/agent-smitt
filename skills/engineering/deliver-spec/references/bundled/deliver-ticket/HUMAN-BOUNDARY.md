@@ -14,6 +14,8 @@ A human is reachable in this session when a person started this activation in th
 
 When a human is reachable, ask there before ending the attempt: state the obstacle, the options, and your recommendation. Record the question in a progress note as the Human Action Request, continue independent safe work, and when nothing else remains, end your turn with the question. Record the answer as its Human Response and continue with the same claim; no routing change and no Resumption Record are needed.
 
+If the session ends before the answer arrives and no durable response was posted, the resumed activation re-asks the question (reusing the active request) when a human is reachable, or takes the durable boundary below when nobody is reachable. The answer to the re-asked question is the single Human Response that completes the request and unblocks continuation.
+
 Use the durable boundary below when nobody is reachable, when the human asks to pause, or when the session will end before the answer arrives. Before writing a checkpoint or request, read [lifecycle records](../federated-workflow/LIFECYCLE-ARTIFACTS.md).
 
 ## Settle delegated work
