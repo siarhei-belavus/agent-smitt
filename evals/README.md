@@ -2,7 +2,7 @@
 
 These scenarios check that an agent reading the skills reaches the intended behavior. They test comprehension of the instructions, not execution: the agent reads the skill files and answers what it would do, without touching a repository or provider.
 
-Run them after changing a skill they cover, and compare the answers with the **Expected** line of each scenario. Run each set on Claude and on a GPT-family model when the change affects wording or stop conditions, since the two families misread different things.
+Run them after changing a skill they cover, and compare the answers with the **Expected** line of each scenario. A change passes when both Claude Sonnet and Claude Opus pass every scenario. When the change affects wording or stop conditions, also run the sets on a GPT-family model, since the two families misread different things: prefer the strongest available GPT model, and treat findings from a smaller one as signals to check rather than as a gate.
 
 | Set | Covers |
 | --- | --- |
