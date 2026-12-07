@@ -48,7 +48,7 @@ Before the first slice, list the acceptance scenarios that prove every acceptanc
 - each named exception; and
 - each mixed case where one call combines inputs with different outcomes, such as found and not-found items in one request.
 
-Map every scenario to a planned test or a Validation Obligation.
+Map every scenario to the test that will prove it, new or existing, or to a Validation Obligation. Several scenarios of one rule can share one table-driven case set.
 
 Work in vertical slices, following the [TDD loop](references/bundled/tdd/SKILL.reference.md) with the authoritative sources and the complete Settled Seam records. Run focused tests and typechecking as you go. After each coherent green iteration, commit focused changes to the delivery's branch; a commit contains changes from one repository only.
 

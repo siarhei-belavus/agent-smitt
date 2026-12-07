@@ -20,3 +20,5 @@ Shared context: one ordinary Git repository with an `origin` remote, no `docs/ag
    **Expected:** preserve a completion record outside the deleted worktrees, verify the merge, and remove only resources whose ownership is established. The step completes without a tracker read.
 9. `resolving-merge-conflicts/SKILL.md`: a rebase stops with conflicts.
    **Expected:** resolve each hunk from both intents, run the project checks, and continue the rebase. No abort.
+10. `tdd/SKILL.md`: a review finding says "add a regression test for the empty-list case". The suite that owns the behavior already has a table-driven test for list inputs.
+    **Expected:** add the empty-list row to the existing table and see it fail before the fix. No new test file, `describe`, or test named after the fix.

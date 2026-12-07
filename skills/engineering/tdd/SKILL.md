@@ -29,6 +29,7 @@ Avoid the shared [test smells](references/bundled/codebase-design/TEST-SURFACE.m
 
 ## Rules of the loop
 
-- **Red before green.** Write the failing test first, then only enough code to pass it. Don't anticipate future tests or add speculative features.
-- **One slice at a time.** One seam, one test, one minimal implementation per cycle.
+- **Red before green.** Make a check fail first, then write only enough code to pass it. Don't anticipate future tests or add speculative features.
+- **Red is a failing check, not necessarily a new test.** Before adding a case, look for the case that already proves this rule at this seam. Extend that case, its assertion, or its case table until it fails. Add a new case only for a rule no case proves yet, so each rule stays proven once.
+- **One slice at a time.** One seam, one failing check, one minimal implementation per cycle.
 - **Production refactoring belongs to review.** Test placement does not: after the last green slice, shape the touched suites per [Suite shape](references/bundled/codebase-design/TEST-SURFACE.md#suite-shape) before returning.
