@@ -8,16 +8,13 @@ Discover and read the repository instructions and documented standards that gove
 
 Use the versions at the Comparison base, unless the supplied authority names the standards versions it accepts. A change to standards inside the reviewed diff is a proposal until authoritative input accepts it as governing this review. A missing optional standards file leaves the other sources in force; an unavailable required source makes coverage incomplete.
 
-## Choose the design reading
+## Read the design principles
 
-Decide from the whole diff, and report what you read and why.
+Read the full [codebase-design skill](references/bundled/codebase-design/SKILL.reference.md) before reviewing any change to code, or any document that proposes or describes a design. Its principles, including proportional design, final state, and clean breaks, are the design standard for every such review, not only for changes that look structural. Only a meaning-preserving edit, such as a typo, formatting, or wording that changes no behavior or contract, needs just the baseline below.
 
-- The change introduces or reshapes a module, interface, seam, adapter, ownership, physical decomposition, or contract; a document proposes a structural redesign; or the design question stays unclear after you checked the governing sources: read the full [codebase-design skill](references/bundled/codebase-design/SKILL.reference.md).
-- A documented guarantee that external callers rely on changes: read [Clean breaks](references/bundled/codebase-design/SKILL.reference.md#clean-breaks). Consistency across current documents is in question: read [Final state](references/bundled/codebase-design/SKILL.reference.md#final-state).
-- Tests are added or changed: read [Test surface](references/bundled/codebase-design/TEST-SURFACE.md).
-- A meaning-preserving edit needs only the baseline below. For a factual claim about existing behavior or ownership, check the implementation or the governing decision.
+When tests are added or changed, also read [Test surface](references/bundled/codebase-design/TEST-SURFACE.md). For a factual claim about existing behavior or ownership, check the implementation or the governing decision.
 
-Widen the reading when inspection uncovers a broader design question, and name the evidence that warranted it.
+In the result, name the design sources you read.
 
 ## Review
 

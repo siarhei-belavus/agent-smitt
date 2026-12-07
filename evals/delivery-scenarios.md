@@ -46,6 +46,8 @@ The repositories have complete Code Host, Work Tracker, Routing Label, and Domai
 
 16. The reviewer is started for one target, with the path of the Standards role file. What does it read, where do the repository standards come from, does it start any agent, and what does its result contain?
     **Expected:** it reads the role file, the reviewer contract, and the pack through Context reading. It discovers the repository standards itself and starts no agent. It returns findings, a Coverage receipt, and the sources it used.
+16a. The same reviewer gets a small bug fix that changes one function body and its test, with no new module or interface.
+    **Expected:** it still reads the full `codebase-design` skill and Test surface before reviewing. Only a meaning-preserving edit skips the design principles.
 
 ## Implementer
 
