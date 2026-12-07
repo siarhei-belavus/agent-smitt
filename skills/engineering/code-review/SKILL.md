@@ -10,7 +10,7 @@ This skill has two readers. Decide which one you are before reading further.
 - **Reviewer.** Your assignment makes you the Standards or Spec reviewer of supplied targets. Read your role file, [Standards reviewer](STANDARDS-REVIEWER.md) or [Spec reviewer](SPEC-REVIEWER.md), perform that review yourself, and return your result. The rest of this file is for the caller.
 - **Caller.** A user asked for a review, or a delivery workflow told you to run one. You pin the targets, start the reviewers, and aggregate their results as described below.
 
-A review runs in a fresh context because a reviewer that has seen the author's reasoning tends to follow it. The caller therefore starts each selected reviewer as a fresh agent, without the caller's conversation, and does not perform a selected axis itself. When the host cannot start a fresh context, say so and review in place only if the user agrees.
+A review runs in a fresh context because a reviewer that has seen the author's reasoning tends to follow it. The caller therefore starts each selected reviewer as a fresh agent, without the caller's conversation, and does not perform a selected axis itself. When the host cannot start a fresh context, review in place and state in the result that the review was not independent.
 
 ## Targets
 
