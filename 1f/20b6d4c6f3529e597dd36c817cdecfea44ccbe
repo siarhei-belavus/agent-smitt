@@ -1,0 +1,29 @@
+evals/delivery-scenarios.md
+  s_b52ded7bdbef9c::t_40a89919ef9e0d 19,73-74
+skills/engineering/deliver-spec/CORRECTIONS.md
+  s_b52ded7bdbef9c::t_35c5952de2ccae 36
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/HUMAN-BOUNDARY.md
+  s_b52ded7bdbef9c::t_3e2e1bc1525a31 41,43
+skills/engineering/deliver-ticket/HUMAN-BOUNDARY.md
+  s_b52ded7bdbef9c::t_5adfcc824815a0 41,43
+skills/engineering/deliver-ticket/RUNTIME-TERMINATION.md
+  s_b52ded7bdbef9c::t_3cb380c83cd1e0 7
+skills/engineering/deliver-ticket/SKILL.md
+  s_b52ded7bdbef9c::t_d3c4ff3eba8bb0 106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1f20b6d4c6f3529e597dd36c817cdecfea44ccbe",
+  "prompts": {},
+  "sessions": {
+    "s_b52ded7bdbef9c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_b52ded7bdbef9c",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
