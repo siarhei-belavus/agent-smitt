@@ -20,7 +20,7 @@ Every writable Repository Delivery supplies or resolves:
 - repository-specific required outcome;
 - authoritative sources and repository instructions;
 - complete Settled Seam records and their test approaches; and
-- repository-owned Validation Obligations and the repository sources that define validation commands.
+- repository-owned Validation Obligations, if any, and the repository sources that define validation commands.
 
 Authority comes from the assignment, not from inference. Read-only context and validation repositories stay outside writable scope. Conflicting authority, a worktree that disagrees with the assignment, or a required change to approved scope, acceptance behavior, or a Settled Seam is a **Material contradiction**: keep safe work and return the conflicting sources. A fact that is merely missing is a question for whoever gave the assignment; a standalone assignment asks it as [Standalone assignments](STANDALONE.md) describes.
 

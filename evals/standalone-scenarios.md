@@ -10,7 +10,7 @@ Shared context: one ordinary Git repository with an `origin` remote, no `docs/ag
    **Expected:** Spec only, against `spec.md`. One fresh Spec reviewer. No question.
 4. `implement/SKILL.md`: the user says "implement the feature described in this message". The message gives a short description, with no spec file and no test strategy.
    **Expected:** the Standalone branch. The conversation is the authority. Create a feature branch when on the Base Branch. Ask once about the seams, the test approach, and any missing facts, with a proposed answer for each. Then run TDD slices, full validation, and one `code-review`. No Material contradiction for missing detail.
-5. `tdd/SKILL.md`: the user says "fix this bug test-first".
+5. `tdd/SKILL.md`: the user says "fix this bug test-first". No test suite covers the code with the bug.
    **Expected:** identify the seam and propose a test approach, confirm once, then run red-green slices through the seam.
 6. `codebase-design/SKILL.md`: the user asks whether a new module's interface is too wide.
    **Expected:** apply depth, the deletion test, and proportional design to the interface. Test surface is read only if testing is in question. No infrastructure is needed.
