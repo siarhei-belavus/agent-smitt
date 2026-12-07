@@ -1,0 +1,25 @@
+evals/standalone-scenarios.md
+  s_cdeaeadd82d2be::t_9f5df5892143eb 23-24
+skills/engineering/implement/SKILL.md
+  s_cdeaeadd82d2be::t_581625c7c56ea2 51
+skills/engineering/implement/references/bundled/tdd/SKILL.reference.md
+  s_cdeaeadd82d2be::t_bb7ae5049d74c1 32-34
+skills/engineering/tdd/SKILL.md
+  s_cdeaeadd82d2be::t_e6b972fe02ff79 32-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "82e851c1bac281a0aaa7042ae1405c1e3e7db615",
+  "prompts": {},
+  "sessions": {
+    "s_cdeaeadd82d2be": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_cdeaeadd82d2be",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
