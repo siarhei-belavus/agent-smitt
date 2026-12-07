@@ -1,0 +1,16 @@
+evals/delivery-scenarios.md
+  h_bc87c8dce3742c 15,17,34-35,37,71-72,74,76-96
+evals/results/2026-12-07-delivery-rework.md
+  h_bc87c8dce3742c 7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "325fe916f0db86ac53577315c320881a632c593d",
+  "prompts": {},
+  "humans": {
+    "h_bc87c8dce3742c": {
+      "author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
