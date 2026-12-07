@@ -1,0 +1,23 @@
+skills/engineering/implement/SKILL.md
+  s_59375055908b89::t_7f4004e2c30aa3 25
+skills/engineering/implement/references/bundled/tdd/SKILL.reference.md
+  s_59375055908b89::t_975f2879f5e3ed 18
+skills/engineering/tdd/SKILL.md
+  s_59375055908b89::t_509dd6f5717c12 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "07cfea35129e4c776b0fca38440b4ee8a12d303f",
+  "prompts": {},
+  "sessions": {
+    "s_59375055908b89": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_59375055908b89",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
