@@ -1,0 +1,33 @@
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4027a202f73b1b::t_46dbe5e300cf27 13
+skills/engineering/deliver-spec/SKILL.md
+  s_4027a202f73b1b::t_1f5e6ce1a5068b 66
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4027a202f73b1b::t_22047e72c4c04b 13
+skills/engineering/deliver-ticket/HUMAN-BOUNDARY.md
+  s_4027a202f73b1b::t_3736a36d124079 43
+skills/engineering/deliver-ticket/SKILL.md
+  s_4027a202f73b1b::t_380f97be882e58 112
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4027a202f73b1b::t_1268ed4f1937c4 13
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4027a202f73b1b::t_680a1603424443 13
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4027a202f73b1b::t_559f0b5bfabf12 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1b0fff1d5c9094d941031261bca6c46189122ca4",
+  "prompts": {},
+  "sessions": {
+    "s_4027a202f73b1b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_4027a202f73b1b",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
