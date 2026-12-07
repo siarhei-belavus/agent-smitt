@@ -1,0 +1,21 @@
+skills/engineering/closeout/SKILL.md
+  s_f8c51ab2ad9a88::t_4650f8c5b3a786 15,27
+skills/engineering/deliver-spec/references/bundled/closeout/SKILL.reference.md
+  s_f8c51ab2ad9a88::t_0f1c94c69d8242 15,27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a52117dab01cc3d1316fbdfacefeda0747a25bb6",
+  "prompts": {},
+  "sessions": {
+    "s_f8c51ab2ad9a88": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_f8c51ab2ad9a88",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
