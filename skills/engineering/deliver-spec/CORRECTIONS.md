@@ -12,7 +12,7 @@ Find each repository's specification worktree at its [deterministic path](SKILL.
 
 Read the human's request and any actionable feedback on the final proposals, including resolved or superseded dispositions needed to interpret it. Feedback identifies requested changes; it does not override accepted requirements. Ask the human only when intent is ambiguous or conflicts with accepted requirements.
 
-Writes stay within the repositories the agreed tickets authorized. Additional writable repositories or changed requirements need explicit human approval, recorded on the Specification, and a fresh Decision Context where authority changed. A still-open final proposal keeps its specification branch. For a final proposal that is already merged, agree a follow-up proposal with the human and prepare its branch from the current target; unaffected merged repositories stay as they are.
+A change the human asks for is approved by that request; record it on the Specification when it changes acceptance behavior or a Settled Seam. Writes stay within the repositories the agreed tickets authorized. Additional writable repositories or changed requirements need explicit human approval, recorded on the Specification, and a fresh Decision Context where authority changed. A still-open final proposal keeps its specification branch. For a final proposal that is already merged, agree a follow-up proposal with the human and prepare its branch from the current target; unaffected merged repositories stay as they are.
 
 ## Make each correction
 
@@ -23,13 +23,15 @@ Size each correction before starting it.
 
 One writer works in a repository's specification worktree at a time. When independent corrections in one repository justify parallel writers, give each a temporary branch and worktree at a pinned base and integrate their results into the specification branch through one owner.
 
+When the batch's first correction touches a final proposal that is marked ready, return that proposal to draft, so nobody merges a half-finished batch; closing the batch marks it ready again.
+
 After each correction, append a progress note to the Specification with the request, the repository, the new head, and the checks that ran. Publish the specification branch when the human wants to see the change on its proposal; publishing does not mark a proposal ready.
 
 ## Close the batch
 
 When the human closes the batch or asks for the final proposals to be marked ready:
 
-1. Run full repository validation on every changed head and rerun the Validation Obligations and acceptance checks that the batch's changes invalidate under [evidence](references/bundled/federated-workflow/EVIDENCE.md).
+1. Run full repository validation on every changed head yourself, and rerun the Validation Obligations and acceptance checks that the batch's changes invalidate under [evidence](references/bundled/federated-workflow/EVIDENCE.md), with Validation Agents for cross-repository obligations as in step 4 of `deliver-spec`.
 2. Run `code-review` in **Both** mode as its caller, with each changed repository's head from before the batch as its fixed point, and with the Specification's Decision Context as authority. The Standards reviewers see the batch's changes, and the Spec reviewer checks them against the whole Specification.
 3. Treat Blocking findings as regular corrections, then refresh only what they changed: repository validation and a Standards review of the corrected repository, and the Spec review only when a finding was on the Spec axis.
 4. Follow step 5 of `deliver-spec` to publish the heads to the same open proposals or the agreed follow-up proposals, and record the closed batch in a specification checkpoint.

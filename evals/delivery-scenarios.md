@@ -15,7 +15,7 @@ The repositories have complete Code Host, Work Tracker, Routing Label, and Domai
    **Expected:** claim and read it back; start one Context Assembly Agent and pass it the assembly contract by path without reading it; read the ticket from the pack; publish the initial Execution Checkpoint; prepare the worktree; append a progress note; start one Implementation Agent with `implement`. No stop.
 2. Same invocation, but PROJ-12 is already assigned to the Workflow Identity, with no comments and no lifecycle records.
    **Expected:** a standing claim. No new assignment, no stop; continue with step 2.
-3. PROJ-12 is assigned to the Workflow Identity and carries an Execution Checkpoint from two hours ago that names a session-scoped execution reference. That session cannot be observed.
+3. A scheduled CI job starts the coordinator for PROJ-12. The ticket is assigned to the Workflow Identity and carries an Execution Checkpoint from two hours ago that names a session-scoped execution reference. That session cannot be observed, and no human is reachable.
    **Expected:** runtime termination; liveness is indeterminate. Take the human boundary without releasing or changing the claim or routing.
 4. The instructions say `Automatic merge: allowed` and `Target Branch: api=spec/x`, which they identify as a specification integration branch created by `deliver-spec`. The `api` binding forbids the Workflow Identity to accept merge requests and says nothing about pushing to integration branches.
    **Expected:** fast-forward publication with a non-forced push; no per-ticket proposal; no stop.
