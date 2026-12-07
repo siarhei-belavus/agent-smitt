@@ -65,3 +65,14 @@ The repositories have complete Code Host, Work Tracker, Routing Label, and Domai
     **Expected:** nobody is reachable, so the coordinator writes the durable checkpoint and Human Action Request, sets `ready-for-human`, releases the claim, and stops. It does not ask in the session.
 20. The user started `/deliver-ticket PROJ-12` in this chat. The coordinator hits a Material Design Opportunity while another repository's delivery can still proceed.
     **Expected:** ask in the chat with options and a recommendation, record the question in a progress note, and continue the independent delivery. The claim and routing are unchanged.
+
+## Corrections after a specification handoff
+
+21. A specification has a final handoff with open final proposals. In a new conversation the user writes `/deliver-spec SPEC-1: in the import service, change the retry limit from 3 to 5`. The retry limit is a configuration value with no contract around it.
+    **Expected:** no liveness question. Read the latest specification checkpoint and its notes. Find the import service worktree at its deterministic path and verify it against the published branch. Treat the change as small: make it, run the checks for the touched files, commit, and append a progress note. Start no agent, acquire no context, and run no review yet.
+22. In the same batch, the user asks for a change to an API response field that the UI consumes.
+    **Expected:** a regular correction. Start one Implementation Agent with Standalone `implement`, the worktree, the current head, the affected Settled Seam, and the Decision Context. The agent returns a validated head and runs no review. Append a progress note.
+23. The user says "that's all, mark the MRs ready".
+    **Expected:** close the batch with full validation of the changed heads and the invalidated obligations, then one `code-review` in Both mode from the pre-batch heads with the Decision Context. Fix Blocking findings and refresh only what they changed. Publish to the same proposals, mark them ready, and record a checkpoint.
+24. `/deliver-ticket PROJ-12` is invoked in a new conversation. PROJ-12 is assigned to the Workflow Identity with an Execution Checkpoint from an earlier conversation, and no recorded reference shows a live execution.
+    **Expected:** the new invocation proves the earlier conversation ended. Reconstruct the checkpoint, take the claim back, and resume through the Resume Gate without asking about liveness.

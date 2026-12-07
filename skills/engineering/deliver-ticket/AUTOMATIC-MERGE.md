@@ -6,7 +6,7 @@ Use this branch only when the recorded Automatic merge permission is `allowed`.
 
 The Code Host binding and the kind of target decide the operation for each changed repository:
 
-- **Provider merge.** The binding declares guarded automatic merge. Merge the delivery's Review Proposal through the binding's revision-safe operation.
+- **Provider merge.** The binding declares guarded automatic merge. A binding that forbids the Workflow Identity to accept or merge proposals offers none. Merge the delivery's Review Proposal through the binding's revision-safe operation.
 - **Fast-forward publication.** The Target Branch is a specification integration branch: a branch that a `deliver-spec` coordinator created, recorded, and supplied to this ticket as its target. It is the source branch of the specification's own final Review Proposal, so advancing it with reviewed commits is publication, not acceptance of a proposal. When the binding offers no provider merge for it and does not prohibit publishing to it, which a binding that is silent about integration branches does not, publish the validated delivery head to the integration branch with an ordinary non-forced push, which the host accepts only as a fast-forward of the synchronized target. The confirmed result revision is that head.
 - **Neither.** Automatic merge is unavailable. Step 3 of the delivery workflow records the permission as `disabled`, and the delivery ends in an ordinary human handoff.
 

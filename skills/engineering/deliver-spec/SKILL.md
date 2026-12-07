@@ -39,7 +39,7 @@ Prepare shared targets for eligible tickets as capacity becomes available. Resol
 
 Record one **specification integration branch** and one final Target Branch per writable repository; the final target is normally the configured Base Branch. For each repository the next launch needs, pin the final target's exact commit, verify that the intended branch name is unused and the target exists, create the integration branch from that commit, publish it through the binding, and verify the remote revision before dispatching its ticket. A colliding branch needs ownership proof or reconciliation, never an overwrite. Persist branch choices before creation and verified revisions afterward; preparation of other repositories stays explicitly pending.
 
-Reuse attributable branches and suitable isolated specification worktrees. Create a worktree only when validation or corrections need writable local state, under the execution host's location policy and the repository's bootstrap instructions, and record its ownership separately from ticket worktrees. Read-only repositories stay outside the writable union, and mutable validation output stays out of their stores.
+Reuse attributable branches and suitable isolated specification worktrees. Create a worktree only when validation or corrections need writable local state, following the repository's bootstrap instructions. Place it at `<root>/<ticket-origin-key>/<specification-key>/<repository-key>`, with the root and keys derived as in `deliver-ticket`'s [execution preparation](references/bundled/deliver-ticket/EXECUTION-PREPARATION.md#worktree-location), so a later conversation finds the same worktree. Record its ownership separately from ticket worktrees. Read-only repositories stay outside the writable union, and mutable validation output stays out of their stores.
 
 Read the [execution host contract](references/bundled/federated-workflow/EXECUTION-HOST.md) before choosing how to start ticket coordinators. A ticket coordinator must be able to delegate its own Context Assembly, implementation, validation, and review. Start coordinators through the host's ordinary delegation unless the user or runtime instructions select another mechanism that can start, observe, continue, and recover them. A coordinator that cannot delegate returns a Capability Blocker before claiming its ticket; relaunch that ticket under the contract's delegated-context rule.
 
@@ -79,7 +79,7 @@ Run repository validation, every specification acceptance criterion, and every d
 
 Then run `code-review` in **Both** mode, as its caller, on fixed Repository Targets for the changed repositories. Supply the accepted Specification Decision Context unchanged, exact review bases and heads, Settled Seams, repository evidence, and the whole-specification validation. Include unchanged and confirmed merged repositories as read-only authority or Validation Sources where they influence acceptance. An empty diff needs no review target or proposal, and still needs its acceptance evidence.
 
-Record Advisory findings. When a combined-result failure or Blocking finding needs an in-scope correction, follow [corrections](CORRECTIONS.md), then refresh the affected validation and independent reviews. A requirement or scope change goes to the human.
+Record Advisory findings. When a combined-result failure or Blocking finding needs an in-scope correction, make it as a [correction](CORRECTIONS.md#make-each-correction), then refresh only the validation and reviews it affects. A requirement or scope change goes to the human.
 
 **Complete when:** all specification criteria and obligations have current passing evidence for one fixed combined result, and independent review has no Blocking finding. Otherwise preserve the result with its exact failed or pending conditions.
 
@@ -89,6 +89,6 @@ For each unmerged changed repository, publish the specification branch through i
 
 Confirmed merged proposals keep their exact source and result revisions, and repositories without resulting changes need no proposal. Record a handoff checkpoint with the final proposals, validation and independent-review results, limitations, and the remaining human review, merge, rollout, acceptance, and closeout actions. Reuse an equivalent verified handoff on a repeated invocation.
 
-The Specification stays open, and its branches and worktrees are retained for feedback and recovery; this skill does not close out the Specification. When actionable final-review feedback or a later correction request arrives, follow [recovery](RECOVERY.md), then [corrections](CORRECTIONS.md), for this same Specification.
+The Specification stays open, and its branches and worktrees are retained for feedback and recovery; this skill does not close out the Specification. When actionable final-review feedback or a later correction request arrives, follow [corrections](CORRECTIONS.md) for this same Specification.
 
 **Complete when:** every changed repository has a verified final proposal or a preserved confirmed merge, the durable handoff matches current evidence, and the human has the remaining actions with recoverable working state.
