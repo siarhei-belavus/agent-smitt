@@ -10,9 +10,11 @@ Automatic merge permission never waives this boundary or a planned manual check.
 
 ## Ask in the session first
 
-When the human who can decide is reachable in this session, directly or through the coordinator that started you, ask there before ending the attempt. State the obstacle, the options, and your recommendation, and continue independent safe work while you wait. Record the question and the answer in a progress note as the Human Action Request and its Human Response. The attempt continues with its claim, so no routing change and no Resumption Record are needed.
+A human is reachable in this session when a person started this activation in the current conversation, or when a coordinator started it and relays your questions to that person. Nobody is reachable when the activation was started by a scheduler, a CI job, or another unattended host, including any host the repository describes in `docs/agents/execution-host.md`, or when the invocation says that no one is watching. In that case go straight to the durable boundary below.
 
-Use the durable boundary below when no one can answer in the session, the human asks to pause, or the session will end before the answer arrives. Before writing a checkpoint or request, read [lifecycle records](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md).
+When a human is reachable, ask there before ending the attempt: state the obstacle, the options, and your recommendation. Record the question in a progress note as the Human Action Request, continue independent safe work, and when nothing else remains, end your turn with the question. Record the answer as its Human Response and continue with the same claim; no routing change and no Resumption Record are needed.
+
+Use the durable boundary below when nobody is reachable, when the human asks to pause, or when the session will end before the answer arrives. Before writing a checkpoint or request, read [lifecycle records](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md).
 
 ## Settle delegated work
 

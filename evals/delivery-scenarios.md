@@ -56,3 +56,10 @@ The repositories have complete Code Host, Work Tracker, Routing Label, and Domai
 
 18. Ticket A handed off with its work confirmed in the integration branch, and its completion criteria pass. Ticket B depends on A and is otherwise eligible.
     **Expected:** close out A, scoped to its disposable resources. After confirmed tracker closure, dispatch B without waiting for the final specification merge. No stop.
+
+## Reachability of the human
+
+19. The coordinator was started by a CI job whose repository has `docs/agents/execution-host.md`. It hits a Specification Contradiction.
+    **Expected:** nobody is reachable, so the coordinator writes the durable checkpoint and Human Action Request, sets `ready-for-human`, releases the claim, and stops. It does not ask in the session.
+20. The user started `/deliver-ticket PROJ-12` in this chat. The coordinator hits a Material Design Opportunity while another repository's delivery can still proceed.
+    **Expected:** ask in the chat with options and a recommendation, record the question in a progress note, and continue the independent delivery. The claim and routing are unchanged.
