@@ -1,0 +1,27 @@
+AGENTS.md
+  s_5def7fcde18df6::t_e3dd0b42e453c5 19
+CONTRIBUTING.md
+  s_5def7fcde18df6::t_1bf6a724981b9c 63-64
+evals/README.md
+  s_5def7fcde18df6::t_5da09f662ad557 1-37
+evals/delivery-scenarios.md
+  s_5def7fcde18df6::t_092a1116efa7a8 1-58
+evals/standalone-scenarios.md
+  s_5def7fcde18df6::t_bc2f2ebebb13d0 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "209d2f1ec4a287c06ed98558f2c0aa5cfb7f41e1",
+  "prompts": {},
+  "sessions": {
+    "s_5def7fcde18df6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_5def7fcde18df6",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
