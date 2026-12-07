@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 Coordinate one published Specification and its prepared delivery tickets, given the Specification's permanent reference in its Ticket Origin Repository. This invocation authorizes specification integration branches and final proposals, ticket execution with automatic merge into those branches, and ticket closeout when a ticket's own completion criteria pass. Merging the final proposals and closing the Specification stay with the human.
 
-You schedule and integrate. Each ticket is delivered by its own `deliver-ticket` coordinator, corrections by Standalone `implement`, and independent review through `code-review`. These three skills must be available as invokable skills.
+You schedule and integrate. Each ticket is delivered by its own `deliver-ticket` coordinator, small corrections by you directly, regular corrections by Standalone `implement`, and independent review through `code-review`. These three skills must be available as invokable skills.
 
 ## Ground rules
 
@@ -76,11 +76,14 @@ Once all agreed tickets are complete, pin the complete repository head set, the 
 
 For each unmerged changed repository, synchronize the current final target into the specification branch if the target advanced, preserving concurrent work. Resolve only conflicts that accepted requirements decide; a semantic conflict that needs new authority goes to the human. Record the new review base and resulting head before validation.
 
-Run repository validation, every specification acceptance criterion, and every declared Validation Obligation against that exact combined result. Give each obligation one evidence owner with its declared method, prerequisites, expected result, and exact influencing revisions. Reuse ticket evidence only when its complete dependencies still match: a clean set of ticket checks does not prove the combined result. Planned human verification stays a visible requirement with its declared procedure and evidence.
+Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order) against that exact combined result:
 
-Then run `code-review` in **Both** mode, as its caller, on fixed Repository Targets for the changed repositories. Supply the accepted Specification Decision Context unchanged, exact review bases and heads, Settled Seams, repository evidence, and the whole-specification validation. Include unchanged and confirmed merged repositories as read-only authority or Validation Sources where they influence acceptance. An empty diff needs no review target or proposal, and still needs its acceptance evidence.
+1. Confirm cheap automated checks (focused and unit tests, lint, typecheck, fast builds) pass on every changed head so review starts from a working result.
+2. Run `code-review` in **Both** mode, as its caller, on fixed Repository Targets for the changed repositories. Supply the accepted Specification Decision Context unchanged, exact review bases and heads, Settled Seams, and cheap validation evidence; note expensive obligations scheduled next as pending. Include unchanged and confirmed merged repositories as read-only authority or Validation Sources where they influence acceptance. An empty diff needs no review target or proposal, and still needs its acceptance evidence. Record Advisory findings.
+3. Run expensive automated checks (browser automation, computer use, stand end-to-end, slow full-repository suites, and every declared Validation Obligation) against that reviewed result. Give each obligation one evidence owner with its declared method, prerequisites, expected result, and exact influencing revisions. Reuse ticket evidence only when its complete dependencies still match: a clean set of ticket checks does not prove the combined result.
+4. Leave planned human manual verification for last, on the final reviewed and verified head, with its declared procedure and evidence.
 
-Record Advisory findings. When a combined-result failure or Blocking finding needs an in-scope correction, make it as a [correction](CORRECTIONS.md#make-each-correction), then refresh only the validation and reviews it affects. A requirement or scope change goes to the human.
+When a combined-result failure or Blocking finding needs an in-scope correction, make it as a [correction](CORRECTIONS.md#make-each-correction), refresh cheap checks and a fresh Standards review on the changed head (plus Spec if acceptance behavior or a Settled Seam changed), and rerun only the checks invalidated by the fix. For a failed manual item, the human re-checks only affected checklist items. A requirement or scope change goes to the human.
 
 **Complete when:** all specification criteria and obligations have current passing evidence for one fixed combined result, and independent review has no Blocking finding. Otherwise preserve the result with its exact failed or pending conditions.
 

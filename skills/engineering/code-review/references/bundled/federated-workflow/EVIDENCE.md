@@ -22,8 +22,20 @@ A review of uncommitted work also depends on its Worktree snapshot ID.
 - A changed Validation Source commit invalidates the cross-repository results that used it and the Spec review.
 - Changed governing authority invalidates the reviews that depend on it, and validation only where an obligation's meaning changed.
 - Target advancement alone changes merge readiness. It is neither a new delivery head nor proof of integration.
+- A correction-level Standards review covers only that correction's diff. At batch close, Spec review over the batch replaces the pre-batch Spec result invalidated by the batch, and Standards review covers every commit in the batch not already covered by a valid Standards review.
 
 When a dependency cannot be established, refresh the result instead of assuming it still holds. A refresh never erases implementation, publication, or a confirmed merge.
+
+## Verification order
+
+Order verification by cost so defects are caught before expensive harnesses run:
+
+1. **Cheap automated checks** before review: focused and unit tests, linting, typechecking, and fast builds, so every review starts from a working result.
+2. **Independent review** (`code-review`): Standards and Spec review catch design, standards, and requirement defects before slow verification runs. Drop a preliminary Spec pass when a full Spec review follows soon after.
+3. **Expensive automated checks** after review passes: browser automation, computer use, end-to-end suites on a stand, slow full-repository suites, and live-model runs.
+4. **Human manual checklist** last, on the final reviewed and verified head.
+
+When an expensive automated check or human manual item fails, fix the defect, run cheap automated checks on the changed head, run a fresh Standards refresh on the changed head (plus a Spec refresh if acceptance behavior or a Settled Seam changed), and rerun only the checks invalidated by the fix. After a manual failure is fixed, the human re-checks only the affected checklist items.
 
 ## Authority identity
 

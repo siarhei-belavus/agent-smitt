@@ -84,17 +84,17 @@ Its assignment narrows the ticket to one Repository Scope entry. Include the Rep
 
 Each agent returns one Repository Delivery result. Verify it against the assigned worktree and base; an expected change with no diff is an unchanged delivery. Record validation-only and no-change deliveries yourself.
 
-**Complete when:** every scope entry has exactly one attributable result, and every changed worktree is clean at its exact local head with repository validation bound to that head; or a contradiction entered the human boundary with dependent work paused.
+**Complete when:** every scope entry has exactly one attributable result, and every changed worktree is clean at its exact local head with cheap repository validation bound to that head; or a contradiction entered the human boundary with dependent work paused.
 
 ## 6. Review exact heads
 
-You are the caller of the `code-review` skill: you pin each target and start its reviewers as your direct children with their role files. Do not hand the skill as a whole to one agent.
+You are the caller of `code-review`: pin each target and start its reviewers as direct children with their role files; never hand the whole skill to one agent.
 
-Review starts from a working result. For each changed delivery, check its diff from the Fixed Review Base and confirm that repository validation and the repository-owned Validation Obligations pass at the exact head, or that what could not run is a recorded limitation. Then run that delivery's first review in **Both** mode and every later review in **Standards only** mode. The first review's Spec result is preliminary. It surfaces Blocking findings early and does not replace the Bundle Spec review in step 8, and a Validation Obligation that has no evidence yet is pending, not failed.
+Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order): review starts from a working result. For each changed delivery, check its diff from the Fixed Review Base and confirm cheap automated checks (focused and unit tests, lint, typecheck, fast build) pass at the exact head, or record what could not run. Run **Standards only** for each delivery as it finishes, dropping the preliminary Spec pass because step 8 runs Bundle Spec soon after; for a single-repository delivery with no cross-repository obligations, run **Both** mode here.
 
-Each Repository Target carries the Authority input from step 2, the seams, the evidence, and the delivery's acceptance scenario list. Record Advisory findings. Route each attributable in-scope Blocking finding to the delivery's Implementation Agent. After a correction, refresh repository validation and run a fresh Standards review of the new exact head, supplying the previous round's findings with their dispositions. Repeat until no Blocking finding remains, or until a Specification Contradiction, Material Design Opportunity, or another genuine authority boundary applies.
+Each Repository Target carries the Authority input from step 2, seams, evidence, and acceptance scenarios. Record Advisory findings and route each attributable in-scope Blocking finding to the delivery's Implementation Agent. After a fix, rerun cheap checks and run a fresh Standards review of the new exact head with prior findings and dispositions. Repeat until no Blocking finding remains or an authority boundary applies.
 
-**Complete when:** every changed exact head has current validation and a fresh Standards result with no Blocking finding, or an authority-changing finding entered the human boundary.
+**Complete when:** every changed exact head has passing cheap checks and a fresh Standards result with no Blocking finding (and Spec when run here), or an authority boundary applies.
 
 ## 7. Publish Review Proposals
 
@@ -104,15 +104,13 @@ Through each changed repository's Code Host binding, publish the delivery branch
 
 ## 8. Validate the bundle
 
-Prepare the validation-only sources deferred in step 3 as [execution preparation](EXECUTION-PREPARATION.md#validation-sources) describes, and record their exact commits in a progress note before dispatch.
+Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order): run `code-review` in **Spec only** mode over the complete changed target set once every delivery passes Standards (unless step 6 already ran Spec on a single-repository bundle), then run expensive automated checks, and leave planned human manual checks for last on the final reviewed head. Obligations scheduled after review are pending, not findings, during that Spec review.
 
-Assign every mandatory cross-repository Validation Obligation to exactly one Validation Agent, working against the stable exact set of Published Delivery Heads and the recorded Validation Source commits. Obligations share an agent only when they run through the same Validation Source at one commit with coherent setup and evidence ownership. Supply the Authority input with [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md). Each agent follows the declared prerequisites, method, scenario, expected result, and evidence format. It produces evidence, changes no product code, and makes no whole-ticket Spec judgment.
+Prepare any deferred validation-only sources ([execution preparation](EXECUTION-PREPARATION.md#validation-sources)) and record their exact commits in a progress note before dispatch. Assign every expensive automated and cross-repository Validation Obligation (such as browser automation, computer use, stand end-to-end, slow suites, or live-model runs) to a Validation Agent against the stable Published Delivery Heads and recorded Validation Source commits; obligations share an agent only when they share one Validation Source commit with coherent setup and evidence ownership. Supply the Authority input with [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md). Each agent produces evidence, changes no product code, and makes no whole-ticket Spec judgment. Keep one-off validation code out of committed deliveries.
 
-One-off validation code stays out of the committed delivery; a check that belongs in the proposal becomes a regular test.
+When a review or later check fails, route the fix to the affected Implementation Agent, refresh cheap checks, run a fresh Standards review on the changed head (plus a Spec refresh if acceptance behavior or a Settled Seam changed), republish as in step 7, and rerun only the checks invalidated by the fix. For a failed manual item, the human re-checks only the affected checklist items.
 
-Once every mandatory obligation has current passing evidence, run `code-review` in **Spec only** mode over the complete changed target set, again as its caller. Every Repository Target carries the Authority input with all seams, evidence, and proposals. Route Blocking findings as in step 6; a changed head goes back through repository validation and a fresh Standards review and is published again as in step 7. Rerun the obligations the change invalidated with fresh Validation Agents before another full-bundle Spec review. Repeat until no Blocking finding remains or an authority boundary applies.
-
-**Complete when:** every declared obligation and a fresh Bundle Spec result pass against one current set of exact delivery heads, Validation Source commits, and accepted authority; or planned human verification entered the human boundary.
+**Complete when:** every declared obligation and fresh Bundle Spec result pass against one current set of exact delivery heads, Validation Source commits, and accepted authority, or planned human verification entered the human boundary.
 
 ## 9. Hand off idempotently
 
