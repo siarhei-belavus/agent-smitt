@@ -1,0 +1,41 @@
+skills/engineering/code-review/SKILL.md
+  s_c7e242fbee7d14::t_6c9a537bd65d63 13
+skills/engineering/code-review/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_c7e242fbee7d14::t_de38b7b8b4b1b4 10
+skills/engineering/deliver-spec/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_c7e242fbee7d14::t_e61c7dd25db18d 10
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_c7e242fbee7d14::t_4e5a59d95ec71f 10
+skills/engineering/federated-workflow/CONTEXT-PACK.md
+  s_c7e242fbee7d14::t_edb5c7323b4d38 10
+skills/engineering/implement/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_c7e242fbee7d14::t_26cb0fb9cc065a 10
+skills/engineering/resolving-merge-conflicts/SKILL.md
+  s_c7e242fbee7d14::t_6efcc70bcb928a 11
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_c7e242fbee7d14::t_43444af7d13e88 10
+skills/engineering/to-spec/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_c7e242fbee7d14::t_3342bd9bfb7dc3 10
+skills/engineering/to-tickets/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_c7e242fbee7d14::t_eb9e4b5b2e611c 10
+skills/engineering/triage/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_c7e242fbee7d14::t_283e861e3b1eec 10
+skills/engineering/wayfinder/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_c7e242fbee7d14::t_28851a6cab0c0f 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "504bbead20f8e7b3903fac88b983deadb6a7a6f9",
+  "prompts": {},
+  "sessions": {
+    "s_c7e242fbee7d14": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c7e242fbee7d14",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
