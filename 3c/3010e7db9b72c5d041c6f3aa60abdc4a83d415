@@ -1,0 +1,21 @@
+evals/delivery-scenarios.md
+  s_4d07a887a7639f::t_f2d39dd9e577df 59-65
+skills/engineering/deliver-ticket/HUMAN-BOUNDARY.md
+  s_4d07a887a7639f::t_50413cc8127497 13,15-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3c3010e7db9b72c5d041c6f3aa60abdc4a83d415",
+  "prompts": {},
+  "sessions": {
+    "s_4d07a887a7639f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_4d07a887a7639f",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
