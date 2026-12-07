@@ -1,0 +1,45 @@
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_5facccd135666a::t_f2c5cfdc76c1ff 9-10
+skills/engineering/closeout/SKILL.md
+  s_5facccd135666a::t_ff445b7bbcc9a4 43,61
+skills/engineering/code-review/SKILL.md
+  s_5facccd135666a::t_6437ea613755ac 42,44,50
+skills/engineering/code-review/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_5facccd135666a::t_dbfbcb210ab70c 9-10
+skills/engineering/deliver-spec/references/bundled/closeout/SKILL.reference.md
+  s_5facccd135666a::t_7fba972024082a 43,61
+skills/engineering/deliver-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_5facccd135666a::t_c5027d0a951ac5 9-10
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_5facccd135666a::t_0e3eae23a32733 9-10
+skills/engineering/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_5facccd135666a::t_02138a24e3060b 9-10
+skills/engineering/implement/STANDALONE.md
+  s_5facccd135666a::t_de7a15fc88a620 9-11
+skills/engineering/implement/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_5facccd135666a::t_f620d45d4033a6 9-10
+skills/engineering/review-feedback/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_5facccd135666a::t_92e040de1bd9bb 9-10
+skills/engineering/to-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_5facccd135666a::t_6ab5026d6566bd 9-10
+skills/engineering/to-tickets/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_5facccd135666a::t_195b5b2225fd5f 9-10
+skills/engineering/triage/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_5facccd135666a::t_8cf86899110509 9-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0a1cc99585eea7f717d47e5ed4ed95be81dd0802",
+  "prompts": {},
+  "sessions": {
+    "s_5facccd135666a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_5facccd135666a",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
