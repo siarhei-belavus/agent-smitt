@@ -1,0 +1,52 @@
+docs/workflow.md
+  h_bc87c8dce3742c 108,110,136,138
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/EVIDENCE.md
+  h_bc87c8dce3742c 25,29-39
+skills/engineering/code-review/SKILL.md
+  h_bc87c8dce3742c 53
+skills/engineering/code-review/SPEC-REVIEWER.md
+  h_bc87c8dce3742c 5
+skills/engineering/code-review/references/bundled/federated-workflow/EVIDENCE.md
+  h_bc87c8dce3742c 25,29-39
+skills/engineering/deliver-spec/CORRECTIONS.md
+  h_bc87c8dce3742c 3-5,21,23-25,29,31,35,37-41,43
+skills/engineering/deliver-spec/SKILL.md
+  h_bc87c8dce3742c 9,79,81-84,86
+skills/engineering/deliver-spec/references/bundled/federated-workflow/EVIDENCE.md
+  h_bc87c8dce3742c 25,29-39
+skills/engineering/deliver-ticket/SKILL.md
+  h_bc87c8dce3742c 87,91,93,95,97,107,109,111,113
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/EVIDENCE.md
+  h_bc87c8dce3742c 25,29-39
+skills/engineering/federated-workflow/EVIDENCE.md
+  h_bc87c8dce3742c 25,29-39
+skills/engineering/implement/SKILL.md
+  h_bc87c8dce3742c 63
+skills/engineering/implement/STANDALONE.md
+  h_bc87c8dce3742c 5,15,19
+skills/engineering/implement/references/bundled/federated-workflow/EVIDENCE.md
+  h_bc87c8dce3742c 25,29-39
+skills/engineering/review-feedback/references/bundled/federated-workflow/EVIDENCE.md
+  h_bc87c8dce3742c 25,29-39
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/EVIDENCE.md
+  h_bc87c8dce3742c 25,29-39
+skills/engineering/to-spec/references/bundled/federated-workflow/EVIDENCE.md
+  h_bc87c8dce3742c 25,29-39
+skills/engineering/to-tickets/references/bundled/federated-workflow/EVIDENCE.md
+  h_bc87c8dce3742c 25,29-39
+skills/engineering/triage/references/bundled/federated-workflow/EVIDENCE.md
+  h_bc87c8dce3742c 25,29-39
+skills/engineering/wayfinder/references/bundled/federated-workflow/EVIDENCE.md
+  h_bc87c8dce3742c 25,29-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "74f1fd7127cf50575eb711c9b7728d2413b0712f",
+  "prompts": {},
+  "humans": {
+    "h_bc87c8dce3742c": {
+      "author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
