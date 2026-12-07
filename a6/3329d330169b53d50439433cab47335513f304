@@ -1,0 +1,19 @@
+evals/README.md
+  s_981466f2647d08::t_e9be53a28bffcf 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a63329d330169b53d50439433cab47335513f304",
+  "prompts": {},
+  "sessions": {
+    "s_981466f2647d08": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_981466f2647d08",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
