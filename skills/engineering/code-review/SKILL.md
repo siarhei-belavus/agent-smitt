@@ -3,7 +3,7 @@ name: code-review
 description: Review fixed Repository Targets. Use when the user asks to review a branch, PR, committed delivery, or worktree; asks for a multi-repository Delivery Bundle review; or asks for Standards-only or Spec-only review.
 ---
 
-Review committed or worktree changes since fixed points, without modifying the reviewed repositories or external collaboration state.
+Review committed or worktree changes since fixed points, without modifying the reviewed repositories or external collaboration state. An explicit direction from the user, such as a narrower scope or a skipped axis, outranks this skill's defaults.
 
 This skill has two readers. Decide which one you are before reading further.
 

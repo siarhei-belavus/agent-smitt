@@ -6,7 +6,7 @@ For a supplied Work Tracker pack, read it as [Context reading](references/bundle
 
 ## Complete the axis
 
-A full pass continues after every finding and finishes the whole selected axis before returning. Cover every changed file; the repository rules and heuristics for Standards, or the authoritative requirements and decisions for Spec; every Settled Seam with its named providers and consumers; and every supplied validation claim. Investigate behavior and support each finding with the affected code, requirement, or rule. Return all material findings together.
+A full pass continues after every finding and finishes the whole selected axis before returning. Report what the evidence supports and nothing more: a pass with no findings is a valid result, and a preference with no concrete consequence for correctness, change, or the governing rules is not a finding. Cover every changed file; the repository rules and heuristics for Standards, or the authoritative requirements and decisions for Spec; every Settled Seam with its named providers and consumers; and every supplied validation claim. Investigate behavior and support each finding with the affected code, requirement, or rule. Return all material findings together.
 
 When the assignment includes an earlier round's findings, first check that each earlier Blocking finding is resolved, then review the complete diff as usual.
 

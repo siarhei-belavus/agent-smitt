@@ -3,7 +3,7 @@ name: implement
 description: "Implement repository deliveries from authoritative specs or tickets. Use for standalone implementation and for one repository delivery narrowed by deliver-ticket."
 ---
 
-Implement the work described by the user in the authoritative spec or tickets. The [implementation contract](references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md) defines the delivery records named below; read it before resolving the assignment.
+Implement the work described by the user in the authoritative spec or tickets. An explicit direction from the user outranks this skill's defaults and procedures. The [implementation contract](references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md) defines the delivery records named below; read it before resolving the assignment.
 
 ## Resolve the assignment
 

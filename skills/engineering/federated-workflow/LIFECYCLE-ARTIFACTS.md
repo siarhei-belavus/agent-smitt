@@ -2,6 +2,8 @@
 
 Delivery state that must outlive a session is published to the Work Tracker coordination log as append-only records. A fresh context must be able to continue from these records and current provider state alone. Each record therefore carries canonical ticket references, permanent provider identifiers, exact revisions, and a stable record ID. A local path, a Context Pack path or payload, or a secret never enters a record: worktrees are identified by Repository Delivery, branch, base, exact Git state, and provenance, and authority by its [identity](EVIDENCE.md#authority-identity).
 
+A **Delivery Bundle** is one ticket's complete delivery state: its Repository Deliveries, any Published Delivery Heads, Review Proposals, and lifecycle records, current validation and review evidence, and handoff state.
+
 An **Execution Attempt** is one interval of delivery work between activation or resumption and the next durable completion or human boundary.
 
 ## Snapshots and progress notes

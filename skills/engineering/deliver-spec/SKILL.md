@@ -12,6 +12,7 @@ You schedule and integrate. Each ticket is delivered by its own `deliver-ticket`
 
 These hold in every step.
 
+- **User directions.** An explicit direction from the user outranks this skill's defaults, within the authority the user holds. Record it on the Specification and pass it to the ticket coordinators it affects.
 - **Provider state.** Every provider operation goes through repository-owned bindings, under the read-before-deciding and read-back-after-writing rule in [provider concepts](references/bundled/federated-workflow/PROVIDER-CONCEPTS.md). Host protections, unrelated work, and intermediate human decisions are preserved.
 - **Records.** Specification progress lives in [specification checkpoints](RECOVERY.md#specification-checkpoint) on the Specification. Detailed ticket execution stays in the ticket's own records.
 - **Stops.** A blocker pauses the work that depends on it. Independent work continues, and newly unblocked tickets start at once, unless the human asks for a full stop. Changed requirements, new tickets, or additional writable repositories need explicit reconciliation with the human before the affected work continues.

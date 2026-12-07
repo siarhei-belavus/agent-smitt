@@ -38,6 +38,10 @@ Reuse an existing worktree only when its Repository Reference, selected target, 
 
 Bootstrap from the Execution Worktree. Follow, in order, the repository's agent instructions (`AGENTS.md` or `CLAUDE.md`), the scripts and documents they reference, and checked-in README, devcontainer, or CI guidance. Materialize an ignored or untracked input only when repository instructions require it and define a safe method. Secrets come from host facilities and never enter a durable artifact. External package caches may be shared; repository-local mutable outputs stay in their worktree.
 
+## Validation sources
+
+Resolve a validation-only source through the same Repository Store rules, read its validation instructions, and give it an isolated working state at its exact commit, outside Repository Scope and outside its store, so mutable validation output cannot pollute the store.
+
 ## When preparation fails
 
 Diagnose the failure and apply documented remediation before retrying. An unchanged command gets at most two more attempts. A documented remediation that materially changes the environment starts one new series of attempts. When recovery still needs a human, keep every safely prepared delivery and enter the human boundary with an Execution Checkpoint and one Environment Preparation Blocker request. Cleanup, disk reclamation, destructive repair, worktree pruning, and lock deletion belong to the execution host or a human.
