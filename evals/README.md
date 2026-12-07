@@ -8,6 +8,7 @@ Run them after changing a skill they cover, and compare the answers with the **E
 | --- | --- |
 | [Delivery scenarios](delivery-scenarios.md) | `deliver-ticket`, `deliver-spec`, the reviewer and implementer roles inside a delivery |
 | [Standalone scenarios](standalone-scenarios.md) | `code-review`, `implement`, `tdd`, `codebase-design`, `to-tickets`, `closeout`, `resolving-merge-conflicts` in a repository with no workflow configuration |
+| [Delivery history metrics](history/README.md) | Behavior in real Claude Code and Codex sessions over a time window, compared before and after a change |
 
 ## Run a set
 
