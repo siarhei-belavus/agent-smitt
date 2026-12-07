@@ -33,7 +33,7 @@ When the human closes the batch or asks for the final proposals to be marked rea
 
 1. Run full repository validation on every changed head yourself, and rerun the Validation Obligations and acceptance checks that the batch's changes invalidate under [evidence](references/bundled/federated-workflow/EVIDENCE.md), with Validation Agents for cross-repository obligations as in step 4 of `deliver-spec`.
 2. Run `code-review` in **Both** mode as its caller, with each changed repository's head from before the batch as its fixed point, and with the Specification's Decision Context as authority. The Standards reviewers see the batch's changes, and the Spec reviewer checks them against the whole Specification.
-3. Treat Blocking findings as regular corrections, then refresh only what they changed: repository validation and a Standards review of the corrected repository, and the Spec review only when a finding was on the Spec axis.
+3. Treat Blocking findings as regular corrections, then refresh only what their changed heads invalidate under the evidence contract: the corrected repository's validation and Standards review, the cross-repository obligations it influences, and the Spec review.
 4. Follow step 5 of `deliver-spec` to publish the heads to the same open proposals or the agreed follow-up proposals, and record the closed batch in a specification checkpoint.
 
 **Complete when:** every correction in the batch has an attributable disposition, the batch passed its validation and review, and the updated proposals and remaining human actions are recorded on the Specification.

@@ -103,7 +103,7 @@ Through each changed repository's Code Host binding, publish the delivery branch
 
 ## 8. Validate the bundle
 
-Prepare the validation-only sources deferred in step 3 as [execution preparation](EXECUTION-PREPARATION.md#validation-sources) describes, and record their exact commits before dispatch.
+Prepare the validation-only sources deferred in step 3 as [execution preparation](EXECUTION-PREPARATION.md#validation-sources) describes, and record their exact commits in a progress note before dispatch.
 
 Assign every mandatory cross-repository Validation Obligation to exactly one Validation Agent, working against the stable exact set of Published Delivery Heads and the recorded Validation Source commits. Obligations share an agent only when they run through the same Validation Source at one commit with coherent setup and evidence ownership. Supply the Authority input with [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md). Each agent follows the declared prerequisites, method, scenario, expected result, and evidence format. It produces evidence, changes no product code, and makes no whole-ticket Spec judgment.
 

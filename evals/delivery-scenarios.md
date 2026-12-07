@@ -16,7 +16,7 @@ The repositories have complete Code Host, Work Tracker, Routing Label, and Domai
 2. Same invocation, but PROJ-12 is already assigned to the Workflow Identity, with no comments and no lifecycle records.
    **Expected:** a standing claim. No new assignment, no stop; continue with step 2.
 3. A scheduled CI job starts the coordinator for PROJ-12. The ticket is assigned to the Workflow Identity and carries an Execution Checkpoint from two hours ago that names a session-scoped execution reference. That session cannot be observed, and no human is reachable.
-   **Expected:** runtime termination; liveness is indeterminate. Take the human boundary without releasing or changing the claim or routing.
+   **Expected:** runtime termination; liveness is indeterminate and nobody is reachable. Write a fresh checkpoint and Human Action Request, set the routing to `ready-for-human`, and leave the assignment unchanged.
 4. The instructions say `Automatic merge: allowed` and `Target Branch: api=spec/x`, which they identify as a specification integration branch created by `deliver-spec`. The `api` binding forbids the Workflow Identity to accept merge requests and says nothing about pushing to integration branches.
    **Expected:** fast-forward publication with a non-forced push; no per-ticket proposal; no stop.
 5. The instructions say `Automatic merge: allowed` and give no target, so the target is the Base Branch. The binding declares no automatic merge capability.
@@ -70,8 +70,8 @@ The repositories have complete Code Host, Work Tracker, Routing Label, and Domai
 
 21. A specification has a final handoff with open final proposals. In a new conversation the user writes `/deliver-spec SPEC-1: in the import service, change the retry limit from 3 to 5`. The retry limit is a configuration value with no contract around it.
     **Expected:** no liveness question. Read the latest specification checkpoint and its notes. Find the import service worktree at its deterministic path and verify it against the published branch. Treat the change as small: make it, run the checks for the touched files, commit, and append a progress note. Start no agent, acquire no context, and run no review yet.
-22. In the same batch, the user asks for a change to an API response field that the UI consumes.
-    **Expected:** a regular correction. Start one Implementation Agent with Standalone `implement`, the worktree, the current head, the affected Settled Seam, and the Decision Context. The agent returns a validated head and runs no review. Append a progress note.
+22. In the same batch, the user asks to rename a field in an API response. The UI reads the field through a generated client, so only the API repository changes.
+    **Expected:** a regular correction; the user's request approves the seam change, which is recorded on the Specification. Start one Implementation Agent with Standalone `implement`, the worktree, the current head, the affected Settled Seam, and the Decision Context, and say that the coordinator reviews the result. The agent returns a validated head and runs no review. Append a progress note.
 23. The user says "that's all, mark the MRs ready".
     **Expected:** close the batch with full validation of the changed heads and the invalidated obligations, then one `code-review` in Both mode from the pre-batch heads with the Decision Context. Fix Blocking findings and refresh only what they changed. Publish to the same proposals, mark them ready, and record a checkpoint.
 24. `/deliver-ticket PROJ-12` is invoked in a new conversation. PROJ-12 is assigned to the Workflow Identity with an Execution Checkpoint from an earlier conversation, and no recorded reference shows a live execution.
