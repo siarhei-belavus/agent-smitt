@@ -99,7 +99,7 @@ For a published specification with prepared tickets, invoke:
 Use deliver-spec for <specification reference>.
 ```
 
-The coordinator reads the complete related-ticket set, published writable scopes, and current scheduling state. It records one integration branch per writable repository and prepares the branches needed for the next eligible tickets. It runs them through `deliver-ticket` with automatic merge allowed, supplying targets only for repositories in that ticket's writable scope. Each ticket acquires its own context when launched and keeps its worktrees, source branches, review proposals, and human checkpoints. Independent tickets can run in parallel even when they change the same repository. Future ticket context and repository preparation do not delay a ready launch.
+The coordinator reads the complete related-ticket set, published writable scopes, and current scheduling state. It records one integration branch per writable repository and prepares the branches needed for the next eligible tickets. It runs them through `deliver-ticket` with automatic merge allowed, supplying targets only for repositories in that ticket's writable scope. A ticket's reviewed work reaches its integration branch through the Code Host's guarded merge, or by fast-forward publication when the host offers the workflow no merge operation. Each ticket acquires its own context when launched and keeps its worktrees, source branches, review proposals, and human checkpoints. Independent tickets can run in parallel even when they change the same repository. Future ticket context and repository preparation do not delay a ready launch.
 
 The runtime must support ticket coordinators that can delegate their own implementation and review. Follow the user's context preference, such as separate chats or sessions in the same project, and reuse existing execution references on resume. A coordinator that cannot delegate further reports that before claiming its ticket and is relaunched as its own top-level session; the [execution host contract](../skills/engineering/federated-workflow/EXECUTION-HOST.md) defines the required capabilities. A missing runtime capability is an explicit blocker, not a reason to silently flatten the workflow.
 
@@ -125,7 +125,7 @@ Use deliver-ticket to take the next eligible ticket.
 
 One invocation owns at most one ticket. An empty frontier finishes successfully. A supplied reference selects that ticket only.
 
-For a new delivery, the configured Base Branch and human merge are the defaults. Invocation instructions can select an existing target per writable repository, such as `Target Branch: api=spec/catalog`, and independently allow `Automatic merge: allowed`. When the Code Host offers no automatic merge, the delivery still runs and ends in the ordinary human handoff, reporting the gap. See [deliver-ticket](../skills/engineering/deliver-ticket/SKILL.md) for execution options and their contract.
+For a new delivery, the configured Base Branch and human merge are the defaults. Invocation instructions can select an existing target per writable repository, such as `Target Branch: api=spec/catalog`, and independently allow `Automatic merge: allowed`. When a repository offers no merge operation for the requested target, the delivery still runs and ends in the ordinary human handoff, reporting the gap. See [deliver-ticket](../skills/engineering/deliver-ticket/SKILL.md) for execution options and their contract.
 
 The coordinator:
 
@@ -134,7 +134,7 @@ The coordinator:
 3. Resolves the repositories needed for the next implementation, pins selected-target commits, and prepares their isolated worktrees. Read-only sources needed only for later validation are resolved at that stage.
 4. Starts `implement` for each ready repository delivery while independent preparation continues. Each receives the accepted Context Pack entry and linked sources, its own scope, and instruction pointers. The implementer reads applicable domain context and ADRs before decisions that depend on them.
 5. Reviews each changed head, first for standards with a preliminary spec check and then for standards only, and corrects in-scope blocking findings.
-6. Publishes one draft PR or MR per changed repository and verifies the remote revisions.
+6. Publishes each changed delivery branch with one draft PR or MR and verifies the remote revisions. A delivery that will be fast-forwarded into a specification integration branch needs no proposal of its own.
 7. Runs the declared cross-repository validation and a Spec review of the complete bundle. A changed input invalidates the evidence that depends on it.
 8. Hands verified proposals to the human or completes authorized merges, records the result and remaining actions, changes the ticket to `ready-for-human`, and releases its claim.
 

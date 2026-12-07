@@ -24,7 +24,7 @@ An accessible Execution Worktree is reusable host state, not recovery authority.
 
 ## Terminal handoff
 
-Classify an existing handoff before the Resume Gate. The delivery is terminal when the handoff matches: its ticket, per-repository exact source heads, execution choices, proposal states, and evidence equal provider state, and no lifecycle record is unresolved. With automatic merge allowed, it also requires every changed proposal's confirmed merge result. Compare recorded source and result revisions, not the current target tip. With merge disabled, a matching handoff stays terminal after a human merges its proposals. For a terminal delivery, report the existing handoff and return: no new request, claim, Resume Gate, or mutation.
+Classify an existing handoff before the Resume Gate. The delivery is terminal when the handoff matches: its ticket, per-repository exact source heads, execution choices, proposal states, and evidence equal provider state, and no lifecycle record is unresolved. With automatic merge allowed, it also requires every changed delivery's confirmed merge result. Compare recorded source and result revisions, not the current target tip. With merge disabled, a matching handoff stays terminal after a human merges its proposals. For a terminal delivery, report the existing handoff and return: no new request, claim, Resume Gate, or mutation.
 
 When the delivery results are complete and only the handoff note or its final effects are missing, continue through the Resume Gate, normally with runtime termination as its source, and then read [handoff-only recovery](HANDOFF-ONLY.md). A contradictory handoff goes to the human boundary.
 

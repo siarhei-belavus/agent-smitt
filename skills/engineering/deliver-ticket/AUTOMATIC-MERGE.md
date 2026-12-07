@@ -2,6 +2,16 @@
 
 Use this branch only when the recorded Automatic merge permission is `allowed`.
 
+## How a delivery merges
+
+The Code Host binding and the kind of target decide the operation for each changed repository:
+
+- **Provider merge.** The binding declares guarded automatic merge. Merge the delivery's Review Proposal through the binding's revision-safe operation.
+- **Fast-forward publication.** The Target Branch is a specification integration branch: a branch that a `deliver-spec` coordinator created, recorded, and supplied to this ticket as its target. It is the source branch of the specification's own final Review Proposal, so advancing it with reviewed commits is publication, not acceptance of a proposal. When the binding offers no provider merge for it and does not prohibit publishing to it, which a binding that is silent about integration branches does not, publish the validated delivery head to the integration branch with an ordinary non-forced push, which the host accepts only as a fast-forward of the synchronized target. The confirmed result revision is that head.
+- **Neither.** Automatic merge is unavailable. Step 3 of the delivery workflow records the permission as `disabled`, and the delivery ends in an ordinary human handoff.
+
+A protected branch is never advanced by a direct push, and host protection that rejects a push is a human boundary, not an obstacle to work around.
+
 ## Prepare the current result
 
 For every unmerged changed delivery, fetch and pin the current Target Branch tip. When it differs from the current Fixed Review Base, synchronize that tip into the delivery's isolated source branch, preserving concurrent work. Inspect both intents and resolve only conflicts whose result follows from accepted requirements. A semantic conflict that needs new authority stops at the [human boundary](HUMAN-BOUNDARY.md) with the unresolved state preserved.
@@ -14,9 +24,9 @@ Keep the original launch commit and record the synchronized target commit as the
 
 Honor the declared merge order; without one, process repositories in stable Repository ID order. For each repository:
 
-1. Read the current claim, permission, requests, source revision, target tip, host checks, approvals, and blocking feedback. Any drift returns to its earliest invalidated prerequisite. Mark the verified open proposal ready.
-2. Append a progress note with the exact source and target pair, its proposal, and this merge as the next permissible operation, so a lost response can be reconciled.
-3. Submit the verified source and target pair through the binding's revision-safe merge operation and the repository's selected strategy, using the binding's verified guard or hold mechanism. Every prerequisite from the preparation above, including Standards, Bundle Spec, and applicable manual evidence, must already pass. If a queue changes the combination, hold it and repeat preparation and that readiness check before permitting the merge. A guarantee the binding cannot provide goes to the human boundary.
+1. Read the current claim, permission, requests, source revision, target tip, host checks, approvals, and blocking feedback. Any drift returns to its earliest invalidated prerequisite. For a provider merge, mark the verified open proposal ready.
+2. Append a progress note with the exact source and target pair, its proposal when one exists, and this merge as the next permissible operation, so a lost response can be reconciled.
+3. Submit the verified source and target pair through the operation selected above. A provider merge uses the repository's selected strategy and the binding's verified guard or hold mechanism; a fast-forward publication is guarded by the host rejecting any non-fast-forward push. Every prerequisite from the preparation above, including Standards, Bundle Spec, and applicable manual evidence, must already pass. If a queue changes the combination, hold it and repeat preparation and that readiness check before permitting the merge. A guarantee the binding cannot provide goes to the human boundary.
 4. [Reconcile the outcome](#reconcile-the-outcome). A confirmed non-merge returns to preparation for an authorized retry. Move to the next repository only after a confirmed merge.
 5. Append a progress note with the confirmed result before the next repository.
 

@@ -28,7 +28,7 @@ For each repository, inspect worktrees, local branches, exact remote branch head
 
 Inspect each candidate worktree's tracked and untracked changes. Account for ignored files that removal would also delete. Known generated dependencies are disposable; retain unknown files and human edits. Preserve the user's main checkout, its current branch, unrelated worktrees, and specification-owned integration branches and worktrees during ticket closeout. A ticket's Target Branch is not its disposable source branch.
 
-For delivered branches, confirm the provider reports the corresponding MR or PR merged and the candidate head matches the delivered source revision. Squash and rebase merges can make Git ancestry checks insufficient. A throwaway prototype may be unmerged if its ownership and disposable purpose are established. Preserve branches with later commits until those commits are accounted for.
+For delivered branches, confirm the provider reports the corresponding MR or PR merged and the candidate head matches the delivered source revision. A delivery that was published by fast-forward into a specification branch has no MR or PR of its own: confirm that the specification branch contains the delivered head. Squash and rebase merges can make Git ancestry checks insufficient. A throwaway prototype may be unmerged if its ownership and disposable purpose are established. Preserve branches with later commits until those commits are accounted for.
 
 Done when every candidate is either safe to remove or retained with a concrete reason.
 

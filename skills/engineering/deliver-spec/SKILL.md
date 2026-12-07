@@ -54,7 +54,7 @@ Start each new ticket coordinator in a fresh context without your conversation a
 
 - the explicit ticket reference and the Ticket Origin Repository;
 - `Automatic merge: allowed`;
-- a `Target Branch` entry for each repository in that ticket's published Repository Scope, naming the recorded specification integration branch;
+- a `Target Branch` entry for each repository in that ticket's published Repository Scope, naming the recorded specification integration branch and identifying it as one;
 - relevant orchestration decisions, human directions, and resource ownership; and
 - a request to report back to you when its activation ends, at a handoff, human boundary, or blocker.
 
