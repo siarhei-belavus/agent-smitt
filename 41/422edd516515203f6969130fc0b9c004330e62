@@ -1,0 +1,37 @@
+evals/delivery-scenarios.md
+  s_ad3be248a3310d::t_89a1797a58b9cc 71,90,95
+evals/results/2026-12-07-delivery-rework.md
+  s_ad3be248a3310d::t_87638c2ae4c670 5,7-18
+evals/standalone-scenarios.md
+  s_ad3be248a3310d::t_73db54e25e74ea 9
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/EXECUTION-HOST.md
+  s_ad3be248a3310d::t_5fa501f916bf47 17
+skills/engineering/deliver-spec/references/bundled/federated-workflow/EXECUTION-HOST.md
+  s_ad3be248a3310d::t_fe625e362d7160 17
+skills/engineering/deliver-ticket/RUNTIME-TERMINATION.md
+  s_ad3be248a3310d::t_c1b98995eef3ba 7
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/EXECUTION-HOST.md
+  s_ad3be248a3310d::t_1765d2a02079b5 17
+skills/engineering/federated-workflow/EXECUTION-HOST.md
+  s_ad3be248a3310d::t_51364add998605 17
+skills/engineering/implement/STANDALONE.md
+  s_ad3be248a3310d::t_1ee7ec8d4398bc 15
+skills/engineering/review-feedback/references/bundled/federated-workflow/EXECUTION-HOST.md
+  s_ad3be248a3310d::t_5dc6e244e3db60 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "41422edd516515203f6969130fc0b9c004330e62",
+  "prompts": {},
+  "sessions": {
+    "s_ad3be248a3310d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_ad3be248a3310d",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
