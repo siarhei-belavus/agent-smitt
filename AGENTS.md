@@ -16,6 +16,7 @@ its rules for conditional context pointers.
   workflow skills under `skills/productivity`. Keep experiments and private
   maintenance tools outside the public catalog.
 - Run the installer tests after changing skill layout or installation behavior.
+- After changing a skill covered by `evals/`, run its scenario set as described in [instruction evals](evals/README.md).
 - After changing skills or updating a checkout with skill changes, follow
   [local setup refresh](CONTRIBUTING.md#refresh-local-setup) before reporting completion.
 - Do not add generated Codex symlinks to this repository.

@@ -60,6 +60,8 @@ npx skills add /absolute/path/to/agent-smitt --skill '*' --agent codex --yes
 
 Check discovery with `--list` and repeat with `--copy` when changing packaging. Never add generated agent installation links to this repository.
 
+After changing the wording, stop conditions, or reading paths of a skill covered by the [instruction evals](evals/README.md), run the affected scenario set and update its expected behavior when the intended behavior changed.
+
 ## Refresh local setup
 
 After changing skills or updating a checkout with skill changes, refresh existing local installations before reporting completion. Inspect their source and installation method first. For live links to this checkout, verify that changed files resolve and rerun the local installer when skills are added or renamed. For copied installations, reinstall from the updated source using the existing method and destination. Preserve local customizations and unrelated skills.
