@@ -1,0 +1,45 @@
+docs/workflow.md
+  s_1543684ae21a5b::t_d48d817d260e45 102,128,137
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_1543684ae21a5b::t_63229e11b18d4a 42
+skills/engineering/closeout/SKILL.md
+  s_1543684ae21a5b::t_7e41e75dc6a103 31
+skills/engineering/deliver-spec/SKILL.md
+  s_1543684ae21a5b::t_3d378f8ff23468 57
+skills/engineering/deliver-spec/references/bundled/closeout/SKILL.reference.md
+  s_1543684ae21a5b::t_cedf5f583d2d0c 31
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_1543684ae21a5b::t_53ce04620868ad 42
+skills/engineering/deliver-ticket/AUTOMATIC-MERGE.md
+  s_1543684ae21a5b::t_b18f06df5dd350 5-14,27-29
+skills/engineering/deliver-ticket/RECOVERY.md
+  s_1543684ae21a5b::t_807b5e5683b471 27
+skills/engineering/deliver-ticket/SKILL.md
+  s_1543684ae21a5b::t_1fcac9eb738d4e 22,70,102,104
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_1543684ae21a5b::t_a91a333b88d3a0 42
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_1543684ae21a5b::t_18e871f62cdfa7 42
+skills/engineering/federated-workflow/PROVIDER-BINDINGS.md
+  s_1543684ae21a5b::t_8017b3d56b365b 39-40
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_1543684ae21a5b::t_d4c09a10393093 42
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_1543684ae21a5b::t_acbf09b39d851e 39-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "431daa147ff03b7af89e3ee87ceee3f16362bfd9",
+  "prompts": {},
+  "sessions": {
+    "s_1543684ae21a5b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_1543684ae21a5b",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
