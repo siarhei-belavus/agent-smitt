@@ -180,3 +180,12 @@ class HistoryCollectTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class CanonTest(unittest.TestCase):
+    def test_user_notes_in_a_skill_directory_are_not_pack_files(self):
+        self.assertEqual(collect.canon('/home/u/.claude/skills/research/ACME-merger-notes.md'), [])
+
+    def test_removed_pack_documents_still_count(self):
+        self.assertEqual(collect.canon('/home/u/.claude/skills/deliver-ticket/OLD-RECORDS.md'),
+                         ['deliver-ticket/OLD-RECORDS.md'])

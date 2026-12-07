@@ -156,7 +156,10 @@ def canon(path):
             return [f'{skill}/{n}' for n in known if fnmatch.fnmatch(n, rel)]
         if not (base.endswith('.md') or base.endswith('.py')):
             return []
-        trusted = '/skills/' in '/' + path or 'bundled' in parts or skill in HISTORIC_SKILLS
+        # An unknown name counts only when it looks like a pack document (upper-case name),
+        # so files a pack was removed from still count but a user's own notes never do.
+        pack_like = re.fullmatch(r'[A-Z0-9][A-Z0-9_-]*\.md', base) is not None
+        trusted = pack_like and ('/skills/' in '/' + path or 'bundled' in parts or skill in HISTORIC_SKILLS)
         if trusted or rel in known:
             return [f'{skill}/{rel}']
         return []
