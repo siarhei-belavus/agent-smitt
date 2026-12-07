@@ -1,0 +1,23 @@
+evals/standalone-scenarios.md
+  s_267137e1e235ba::t_737a356b522503 13
+skills/engineering/implement/SKILL.md
+  s_267137e1e235ba::t_a08143af99fc68 23
+skills/engineering/resolving-merge-conflicts/SKILL.md
+  s_267137e1e235ba::t_81f6ca0ad83798 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "63afd9504099ea7eb0751a79a0af0b3fe945982a",
+  "prompts": {},
+  "sessions": {
+    "s_267137e1e235ba": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_267137e1e235ba",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
