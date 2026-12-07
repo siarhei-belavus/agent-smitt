@@ -4,7 +4,7 @@ description: Plan work too large for one agent session as durable Work Tracker d
 disable-model-invocation: true
 ---
 
-Read [Work Tracker context assembly](references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md) before charting a Map, navigating one, or resolving a Decision Ticket.
+Read the [planning artifact model](references/bundled/federated-workflow/ARTIFACT-MODEL.md) before charting a Map, navigating one, or resolving a Decision Ticket. Wherever a step invokes Context Assembly, run it through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md).
 
 A loose idea has arrived — too big for one agent session, and wrapped in fog: the way from here to the **destination** isn't visible yet. Wayfinding is about finding that way, not charging at the destination. Chart the way as a **shared map** on the configured Work Tracker, then resolve its **decision tickets** one at a time until the route is clear. Each ticket resolves a decision rather than a build slice.
 
@@ -36,7 +36,7 @@ Every map and ticket is a Work Tracker item, so it has a **name** — its title.
 
 The map is one item on the configured Work Tracker, carrying the configured `wayfinder:map` label — the canonical artifact. Its tickets are child items of the map.
 
-The map is an **index**, not a store. Accepted content lives in recognized Resolution records, so the Map gists it and links through permanent references rather than restating it. Preserve historical and effective entries under the Context Assembly succession contract.
+The map is an **index**, not a store. Accepted content lives in recognized Resolution records, so the Map gists it and links through permanent references rather than restating it. Preserve historical and effective entries as the artifact model's Resolution rules require.
 
 **Where the map, its child tickets, blocking, and frontier queries physically live is tracker-specific.** The Work Tracker binding should have been provided to you — run the applicable setup skill if not. Consult its "Wayfinding operations" section for how _this_ repository expresses them. If no binding has been provided and no configured federation is in play, preserve standalone behavior by using the local-Markdown tracker.
 
@@ -70,7 +70,7 @@ The whole map at low resolution supplies initial session orientation. Open ticke
 
 ### Tickets
 
-Each ticket is a **child item** of the map; the Work Tracker's item id is its identity. Its body is the question, sized to one 100K token agent session:
+Each ticket is a **child item** of the map; the Work Tracker's item id is its identity. Its body is the question, sized to one agent session:
 
 ```markdown
 ## Question
@@ -118,7 +118,7 @@ Ruling something out of scope is a scoping act, not a step on the route. When a 
 
 ## Modes
 
-Two modes. Either way, **never hand-resolve more than one ticket per session** — research tickets may be delegated in parallel.
+Two modes. In both, hand-resolve at most one ticket per session; research tickets may be delegated in parallel.
 
 ### Chart the map
 
@@ -130,7 +130,7 @@ Input: a loose idea.
 4. **Validate the Map.** Invoke fresh shared Context Assembly for `Map Context` at the created Map's permanent reference and finish the step only when its returned file says `Complete`.
 5. **Create the tickets you can specify now.** Validate each proposed Decision Ticket against the planning artifact contracts, then create it. Invoke fresh shared Context Assembly for `Decision Context` at its permanent reference and continue only with `Complete`. Wire blocking edges in a **second pass** because items need ids before they can reference each other. Wiring sorts them into the frontier and the blocked; everything you can't yet specify stays in the fog under **Not yet specified**.
 6. **Rebuild the Map.** Invoke fresh shared Context Assembly for `Map Context` at the Map's permanent reference after wiring the children, then proceed only when its returned file says `Complete`.
-7. **Claim frontier research.** Re-read the newly wired children and select only `research` tickets on the Wayfinder frontier: open, unblocked, and unassigned. Assign each selected ticket to the dev driving the map, then re-read and verify its claim and blocker state before starting one `research` subagent with a fresh context without the parent conversation. A failed or changed claim stays on the tracker and does not start. Start each assignment only after fresh shared Context Assembly returns `Complete` Decision Context for that ticket. Give the subagent a self-contained assignment and pass the accepted file path unchanged with all linked sources readable. The subagent reads that file instead of the provider, captures its findings as the configured linked asset, and finalizes that ticket's Resolution through the shared succession and reconciliation rules.
+7. **Claim frontier research.** Re-read the newly wired children and select only `research` tickets on the Wayfinder frontier: open, unblocked, and unassigned. Assign each selected ticket to the dev driving the map, then re-read and verify its claim and blocker state before starting one `research` subagent with a fresh context without the parent conversation. A failed or changed claim stays on the tracker and does not start. Start each assignment only after fresh shared Context Assembly returns `Complete` Decision Context for that ticket. Give the subagent a self-contained assignment and pass the accepted file path unchanged with all linked sources readable. The subagent reads that file instead of the provider, captures its findings as the configured linked asset, and finalizes that ticket's Resolution through the artifact model's succession and reconciliation rules.
 8. Stop. Charting is one session's work; it hand-resolves nothing.
 
 ### Work through the map
@@ -140,8 +140,8 @@ Input: a map (URL or number). A ticket is **optional** — without one, pick the
 1. Choose the ticket from tracker metadata. If the user named one, use it. Otherwise take the first frontier ticket in order. **Claim it**: assign it to yourself before any work and verify the claim.
 2. Invoke fresh shared Context Assembly for **Decision Context** at the ticket's permanent reference. Continue only with `Complete` and retain its file path. Use the Map content carried by that Decision Context for orientation.
 3. Resolve it, zooming into additional permanent sources when needed and invoking the skills named in the Map's `## Notes`. If in doubt, run `grill-with-docs` in the current session with the accepted Decision Context file path unchanged. Maintain the ticket's single complete `## Resolution draft` as decisions are confirmed, incorporating every returned Domain Model Delta without reduction.
-4. Record the Resolution. Apply the shared succession procedure through the configured binding while finalizing the active ticket's Workflow-Identity-owned draft, closing the ticket, and updating the Map index. Then start reconciliation for the accepted Resolution. Do not publish a competing summary Resolution.
+4. Record the Resolution. Apply the [succession procedure](references/bundled/federated-workflow/ARTIFACT-MODEL.md#record-a-succession) through the configured binding while finalizing the active ticket's Workflow-Identity-owned draft, closing the ticket, and updating the Map index. Then start reconciliation for the accepted Resolution. Do not publish a competing summary Resolution.
 5. Add newly surfaced tickets with create-then-wire. Graduate fog the answer has made specifiable, clearing each graduated patch from **Not yet specified** so it lives only as its new ticket. If the answer reveals a ticket sits beyond the destination, **rule it out of scope** rather than resolving it on the route.
-6. Complete the shared reconciliation procedure for every affected context before ending the session.
+6. Complete [reconciliation](references/bundled/federated-workflow/ARTIFACT-MODEL.md#reconcile-affected-work) for every affected context before ending the session.
 
 The user may run unblocked tickets in parallel, so expect other sessions to be editing the tracker concurrently.

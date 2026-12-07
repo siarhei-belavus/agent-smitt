@@ -12,4 +12,4 @@ disable-model-invocation: true
 
 4. Discover the project's **automated checks** and run them, typically typecheck, then tests, then format. Fix anything the merge broke.
 
-5. **Finish the merge/rebase.** Stage everything and commit. If rebasing, continue the rebase process until all commits are rebased.
+5. **Finish the merge/rebase.** Stage the resolved files. For a merge, commit; for a rebase, run `git rebase --continue` and repeat for each stopped commit until all commits are rebased.

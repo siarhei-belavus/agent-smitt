@@ -15,7 +15,7 @@ Use [tests.md](tests.md) as examples. Load [mocking.md](mocking.md) only when ch
 
 Use the test seams and approaches recorded in the supplied specification, ticket, resolved design decision, or composed authority. Do not ask the user to reconfirm them.
 
-For standalone TDD without a confirmed test-seam set, identify the complete set of existing, changed, and new seams the requested behavior spans. If materially different caller-facing seams remain possible, use `codebase-design` before proposing the set. For each seam, also propose its test approach using the repository's test architecture. Ask the user to confirm the complete set and proposed approaches once; that confirmation governs the TDD run.
+A bug fix or review finding inside code that an existing suite already covers uses that suite's seam and needs no confirmation. For other standalone TDD without a confirmed test-seam set, identify the complete set of existing, changed, and new seams the requested behavior spans. If materially different caller-facing seams remain possible, use `codebase-design` before proposing the set. For each seam, also propose its test approach using the repository's test architecture. Ask the user to confirm the complete set and proposed approaches once; that confirmation governs the TDD run.
 
 Treat the repository's existing test suites, commands, harnesses, fixtures, and naming as its **test architecture**. For each test seam, use its recorded approach; if none is recorded, find the nearest prior art and choose the smallest repository-native approach that **faithfully** exercises the behavior through that seam. Follow the existing approach's conventions and place cases per [Suite shape](references/bundled/codebase-design/TEST-SURFACE.md#suite-shape); a new approach earns its place only when the test architecture cannot exercise the behavior, with the gap stated explicitly.
 
@@ -29,6 +29,7 @@ Avoid the shared [test smells](references/bundled/codebase-design/TEST-SURFACE.m
 
 ## Rules of the loop
 
-- **Red before green.** Write the failing test first, then only enough code to pass it. Don't anticipate future tests or add speculative features.
-- **One slice at a time.** One seam, one test, one minimal implementation per cycle.
+- **Red before green.** Make a check fail first, then write only enough code to pass it. Don't anticipate future tests or add speculative features.
+- **Red is a failing check, not necessarily a new test.** Before adding a case, look for the case that already proves this rule at this seam. Extend that case, its assertion, or its case table until it fails. Add a new case only for a rule no case proves yet, so each rule stays proven once.
+- **One slice at a time.** One seam, one failing check, one minimal implementation per cycle.
 - **Production refactoring belongs to review.** Test placement does not: after the last green slice, shape the touched suites per [Suite shape](references/bundled/codebase-design/TEST-SURFACE.md#suite-shape) before returning.

@@ -7,7 +7,7 @@ description: Design deep modules proportionally. Use when the user wants to desi
 
 Design **deep modules**: a lot of behaviour behind a small interface, placed at a clean seam, testable through that interface. Use this language and these principles wherever code is being designed or restructured. The aim is leverage for callers, locality for maintainers, and testability for everyone.
 
-Load [module vocabulary](MODULE-VOCABULARY.md) and [TEST-SURFACE.md](TEST-SURFACE.md) before applying the design rules.
+Module, Interface, and Seam are used as the [module vocabulary](MODULE-VOCABULARY.md) defines them. Read [TEST-SURFACE.md](TEST-SURFACE.md) when the question is how a module is tested.
 
 ## Glossary
 

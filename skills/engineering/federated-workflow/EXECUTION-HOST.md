@@ -12,7 +12,9 @@ The Execution Host is the agent runtime running a workflow activation. It suppli
 | Execution reference | An identifier that lets an activation find, observe, continue, or stop an execution. Its **scope** is `session` when the reference and its executions end with the hosting session, or `durable` when they survive it, such as a resumable session ID or a task URL. |
 | Liveness evidence | An authoritative host observation that an execution is running or terminal. |
 
-Take capabilities stated by the runtime's agent instructions or the user as given. Learn delegation depth by use, without a probe run: start delegated contexts through the host's ordinary delegation, and let each context that must delegate confirm its own capability as its first action.
+A repository may describe an unattended host, such as a CI job that runs activations, in `docs/agents/execution-host.md`: its runtime reference, persistent state root, liveness source, and cleanup limits. Read it when the repository's agent instructions point to it.
+
+Take capabilities stated by the runtime's agent instructions or the user as given. The same sources choose the model for each delegated role; when they are silent, a delegated context uses its parent's model. Learn delegation depth by use, without a probe run: start delegated contexts through the host's ordinary delegation, and let each context that must delegate confirm its own capability as its first action.
 
 ## Delegated contexts
 

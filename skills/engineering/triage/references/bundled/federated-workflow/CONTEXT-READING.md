@@ -1,15 +1,24 @@
 # Context reading
 
-A Context Pack is an immutable, runtime-local snapshot for one profile and permanent root. Its entry file identifies the result, sources, relationships, and any diagnostics. Full bodies and comments may be inline or in linked Markdown files within the same private directory. The entry path is the Authority input passed to consumers; every linked file travels with it.
+A Context Pack is an immutable local snapshot of the Work Tracker authority for one piece of work. Its entry file names the profile, the permanent root, the result, and the sources with their relationships. Full bodies and comments are inline or in linked Markdown files in the same directory. The entry path is the Authority input passed to consumers, and the linked files travel with it.
 
-Before using a supplied pack, require its `Complete` result for the exact active root and readable entry and linked files. Keep that immutable source set intact. A delegated consumer returns missing or conflicting authority to the assigning workflow; it performs no Context Assembly or provider lookup.
+Use a pack only when its entry says `Complete` for your exact root and its files are readable. Leave every file as it is. The pack is your only tracker source: return missing, unreadable, or conflicting authority to the workflow that gave you the pack instead of reading the provider or assembling context yourself.
 
 ## Read for the current action
 
-For implementation, validation, or review, read the entry and active artifact in full, including its requirements, constraints, acceptance criteria, and validation obligations. Read applicable accepted decisions and execution feedback in full even when they are in linked files. Material required by a repository instruction remains mandatory. Defer supporting history and rationale until needed to interpret a decision, resolve a gap or contradiction, or inspect the source itself. Indexed reading changes when supporting material is opened; every applicable requirement and accepted decision remains part of the work and its Spec review coverage.
+Before implementing, validating, or reviewing, read in full:
 
-For a prepared ticket, publication owns source preservation and planning-contract validation. Execution consumes its self-contained scope, outcomes, criteria, settled decisions, and validation obligations. Check that these identify the next authorized action; return discovered gaps or conflicts to their owner. Execution does not repeat a source-to-ticket planning audit. Planning and Spec review still read the authority required by their selected coverage.
+- the entry;
+- the active artifact, including its requirements, constraints, acceptance criteria, and validation obligations;
+- every accepted decision and piece of execution feedback that applies to your work, including those in linked files; and
+- anything a repository instruction makes mandatory.
 
-## Changed or unavailable authority
+Open supporting history and rationale when you need them to interpret a decision, resolve a gap or contradiction, or inspect a source. Deferring a source changes when you read it. Every applicable requirement and accepted decision still governs the work and its Spec review.
 
-A pack supplies authority, not current claim, dependency, routing, proposal, or merge state. Known changed authority requires reconciliation by the owning workflow and a new pack for affected work. Never overwrite files already given to a consumer. Report discovered conflicts and unavailable required sources before dependent work continues.
+A prepared ticket is the complete contract for its slice: publication validated it against its planning sources. Work from its scope, outcomes, criteria, settled decisions, and validation obligations as written. Its parent Specification and source Maps are supporting sources; open them to interpret a decision or resolve a gap, not to re-derive the ticket. Decisions accepted after the ticket was published apply in full. Report any gap or conflict you find to the ticket's owner. A review whose coverage is the Specification itself reads the Specification in full.
+
+Lifecycle records in the pack, such as checkpoints, requests, and handoffs on this or other tickets, are coordination history. They are not requirements; read one only when your assignment points to it.
+
+## Authority is not live state
+
+A pack supplies authority. Claims, dependencies, routing, proposals, and merges are current provider state, read by the workflow that owns the action. When authority is known to have changed, the owning workflow reconciles it and supplies a new pack; dependent work waits for it.

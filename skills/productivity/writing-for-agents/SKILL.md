@@ -75,6 +75,15 @@ You win twice: fewer tokens, and a sharper hook for the agent to hang its thinki
 
 **Negation** is the failure mode beside this lever: steering by prohibition drags the forbidden behaviour into context and makes it _more_ available, not less. _Don't think of an elephant_, and the elephant is all there is; the negation is a weak modifier the strongly-activated concept overruns, so the ban half-reads as an instruction to do the thing. Prompt the **positive**: state the target behaviour ("write one-line comments") so the banned one is never spoken. A prohibition earns its place only as a hard guardrail you cannot phrase positively; even then, pair it with the positive target so attention lands on what to do.
 
+## Constraints and stops
+
+Agents apply a rule as it is worded, not as it was meant. Word constraints for that reader.
+
+- **Reserve absolutes for invariants.** A rule that says _never_ or _always_ is applied without exceptions. When an exception exists, write the action with its condition: "ask before deleting files", not "never delete files".
+- **Attach the reason.** A short because-clause lets the agent apply the rule correctly in a case the rule did not anticipate. A bare rule is applied literally there, or dropped.
+- **Name each stop.** A stop written as a category, such as "ask when anything is unclear", fires on routine work. List the specific conditions that end or pause the work, and say that everything else continues.
+- **Keep emphasis for last.** Capitals and stacked markers make an agent over-apply a rule. When a plainly worded rule is being missed, shorten the document around it, or move the rule into a check that enforces it.
+
 ## Final state
 
 Write maintained instructions as the current contract, using the intended names, owners, rules and layout. Integrate a change into that model instead of appending an exception or teaching the previous and current approaches together. Keep migration narration, issue references and one-off validation in delivery records unless they serve an ongoing operational purpose.
