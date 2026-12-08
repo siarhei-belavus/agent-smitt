@@ -36,6 +36,7 @@ Skills for planning, implementing, reviewing, and delivering software. See the [
 | [deliver-ticket](deliver-ticket/SKILL.md) | Deliver one ready ticket across its authorized repositories. |
 | [code-review](code-review/SKILL.md) | Review fixed revisions against standards and specification. |
 | [retro](retro/SKILL.md) | Diagnose selected work and evaluate prior changes through shared evidence and focused analysis branches. |
+| [skill-doctor](skill-doctor/SKILL.md) | Check up a skill pack against its real use and current model guidance, and deliver fixes as a pull request. |
 | [review-feedback](review-feedback/SKILL.md) | Draft and publish actionable human review feedback. |
 | [change-walkthrough](change-walkthrough/SKILL.md) | Explore a change through end-to-end scenarios. |
 | [pr](pr/SKILL.md) | Write a PR or MR description grounded in the final change. |

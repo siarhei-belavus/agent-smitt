@@ -21,7 +21,13 @@ Records live in changes/. This directory contains private user data.
 Recording and evaluation tools provide the journal contract with their skills.
 ```
 
-When the journal exists, verify the format in `README.md` and the records being read or updated. Legacy format-1 README files may contain a full contract copy; use their format marker as metadata and this packaged contract for instructions. The legacy prose can be replaced with the metadata above while preserving every record. A format mismatch, inaccessible journal, or records without storage metadata is a reporting gap, not permission to reset them. Continue independently authorized work and report any unrecorded changes. Changing the record format requires an explicit migration that preserves records.
+When the journal has a `README.md`, verify the format in it and the records being read or updated. Legacy format-1 README files may contain a full contract copy; use their format marker as metadata and this packaged contract for instructions. The legacy prose can be replaced with the metadata above while preserving every record. A format mismatch, inaccessible journal, or records without storage metadata is a reporting gap, not permission to reset them. Continue independently authorized work and report any unrecorded changes. Changing the record format requires an explicit migration that preserves records.
+
+## Run directories and policy
+
+A skill that analyzes work may keep its private artifacts in a run directory inside the journal, such as `retrospectives/<run-id>/` or `checkups/<YYYY-MM-DD>/`. Creating a run directory creates the journal directory when it is missing; `README.md` still follows the first accepted change, and a journal without it simply has no records yet.
+
+The journal may hold `retro-policy.md` with context-management and reporting settings. When it is absent or omits a setting, use compatible settings from a legacy `audit-policy.md`. Invocation instructions take precedence, then the new policy, then legacy settings, then host defaults. Record the effective policy sources. A policy's observation windows do not authorize reading unrelated histories.
 
 ## Ownership
 

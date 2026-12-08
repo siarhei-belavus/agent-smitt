@@ -1,0 +1,5 @@
+interface:
+  display_name: "Skill Doctor"
+  short_description: "Check up a skill pack against real use and current guidance"
+policy:
+  allow_implicit_invocation: false

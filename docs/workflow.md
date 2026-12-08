@@ -198,6 +198,16 @@ Retro examines related work within your selected scope and returns new improveme
 
 You choose which proposals to apply or authorize a scope when invoking the skill.
 
+## Check up the skill pack
+
+Retro starts from work you select. To examine the skills themselves, invoke [skill-doctor](../skills/engineering/skill-doctor/SKILL.md) periodically, for example monthly, in the checkout of the pack.
+
+```text
+Use skill-doctor for the last month.
+```
+
+A checkup audits every skill as each role reads it, measures how agents used the pack across the local agent histories since the previous checkup, evaluates earlier changes recorded in the private journal, and refreshes current provider prompting guidance. It changes skills only for trends, not single incidents, and opens a pull request with the evidence, eval results, and limitations. Merging stays with you. Its report and baseline go to the private journal for the next checkup.
+
 ## Use a shorter route when appropriate
 
 For a small, settled task, invoke `implement` directly with clear authority, writable scope, expected behavior, and verification decisions. It implements and validates the authorized deliveries. Standalone publication and tracker changes require separate authority.
