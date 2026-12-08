@@ -20,7 +20,7 @@ When selected work spans chats or contains delegation, delivery, ticket, review,
 
 Read the [private change journal contract](references/JOURNAL.md) to locate existing records and select earlier implemented changes that may apply to this work. An absent journal leaves the prior-change branch empty; continue diagnosis. Freeze the selected change IDs, their expectations, and relevant source versions before analysis or edits. New proposals from this incident are outside that set.
 
-If the private journal contains `retro-policy.md`, read its context-management and reporting settings. When that file is absent or omits a setting, use compatible settings from legacy `audit-policy.md` when available. Invocation instructions take precedence, then the new policy, then legacy settings, then host defaults. Record the effective policy sources. History scope comes from the selected work; policy observation windows do not authorize unrelated-history searches.
+Apply the journal's [policy settings](references/JOURNAL.md#run-directories-and-policy). History scope comes from the selected work.
 
 Completion criterion: scope, cutoff, member sources, prior-change IDs, policy sources, and coverage gaps are explicit.
 
