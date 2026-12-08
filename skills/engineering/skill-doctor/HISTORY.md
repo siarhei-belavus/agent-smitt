@@ -12,6 +12,10 @@ Read in this order, within the context budget of each assignment:
 4. **One session per role on the newest pack revision**, to confirm separately that the agent loaded the instructions and that it followed them.
 5. **The work tracker and Review Proposals of the work you read.** Transcripts miss what happened outside the agent: human review comments after a handoff, tickets returned or reopened, proposals reverted or reworked, and the lifecycle records agents wrote. Reach them through the relationships the sessions and records name, as [work scope discovery](references/bundled/retro/WORK-SCOPE.md) describes, and read them through each project's bindings with read-only tools. Collect the user's review comments and their outcomes as [review feedback](references/bundled/retro/REVIEW-FEEDBACK.md) describes; a defect a human found after handoff is an escaped defect, the strongest evidence a checkup has.
 
+## Find escaped defects
+
+Escaped defects are often filed later as separate bugs or rework items with no link to the delivery, so relationships alone miss them. In each project that applies the pack, query its tracker through the binding, read-only, for bugs and rework items created or reopened from the window's start to the checkup. Attribute each to a delivery by the strongest evidence available: a recorded relationship, then an explicit mention of the delivery's ticket or proposal, then a fix that changes code the delivery changed. Find a fix through the commits or proposals that reference the item. Overlap in the same changed lines is stronger than overlap in the same files, and overlap only in widely shared files is uncertain. Record the basis and strength of each attribution. Count attributed items as that delivery's escaped defects, and list the rest as unattributed without drawing conclusions from them.
+
 Count applicable opportunities where nothing went wrong as well as failures.
 
 ## Record incidents
