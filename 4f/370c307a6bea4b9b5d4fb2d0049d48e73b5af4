@@ -1,0 +1,31 @@
+evals/results/2026-12-08-skill-doctor.md
+  s_d64b766dd95eba::t_2362b32b4afd8e 3,5,7-11,13-29
+evals/skill-doctor-scenarios.md
+  s_d64b766dd95eba::t_19daecdf0e3b28 10,20,22,30-36
+skills/engineering/retro/SKILL.md
+  s_d64b766dd95eba::t_fd4c9ae39456b2 23
+skills/engineering/retro/references/JOURNAL.md
+  s_d64b766dd95eba::t_f1c96661a8d72f 24-30
+skills/engineering/skill-doctor/HISTORY.md
+  s_d64b766dd95eba::t_01723525504769 10,13,17,23,29
+skills/engineering/skill-doctor/SKILL.md
+  s_d64b766dd95eba::t_785010ee06ae60 14,17,19,23,29,31,41,47,49,55,57,65-69,75
+skills/engineering/skill-doctor/references/bundled/retro/references/JOURNAL.md
+  s_d64b766dd95eba::t_c680efcb284f48 24-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4f370c307a6bea4b9b5d4fb2d0049d48e73b5af4",
+  "prompts": {},
+  "sessions": {
+    "s_d64b766dd95eba": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_d64b766dd95eba",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
