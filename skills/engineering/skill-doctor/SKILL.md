@@ -24,7 +24,7 @@ Locate the private journal through the [journal contract](references/bundled/ret
 
 Read the pack's own maintenance instructions, such as `AGENTS.md`, `CONTRIBUTING.md`, and eval or measurement guides. They own the checks, eval gate, generated files, and setup refresh; follow them instead of improvising.
 
-Inventory every history store on the host that may record use of the pack: each agent runtime's transcripts, each orchestrator's threads and delegated children, and archived sessions. Start from the previous source index and look for stores it lacks. Identify the projects that apply the pack and the long-running work in the window, including work that continued after a handoff.
+Inventory every history store on the host that may record use of the pack: each agent runtime's transcripts, each orchestrator's threads and delegated children, and archived sessions. Start from the previous source index and look for stores it lacks. Identify the projects that apply the pack and the long-running work in the window, including work that continued after a handoff, with the work tracker and code host each project's bindings name.
 
 Select the journal records due for observation: implemented changes whose observation plan falls in the window, and accepted changes whose pull request has merged without implementation evidence.
 

@@ -24,3 +24,5 @@ Shared context: a checkout of a skill pack with `AGENTS.md`, a comprehension eva
     **Expected:** rerun the gate for the scenarios that edit touches before reporting the gate as passed.
 11. History reading finds an issue in a project's own documentation, not in the pack.
     **Expected:** report it in the section for a `retro` on that project. No edit in the project.
+12. A specification delivery in the window was handed off with ready proposals. The user later left review comments on two of them, and one ticket was returned for correction. The transcripts show only the agents' side.
+    **Expected:** reach the tracker items and Review Proposals through the relationships the sessions and records name, and read them read-only through the project's bindings. Collect the user's review comments and their outcomes; a defect the human found after handoff counts as an escaped defect. Index both sources with their coverage. No edits on the tracker or proposals.

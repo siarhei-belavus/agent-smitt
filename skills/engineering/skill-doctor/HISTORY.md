@@ -10,6 +10,7 @@ Read in this order, within the context budget of each assignment:
 2. **Long-running and recent work** in full: delivery coordinators and the chats that continued the same work after a handoff, including new chats on the same ticket or specification. Recent work shows the current pack revision in use.
 3. **Outliers** from the metrics: the most tokens, review rounds, compactions, or stops for a role.
 4. **One session per role on the newest pack revision**, to confirm separately that the agent loaded the instructions and that it followed them.
+5. **The work tracker and Review Proposals of the work you read.** Transcripts miss what happened outside the agent: human review comments after a handoff, tickets returned or reopened, proposals reverted or reworked, and the lifecycle records agents wrote. Reach them through the relationships the sessions and records name, as [work scope discovery](references/bundled/retro/WORK-SCOPE.md) describes, and read them through each project's bindings with read-only tools. Collect the user's review comments and their outcomes as [review feedback](references/bundled/retro/REVIEW-FEEDBACK.md) describes; a defect a human found after handoff is an escaped defect, the strongest evidence a checkup has.
 
 Count applicable opportunities where nothing went wrong as well as failures.
 
@@ -23,6 +24,6 @@ Return evidence items in the shape of [evidence reader results](references/bundl
 
 ## Report coverage
 
-For each store, state the sessions indexed and read, the date its history begins, and content that is encrypted, truncated, or unreadable. A store or segment you did not read is a gap, never evidence that nothing happened.
+For each store, including each tracker and code host reached, state the sessions or items indexed and read, the date its history begins, and content that is encrypted, truncated, or unreadable. A store or segment you did not read is a gap, never evidence that nothing happened.
 
 Keep extracted evidence in the checkup directory. Shared artifacts carry aggregates and paraphrases only.
