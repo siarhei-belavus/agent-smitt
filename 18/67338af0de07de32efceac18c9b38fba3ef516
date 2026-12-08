@@ -1,0 +1,51 @@
+README.md
+  s_50e9382ca1d89e::t_85370911dd9c87 50
+docs/skills.md
+  s_50e9382ca1d89e::t_4ff52813a5877c 41
+docs/workflow.md
+  s_50e9382ca1d89e::t_e27924cd3638c0 201-210
+evals/README.md
+  s_50e9382ca1d89e::t_ca4278eedd8baa 11
+evals/results/2026-12-08-skill-doctor.md
+  s_50e9382ca1d89e::t_f8afd20114e7ec 1-11
+evals/skill-doctor-scenarios.md
+  s_50e9382ca1d89e::t_e7fe26892b03fd 1-26
+skills/engineering/README.md
+  s_50e9382ca1d89e::t_99db644c76c1a3 39
+skills/engineering/skill-doctor/AUDIT.md
+  s_50e9382ca1d89e::t_ad08c5312f32c4 1-30
+skills/engineering/skill-doctor/HISTORY.md
+  s_50e9382ca1d89e::t_ccb77ee85c8f6b 1-28
+skills/engineering/skill-doctor/LICENSE
+  s_50e9382ca1d89e::t_ea3e6860c9afe6 1-22
+skills/engineering/skill-doctor/SKILL.md
+  s_50e9382ca1d89e::t_b03436fa38221e 1-75
+skills/engineering/skill-doctor/agents/openai.yaml
+  s_50e9382ca1d89e::t_9c2009d2819107 1-5
+skills/engineering/skill-doctor/references/bundled/retro/ANALYSIS-WORKERS.md
+  s_50e9382ca1d89e::t_2e66e827db8bf0 1-55
+skills/engineering/skill-doctor/references/bundled/retro/PRIOR-CHANGES.md
+  s_50e9382ca1d89e::t_0f7437c052c5e9 1-25
+skills/engineering/skill-doctor/references/bundled/retro/references/JOURNAL.md
+  s_50e9382ca1d89e::t_e9c653a837ae60 1-113
+skills/engineering/skill-doctor/references/bundled/writing-for-agents/SKILL-MECHANICS.md
+  s_50e9382ca1d89e::t_5d3e7eec89f6b0 1-22
+skills/engineering/skill-doctor/references/bundled/writing-for-agents/SKILL.reference.md
+  s_50e9382ca1d89e::t_25d0ed677ecc5a 1-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1867338af0de07de32efceac18c9b38fba3ef516",
+  "prompts": {},
+  "sessions": {
+    "s_50e9382ca1d89e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_50e9382ca1d89e",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
