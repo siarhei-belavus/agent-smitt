@@ -1,0 +1,23 @@
+evals/results/2026-12-08-skill-doctor.md
+  s_072ee7c953ed57::t_44ddc56159f39b 3,9
+evals/skill-doctor-scenarios.md
+  s_072ee7c953ed57::t_3454f41f2f8a4c 29-30
+skills/engineering/skill-doctor/HISTORY.md
+  s_072ee7c953ed57::t_65af7e7f356f8e 15-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ce0b171f18ad13830421aca6c33f29c9d599da65",
+  "prompts": {},
+  "sessions": {
+    "s_072ee7c953ed57": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_072ee7c953ed57",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
