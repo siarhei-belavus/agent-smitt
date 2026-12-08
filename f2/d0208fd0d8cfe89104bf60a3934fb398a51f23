@@ -1,0 +1,31 @@
+evals/results/2026-12-08-skill-doctor.md
+  s_71c62bd8987209::t_c164daa5897e21 3,8
+evals/skill-doctor-scenarios.md
+  s_71c62bd8987209::t_65946a7cfe3989 27-28
+skills/engineering/skill-doctor/HISTORY.md
+  s_71c62bd8987209::t_91b8a9aba80120 13,27
+skills/engineering/skill-doctor/SKILL.md
+  s_71c62bd8987209::t_425fe82a55e67a 27
+skills/engineering/skill-doctor/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_71c62bd8987209::t_135a5d983f091e 1-19
+skills/engineering/skill-doctor/references/bundled/retro/REVIEW-FEEDBACK.md
+  s_71c62bd8987209::t_84575b0a9ca345 1-21
+skills/engineering/skill-doctor/references/bundled/retro/WORK-SCOPE.md
+  s_71c62bd8987209::t_77ce574c28af16 1-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f2d0208fd0d8cfe89104bf60a3934fb398a51f23",
+  "prompts": {},
+  "sessions": {
+    "s_71c62bd8987209": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_71c62bd8987209",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
