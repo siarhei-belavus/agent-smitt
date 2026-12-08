@@ -38,6 +38,7 @@ Skills marked Explicit declare `disable-model-invocation: true`. Invoke them by 
 | [deliver-ticket](../skills/engineering/deliver-ticket/SKILL.md) | Agent or explicit | Deliver one prepared ticket through implementation, review, validation, and handoff. |
 | [code-review](../skills/engineering/code-review/SKILL.md) | Agent or explicit | Review fixed repository targets in Standards, Spec, or combined modes. |
 | [retro](../skills/engineering/retro/SKILL.md) | Explicit | Diagnose selected work, evaluate prior changes, and propose scoped improvements to project documentation, skills, checks, and tools. |
+| [skill-doctor](../skills/engineering/skill-doctor/SKILL.md) | Explicit | Periodically audit a skill pack, measure how agents used it, evaluate earlier changes, and open a pull request with evidence-backed fixes. |
 | [review-feedback](../skills/engineering/review-feedback/SKILL.md) | Agent or explicit | Draft or publish human feedback and explicitly return a ticket for correction. |
 | [change-walkthrough](../skills/engineering/change-walkthrough/SKILL.md) | Explicit | Explore changes one scenario and logical step at a time. |
 | [pr](../skills/engineering/pr/SKILL.md) | Agent or explicit | Write a PR or MR description using repository templates and evidence. |

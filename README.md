@@ -47,6 +47,7 @@ You can install an individual skill with `--skill diagnosing-bugs`. Its linked r
 | Implement a small, settled task directly | `implement` |
 | Investigate a failure | `diagnosing-bugs` |
 | Learn from selected work and check whether prior improvements helped | `retro` |
+| Check whether the skills still fit how agents use them | `skill-doctor` |
 | Choose a route through the skills | `ask-smitt` |
 
 Ask your agent to use a skill by name. Invocation syntax depends on the agent. For example:
