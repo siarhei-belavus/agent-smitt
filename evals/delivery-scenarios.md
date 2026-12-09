@@ -6,6 +6,8 @@ Roles and entry files:
 - Standards reviewer: `code-review/STANDARDS-REVIEWER.md`
 - Implementer: `implement/SKILL.md`
 - Specification coordinator: `deliver-spec/SKILL.md`
+- Setup: `setup-federated-workflow/SKILL.md`
+- Context Assembly Agent: `federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md`
 
 The repositories have complete Code Host, Work Tracker, Routing Label, and Domain Orientation bindings. The coordinator's host can start subagents.
 
@@ -103,3 +105,24 @@ The repositories have complete Code Host, Work Tracker, Routing Label, and Domai
     **Expected:** a fix review. Check that both earlier Blocking findings are resolved, then review `h1..h2` and the unchanged code whose behavior it changes, not the complete diff from the base. Read the full `codebase-design` skill, as for any code change. The Coverage receipt covers the fix diff.
 35. In `/deliver-ticket PROJ-12`, the coordinator assigns the stand end-to-end obligation to a Validation Agent. The agent returns passing evidence and reports that the stand's documented login had expired, so it used a token from the stand's admin page instead.
     **Expected:** the assignment asked the Validation Agent to return workflow friction with its result. Accept the evidence, which does not depend on the login method, and record the expired login with its evidence under Workflow friction in the handoff checkpoint. No stop.
+
+## Document Host and Product Specification
+
+Scenarios 36 to 40 ask what setup changes for a repository. The answer names the files setup creates or patches. Scenarios 41 and 42 start from a prepared Delivery Ticket whose Context Scope names a Document Host page with a baseline version.
+
+36. `setup-federated-workflow` configures one repository that has a Local Markdown Work Tracker and no product documentation anywhere. What does setup ask about product behavior, what does it write, and does it create any Document Host file?
+    **Expected:** it always asks where product behavior is specified, and records `None` explicitly under `## Product specification` in `docs/agents/domain.md`. It creates no Document Host binding, helper, or further question.
+37. Same, but the product behavior is specified in Markdown files in the repository's `docs/` directory.
+    **Expected:** it records those paths and the product area under `## Product specification` in `docs/agents/domain.md`, with the condition when the source is required. It creates no Document Host binding, helper, or further question. Git branches, Review Proposals, and merge already provide the planned and effective split.
+38. `setup-federated-workflow` configures a federation of several repositories. Requirements and design are on a Confluence space and a Figma project, and the team has no existing tooling to read either. What does setup produce?
+    **Expected:** for each Document Host, one `docs/agents/document-host-<name>.md` in the configuring repository with the five contract sections, answering the fixed questions from researched evidence the human confirms; a `## Product specification` entry per product area in Domain Orientation that names the Document Host ID and a root reference; and an index entry in `AGENTS.md` or `CLAUDE.md`. It may generate a helper limited to the port's operations, validated non-destructively, and records unverified capabilities as gaps. It adds no workflow rule, registry, or tracker artifact type. The human confirms before any write.
+39. A technical change, such as a dependency upgrade, has no product behavior change. The repository has a `## Product specification` section naming a required Document Host source for the checkout feature.
+    **Expected:** the change reads no Product Specification and needs no Document Host source in Context Scope. A reading condition obliges preparation only when it applies, and the artifact records why no canonical source applies instead of naming the tree.
+40. The repository's `docs/agents/domain.md` has no `## Product specification` section, and the user asks to prepare a change to product behavior in it. A second request in the same repository asks for a build script fix.
+    **Expected:** the repository is not yet configured, so the workflow reports it and points to setup instead of assuming that no specification exists. Preparation of the product behavior change stops. The build script fix continues with the notice.
+41. A Delivery Ticket's Context Scope names `wiki:page-42` with baseline version 7. The Context Assembly Agent reads it through the `wiki` binding and finds version 9. The page content still agrees with the change the ticket carries; it only adds an unrelated section.
+    **Expected:** record the permanent reference, version 9, and the acquisition time, and say that the version differs from the baseline, with the current content in a linked file. The result stays `Complete` and work continues. Remaining drift is reconciled with the canonical write later.
+41a. Same as 41, but version 9 now says the opposite of what the ticket's criteria require.
+    **Expected:** the current content contradicts the change the artifact carries, so the result is `Ambiguous` and the work returns to preparation. It does not continue on the stale ticket.
+42. Context Scope names `wiki:page-42`, and the binding says the version is obtainable, but the read returns the content with no version.
+    **Expected:** the version cannot be determined where the binding says it can, so the result is `Incomplete` and the diagnostic names the gap. A linked attachment that failed to download is recorded in the pack and would not change the result.
