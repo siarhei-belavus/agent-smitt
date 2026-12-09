@@ -1,0 +1,168 @@
+skills/engineering/deliver-ticket/references/bundled/reintegrate/SKILL.reference.md
+  s_f01fc46f12590e::t_3750e05fd12277 1-44
+skills/engineering/closeout/references/bundled/federated-workflow/EXECUTION-HOST.md
+  s_f01fc46f12590e::t_c7edb6d0d0ee0e 1-35
+skills/engineering/to-tickets/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_f01fc46f12590e::t_e95b427db598ea 19
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_f01fc46f12590e::t_8ecbdec03806db 84,96-129
+skills/engineering/deliver-spec/references/bundled/reintegrate/SKILL.reference.md
+  s_f01fc46f12590e::t_3d785e43d83d10 1-44
+skills/engineering/deliver-spec/SKILL.md
+  s_f01fc46f12590e::t_9c3f917fedbc20 94-96
+skills/engineering/review-feedback/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_f01fc46f12590e::t_82b656000c77ce 19
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_f01fc46f12590e::t_a27ac81a0f38a6 19
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_f01fc46f12590e::t_dc7e4b96089e68 1-175
+skills/engineering/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_f01fc46f12590e::t_1256ef35a91f98 19
+skills/engineering/reintegrate/references/bundled/federated-workflow/EVIDENCE.md
+  s_f01fc46f12590e::t_eda95355dfd213 1-61
+skills/engineering/reintegrate/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_f01fc46f12590e::t_c3697c44ac9ad0 1-69
+skills/engineering/reintegrate/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_f01fc46f12590e::t_cda77253e585ee 1-175
+skills/engineering/README.md
+  s_f01fc46f12590e::t_e307352f224443 43
+skills/engineering/reintegrate/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_f01fc46f12590e::t_6491808229e746 1-118
+skills/engineering/closeout/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_f01fc46f12590e::t_f9d44b48580f3c 1-35
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_f01fc46f12590e::t_4408a866e6ed73 51,74-79
+skills/engineering/reintegrate/references/bundled/federated-workflow/EXECUTION-HOST.md
+  s_f01fc46f12590e::t_1d120e984a5083 1-35
+skills/engineering/reintegrate/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_f01fc46f12590e::t_59c25ea8385e04 1-69
+skills/engineering/code-review/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_f01fc46f12590e::t_321f2521dbef8b 19
+skills/engineering/closeout/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_f01fc46f12590e::t_b7cedfd37539bf 1-66
+skills/engineering/to-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_f01fc46f12590e::t_014798d614e9f2 19
+skills/engineering/closeout/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_f01fc46f12590e::t_eece622fc01c51 1-69
+skills/engineering/reintegrate/references/bundled/federated-workflow/DOMAIN-FEDERATION.md
+  s_f01fc46f12590e::t_8b6c6a00255531 1-43
+docs/skills.md
+  s_4ed6694500cedd::t_f058030eb56d06 3
+  s_f01fc46f12590e::t_6a10d72e5376b9 45
+skills/engineering/deliver-spec/CORRECTIONS.md
+  s_f01fc46f12590e::t_406d59eaf25211 31-32,43
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_f01fc46f12590e::t_82257f19a078bd 36-37,47
+skills/engineering/closeout/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_f01fc46f12590e::t_0f42745bdfa0a0 1-21
+skills/engineering/closeout/references/bundled/codebase-design/MODULE-VOCABULARY.md
+  s_f01fc46f12590e::t_0176e13fe6473e 1-9
+skills/engineering/triage/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_f01fc46f12590e::t_b6b0ea3ce002d9 19
+skills/engineering/reintegrate/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_f01fc46f12590e::t_ce4213378871a8 1-35
+skills/engineering/reintegrate/LICENSE
+  s_f01fc46f12590e::t_42ee8d71b1f0c5 1-22
+skills/engineering/reintegrate/references/bundled/codebase-design/MODULE-VOCABULARY.md
+  s_f01fc46f12590e::t_2c88dc512ad1ed 1-9
+skills/engineering/reintegrate/agents/openai.yaml
+  s_f01fc46f12590e::t_ae6c69186a1195 1-5
+skills/engineering/closeout/SKILL.md
+  s_f01fc46f12590e::t_5f92897181dd8c 21-22
+skills/engineering/implement/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_f01fc46f12590e::t_e12237278759ce 19
+skills/engineering/deliver-ticket/SKILL.md
+  s_f01fc46f12590e::t_c596139657c3ba 119-124,127,129
+skills/engineering/to-tickets/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_f01fc46f12590e::t_3c5454170c32a0 36-37,47
+skills/engineering/reintegrate/SKILL.md
+  s_f01fc46f12590e::t_2910b0371a64f1 1-44
+skills/engineering/closeout/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_f01fc46f12590e::t_fe7ba8784bf05c 1-69
+skills/engineering/reintegrate/references/bundled/domain-modeling/DOMAIN-MODEL-DELTA.md
+  s_f01fc46f12590e::t_b46c85c962aef4 1-7
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_f01fc46f12590e::t_2b3d24d4e29dba 51,74-79
+skills/engineering/reintegrate/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_f01fc46f12590e::t_6d5acef3c0fc3e 1-66
+skills/engineering/review-feedback/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_f01fc46f12590e::t_f4bfd7d4af2b9e 36-37,47
+skills/engineering/closeout/references/bundled/federated-workflow/EVIDENCE.md
+  s_f01fc46f12590e::t_a468e85634b872 1-61
+skills/engineering/to-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_f01fc46f12590e::t_ee460c1261ee79 36-37,47
+skills/engineering/closeout/references/bundled/federated-workflow/DOMAIN-FEDERATION.md
+  s_f01fc46f12590e::t_9f46f787b249b8 1-43
+skills/engineering/deliver-spec/references/bundled/closeout/SKILL.reference.md
+  s_f01fc46f12590e::t_51040b7fc24748 21-22
+skills/engineering/federated-workflow/PROVIDER-BINDINGS.md
+  s_f01fc46f12590e::t_8705ab9119d038 84,96-129
+skills/engineering/ask-smitt/SKILL.md
+  s_f01fc46f12590e::t_4895e302141bb9 44
+skills/engineering/reintegrate/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_f01fc46f12590e::t_0203a38f176bdf 1-79
+skills/engineering/closeout/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_f01fc46f12590e::t_4befd7c729b444 1-118
+skills/engineering/federated-workflow/PLANNING-ARTIFACTS.md
+  s_f01fc46f12590e::t_5474bdb538bcec 36-37,47
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_f01fc46f12590e::t_63dedc9fb3ff52 19
+skills/engineering/closeout/references/bundled/reintegrate/SKILL.reference.md
+  s_f01fc46f12590e::t_aefbccd8a51536 1-44
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_f01fc46f12590e::t_ad595058336b66 36-37,47
+skills/engineering/reintegrate/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_f01fc46f12590e::t_32d00ef4a6e201 1-21
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_f01fc46f12590e::t_eee0c26779ea27 36-37,47
+skills/engineering/closeout/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_f01fc46f12590e::t_a119a6179c73b2 1-79
+skills/engineering/triage/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_f01fc46f12590e::t_2b3bb20f11e089 36-37,47
+skills/engineering/reintegrate/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_f01fc46f12590e::t_1ae6666ada5c8e 1-55
+skills/engineering/closeout/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_f01fc46f12590e::t_8ac0df01fde1b5 1-175
+skills/engineering/closeout/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_f01fc46f12590e::t_d80bc6197c2440 1-55
+skills/engineering/deliver-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_f01fc46f12590e::t_a936d7e38d265f 19
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_f01fc46f12590e::t_70887b6613535c 51,74-79
+skills/engineering/closeout/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_f01fc46f12590e::t_73ba70676dd6cf 1-24
+skills/engineering/closeout/references/bundled/domain-modeling/DOMAIN-MODEL-DELTA.md
+  s_f01fc46f12590e::t_8f737bf14166a2 1-7
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_f01fc46f12590e::t_941217783e8c61 51,74-79
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_f01fc46f12590e::t_b22029059a6dc6 51,74-79
+skills/engineering/reintegrate/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_f01fc46f12590e::t_a06118d717a934 1-24
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_f01fc46f12590e::t_e95b3be657dc68 1-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "64d4aa2de31d464a0639e8debae42a88c3cc7c70",
+  "prompts": {},
+  "sessions": {
+    "s_4ed6694500cedd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c4c7-2f93-7172-966a-e54eeda0b2cc",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    },
+    "s_f01fc46f12590e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_f01fc46f12590e",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
