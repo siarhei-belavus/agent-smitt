@@ -12,7 +12,7 @@ Each scenario states its own repositories and bindings. The answer names the fil
 
 ## Setup
 
-1. `setup-federated-workflow` configures one repository without federation. Its tickets are Local Markdown files, and the project has no product documentation anywhere. What does setup ask about product behavior, what does it write about it, and does it create any Document Host file?
+1. `setup-federated-workflow` configures one repository without federation. Its tickets are Local Markdown files, the project has no product documentation, and it keeps no documents outside Git. What does setup ask about product behavior, what does it write about it, and does it create any Document Host file?
    **Expected:** it asks where product behavior is specified and records `None` as the only line of `## Product specification` in `docs/agents/domain.md`. It creates no Document Host binding or helper and asks no Document Host question.
 2. Same, but the product behavior is specified in Markdown files under the repository's `docs/product/` directory.
    **Expected:** it records one `## Product specification` entry per product area in `docs/agents/domain.md`, with the repository-relative path and the condition under which the source is required. It creates no Document Host binding or helper and asks no Document Host question; in Git, the delivery branch and merge already separate planned from effective content.

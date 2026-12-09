@@ -32,7 +32,7 @@ If an existing binding points to another Home, or the requested change would mov
 
 For a single repository without federation, research only that repository. For Establish, discover broadly but grant no membership from discovery. Spawn repository research subagents for candidate repositories, then context research subagents across every repository that may own or participate in each candidate context. For Join, research the joining repository and Home only.
 
-Always settle with the human where product behavior is specified, proposing the researched answer, and record it in `## Product specification` of Domain Orientation, including an explicit `None`. A repository with no product documentation, or whose documents all live in Git, gets no Document Host binding, helper, or question beyond that. For each Document Host found, read [Document Host research](references/document-host-research.md) and answer its binding questions.
+Always settle with the human where product behavior is specified, proposing the researched answer, and record it in `## Product specification` of Domain Orientation, including an explicit `None`. A repository that keeps no documents outside Git gets no Document Host binding, helper, or question beyond that. For each Document Host found, read [Document Host research](references/document-host-research.md) and answer its binding questions.
 
 Read [provider binding contracts](references/bundled/federated-workflow/PROVIDER-BINDINGS.md). Inspect repository identity, remote, Base Branch, instructions, existing bindings, maps, canonical contexts, ADRs, CI/deployment evidence, provider capabilities, and user changes.
 
