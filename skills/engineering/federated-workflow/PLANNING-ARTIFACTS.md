@@ -27,7 +27,7 @@ Context Scope is the complete artifact-relevant set of:
 - Context Pointers, in either form of [Domain Orientation](DOMAIN-ORIENTATION.md#domain-orientation): `<Repository ID>:<path>` or `<Document Host ID>:<permanent reference>` with its baseline version; and
 - accepted [Domain Model Deltas](../domain-modeling/DOMAIN-MODEL-DELTA.md) that govern the artifact.
 
-Every pointer and delta owner resolves through a Repository Reference or a Document Host binding. Only the sections Context Scope names are requirements; an ordinary link in prose is reference material. When a Domain Orientation reading condition applies, preparation locates the governing documents and names them in Context Scope, or records the reason none applies. A reading condition never makes Context Assembly read a whole tree. Write `None — <reason>` only when no canonical context applies, never to bypass unresolved product language.
+Every pointer and delta owner resolves through a Repository Reference, and a Document Host pointer through the Ticket Origin Repository's Document Host binding. Only the sections Context Scope names are requirements; an ordinary link in prose is reference material. When a Domain Orientation reading condition applies, preparation locates the governing documents and names them in Context Scope, or records the reason none applies. A reading condition never makes Context Assembly read a whole tree. Write `None — <reason>` only when no canonical context applies, never to bypass unresolved product language.
 
 Effective planning language is the oriented Canonical Context Documents plus the accepted Domain Model Deltas of the current effort, in that order. Promote every relevant delta without reducing its meaning.
 
@@ -43,7 +43,7 @@ A dependency is a durable Work Tracker reference represented through the configu
 - An executable ticket or Agent Brief carries the minimal complete Repository References required by its writable scope, Context Scope, repository-backed Validation Sources, and explicit read-only authorities.
 - Ticket creation narrows Context Scope and Settled Seams from source authority. It performs no new discovery or design.
 - Every relevant requirement, constraint, exception, accepted decision and rationale, Domain Model Delta, architecture decision, Settled Seam, Validation Obligation, and provenance record survives transformation at full fidelity. A Delta's route survives with it, and exactly one executable ticket owns each unapplied canonical route.
-- Portable repository descriptors, Repository-qualified Context Pointers, canonical artifact pointers, and Settled Seam locations are durable contract data, not stale implementation-path guidance.
+- Portable repository descriptors, Context Pointers in either form with the baseline version of each Document Host pointer, canonical artifact pointers, and Settled Seam locations are durable contract data, not stale implementation-path guidance.
 - A Routing Label that asserts execution readiness is applied only after the complete public executable artifact and its dependency state satisfy these invariants.
 
 ## Readiness is proven at publication

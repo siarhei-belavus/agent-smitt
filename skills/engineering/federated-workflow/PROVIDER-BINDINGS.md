@@ -2,7 +2,7 @@
 
 When configuring a Work Tracker binding, read the [planning artifact model](ARTIFACT-MODEL.md) for artifact roles, Resolution succession, and reconciliation, and [Work Tracker context assembly](WORK-TRACKER-CONTEXT-ASSEMBLY.md) for what an authority read must acquire.
 
-Every configured Git repository owns `docs/agents/code-host.md`. Only a human-confirmed Ticket Origin Repository owns `docs/agents/issue-tracker.md` and `docs/agents/triage-labels.md`. `AGENTS.md` or `CLAUDE.md` indexes only the bindings that repository owns, including each `docs/agents/document-host-<name>.md` it owns. A repository with no documents outside Git owns no Document Host binding.
+Every configured Git repository owns `docs/agents/code-host.md`. Only a human-confirmed Ticket Origin Repository owns `docs/agents/issue-tracker.md`, `docs/agents/triage-labels.md`, and the [Document Host](#document-host) bindings its tickets read, because a workflow acquiring a ticket's authority knows only that repository before it reads the ticket. `AGENTS.md` or `CLAUDE.md` indexes every binding the repository owns, and only those.
 
 A binding states project facts and provider operations: locators, identities, commands, formats, mappings, and the capabilities this provider does or does not offer. Workflow rules belong to the skills. Do not restate them in a binding, because a restated rule drifts from its source and every agent then reads it twice.
 
@@ -46,12 +46,14 @@ Validate capabilities through read-only metadata and documented operations. Reco
 
 ## Document Host
 
-A Document Host binding is optional and prose, one file per provider: `docs/agents/document-host-<name>.md`. Use this semantic structure:
+A Document Host binding is optional and prose, one file per provider: `docs/agents/document-host-<Document Host ID>.md`. The Document Host ID is the file key, and a `<Document Host ID>:<permanent reference>` Context Pointer resolves through the binding with that key. A project that keeps every document in Git has no Document Host binding. Use this semantic structure:
 
 ```markdown
 # Document Host: <provider>
 
 ## Binding
+- Document Host ID: `<id>`
+
 ## Document operations
 ## Content format
 ## Workflow Identity permissions
@@ -60,7 +62,7 @@ A Document Host binding is optional and prose, one file per provider: `docs/agen
 
 These sections are the fixed questions the workflow asks a Document Host. Each answer may be as detailed as the project needs, including conditions that differ per document tree. The binding states project facts and provider operations only; it adds no rule, stage, or exception to the workflow. A project rule that cannot be expressed as an answer is a reason to revisit the port. It has no executable configuration language and no registry.
 
-- `## Binding` records the Document Host ID, provider, base locator, interface, credential source, permanent reference form, and version form.
+- `## Binding` records the Document Host ID, equal to the file key, and the provider, base locator, interface, credential source, permanent reference form, and version form.
 - `## Document operations` gives the port operations as ordinary instructions or helper invocations:
   - locate the document for a topic, including what must not be taken as current, such as archives and drafts;
   - read it with its permanent reference and, where the provider has one, its version;
@@ -73,13 +75,15 @@ These sections are the fixed questions the workflow asks a Document Host. Each a
 - `## Workflow Identity permissions` states whether and how the Workflow Identity writes, including who publishes when a person owns the document. It records no credentials.
 - `## Binding validation` reads the locator and a representative document through non-destructive operations and records unverified capabilities as gaps.
 
-### State rule and planned marker
+### Planned and effective content
 
 Unmarked content of a Canonical Source describes behavior merged to the Base Branch. The skill pack fixes this meaning; no binding configures it. It makes no claim about release or deployment.
 
 In Git the rule holds by construction: undelivered canonical changes stay on the delivery branch and merge with the code.
 
-On a Document Host a binding may declare one planned marker: a form that marks undelivered content and carries the Work Tracker key of the delivery that will deliver it. Without a declared marker, the source is effective-only and canonical content is published by reintegration after merge. Where a marker is declared:
+A Document Host is a source Git does not manage, so two terms stand in for its branch and merge. A write to a Document Host is a **reconciliation** of the named sections with the delivery's accepted authority. **Reintegration** is the merge for a source Git does not manage: after the delivery's final proposals merge, it makes the planned content effective.
+
+A binding may declare one planned marker: a form that marks undelivered content and carries the Work Tracker key of the delivery that will deliver it. Without a declared marker, the source is effective-only: nothing is written before merge, and reintegration performs the whole write. Where a marker is declared:
 
 - content marked with a delivery's key, or with the key of one of its Authority Sources, belongs to that delivery;
 - content marked with any other key is someone else's undelivered work;
@@ -87,7 +91,7 @@ On a Document Host a binding may declare one planned marker: a form that marks u
 - a delivery writes its own canonical change before merge as planned content carrying its key, so the change is reviewed in place, and may rewrite it any number of times before merge;
 - reintegration makes that content effective after merge.
 
-The order of work is not configured. Without a declared marker nothing is written before merge, and reintegration performs the whole write.
+People and agents therefore work the same way, and the order of work is not configured.
 
 ## Work Tracker
 
