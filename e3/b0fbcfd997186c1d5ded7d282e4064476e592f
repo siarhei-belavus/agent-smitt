@@ -1,0 +1,107 @@
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_a7934beefbb225::t_29738f76a4599a 19
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_a7934beefbb225::t_119cc7e3bd0daf 13,43,51,75,77,79-99
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_a7934beefbb225::t_2da5478476fbd0 36
+skills/engineering/closeout/SKILL.md
+  s_a7934beefbb225::t_3b91f4b1826674 21
+skills/engineering/closeout/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_a7934beefbb225::t_d813bd265f45f8 19
+skills/engineering/closeout/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_a7934beefbb225::t_126ae15c889626 13,43,51,75,77,79-99
+skills/engineering/closeout/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_a7934beefbb225::t_dea2cb2e6a92b5 36
+skills/engineering/closeout/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_a7934beefbb225::t_3c5e7cc6e029d6 112
+skills/engineering/closeout/references/bundled/reintegrate/SKILL.reference.md
+  s_a7934beefbb225::t_9abb82fdb5ce77 9,13,19,23,25,34,36,42
+skills/engineering/code-review/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_a7934beefbb225::t_231776fdc01024 19
+skills/engineering/deliver-spec/CORRECTIONS.md
+  s_a7934beefbb225::t_73ab097bc41e3d 41
+skills/engineering/deliver-spec/RECOVERY.md
+  s_a7934beefbb225::t_cd5357ddaf2955 14
+skills/engineering/deliver-spec/SKILL.md
+  s_a7934beefbb225::t_0712e95f97d5ac 94,96
+skills/engineering/deliver-spec/references/bundled/closeout/SKILL.reference.md
+  s_a7934beefbb225::t_d439fe00f893fb 21
+skills/engineering/deliver-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_a7934beefbb225::t_f443a2d4509b90 19
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_a7934beefbb225::t_6cb8db327e332b 13,43,51,75,77,79-99
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_a7934beefbb225::t_67959f27be132d 36
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_a7934beefbb225::t_168c9f88db84ba 112
+skills/engineering/deliver-spec/references/bundled/reintegrate/SKILL.reference.md
+  s_a7934beefbb225::t_39d3c16f2de0c6 9,13,19,23,25,34,36,42
+skills/engineering/deliver-ticket/SKILL.md
+  s_a7934beefbb225::t_f8c521dff6f42b 119,123
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_a7934beefbb225::t_bf9bbf310419b0 19
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_a7934beefbb225::t_8599249ba959b9 13,43,51,75,77,79-99
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_a7934beefbb225::t_98ffac8158279c 36
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_a7934beefbb225::t_94eccbdc39ffb4 112
+skills/engineering/deliver-ticket/references/bundled/reintegrate/SKILL.reference.md
+  s_a7934beefbb225::t_d4095311b112db 9,13,19,23,25,34,36,42
+skills/engineering/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_a7934beefbb225::t_64f7a51b6ae34d 19
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_a7934beefbb225::t_2d40c6d19a1eaa 13,43,51,75,77,79-99
+skills/engineering/federated-workflow/PLANNING-ARTIFACTS.md
+  s_a7934beefbb225::t_65aec38ae1f3aa 36
+skills/engineering/federated-workflow/PROVIDER-BINDINGS.md
+  s_a7934beefbb225::t_4f756f9a06a0c1 112
+skills/engineering/implement/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_a7934beefbb225::t_d13e16d1e1bb5f 19
+skills/engineering/reintegrate/SKILL.md
+  s_a7934beefbb225::t_2459120c437323 9,13,19,23,25,34,36,42
+skills/engineering/reintegrate/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_a7934beefbb225::t_86be380c0c8ec8 19
+skills/engineering/reintegrate/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_a7934beefbb225::t_99c2ca5e787cba 13,43,51,75,77,79-99
+skills/engineering/reintegrate/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_a7934beefbb225::t_958f1bfef3b5bd 36
+skills/engineering/reintegrate/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_a7934beefbb225::t_a1f02b3afb78dc 112
+skills/engineering/review-feedback/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_a7934beefbb225::t_b62a866e4bef91 19
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_a7934beefbb225::t_53ec3ed4daee06 13,43,51,75,77,79-99
+skills/engineering/review-feedback/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_a7934beefbb225::t_3e98cea31ffe02 36
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_a7934beefbb225::t_fc211f2af5cd87 112
+skills/engineering/to-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_a7934beefbb225::t_a3213ff084c4f5 19
+skills/engineering/to-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_a7934beefbb225::t_c2464ccbe19ef6 36
+skills/engineering/to-tickets/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_a7934beefbb225::t_aeae6590ed8d49 19
+skills/engineering/to-tickets/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_a7934beefbb225::t_39f8cfe30102c2 36
+skills/engineering/triage/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_a7934beefbb225::t_43481f6d50f62d 19
+skills/engineering/triage/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_a7934beefbb225::t_2094fefac075e9 36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e3b0fbcfd997186c1d5ded7d282e4064476e592f",
+  "prompts": {},
+  "sessions": {
+    "s_a7934beefbb225": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_a7934beefbb225",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
