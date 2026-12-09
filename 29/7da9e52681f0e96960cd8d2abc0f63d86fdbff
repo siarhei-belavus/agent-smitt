@@ -1,0 +1,21 @@
+skills/engineering/setup-federated-workflow/scripts/validate_federation.py
+  s_790ee4f17f205c::t_0d8b74b8b68cd0 51,160,175-178,180,183-185,190-196,199-203,226,285-295,298
+skills/engineering/setup-federated-workflow/tests/test_validate_federation.py
+  s_790ee4f17f205c::t_f3c06d1ae6d327 66-84,96-98,115-120,155-158,773-774,780-787,793-796,799-803,812-817,822-836,841-844,848,852-856,858-894
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "297da9e52681f0e96960cd8d2abc0f63d86fdbff",
+  "prompts": {},
+  "sessions": {
+    "s_790ee4f17f205c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_790ee4f17f205c",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
