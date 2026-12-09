@@ -1,0 +1,19 @@
+evals/document-host-scenarios.md
+  s_fbc370afc20372::t_f868da092bb025 64,66,71-72,78,80-86,88-89,95,97,102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "84496d61eba6496df85213764caf2cbcbaef8bad",
+  "prompts": {},
+  "sessions": {
+    "s_fbc370afc20372": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_fbc370afc20372",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
