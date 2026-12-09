@@ -10,7 +10,7 @@ Use the versions at the Comparison base, unless the supplied authority names the
 
 ## Read the design principles
 
-Read the full [codebase-design skill](references/bundled/codebase-design/SKILL.reference.md) before reviewing any change to code, or any document that proposes or describes a design. Its principles, including proportional design, final state, and clean breaks, are the design standard for every such review, not only for changes that look structural. Only a meaning-preserving edit, such as a typo, formatting, or wording that changes no behavior or contract, needs just the baseline below. A fix review reads the sections behind the earlier findings and those the fix's diff engages, because the earlier round already applied the whole skill to the rest of the change.
+Read the full [codebase-design skill](references/bundled/codebase-design/SKILL.reference.md) before reviewing any change to code, or any document that proposes or describes a design. Its principles, including proportional design, final state, and clean breaks, are the design standard for every such review, not only for changes that look structural. Only a meaning-preserving edit, such as a typo, formatting, or wording that changes no behavior or contract, needs just the baseline below.
 
 When tests are added or changed, also read [Test surface](references/bundled/codebase-design/TEST-SURFACE.md). For a factual claim about existing behavior or ownership, check the implementation or the governing decision.
 

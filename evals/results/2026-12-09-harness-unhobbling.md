@@ -9,8 +9,13 @@ Changes from a pass over the workflow against Anthropic's guidance on harness an
 | Delivery, 36 scenarios (1–34 with 16a and 24a) | 36 pass | 36 pass |
 | Standalone, 10 scenarios | 10 pass | 10 pass |
 | Recheck of scenarios 6, 33, 34 after the wording fixes | 3 pass | 3 pass |
+| Recheck of scenarios 1, 16a, 17, 34, 35 after the follow-up | 4 pass, 17 partial | not run |
 
-Scenarios 33 and 34 are new. Standalone scenario 7 no longer carries the known Context Assembly gap.
+Scenarios 33, 34 and 35 are new. Standalone scenario 7 no longer carries the known Context Assembly gap.
+
+## Follow-up
+
+Fix reviews read the full `codebase-design` skill again, as every code review does; the narrowed reading saved little and let a fresh reviewer skip the principle a fix violates. Every delegate, not only the implementer, now returns workflow friction: the coordinator asks for it in each assignment. The follow-up recheck ran on Sonnet only, at the user's request. Scenario 17 was partial because the reader did not open the TDD loop that loads Test surface; that reading path did not change and passed in the full gate.
 
 ## Fixed ambiguities
 
