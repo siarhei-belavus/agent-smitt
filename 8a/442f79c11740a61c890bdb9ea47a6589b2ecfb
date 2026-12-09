@@ -1,0 +1,49 @@
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_271abf43ef8f5d::t_77d305f63751bb 48
+skills/engineering/code-review/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_271abf43ef8f5d::t_7a6c76ff7322e8 48
+skills/engineering/codebase-design/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_271abf43ef8f5d::t_1d75d3c908c3f0 48
+skills/engineering/deliver-spec/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_271abf43ef8f5d::t_9bfc102eaead9d 48
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_271abf43ef8f5d::t_bcc2b79c907c71 48
+skills/engineering/domain-modeling/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_271abf43ef8f5d::t_b6a9ae2a55aebe 48
+skills/engineering/federated-workflow/DOMAIN-ORIENTATION.md
+  s_271abf43ef8f5d::t_8f19617353d676 48
+skills/engineering/federated-workflow/PROVIDER-BINDINGS.md
+  s_271abf43ef8f5d::t_a1e377e14b8572 84
+skills/engineering/implement/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_271abf43ef8f5d::t_9e9690dbd2d4ab 48
+skills/engineering/review-feedback/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_271abf43ef8f5d::t_2d4ac791e62a7e 48
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_271abf43ef8f5d::t_72dd70fb18a930 48
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_271abf43ef8f5d::t_0daa5a8893877b 84
+skills/engineering/to-spec/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_271abf43ef8f5d::t_718d2a1f619b86 48
+skills/engineering/to-tickets/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_271abf43ef8f5d::t_ee765f97e72a55 48
+skills/engineering/triage/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_271abf43ef8f5d::t_20a7ba9f21f336 48
+skills/engineering/wayfinder/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_271abf43ef8f5d::t_dd5bfcbcbb5493 48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8a442f79c11740a61c890bdb9ea47a6589b2ecfb",
+  "prompts": {},
+  "sessions": {
+    "s_271abf43ef8f5d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_271abf43ef8f5d",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
