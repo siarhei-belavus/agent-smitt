@@ -1,0 +1,21 @@
+README.md
+  s_d8f9c4a649c145::t_b3854e481a9602 80-81,91,100
+docs/workflow.md
+  s_d8f9c4a649c145::t_e63b65893d2313 109,111,140,182-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2644f41a5342e4b5359f060b0a4916fd11a47c54",
+  "prompts": {},
+  "sessions": {
+    "s_d8f9c4a649c145": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_d8f9c4a649c145",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
