@@ -31,12 +31,12 @@ Take each canonical update route in turn. With no route, nothing remains to do.
 - **In Git.** Nothing remains to do: the document changed on the delivery branch and merges with the code. Report that.
 - **On a Document Host.** Reconcile each named section with the accepted authority, following [reconciliation](../federated-workflow/PROVIDER-BINDINGS.md#reconciliation). While any final proposal is unmerged, the result stays planned: report which merges are missing. Once every final proposal is confirmed merged into the Base Branch, the result is effective.
 
-Report every change made beyond removing markers. Return to the human only a conflict the accepted authority does not decide, such as a concurrent edit that contradicts it, and any write the binding leaves to a human, as [canonical updates](../federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates) define.
+Report every change made beyond removing markers. Return to the human only a conflict the accepted authority does not decide, such as a concurrent edit that contradicts it, and any write the binding leaves to a person, each as a [Document Host action](../federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates).
 
-**Complete when:** every named section was read back at its recorded version as planned, effective, or unchanged, or handed to the human as a conflict or a write left to a human, with the decision or content it needs.
+**Complete when:** every named section was read back at its recorded version as planned, effective, or unchanged, or handed to the human as a Document Host action.
 
 ## 3. Record the result
 
 Append a [Reintegration result](../federated-workflow/LIFECYCLE-ARTIFACTS.md#reintegration-result) to the coordination log of the ticket or Specification and read it back.
 
-**Complete when:** the record is readable through the coordination log, and the human has the result: what became effective, what remains planned and which merges it waits for, and any conflict or write left to them.
+**Complete when:** the record is readable through the coordination log, and the human has the result: what became effective, what remains planned and which merges it waits for, and any Document Host action.

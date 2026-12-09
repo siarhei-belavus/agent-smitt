@@ -109,7 +109,7 @@ The result depends on the merge state of the delivery as a whole, not of one rep
 - **While any final proposal is unmerged,** the result is planned: the delivery's content carries its key, and no marker is removed. Without a declared marker nothing is written.
 - **Once every final proposal is confirmed merged into the Base Branch,** the result is effective: the delivery's markers are removed and the text it supersedes is replaced. Without a declared marker this is the whole write.
 
-Authorization follows what the write claims. Planned content is marked, keyed, and reviewed in place, so a delivery writes it without a separate confirmation when the binding's `## Workflow Identity permissions` allow it; its handoff lists the documents for review beside the Review Proposals. Making content effective is authorized by the merge it describes: a human merge, or an automatic merge the human allowed. When the permissions do not allow a write, or name a person who publishes the document, the agent leaves the write to that human instead of performing it.
+Authorization follows what the write claims. Planned content is marked, keyed, and reviewed in place, so a delivery writes it without a separate confirmation when the binding's `## Workflow Identity permissions` allow it. Making content effective is authorized by the merge it describes: a human merge, or an automatic merge the human allowed. When the permissions do not allow a write, or name a person who publishes the document, the agent leaves the write to that person, or otherwise to the human who receives the workflow's result, instead of performing it.
 
 ## Work Tracker
 
