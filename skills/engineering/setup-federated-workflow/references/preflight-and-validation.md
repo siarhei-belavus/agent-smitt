@@ -6,7 +6,7 @@ A Work Tracker binding passes when it satisfies every requirement in the loaded 
 
 ## Document Host binding check
 
-A Document Host binding passes when it satisfies the loaded Document Host contract against a representative document: it lives in the Ticket Origin Repository under its Document Host ID, which its `## Binding` records; that repository's `AGENTS.md` or `CLAUDE.md` indexes it; its locate and read operations return the document with its permanent reference and, where the provider has one, its version, through non-destructive operations only; any helper it names stays within the port's operations and passes the same non-destructive read; and every unverified capability or unhandled kind of content is a recorded gap.
+A Document Host binding passes when it satisfies the loaded Document Host contract against a representative document: it lives in the Ticket Origin Repository under its Document Host ID, which its `## Binding` records; that repository's `AGENTS.md` or `CLAUDE.md` indexes it; its locate and read operations return the document with its permanent reference and, where the provider has one, its version, through non-destructive operations only; any helper it names stays within the port's operations and passes the same non-destructive read; and every unverified capability or unhandled kind of content is a recorded gap. Every Document Host ID that a repository's `## Product specification` names has such a binding in each Ticket Origin whose tickets cover that repository; an unbound ID would only surface later as an `Incomplete` Context Assembly.
 
 ## Complete read-only preflight
 

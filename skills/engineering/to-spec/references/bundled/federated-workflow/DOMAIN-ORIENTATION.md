@@ -6,7 +6,7 @@ A Canonical Context Document is the routed `CONTEXT.md` that owns one context's 
 
 An External System is an independently owned system outside the mapped product boundary. A Context Relationship is a domain handoff from one mapped context to another context or an External System.
 
-A **Canonical Source** is a maintained document or section assigned as the owner of a class of facts. It is hosted in Git or on a Document Host and holds the same role in either place, including for domain language and architecture decisions. A **Product Specification** is the Canonical Source for the behavior of a product area. Supporting material such as meeting notes, research, and prototypes is not normative unless assigned. A project may have no Product Specification.
+A **Canonical Source** is a maintained document or section assigned as the owner of a class of facts. It is hosted in Git or on a Document Host and holds the same role in either place, including for domain language and architecture decisions. A **Product Specification** is the Canonical Source for the behavior of a product area, unlike a Specification, which plans a change. Supporting material such as meeting notes, research, and prototypes is not normative unless assigned. A project may have no Product Specification.
 
 A Context Pointer identifies a canonical document or section in one of two forms:
 
@@ -32,7 +32,7 @@ Every configured repository owns `docs/agents/domain.md` with this shape:
 
 ## Product specification
 
-- <product area>: `<repo-relative path>` or `<Document Host ID>:<root reference>` with its descendants; required when <condition>.
+- <product area>: `<repo-relative file or directory>` or `<Document Host ID>:<root reference>` with its descendants; required when <condition>.
 ```
 
 Use `Context Document` for a single-context repository. Use `Context Map` when multiple contexts need routing. Omit the unused field rather than adding an empty value.
@@ -40,10 +40,10 @@ Use `Context Document` for a single-context repository. Use `Context Map` when m
 `## Product specification` is optional and routes the Product Specification. Each entry records:
 
 - the product area whose behavior the source owns;
-- its locator: a repository-relative path, or a Document Host ID with a root reference such as a page and its descendants;
+- its locator: a repository-relative path to a file or directory, or a Document Host ID with a root reference such as a page and its descendants;
 - when the source is required.
 
-`None` is a valid value: a project without a Product Specification is complete. Always write it explicitly, as the section's only line. A repository whose Domain Orientation has no `## Product specification` section is not yet configured for it. Report that and point to setup instead of assuming that no specification exists. This stops only the preparation of a change to product behavior; other work continues with the notice. An existing required source that cannot be read is a context gap.
+`None` is a valid value: a project without a Product Specification is complete. Always write it explicitly, as the section's only line. A repository whose Domain Orientation has no `## Product specification` section is not yet configured for it. Report that and point to setup instead of assuming that no specification exists. This stops only the preparation of a change to product behavior; other work continues and reports the missing section in its result. A repository without `docs/agents/domain.md` has no Domain Orientation and keeps the standalone behavior of each skill. An existing required source that cannot be read is a context gap.
 
 Facts have one configured owner. Resolve overlaps between the Product Specification, `CONTEXT.md`, and ADRs through the mapping, never through competing formulations.
 
@@ -58,7 +58,7 @@ Before planning, changing, or reviewing domain behavior:
 3. Read selected ADRs in full, follow supersession links to the effective decisions, and consult local documentation when its stated conditions apply.
 4. Apply those decisions and constraints to the proposed work or review. Surface conflicts with code or task authority explicitly rather than silently choosing an interpretation.
 
-Code is evidence of implemented behavior, not authority for intended behavior. A Canonical Source describes current behavior only in its unmarked content; content carrying the planned marker a Document Host binding declares is undelivered work. When a Canonical Source and the code disagree within the scope of a change, raise the disagreement in preparation instead of choosing silently. This covers a defect in the code and a stale document alike. Treat unmarked legacy content that predates a planned marker the same way; it needs no up-front cleanup.
+Code is evidence of implemented behavior, not authority for intended behavior. A Canonical Source describes current behavior only in its unmarked content; content carrying the planned marker a Document Host binding declares is undelivered work. When a Canonical Source and the code disagree within the scope of a change, raise the disagreement in preparation instead of choosing silently: name both sources and whether the evidence points to a defect in the code or a stale document, and return the question to the planning conversation or the user. Both causes are raised the same way. Treat unmarked legacy content that predates a planned marker the same way; it needs no up-front cleanup.
 
 Orientation is complete when the applicable sources have been consulted and their constraints inform the work, or an unresolved conflict or unavailable source has been reported.
 
