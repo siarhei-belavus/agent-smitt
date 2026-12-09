@@ -1,6 +1,6 @@
 # Document Host research
 
-Each Document Host binding belongs to the Ticket Origin Repository and is keyed by its Document Host ID, as the [Document Host binding contract](bundled/federated-workflow/PROVIDER-BINDINGS.md#document-host) states. Choose the Document Host ID as a stable short name of the host, such as `confluence`; Context Pointers carry it. A host that holds only supporting material still needs a binding when tickets name its documents in Context Scope. Answer the binding's fixed questions:
+Each Document Host binding belongs to the Ticket Origin Repository and is keyed by its Document Host ID, as the [Document Host binding contract](bundled/federated-workflow/PROVIDER-BINDINGS.md#document-host) states. Choose the Document Host ID as a stable short name of the host, such as `confluence`; Context Pointers carry it. Bind every Document Host the project uses, including one that holds only supporting material. Answer the binding's fixed questions:
 
 1. where the host is and how it is accessed;
 2. what the permanent reference and version are;
