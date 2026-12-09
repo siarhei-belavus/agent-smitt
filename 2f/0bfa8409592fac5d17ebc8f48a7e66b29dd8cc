@@ -1,0 +1,21 @@
+evals/README.md
+  s_589ba82ce45b31::t_b46104a466a047 9-10
+evals/document-host-scenarios.md
+  s_589ba82ce45b31::t_02a4fe8fae0121 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2f0bfa8409592fac5d17ebc8f48a7e66b29dd8cc",
+  "prompts": {},
+  "sessions": {
+    "s_589ba82ce45b31": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_589ba82ce45b31",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
