@@ -1,0 +1,29 @@
+skills/engineering/closeout/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_e86b4fd6d9a3f9::t_b196a754232123 110
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_e86b4fd6d9a3f9::t_3d7293611eb748 110
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_e86b4fd6d9a3f9::t_b0136b42a66831 110
+skills/engineering/federated-workflow/PROVIDER-BINDINGS.md
+  s_e86b4fd6d9a3f9::t_b2b6bc4e658df3 110
+skills/engineering/reintegrate/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_e86b4fd6d9a3f9::t_96981504fee1de 110
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_e86b4fd6d9a3f9::t_3d9ad9428e25c3 110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e05f6051966327fd51165eedea54b10d6bd72e9a",
+  "prompts": {},
+  "sessions": {
+    "s_e86b4fd6d9a3f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_e86b4fd6d9a3f9",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
