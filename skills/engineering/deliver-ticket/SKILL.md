@@ -116,14 +116,10 @@ When a review or later check fails, route the fix to the affected Implementation
 
 Read the ticket, claim, heads, proposals, feedback, and evidence once more; drift returns the work to its earliest invalidated step. With Automatic merge allowed, complete [automatic merge](AUTOMATIC-MERGE.md) before the handoff. Otherwise mark every verified open proposal ready. Merged proposals stay as they are.
 
-When the ticket owes a canonical update on a Document Host, handle it before the handoff as [canonical updates](references/bundled/federated-workflow/PROVIDER-BINDINGS.md#canonical-updates) time it:
-
-- **Targets are specification integration branches:** write nothing. The Specification's final handoff reconciles it.
-- **Proposals marked ready for human merge:** reconcile the update as planned content and list the documents in the handoff.
-- **Confirmed automatic merge into the Base Branch:** run [reintegrate](references/bundled/reintegrate/SKILL.reference.md) with this execution's Authority input. A conflict it returns becomes a remaining human action in the handoff.
+Before the handoff, handle each canonical update the ticket owes on a Document Host at the point [canonical updates](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates) set for its target and merge state: write planned content through [reconciliation](references/bundled/federated-workflow/PROVIDER-BINDINGS.md#reconciliation), or, after a confirmed automatic merge into the Base Branch, run [reintegrate](references/bundled/reintegrate/SKILL.reference.md) with this execution's Authority input.
 
 A handoff matches when its ticket, per-repository exact heads, execution choices, proposal states, and evidence equal the current ones and no lifecycle record is unresolved. Reuse a matching handoff. Otherwise append one final Execution Checkpoint as the handoff, with the Advisory findings, the human decisions taken during the delivery, and the remaining human actions in their required order. Then apply only the missing final effects, in order: replace `ready-for-agent` with exactly `ready-for-human`, release the Workflow Identity claim, and read both back. The ticket stays open.
 
-**Complete when:** exactly one matching handoff exists; the ticket is open, unassigned, and exactly `ready-for-human`; every changed delivery is ready for review or, with automatic merge allowed, confirmed merged; and every Document Host update the ticket owes is handled as its target and merge state require.
+**Complete when:** exactly one matching handoff exists; the ticket is open, unassigned, and exactly `ready-for-human`; every changed delivery is ready for review or, with automatic merge allowed, confirmed merged; and each Document Host update the ticket owes is written and recorded, or listed as a required human action, at the point canonical updates set for it.
 
 Report the ticket, worktree disposition, bases and heads, validation, proposals, Document Host documents written, review outcomes, and final Work Tracker state, for a reader who has not followed the run.

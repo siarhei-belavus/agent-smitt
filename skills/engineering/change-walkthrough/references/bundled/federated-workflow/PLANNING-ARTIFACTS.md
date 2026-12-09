@@ -33,7 +33,7 @@ Effective planning language is the oriented Canonical Context Documents plus the
 
 Before publication or revision, use `domain-modeling` in output-only mode for accepted domain-language or architecture decisions whose documentation destination is unresolved, including decisions supplied as conversation prose. Carry the resulting documentation obligations through the Delta routes and the composition invariants below. This classifies accepted decisions; it grants no design authority and no canonical write authority during planning. Ordinary implementation choices need no canonical record.
 
-A canonical update the work owes, such as a Product Specification update, is recorded and carried the way a Delta's route is: the Specification or ticket names it among its documentation obligations with its route and the sections it changes. A Product Specification update is such a route on either host; only the form of the route differs, `<Repository ID>:<path>` in Git or `<Document Host ID>:<permanent reference>` with its baseline version on a Document Host.
+A canonical update the work owes, such as a Product Specification update, is recorded and carried the way a Delta's route is: the Specification or ticket names it among its documentation obligations with its route and the sections it changes. A Product Specification update is such a route on either host; only the form of the route differs, `<Repository ID>:<path>` in Git or `<Document Host ID>:<permanent reference>` with its baseline version on a Document Host. An update becomes effective only when the whole delivery merges into the Base Branch, so a part that must become effective earlier is delivered as its own ticket that merges directly into the Base Branch.
 
 ### Dependency
 

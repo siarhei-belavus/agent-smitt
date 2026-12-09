@@ -93,22 +93,6 @@ A binding may declare one planned marker: a form that marks undelivered content 
 
 People and agents therefore work the same way, and the order of work is not configured.
 
-### Canonical updates
-
-A canonical update a delivery owes is a documentation obligation with a route, recorded in the planning artifact's Context Scope and owned by exactly one executable ticket. It becomes effective with the merge into the Base Branch that makes the described behavior true:
-
-- a ticket's merge, when the ticket merges into the Base Branch directly;
-- the merge of the Specification's final proposals, when its tickets merge into a specification integration branch. A ticket closed while its changes are only on an integration branch publishes nothing as effective.
-
-In Git the owning ticket changes the document on its delivery branch. Review and merge do the rest, and no separate step exists.
-
-On a Document Host the owning ticket may write planned content as part of its work, as it would edit a file. A page belongs to no Review Proposal, so nothing would catch a missed or stale update. Reconciliation is therefore required at two points, whoever wrote first:
-
-1. **When the delivery's final Review Proposals are marked ready for human merge.** This is the handoff of a ticket that merges directly, and the final handoff of a Specification, which repeats each time a batch of corrections closes. The result is planned content carrying the delivery's key, and the handoff lists the documents beside the proposals. Without a declared marker this point writes nothing. It is also skipped when automatic merge into the Base Branch is allowed: nothing waits for a human merge, so reintegration performs the whole write right after the merge.
-2. **After the merge,** by the `reintegrate` skill. It runs when a human invokes it after merging, when `deliver-ticket` or `deliver-spec` completes an allowed automatic merge into the Base Branch, and when `closeout` finds that it has not run.
-
-Between these points, amendments of the Specification and corrections on the integration branch owe the Document Host nothing; the next reconciliation works from the authority as it then stands. The delivery whose merge makes a Document Host update effective, a ticket that merges directly or a Specification, is not complete until reintegration has run after its final proposals merged; a ticket inside a Specification is completed without it.
-
 ### Reconciliation
 
 Git-hosted canonical changes follow the delivery branch and Review Proposal. A write to a Document Host is a reconciliation, not the publication of a text prepared earlier: the agent brings the sections the canonical update names into agreement with the delivery's current accepted authority. The same operation serves a page nobody has written yet, a page an analyst wrote before implementation, and a page the delivery wrote before its authority was amended. Content that belongs to the delivery, including unmarked content the accepted authority assigns to it, is rewritten in place, so the page never gains a second description of the same behavior. Reconciliation is repeatable: when the page already agrees, it changes nothing.
@@ -125,7 +109,7 @@ The result depends on the merge state of the delivery as a whole, not of one rep
 - **While any final proposal is unmerged,** the result is planned: the delivery's content carries its key, and no marker is removed. Without a declared marker nothing is written.
 - **Once every final proposal is confirmed merged into the Base Branch,** the result is effective: the delivery's markers are removed and the text it supersedes is replaced. Without a declared marker this is the whole write.
 
-Authorization follows what the write claims. Planned content is marked, keyed, and reviewed in place, so a delivery writes it without a separate confirmation when the binding's `## Workflow Identity permissions` allow it; its handoff lists the documents for review beside the Review Proposals. Making content effective is authorized by the merge it describes: a human merge, or an automatic merge the human allowed. When the binding says a person publishes a document, that person performs the write.
+Authorization follows what the write claims. Planned content is marked, keyed, and reviewed in place, so a delivery writes it without a separate confirmation when the binding's `## Workflow Identity permissions` allow it; its handoff lists the documents for review beside the Review Proposals. Making content effective is authorized by the merge it describes: a human merge, or an automatic merge the human allowed. When the permissions do not allow a write, or name a person who publishes the document, the agent leaves the write to that human instead of performing it.
 
 ## Work Tracker
 
