@@ -1,0 +1,23 @@
+skills/engineering/setup-federated-workflow/SKILL.md
+  s_b8a145aa3eb2c5::t_0c0b1b28c26170 3,11,35,45-46,49,51,53
+skills/engineering/setup-federated-workflow/references/document-host-research.md
+  s_b8a145aa3eb2c5::t_3d4c6efb15c11b 1-18
+skills/engineering/setup-federated-workflow/references/preflight-and-validation.md
+  s_b8a145aa3eb2c5::t_17e6722eaede08 7-10,18-19,34-35,46,48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "33e3632d5c513244a46dd8a9ff21eae30ba6ad6b",
+  "prompts": {},
+  "sessions": {
+    "s_b8a145aa3eb2c5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_b8a145aa3eb2c5",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
