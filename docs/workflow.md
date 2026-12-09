@@ -106,9 +106,9 @@ The runtime must support ticket coordinators that can delegate their own impleme
 
 After each ticket meets its own completion criteria, the coordinator follows the bundled closeout procedure for that ticket. Confirmed closure releases its dependents before final specification merge. Required acceptance or deployment evidence still applies. Shared specification branches and worktrees survive ticket cleanup.
 
-When the agreed tickets are complete, `deliver-spec` verifies the assembled result in cost order (cheap automated checks, independent review in Both mode, expensive automated checks, then human manual checks last) and publishes one final proposal per changed repository to its recorded final target. You review and merge those proposals. The Specification stays open for explicit closeout.
+When the agreed tickets are complete, `deliver-spec` verifies the assembled result in cost order (cheap automated checks, independent review in Both mode, expensive automated checks, then human manual checks last) and publishes one final proposal per changed repository to its recorded final target. When the Specification updates a product specification on a Document Host, the final handoff also writes that update as planned content, for review beside the proposals. You review and merge those proposals. The Specification stays open for explicit closeout.
 
-Resume with the same specification reference for interruptions or final-review feedback. Overall checkpoints live on the Specification; ticket recovery stays in ticket checkpoints. Work that changes no delivered code runs directly without opening a correction batch. In-scope corrections run in a batch, sized by blast radius: small localized changes are applied directly by the coordinator, regular corrections run through Standalone `implement` with a fresh Standards-only review per correction, and requests that introduce new scope are offered as a new ticket rather than forced in-branch; after a change, make sure whatever the human is inspecting reflects it before handing back. Closing the batch runs ordered validation, Spec review of the batch, and Standards review for not-yet-reviewed commits, then updates the open proposals. Changes to requirements, writable repositories, or active execution choices require reconciliation. If an affected final proposal already merged, agree on a follow-up proposal while preserving its historical result.
+Resume with the same specification reference for interruptions or final-review feedback. Overall checkpoints live on the Specification; ticket recovery stays in ticket checkpoints. Work that changes no delivered code runs directly without opening a correction batch. In-scope corrections run in a batch, sized by blast radius: small localized changes are applied directly by the coordinator, regular corrections run through Standalone `implement` with a fresh Standards-only review per correction, and requests that introduce new scope are offered as a new ticket rather than forced in-branch; after a change, make sure whatever the human is inspecting reflects it before handing back. Corrections and amendments write nothing to a Document Host. Closing the batch runs ordered validation, Spec review of the batch, and Standards review for not-yet-reviewed commits, then updates the open proposals and refreshes the planned content. Changes to requirements, writable repositories, or active execution choices require reconciliation. If an affected final proposal already merged, agree on a follow-up proposal while preserving its historical result.
 
 ## Deliver a ticket
 
@@ -137,7 +137,7 @@ The coordinator:
 5. Reviews each changed head once cheap automated checks pass: Standards review per delivery (dropping a duplicate preliminary Spec pass when Bundle Spec follows soon after) and Bundle Spec review across the complete changed set, correcting in-scope blocking findings. A repeat review after a fix covers only the fix's diff, and two correction rounds are the limit before a loop that does not converge goes to the human.
 6. Publishes each changed delivery branch with one draft PR or MR and verifies the remote revisions. A delivery that will be fast-forwarded into a specification integration branch needs no proposal of its own.
 7. Runs expensive automated checks and declared cross-repository validation against the reviewed heads, leaving planned human manual checks for last. A failure triggers a fix, fix reviews of its diff, and rerunning only the invalidated checks.
-8. Hands verified proposals to the human or completes authorized merges, records the result and remaining actions, changes the ticket to `ready-for-human`, and releases its claim.
+8. Hands verified proposals to the human or completes authorized merges, records the result and remaining actions, changes the ticket to `ready-for-human`, and releases its claim. A product specification update the ticket owes on a Document Host is written as planned content at a human handoff, or by `reintegrate` right after an automatic merge into the Base Branch.
 
 The coordinator stops for a human only at named boundaries: an environment it cannot prepare, contradictory or missing authority, a design alternative that would reopen a settled decision, a review loop that does not converge within two correction rounds, planned human verification, or durable state that contradicts itself. It records a full checkpoint where another context may have to take over, and short progress notes in between.
 
@@ -179,7 +179,15 @@ Missing authority, a material design contradiction, or a persistent environment 
 
 ## Accept and close out
 
-After review, merge any proposals still awaiting human merge and verify any required deployment. Automatic merge does not supply acceptance or deployment evidence. Once the result meets its completion criteria and you have accepted it, explicitly select `closeout` and identify the delivery.
+After review, merge any proposals still awaiting human merge. When the delivery updates a product specification on a Document Host, then run reintegrate, before rollout and manual testing:
+
+```text
+Use reintegrate for <ticket or specification reference>.
+```
+
+Once every final proposal is merged into the Base Branch, it makes the delivery's planned content effective. While some are still open, it refreshes the planned content and reports the missing merges. It changes nothing when the page already agrees, and another run after follow-up proposals merge brings the page up to date. The coordinator runs it for you after an automatic merge into the Base Branch, documentation in Git needs no such step, and `closeout` checks that reintegration ran.
+
+Verify any required deployment. Automatic merge does not supply acceptance or deployment evidence. Once the result meets its completion criteria and you have accepted it, explicitly select `closeout` and identify the delivery.
 
 ```text
 Use closeout for this delivery.
