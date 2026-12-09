@@ -6,7 +6,7 @@ Run them after changing a skill they cover, and compare the answers with the **E
 
 | Set | Covers |
 | --- | --- |
-| [Delivery scenarios](delivery-scenarios.md) | `deliver-ticket`, `deliver-spec`, the reviewer and implementer roles inside a delivery |
+| [Delivery scenarios](delivery-scenarios.md) | `deliver-ticket`, `deliver-spec`, the reviewer and implementer roles inside a delivery, `setup-federated-workflow` and Context Assembly for Document Hosts |
 | [Standalone scenarios](standalone-scenarios.md) | `code-review`, `implement`, `tdd`, `codebase-design`, `to-tickets`, `closeout`, `resolving-merge-conflicts` in a repository with no workflow configuration |
 | [Skill doctor scenarios](skill-doctor-scenarios.md) | `skill-doctor` checkups of a skill pack |
 | [Delivery history metrics](history/README.md) | Behavior in real Claude Code and Codex sessions over a time window, compared before and after a change |
