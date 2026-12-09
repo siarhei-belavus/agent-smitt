@@ -1,0 +1,79 @@
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_26ed6af8308bd8::t_0bd24a05593ef1 51,88,93,97,99
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_26ed6af8308bd8::t_a7143cbd5f60f2 36
+skills/engineering/closeout/SKILL.md
+  s_26ed6af8308bd8::t_936b44f7ab3405 21
+skills/engineering/closeout/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_26ed6af8308bd8::t_36975e4b6072fc 51,88,93,97,99
+skills/engineering/closeout/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_26ed6af8308bd8::t_247ee9c9697dc3 36
+skills/engineering/closeout/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_26ed6af8308bd8::t_34d7fdac00da07 112
+skills/engineering/closeout/references/bundled/reintegrate/SKILL.reference.md
+  s_26ed6af8308bd8::t_342bd3c4581024 34,36,42
+skills/engineering/deliver-spec/SKILL.md
+  s_26ed6af8308bd8::t_49543800cf34c1 96
+skills/engineering/deliver-spec/references/bundled/closeout/SKILL.reference.md
+  s_26ed6af8308bd8::t_488be7953f9ed6 21
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_26ed6af8308bd8::t_df31bd5a6e2558 51,88,93,97,99
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_26ed6af8308bd8::t_2aee6e0b1cd5d7 36
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_26ed6af8308bd8::t_1f4066a4561926 112
+skills/engineering/deliver-spec/references/bundled/reintegrate/SKILL.reference.md
+  s_26ed6af8308bd8::t_a34253f5a8f245 34,36,42
+skills/engineering/deliver-ticket/SKILL.md
+  s_26ed6af8308bd8::t_ab3f453c658f10 119,123
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_26ed6af8308bd8::t_c2ba9716ad3e34 51,88,93,97,99
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_26ed6af8308bd8::t_138d0a721e8c6d 36
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_26ed6af8308bd8::t_ac1ae29a61111a 112
+skills/engineering/deliver-ticket/references/bundled/reintegrate/SKILL.reference.md
+  s_26ed6af8308bd8::t_f7d52216dcf8a5 34,36,42
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_26ed6af8308bd8::t_d1e8f25ad2d8c8 51,88,93,97,99
+skills/engineering/federated-workflow/PLANNING-ARTIFACTS.md
+  s_26ed6af8308bd8::t_52e6d635ce74a7 36
+skills/engineering/federated-workflow/PROVIDER-BINDINGS.md
+  s_26ed6af8308bd8::t_0860c35241e302 112
+skills/engineering/reintegrate/SKILL.md
+  s_26ed6af8308bd8::t_3e368b168e00f6 34,36,42
+skills/engineering/reintegrate/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_26ed6af8308bd8::t_40123046859ac3 51,88,93,97,99
+skills/engineering/reintegrate/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_26ed6af8308bd8::t_a1b6445b70b2fd 36
+skills/engineering/reintegrate/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_26ed6af8308bd8::t_5b68a5f1b74744 112
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_26ed6af8308bd8::t_a304b376e611ac 51,88,93,97,99
+skills/engineering/review-feedback/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_26ed6af8308bd8::t_306258dc5f1d71 36
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_26ed6af8308bd8::t_8011ad369cae0e 112
+skills/engineering/to-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_26ed6af8308bd8::t_7c39793b293047 36
+skills/engineering/to-tickets/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_26ed6af8308bd8::t_34fd044c8e99b1 36
+skills/engineering/triage/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_26ed6af8308bd8::t_6cdb4eb84f8208 36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f091ad10d1d23da96b8505ea4b0dd8a082dac434",
+  "prompts": {},
+  "sessions": {
+    "s_26ed6af8308bd8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_26ed6af8308bd8",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
