@@ -1,0 +1,123 @@
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_e4f604a84cceeb::t_77d147f07211fb 3,14,33,46,61
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e4f604a84cceeb::t_9328cf554ba608 30,46
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_e4f604a84cceeb::t_c6429a84ab7840 7
+skills/engineering/code-review/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_e4f604a84cceeb::t_b996f6941f86d7 10
+skills/engineering/code-review/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_e4f604a84cceeb::t_ba5a6f8976b3d6 3,14,33,46,61
+skills/engineering/code-review/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e4f604a84cceeb::t_e4abf09751526a 9,11,19,30,47-49,60,72-74,88,90,114,116,118
+skills/engineering/codebase-design/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_e4f604a84cceeb::t_e7b47da8fd7da9 3,14,33,46,61
+skills/engineering/deliver-spec/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_e4f604a84cceeb::t_33dfcdb827a941 10
+skills/engineering/deliver-spec/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_e4f604a84cceeb::t_f93961b6255b93 3,14,33,46,61
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e4f604a84cceeb::t_43a60142739f9e 30,46
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_e4f604a84cceeb::t_94ba0827fff4f6 7
+skills/engineering/deliver-spec/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e4f604a84cceeb::t_a34ca69272b732 9,11,19,30,47-49,60,72-74,88,90,114,116,118
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_e4f604a84cceeb::t_98f358d24cf787 10
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_e4f604a84cceeb::t_1eb3aefb1ca4f5 3,14,33,46,61
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e4f604a84cceeb::t_7d85575d84ad24 30,46
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_e4f604a84cceeb::t_4561406f629866 7
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e4f604a84cceeb::t_b48d07c9a01866 9,11,19,30,47-49,60,72-74,88,90,114,116,118
+skills/engineering/domain-modeling/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_e4f604a84cceeb::t_eca82ac44063f0 3,14,33,46,61
+skills/engineering/federated-workflow/CONTEXT-PACK.md
+  s_e4f604a84cceeb::t_1fefc81bd34caf 10
+skills/engineering/federated-workflow/DOMAIN-ORIENTATION.md
+  s_e4f604a84cceeb::t_597dfe9bf24fd7 3,14,33,46,61
+skills/engineering/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e4f604a84cceeb::t_32df03214bd9eb 30,46
+skills/engineering/federated-workflow/PROVIDER-BINDINGS.md
+  s_e4f604a84cceeb::t_c99384585115e1 5,49,55-56,65,78,84-86,94
+skills/engineering/federated-workflow/PROVIDER-CONCEPTS.md
+  s_e4f604a84cceeb::t_b9094fdab4c33e 7
+skills/engineering/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e4f604a84cceeb::t_63a6e331d1512a 9,11,19,30,47-49,60,72-74,88,90,114,116,118
+skills/engineering/implement/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_e4f604a84cceeb::t_87ee4a4499ab31 10
+skills/engineering/implement/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_e4f604a84cceeb::t_ded916d8d51d46 3,14,33,46,61
+skills/engineering/implement/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_e4f604a84cceeb::t_dd311b8296c1ec 7
+skills/engineering/implement/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e4f604a84cceeb::t_ffd0f50b555f48 9,11,19,30,47-49,60,72-74,88,90,114,116,118
+skills/engineering/retro/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_e4f604a84cceeb::t_69ea656c9e1952 7
+skills/engineering/review-feedback/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_e4f604a84cceeb::t_0a93c458a645b5 3,14,33,46,61
+skills/engineering/review-feedback/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e4f604a84cceeb::t_3493f769dbf526 30,46
+skills/engineering/review-feedback/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_e4f604a84cceeb::t_247273f0f37e25 7
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_e4f604a84cceeb::t_3c0bc5cd61d94d 10
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_e4f604a84cceeb::t_d1099f902cc0f3 3,14,33,46,61
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_e4f604a84cceeb::t_c4a8bdd1302c0f 5,49,55-56,65,78,84-86,94
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_e4f604a84cceeb::t_e4a0990b7e490c 7
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e4f604a84cceeb::t_b731686bf04ddc 9,11,19,30,47-49,60,72-74,88,90,114,116,118
+skills/engineering/skill-doctor/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_e4f604a84cceeb::t_923186ff27cabe 7
+skills/engineering/to-spec/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_e4f604a84cceeb::t_b7bc7759b45b7d 10
+skills/engineering/to-spec/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_e4f604a84cceeb::t_0ce1e4143a92f5 3,14,33,46,61
+skills/engineering/to-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e4f604a84cceeb::t_0dc8b70167a04d 30,46
+skills/engineering/to-spec/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e4f604a84cceeb::t_198bc50d0b9433 9,11,19,30,47-49,60,72-74,88,90,114,116,118
+skills/engineering/to-tickets/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_e4f604a84cceeb::t_2b55175125d99a 10
+skills/engineering/to-tickets/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_e4f604a84cceeb::t_2be296b0910072 3,14,33,46,61
+skills/engineering/to-tickets/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e4f604a84cceeb::t_5ed943755bac76 30,46
+skills/engineering/to-tickets/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e4f604a84cceeb::t_beca6e0f1d5438 9,11,19,30,47-49,60,72-74,88,90,114,116,118
+skills/engineering/triage/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_e4f604a84cceeb::t_d9ef571ddfd402 10
+skills/engineering/triage/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_e4f604a84cceeb::t_4f32b79b645f64 3,14,33,46,61
+skills/engineering/triage/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e4f604a84cceeb::t_f4bea5adcb2ec7 30,46
+skills/engineering/triage/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e4f604a84cceeb::t_975af7bfa50699 9,11,19,30,47-49,60,72-74,88,90,114,116,118
+skills/engineering/wayfinder/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_e4f604a84cceeb::t_46c982b974fbb6 10
+skills/engineering/wayfinder/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_e4f604a84cceeb::t_0c4b14d25d15eb 3,14,33,46,61
+skills/engineering/wayfinder/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e4f604a84cceeb::t_5dea78ca16611a 9,11,19,30,47-49,60,72-74,88,90,114,116,118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ab4bcabc616372ca486897dc589d4de0569d5747",
+  "prompts": {},
+  "sessions": {
+    "s_e4f604a84cceeb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_e4f604a84cceeb",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
