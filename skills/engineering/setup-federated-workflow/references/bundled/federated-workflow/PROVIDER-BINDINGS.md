@@ -81,7 +81,7 @@ Unmarked content of a Canonical Source describes behavior merged to the Base Bra
 
 In Git the rule holds by construction: undelivered canonical changes stay on the delivery branch and merge with the code.
 
-A Document Host is a source Git does not manage, so two terms stand in for its branch and merge. A write to a Document Host is a **reconciliation** of the named sections with the delivery's accepted authority. **Reintegration** is the merge for a source Git does not manage: after the delivery's final proposals merge, it makes the planned content effective.
+A Document Host is a source Git does not manage. A write to a Document Host is a **reconciliation** of the named sections with the delivery's accepted authority. **Reintegration** is the merge for a source Git does not manage: after the delivery's final proposals merge, it makes the planned content effective.
 
 A binding may declare one planned marker: a form that marks undelivered content and carries the Work Tracker key of the delivery that will deliver it. Without a declared marker, the source is effective-only: nothing is written before merge, and reintegration performs the whole write. Where a marker is declared:
 

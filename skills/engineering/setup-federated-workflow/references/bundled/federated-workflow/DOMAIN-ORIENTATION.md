@@ -45,7 +45,7 @@ Use `Context Document` for a single-context repository. Use `Context Map` when m
 
 `None` is a valid value: a project without a Product Specification is complete. Always write it explicitly, as the section's only line. A repository whose Domain Orientation has no `## Product specification` section is not yet configured for it. Report that and point to setup instead of assuming that no specification exists. This stops only the preparation of a change to product behavior; other work continues with the notice. An existing required source that cannot be read is a context gap.
 
-Facts have one configured owner. Resolve overlaps between the Product Specification, `CONTEXT.md`, and ADRs through the mapping, never through competing formulations. The routing for `CONTEXT.md` and ADRs is unchanged.
+Facts have one configured owner. Resolve overlaps between the Product Specification, `CONTEXT.md`, and ADRs through the mapping, never through competing formulations.
 
 When `docs/agents/domain.md` contains `## Domain Federation`, read [domain federation configuration](DOMAIN-FEDERATION.md) before applying that section.
 
