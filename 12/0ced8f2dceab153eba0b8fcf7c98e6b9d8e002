@@ -1,0 +1,19 @@
+evals/document-host-scenarios.md
+  s_790d82614bab8b::t_1308007861507e 20,25,27,29,35,39-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "120ced8f2dceab153eba0b8fcf7c98e6b9d8e002",
+  "prompts": {},
+  "sessions": {
+    "s_790d82614bab8b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_790d82614bab8b",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
