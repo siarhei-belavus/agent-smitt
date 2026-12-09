@@ -26,6 +26,13 @@ REQUIRED_WORK_TRACKER_HEADINGS = (
     "## Workflow Identity permissions",
     "## Binding validation",
 )
+REQUIRED_DOCUMENT_HOST_HEADINGS = (
+    "## Binding",
+    "## Document operations",
+    "## Content format",
+    "## Workflow Identity permissions",
+    "## Binding validation",
+)
 
 
 def run(command: list[str], cwd: Path) -> subprocess.CompletedProcess[str]:
@@ -725,6 +732,78 @@ class ValidateFederationCliTests(unittest.TestCase):
             )
 
             self.assertEqual(0, result.returncode, result.stderr)
+
+
+class DocumentHostBindingTests(unittest.TestCase):
+    def validate_home(
+        self,
+        *,
+        headings: tuple[str, ...] | None = REQUIRED_DOCUMENT_HOST_HEADINGS,
+        indexed: bool = True,
+    ) -> subprocess.CompletedProcess[str]:
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            home = root / "home"
+            identity = ("home", "git@example.test:group/home.git", "main")
+            write_repository(home, *identity, role="Home", home=identity)
+            (home / "CONTEXT-MAP.md").write_text(
+                "# Map\n\n## Contexts\n\n- None.\n\n"
+                "## External Systems\n\n- None.\n\n"
+                "## Relationships\n\n- None.\n"
+            )
+            if headings is not None:
+                sections = "\n\n".join(
+                    f"{heading}\n\nProvider-specific instructions."
+                    for heading in headings
+                )
+                (home / "docs" / "agents" / "document-host-wiki.md").write_text(
+                    f"# Document Host: Wiki\n\n{sections}\n"
+                )
+            if indexed:
+                agents = home / "AGENTS.md"
+                agents.write_text(
+                    agents.read_text()
+                    + "\n### Document host\n\n"
+                    "See `docs/agents/document-host-wiki.md`.\n"
+                )
+            return run(
+                [sys.executable, str(SCRIPT), "--home", f"home={home}"],
+                root,
+            )
+
+    def test_accepts_an_indexed_well_formed_binding(self) -> None:
+        result = self.validate_home()
+
+        self.assertEqual(0, result.returncode, result.stderr)
+
+    def test_rejects_a_binding_missing_a_required_section(self) -> None:
+        for missing in REQUIRED_DOCUMENT_HOST_HEADINGS:
+            with self.subTest(missing=missing):
+                result = self.validate_home(
+                    headings=tuple(
+                        h for h in REQUIRED_DOCUMENT_HOST_HEADINGS if h != missing
+                    )
+                )
+
+                self.assertNotEqual(0, result.returncode)
+                self.assertIn("document-host-wiki.md", result.stderr)
+                self.assertIn(f"is missing {missing}", result.stderr)
+
+    def test_rejects_a_binding_that_repository_instructions_do_not_index(
+        self,
+    ) -> None:
+        result = self.validate_home(indexed=False)
+
+        self.assertNotEqual(0, result.returncode)
+        self.assertIn(
+            "AGENTS.md does not index docs/agents/document-host-wiki.md",
+            result.stderr,
+        )
+
+    def test_passes_unchanged_without_a_document_host_binding(self) -> None:
+        result = self.validate_home(headings=None, indexed=False)
+
+        self.assertEqual(0, result.returncode, result.stderr)
 
 
 if __name__ == "__main__":

@@ -33,6 +33,13 @@ WORK_TRACKER_HEADINGS = (
     "## Workflow Identity permissions",
     "## Binding validation",
 )
+DOCUMENT_HOST_HEADINGS = (
+    "## Binding",
+    "## Document operations",
+    "## Content format",
+    "## Workflow Identity permissions",
+    "## Binding validation",
+)
 MAP_HEADINGS = ("## Contexts", "## External Systems", "## Relationships")
 LOCAL_PATH = re.compile(r"(?:/Users/|/home/|[A-Za-z]:\\\\)")
 FIELD = r"(?m)^-\s+{label}:\s+`([^`]+)`\s*$"
@@ -149,7 +156,9 @@ def load_repository(
         if pointer not in agents:
             errors.append(f"{declared_id} AGENTS.md does not index {pointer}")
 
-    persisted = "\n".join((agents, code_host, domain))
+    document_hosts = validate_document_hosts(declared_id, path, agents, errors)
+
+    persisted = "\n".join((agents, code_host, domain, document_hosts))
     if LOCAL_PATH.search(persisted):
         errors.append(f"{declared_id} configuration contains a machine-local path")
     return Repository(
@@ -162,6 +171,26 @@ def load_repository(
         home_remote,
         home_branch,
     )
+
+
+def validate_document_hosts(
+    repository_id: str,
+    path: Path,
+    agents: str,
+    errors: list[str],
+) -> str:
+    """Check every Document Host binding the repository owns; return its text."""
+    texts: list[str] = []
+    for binding in sorted((path / "docs" / "agents").glob("document-host-*.md")):
+        text = read(binding, errors)
+        texts.append(text)
+        if not any(line.startswith("# Document Host:") for line in text.splitlines()):
+            errors.append(f"{binding} is missing # Document Host: <provider>")
+        require_markers(text, DOCUMENT_HOST_HEADINGS, binding, errors)
+        pointer = f"docs/agents/{binding.name}"
+        if pointer not in agents:
+            errors.append(f"{repository_id} AGENTS.md does not index {pointer}")
+    return "\n".join(texts)
 
 
 def validate_ticket_origin(
