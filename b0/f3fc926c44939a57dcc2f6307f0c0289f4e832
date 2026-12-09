@@ -1,0 +1,53 @@
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_758ec21ceab80e::t_5f5e857ae91d65 30
+skills/engineering/code-review/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_758ec21ceab80e::t_c304c572899dfe 72,74,116
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_758ec21ceab80e::t_c77641cac477bf 30
+skills/engineering/deliver-spec/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_758ec21ceab80e::t_98a4a6771fb773 72,74,116
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_758ec21ceab80e::t_f4852ebb690b46 30
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_758ec21ceab80e::t_37d23ce8ead9c6 72,74,116
+skills/engineering/federated-workflow/PLANNING-ARTIFACTS.md
+  s_758ec21ceab80e::t_c9ae3c01bf6844 30
+skills/engineering/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_758ec21ceab80e::t_7fbe384cf7d7a2 72,74,116
+skills/engineering/implement/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_758ec21ceab80e::t_af3f79b60c77f0 72,74,116
+skills/engineering/review-feedback/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_758ec21ceab80e::t_1bfb1f0e1158ad 30
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_758ec21ceab80e::t_6122e1d51973bd 72,74,116
+skills/engineering/to-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_758ec21ceab80e::t_61b212755c4860 30
+skills/engineering/to-spec/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_758ec21ceab80e::t_26c23c7e902022 72,74,116
+skills/engineering/to-tickets/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_758ec21ceab80e::t_fbd8c45ef71184 30
+skills/engineering/to-tickets/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_758ec21ceab80e::t_9f4836b6e549ba 72,74,116
+skills/engineering/triage/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_758ec21ceab80e::t_7fd3c68a6e0ef2 30
+skills/engineering/triage/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_758ec21ceab80e::t_4998fa72fe7b8a 72,74,116
+skills/engineering/wayfinder/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_758ec21ceab80e::t_4dd48561546921 72,74,116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b0f3fc926c44939a57dcc2f6307f0c0289f4e832",
+  "prompts": {},
+  "sessions": {
+    "s_758ec21ceab80e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_758ec21ceab80e",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
