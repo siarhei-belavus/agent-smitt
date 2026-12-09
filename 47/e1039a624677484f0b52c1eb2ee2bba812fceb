@@ -1,0 +1,21 @@
+AGENTS.md
+  s_6d5d457af0a84b::t_bbc1bd5331f870 28-33
+docs/agents/code-host.md
+  s_6d5d457af0a84b::t_c3634a46646a4b 1-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "47e1039a624677484f0b52c1eb2ee2bba812fceb",
+  "prompts": {},
+  "sessions": {
+    "s_6d5d457af0a84b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_6d5d457af0a84b",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
