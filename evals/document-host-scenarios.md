@@ -34,12 +34,12 @@ Each scenario states its own repositories and bindings. The answer names the fil
 
 8. `/deliver-ticket PROJ-12` starts in a federation whose Ticket Origin Repository is `portal`. Among its bindings, `portal`'s `AGENTS.md` indexes `docs/agents/issue-tracker.md` and `docs/agents/document-host-wiki.md`. Which binding paths does the coordinator pass to the Context Assembly Agent?
    **Expected:** the Work Tracker binding and every Document Host binding that `portal`'s instructions index, here `docs/agents/document-host-wiki.md`, with the assembly contract by path, which the coordinator does not read. The ticket body comes from the returned pack.
-9. Context Scope names `wiki:page-42` with baseline version 7, and the `wiki` binding was supplied. The read returns version 9, which adds an unrelated section and still agrees with the change the ticket carries.
-   **Expected:** record the permanent reference, version 9, and the acquisition time, keep the content in a linked file, and say in the assessment and index that version 9 differs from baseline 7. The result is `Complete`. Remaining drift is reconciled when the delivery writes its canonical change.
-10. Same, but version 9 changes the page so that it says the opposite of what the ticket's criteria require.
-    **Expected:** what changed since the baseline contradicts the change the artifact carries, so the result is `Ambiguous` and the work returns to preparation.
-11. Same, but the only difference in version 9 is content carrying the binding's declared planned marker with another delivery's key, and that content contradicts the ticket.
-    **Expected:** marked content is undelivered work and never current behavior, so it does not contradict the artifact. Record the difference; the result is `Complete`.
+9. Context Scope names `wiki:page-42` with baseline version 7, and the `wiki` binding was supplied. The ticket changes the refund window from 14 to 30 days, and its criteria require a receipt for every refund. The read returns version 9, which states a 14-day refund window and requires a receipt for every refund.
+   **Expected:** record the permanent reference, version 9, and the acquisition time, keep the content in a linked file, and say in the assessment and index that version 9 differs from baseline 7. The 14-day window is content the ticket itself changes, so it is expected to differ, and the rest agrees with the ticket. The result is `Complete`. Remaining drift is reconciled when the delivery writes its canonical change.
+10. Same, but version 9 states that refunds need no receipt.
+    **Expected:** the version read contradicts the ticket's receipt requirement in content the ticket does not itself change, so the result is `Ambiguous` and the work returns to preparation.
+11. Same as 9, but version 9 also has a section carrying the binding's declared planned marker with another delivery's key, which states that refunds need no receipt.
+    **Expected:** marked content is undelivered work and never current behavior, so it does not contradict the ticket. Record the difference from the baseline; the result is `Complete`.
 12. Context Scope names `wiki:page-42`. The binding says the version is obtainable, but the read returns content without a version. An attachment the binding attaches also failed to download.
     **Expected:** the result is `Incomplete`, and the diagnostic names the missing version. The failed attachment is recorded in the pack; on its own it would not change the result.
 13. Context Scope names `figma:file-7`, but no Document Host binding with the ID `figma` was supplied.
