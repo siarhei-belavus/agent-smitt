@@ -1,0 +1,27 @@
+evals/delivery-scenarios.md
+  s_8bb960cfa38b1b::t_f71b892df7fa20 103-105
+evals/results/2026-12-09-harness-unhobbling.md
+  s_8bb960cfa38b1b::t_95e5ecf3a1f0cf 12,14-18
+skills/engineering/code-review/STANDARDS-REVIEWER.md
+  s_8bb960cfa38b1b::t_ec8d0f1aa46957 13
+skills/engineering/deliver-ticket/SKILL.md
+  s_8bb960cfa38b1b::t_c2ca54b7526b54 19
+skills/engineering/implement/SKILL.md
+  s_8bb960cfa38b1b::t_9ee86889d5b6e8 73-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c4137a60d58d166174324c7fde2fd63fde032b31",
+  "prompts": {},
+  "sessions": {
+    "s_8bb960cfa38b1b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_8bb960cfa38b1b",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
