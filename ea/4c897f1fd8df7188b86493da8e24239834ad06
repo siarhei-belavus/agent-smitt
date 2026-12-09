@@ -1,0 +1,21 @@
+docs/installation.md
+  s_4549f43cca9fbb::t_500563e0d1fd13 64
+docs/workflow.md
+  s_4549f43cca9fbb::t_a01333e1a73aa3 25,34-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ea4c897f1fd8df7188b86493da8e24239834ad06",
+  "prompts": {},
+  "sessions": {
+    "s_4549f43cca9fbb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_4549f43cca9fbb",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
