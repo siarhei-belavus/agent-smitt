@@ -1,0 +1,111 @@
+docs/workflow.md
+  s_9c0ee44f4f79af::t_48d5cca62b9705 90,136,138,141
+evals/delivery-scenarios.md
+  s_9c0ee44f4f79af::t_36e6d8164fb8ab 25,76,90,97-103
+evals/results/2026-12-09-harness-unhobbling.md
+  s_9c0ee44f4f79af::t_b27bf8abd07e69 1-27
+evals/standalone-scenarios.md
+  s_9c0ee44f4f79af::t_6527f5ba87ca20 18
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/EVIDENCE.md
+  s_9c0ee44f4f79af::t_17218d659188d4 25,39-43
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_9c0ee44f4f79af::t_5221ba900d6090 47,49
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_9c0ee44f4f79af::t_3814c4b73f96e6 19
+skills/engineering/code-review/REVIEWER-CONTRACT.md
+  s_9c0ee44f4f79af::t_74d385cd1c150d 11
+skills/engineering/code-review/SKILL.md
+  s_9c0ee44f4f79af::t_1b214e591f97c2 55
+skills/engineering/code-review/STANDARDS-REVIEWER.md
+  s_9c0ee44f4f79af::t_c1ee75399fb981 13
+skills/engineering/code-review/references/bundled/federated-workflow/EVIDENCE.md
+  s_9c0ee44f4f79af::t_7c63b3c1f94739 25,39-43
+skills/engineering/deliver-spec/CORRECTIONS.md
+  s_9c0ee44f4f79af::t_c6bf917f2a1e6e 24,38-40
+skills/engineering/deliver-spec/SKILL.md
+  s_9c0ee44f4f79af::t_b3a2b0e0ef71b9 46,86,94
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/HUMAN-BOUNDARY.md
+  s_9c0ee44f4f79af::t_e80b42336c6715 8
+skills/engineering/deliver-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_9c0ee44f4f79af::t_e898df31a3fbde 25,39-43
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_9c0ee44f4f79af::t_6f0e292d27c7a2 47,49
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_9c0ee44f4f79af::t_1d8a80af7e8338 19
+skills/engineering/deliver-ticket/HUMAN-BOUNDARY.md
+  s_9c0ee44f4f79af::t_d477113ab1319b 8
+skills/engineering/deliver-ticket/SKILL.md
+  s_9c0ee44f4f79af::t_3e28fcc8c8823d 16,95,111
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/EVIDENCE.md
+  s_9c0ee44f4f79af::t_8764e203c9a249 25,39-43
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_9c0ee44f4f79af::t_048c76ca373cbf 47,49
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_9c0ee44f4f79af::t_08f35ac87d8fca 19
+skills/engineering/federated-workflow/EVIDENCE.md
+  s_9c0ee44f4f79af::t_6657d88f7a500c 25,39-43
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_9c0ee44f4f79af::t_39cbd425bb8f6b 47,49
+skills/engineering/federated-workflow/PROVIDER-CONCEPTS.md
+  s_9c0ee44f4f79af::t_b8b8c4e612e97b 19
+skills/engineering/implement/SKILL.md
+  s_9c0ee44f4f79af::t_15818a7cd8613d 73-75
+skills/engineering/implement/STANDALONE.md
+  s_9c0ee44f4f79af::t_a615b6c165bee6 15
+skills/engineering/implement/references/bundled/federated-workflow/EVIDENCE.md
+  s_9c0ee44f4f79af::t_0c958ef75ff2b0 25,39-43
+skills/engineering/implement/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_9c0ee44f4f79af::t_e2ca3caae50d84 19
+skills/engineering/retro/SKILL.md
+  s_9c0ee44f4f79af::t_2d3272a2abbb4d 29
+skills/engineering/retro/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_9c0ee44f4f79af::t_042599eb203315 19
+skills/engineering/review-feedback/references/bundled/federated-workflow/EVIDENCE.md
+  s_9c0ee44f4f79af::t_49689a4a92e196 25,39-43
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_9c0ee44f4f79af::t_4bf8ec95bf723c 47,49
+skills/engineering/review-feedback/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_9c0ee44f4f79af::t_eec8c33f13c285 19
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/EVIDENCE.md
+  s_9c0ee44f4f79af::t_de0cd9fd36f55a 25,39-43
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_9c0ee44f4f79af::t_650ff45f66fadd 19
+skills/engineering/skill-doctor/HISTORY.md
+  s_9c0ee44f4f79af::t_015c458e922897 13
+skills/engineering/skill-doctor/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_9c0ee44f4f79af::t_7878fee4778bd2 19
+skills/engineering/skill-doctor/references/bundled/writing-for-agents/SKILL.reference.md
+  s_9c0ee44f4f79af::t_9303f8f370205a 100
+skills/engineering/to-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_9c0ee44f4f79af::t_c122fbddf8bece 25,39-43
+skills/engineering/to-tickets/SKILL.md
+  s_9c0ee44f4f79af::t_aac5039a9a8d23 79
+skills/engineering/to-tickets/references/bundled/federated-workflow/EVIDENCE.md
+  s_9c0ee44f4f79af::t_e27556356ad603 25,39-43
+skills/engineering/triage/references/bundled/federated-workflow/EVIDENCE.md
+  s_9c0ee44f4f79af::t_2ce380ce585123 25,39-43
+skills/engineering/wayfinder/SKILL.md
+  s_9c0ee44f4f79af::t_42609a367a7348 130-133
+skills/engineering/wayfinder/references/bundled/federated-workflow/EVIDENCE.md
+  s_9c0ee44f4f79af::t_a6d215785378e8 25,39-43
+skills/productivity/grilling/SKILL.md
+  s_9c0ee44f4f79af::t_90a8887cc828a6 26
+skills/productivity/writing-for-agents/SKILL.md
+  s_9c0ee44f4f79af::t_3f11d1067a3e8d 100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4839421d9fa1ded417c552b2c8c9ad5131feb459",
+  "prompts": {},
+  "sessions": {
+    "s_9c0ee44f4f79af": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_9c0ee44f4f79af",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
