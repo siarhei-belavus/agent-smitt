@@ -22,7 +22,7 @@ Setup supports three operations:
 | Establish Domain Federation | Several repositories share domain responsibilities and need one canonical context map. |
 | Join Domain Federation | One repository needs to join an existing federation. |
 
-The Code Host owns revisions and PRs or MRs. The Work Tracker owns planning artifacts, tickets, dependencies, claims, and workflow state. They can be different services. A Ticket Origin Repository owns the tracker binding for its tickets. Setup asks you to confirm that role rather than inferring it from Git remotes.
+The Code Host owns revisions and PRs or MRs. The Work Tracker owns planning artifacts, tickets, dependencies, claims, and workflow state. They can be different services. An optional Document Host, such as Confluence or Figma, holds maintained documents outside Git, such as a product specification. A Ticket Origin Repository owns the tracker and Document Host bindings for its tickets. Setup asks you to confirm that role rather than inferring it from Git remotes.
 
 Setup researches existing code, documentation, provider capabilities, and configuration. It presents the proposed mappings for confirmation, then drafts the complete file changes for a second confirmation before applying them. It validates the result and leaves the changes uncommitted.
 
@@ -31,7 +31,8 @@ Setup researches existing code, documentation, provider capabilities, and config
 | `docs/agents/code-host.md` | Repository identity, base branch, publication, review operations, and provider validation. |
 | `docs/agents/issue-tracker.md` | Tracker operations, artifact mapping, context acquisition, claims, and delivery selection. Only Ticket Origins own this binding. |
 | `docs/agents/triage-labels.md` | Mapping of workflow roles such as `ready-for-agent` to provider labels. Only Ticket Origins own this binding. |
-| `docs/agents/domain.md` | Routes domain sources and architecture decisions. Contains the federation binding when applicable. |
+| `docs/agents/document-host-<id>.md` | How to locate, read, and write documents on one Document Host, and what acquisition attaches. Only Ticket Origins whose project keeps documents outside Git own one. |
+| `docs/agents/domain.md` | Routes domain sources, architecture decisions, and the product specification, or records that none exists. Contains the federation binding when applicable. |
 | `AGENTS.md` or `CLAUDE.md` | Points the agent to the bindings that this repository owns. |
 
 For a federation, one Home repository owns the Federated Context Map and federation-wide architecture decisions. Each context has exactly one owner. Other repositories can participate in that context without copying its glossary. Members and Home record the same portable Home identity. Local checkout paths stay out of durable configuration.
