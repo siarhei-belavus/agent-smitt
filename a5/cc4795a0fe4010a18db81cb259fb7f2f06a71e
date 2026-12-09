@@ -1,0 +1,45 @@
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_cef56cdcfe3b9a::t_66892f42bc86e5 61
+skills/engineering/code-review/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_cef56cdcfe3b9a::t_ae9d93951df0e6 61
+skills/engineering/codebase-design/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_cef56cdcfe3b9a::t_3bc83d291312b1 61
+skills/engineering/deliver-spec/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_cef56cdcfe3b9a::t_9f8d3d6f172c58 61
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_cef56cdcfe3b9a::t_37779b65078a44 61
+skills/engineering/domain-modeling/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_cef56cdcfe3b9a::t_379f9804f84966 61
+skills/engineering/federated-workflow/DOMAIN-ORIENTATION.md
+  s_cef56cdcfe3b9a::t_360d028363de81 61
+skills/engineering/implement/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_cef56cdcfe3b9a::t_e062268c83afcd 61
+skills/engineering/review-feedback/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_cef56cdcfe3b9a::t_d72fe969c58c5d 61
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_cef56cdcfe3b9a::t_31dfbc49acb174 61
+skills/engineering/to-spec/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_cef56cdcfe3b9a::t_504b2254f1b80c 61
+skills/engineering/to-tickets/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_cef56cdcfe3b9a::t_c1e688b004d15e 61
+skills/engineering/triage/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_cef56cdcfe3b9a::t_1c2b6d95a61577 61
+skills/engineering/wayfinder/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_cef56cdcfe3b9a::t_68e35f4306b56f 61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a5cc4795a0fe4010a18db81cb259fb7f2f06a71e",
+  "prompts": {},
+  "sessions": {
+    "s_cef56cdcfe3b9a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_cef56cdcfe3b9a",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
