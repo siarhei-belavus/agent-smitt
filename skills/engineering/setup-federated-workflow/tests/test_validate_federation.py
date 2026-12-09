@@ -900,20 +900,22 @@ class DocumentHostBindingTests(unittest.TestCase):
     def test_rejects_a_product_specification_host_without_a_binding(
         self,
     ) -> None:
-        result = self.validate_home(
-            document_host=document_host_binding(),
-            product_specification=(
-                "- Design: `figma:file-7`; required when a change alters "
-                "the checkout screens."
-            ),
-        )
+        for locator in ("figma:file-7", "figma:Product Space/Checkout"):
+            with self.subTest(locator=locator):
+                result = self.validate_home(
+                    document_host=document_host_binding(),
+                    product_specification=(
+                        f"- Design: `{locator}`; required when a change "
+                        "alters the checkout screens."
+                    ),
+                )
 
-        self.assertNotEqual(0, result.returncode)
-        self.assertIn(
-            "home Product specification names Document Host ID figma, "
-            "which no confirmed Ticket Origin binds",
-            result.stderr,
-        )
+                self.assertNotEqual(0, result.returncode)
+                self.assertIn(
+                    "home Product specification names Document Host ID "
+                    "figma, which no confirmed Ticket Origin binds",
+                    result.stderr,
+                )
 
     def test_rejects_a_machine_local_path_and_names_the_binding(self) -> None:
         result = self.validate_home(

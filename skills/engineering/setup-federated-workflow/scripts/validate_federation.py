@@ -49,7 +49,7 @@ MAP_REPOSITORY = re.compile(
 )
 CONTEXT_POINTER = re.compile(r"\[[^\]]+\]\(([^():\s]+):([^)\s]+)\)")
 DOCUMENT_HOST_POINTER = re.compile(r"docs/agents/document-host-[^`\s)]+\.md")
-DOCUMENT_HOST_LOCATOR = re.compile(r"`([A-Za-z0-9._-]+):[^`\s]+`")
+DOCUMENT_HOST_LOCATOR = re.compile(r"`([A-Za-z0-9._-]+):[^`]+`")
 
 
 @dataclass(frozen=True)
@@ -62,7 +62,7 @@ class Repository:
     home_id: str
     home_remote: str
     home_branch: str
-    document_host_ids: frozenset[str]
+    product_specification_hosts: frozenset[str]
 
 
 def parse_location(value: str) -> tuple[str, Path]:
@@ -327,7 +327,7 @@ def validate(arguments: argparse.Namespace) -> list[str]:
         for binding in document_host_bindings(repositories[repository_id].path)
     }
     for repository_id, repository in repositories.items():
-        for document_host_id in sorted(repository.document_host_ids - bound):
+        for document_host_id in sorted(repository.product_specification_hosts - bound):
             errors.append(
                 f"{repository_id} Product specification names Document Host ID "
                 f"{document_host_id}, which no confirmed Ticket Origin binds"
