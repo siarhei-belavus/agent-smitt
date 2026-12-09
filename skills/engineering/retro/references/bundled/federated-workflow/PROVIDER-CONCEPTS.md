@@ -16,4 +16,4 @@ The **Delivery frontier** is the binding-defined ordered set of tickets currentl
 
 Repository-owned bindings under `docs/agents/` define every provider operation. Use them instead of inferring a provider from a Git remote or checkout layout.
 
-A provider response proves transport, not state. Read the current state immediately before a decision that depends on it, and read every mutation back before building on it. After an uncertain write, read the state before retrying.
+Read the current state immediately before a decision that depends on it. Read a mutation back before building on it when another actor can change that state concurrently, as with claims, routing, merges, and branch publication, or when the response does not show the resulting state; a response that returns the resulting state is its read-back. A record that later sessions recover from is read back as its record contract says. After an uncertain write, read the state before retrying.

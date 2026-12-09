@@ -70,7 +70,8 @@ Return one **Repository Delivery result** for each writable entry with:
 - Clean delivery state;
 - focused commits;
 - acceptance scenarios with their mapped tests or Validation Obligations;
-- repository validation commands, outcomes, per-test-file counts, and limitations; and
-- remaining blockers or Material contradiction details.
+- repository validation commands, outcomes, per-test-file counts, and limitations;
+- remaining blockers or Material contradiction details; and
+- workflow friction: instructions, tools, access, or environment problems that cost you work or forced a workaround, with evidence.
 
 **Complete when:** every authorized Repository Delivery satisfies its assignment's completion requirements and the requested result has been returned.
