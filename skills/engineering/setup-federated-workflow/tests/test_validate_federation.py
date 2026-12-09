@@ -64,7 +64,7 @@ def run_setup(
 
 
 def document_host_binding(
-    document_host_id: str = "wiki",
+    document_host_id: str | None = "wiki",
     *,
     title: str = "# Document Host: Wiki",
     headings: tuple[str, ...] = REQUIRED_DOCUMENT_HOST_HEADINGS,
@@ -73,7 +73,12 @@ def document_host_binding(
     sections = "\n\n".join(
         f"{heading}\n\n"
         + (
-            f"- Document Host ID: `{document_host_id}`\n- Provider: Wiki"
+            (
+                f"- Document Host ID: `{document_host_id}`\n"
+                if document_host_id is not None
+                else ""
+            )
+            + "- Provider: Wiki"
             if heading == "## Binding"
             else section_content
         )
@@ -96,6 +101,7 @@ def write_repository(
     document_host: str | None = None,
     document_host_key: str = "wiki",
     document_host_indexed: bool = True,
+    product_specification: str | None = None,
 ) -> None:
     root.mkdir()
     run_setup(["git", "init", "-b", base_branch], root)
@@ -140,6 +146,11 @@ def write_repository(
         f"- Home Repository ID: `{home_id}`\n"
         f"- Home Remote: `{home_remote}`\n"
         f"- Home Base Branch: `{home_branch}`\n"
+        + (
+            f"\n## Product specification\n\n{product_specification}\n"
+            if product_specification is not None
+            else ""
+        )
     )
     if ticket_origin:
         work_tracker_sections = "\n\n".join(
@@ -859,6 +870,48 @@ class DocumentHostBindingTests(unittest.TestCase):
         self.assertIn(
             "document-host-wiki.md records Document Host ID confluence, "
             "not its file key wiki",
+            result.stderr,
+        )
+
+    def test_rejects_a_binding_without_its_document_host_id(self) -> None:
+        result = self.validate_home(
+            document_host=document_host_binding(None)
+        )
+
+        self.assertNotEqual(0, result.returncode)
+        self.assertIn(
+            "document-host-wiki.md has no Document Host ID binding",
+            result.stderr,
+        )
+
+    def test_accepts_product_specification_locators_that_resolve(self) -> None:
+        result = self.validate_home(
+            document_host=document_host_binding(),
+            product_specification=(
+                "- Checkout: `wiki:page-10` and its descendants; "
+                "required when a change alters checkout behavior.\n"
+                "- Refunds: `docs/product/refunds/`; "
+                "required when a change alters refunds."
+            ),
+        )
+
+        self.assertEqual(0, result.returncode, result.stderr)
+
+    def test_rejects_a_product_specification_host_without_a_binding(
+        self,
+    ) -> None:
+        result = self.validate_home(
+            document_host=document_host_binding(),
+            product_specification=(
+                "- Design: `figma:file-7`; required when a change alters "
+                "the checkout screens."
+            ),
+        )
+
+        self.assertNotEqual(0, result.returncode)
+        self.assertIn(
+            "home Product specification names Document Host ID figma, "
+            "which no confirmed Ticket Origin binds",
             result.stderr,
         )
 

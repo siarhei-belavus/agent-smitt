@@ -49,6 +49,7 @@ MAP_REPOSITORY = re.compile(
 )
 CONTEXT_POINTER = re.compile(r"\[[^\]]+\]\(([^():\s]+):([^)\s]+)\)")
 DOCUMENT_HOST_POINTER = re.compile(r"docs/agents/document-host-[^`\s)]+\.md")
+DOCUMENT_HOST_LOCATOR = re.compile(r"`([A-Za-z0-9._-]+):[^`\s]+`")
 
 
 @dataclass(frozen=True)
@@ -61,6 +62,7 @@ class Repository:
     home_id: str
     home_remote: str
     home_branch: str
+    document_host_ids: frozenset[str]
 
 
 def parse_location(value: str) -> tuple[str, Path]:
@@ -169,7 +171,16 @@ def load_repository(
         home_id,
         home_remote,
         home_branch,
+        product_specification_hosts(domain),
     )
+
+
+def product_specification_hosts(domain: str) -> frozenset[str]:
+    """Return the Document Host IDs that `## Product specification` names."""
+    section = re.search(r"(?ms)^## Product specification\s*$(.*?)(?=^## |\Z)", domain)
+    if not section:
+        return frozenset()
+    return frozenset(DOCUMENT_HOST_LOCATOR.findall(section.group(1)))
 
 
 def document_host_bindings(path: Path) -> list[Path]:
@@ -309,6 +320,18 @@ def validate(arguments: argparse.Namespace) -> list[str]:
             home.base_branch,
         ):
             errors.append(f"{repository_id} Home identity is not portable and exact")
+
+    bound = {
+        binding.stem.removeprefix("document-host-")
+        for repository_id in ticket_origins
+        for binding in document_host_bindings(repositories[repository_id].path)
+    }
+    for repository_id, repository in repositories.items():
+        for document_host_id in sorted(repository.document_host_ids - bound):
+            errors.append(
+                f"{repository_id} Product specification names Document Host ID "
+                f"{document_host_id}, which no confirmed Ticket Origin binds"
+            )
 
     map_path = home.path / "CONTEXT-MAP.md"
     context_map = read(map_path, errors)
