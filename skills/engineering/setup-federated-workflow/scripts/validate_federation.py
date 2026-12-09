@@ -48,6 +48,7 @@ MAP_REPOSITORY = re.compile(
     r"Remote:\s+`([^`]+)`;\s+Base Branch:\s+`([^`]+)`\."
 )
 CONTEXT_POINTER = re.compile(r"\[[^\]]+\]\(([^():\s]+):([^)\s]+)\)")
+DOCUMENT_HOST_POINTER = re.compile(r"docs/agents/document-host-[^`\s)]+\.md")
 
 
 @dataclass(frozen=True)
@@ -156,9 +157,7 @@ def load_repository(
         if pointer not in agents:
             errors.append(f"{declared_id} AGENTS.md does not index {pointer}")
 
-    document_hosts = validate_document_hosts(declared_id, path, agents, errors)
-
-    persisted = "\n".join((agents, code_host, domain, document_hosts))
+    persisted = "\n".join((agents, code_host, domain))
     if LOCAL_PATH.search(persisted):
         errors.append(f"{declared_id} configuration contains a machine-local path")
     return Repository(
@@ -173,24 +172,35 @@ def load_repository(
     )
 
 
+def document_host_bindings(path: Path) -> list[Path]:
+    return sorted((path / "docs" / "agents").glob("document-host-*.md"))
+
+
 def validate_document_hosts(
-    repository_id: str,
-    path: Path,
+    repository: Repository,
     agents: str,
     errors: list[str],
-) -> str:
-    """Check every Document Host binding the repository owns; return its text."""
-    texts: list[str] = []
-    for binding in sorted((path / "docs" / "agents").glob("document-host-*.md")):
+) -> None:
+    """Check every Document Host binding a Ticket Origin owns."""
+    for binding in document_host_bindings(repository.path):
         text = read(binding, errors)
-        texts.append(text)
         if not any(line.startswith("# Document Host:") for line in text.splitlines()):
             errors.append(f"{binding} is missing # Document Host: <provider>")
         require_markers(text, DOCUMENT_HOST_HEADINGS, binding, errors)
+        key = binding.stem.removeprefix("document-host-")
+        document_host_id = field(text, "Document Host ID", binding, errors)
+        if document_host_id and document_host_id != key:
+            errors.append(
+                f"{binding} records Document Host ID {document_host_id}, "
+                f"not its file key {key}"
+            )
         pointer = f"docs/agents/{binding.name}"
         if pointer not in agents:
-            errors.append(f"{repository_id} AGENTS.md does not index {pointer}")
-    return "\n".join(texts)
+            errors.append(
+                f"{repository.repository_id} AGENTS.md does not index {pointer}"
+            )
+        if LOCAL_PATH.search(text):
+            errors.append(f"{binding} contains a machine-local path")
 
 
 def validate_ticket_origin(
@@ -213,6 +223,7 @@ def validate_ticket_origin(
             errors.append(
                 f"{repository.repository_id} AGENTS.md does not index {pointer}"
             )
+    validate_document_hosts(repository, agents, errors)
     persisted = "\n".join((agents, tracker, read(labels_path, errors)))
     if LOCAL_PATH.search(persisted):
         errors.append(
@@ -271,11 +282,20 @@ def validate(arguments: argparse.Namespace) -> list[str]:
                     f"{repository_id} is not a confirmed Ticket Origin but "
                     f"AGENTS.md indexes {pointer}"
                 )
-        for forbidden in ("issue-tracker.md", "triage-labels.md"):
-            if (repository.path / "docs" / "agents" / forbidden).exists():
+        for pointer in sorted(set(DOCUMENT_HOST_POINTER.findall(agents))):
+            errors.append(
+                f"{repository_id} is not a confirmed Ticket Origin but "
+                f"AGENTS.md indexes {pointer}"
+            )
+        forbidden = ["issue-tracker.md", "triage-labels.md"]
+        forbidden += [
+            binding.name for binding in document_host_bindings(repository.path)
+        ]
+        for name in forbidden:
+            if (repository.path / "docs" / "agents" / name).exists():
                 errors.append(
                     f"{repository_id} is not a confirmed Ticket Origin and "
-                    f"must not own {forbidden}"
+                    f"must not own {name}"
                 )
 
     for repository_id in member_locations:

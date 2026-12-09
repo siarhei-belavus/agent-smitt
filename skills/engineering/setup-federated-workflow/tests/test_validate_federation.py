@@ -63,6 +63,25 @@ def run_setup(
     )
 
 
+def document_host_binding(
+    document_host_id: str = "wiki",
+    *,
+    title: str = "# Document Host: Wiki",
+    headings: tuple[str, ...] = REQUIRED_DOCUMENT_HOST_HEADINGS,
+    section_content: str = "Provider-specific instructions.",
+) -> str:
+    sections = "\n\n".join(
+        f"{heading}\n\n"
+        + (
+            f"- Document Host ID: `{document_host_id}`\n- Provider: Wiki"
+            if heading == "## Binding"
+            else section_content
+        )
+        for heading in headings
+    )
+    return f"{title}\n\n{sections}\n"
+
+
 def write_repository(
     root: Path,
     repository_id: str,
@@ -74,6 +93,9 @@ def write_repository(
     ticket_origin: bool = False,
     work_tracker_headings: tuple[str, ...] = REQUIRED_WORK_TRACKER_HEADINGS,
     work_tracker_section_content: str = "Provider-specific instructions.",
+    document_host: str | None = None,
+    document_host_key: str = "wiki",
+    document_host_indexed: bool = True,
 ) -> None:
     root.mkdir()
     run_setup(["git", "init", "-b", base_branch], root)
@@ -88,6 +110,12 @@ def write_repository(
             "\n### Issue tracker\n\nSee `docs/agents/issue-tracker.md`.\n"
             "\n### Triage labels\n\nSee `docs/agents/triage-labels.md`.\n"
             if ticket_origin
+            else ""
+        )
+        + (
+            "\n### Document host\n\n"
+            f"See `docs/agents/document-host-{document_host_key}.md`.\n"
+            if document_host is not None and document_host_indexed
             else ""
         )
     )
@@ -124,6 +152,10 @@ def write_repository(
         (root / "docs" / "agents" / "triage-labels.md").write_text(
             "# Routing Labels\n"
         )
+    if document_host is not None:
+        (
+            root / "docs" / "agents" / f"document-host-{document_host_key}.md"
+        ).write_text(document_host)
     run_setup(["git", "config", "user.name", "Test User"], root)
     run_setup(["git", "config", "user.email", "test@example.test"], root)
     run_setup(["git", "config", "maintenance.auto", "false"], root)
@@ -738,40 +770,37 @@ class DocumentHostBindingTests(unittest.TestCase):
     def validate_home(
         self,
         *,
-        headings: tuple[str, ...] | None = REQUIRED_DOCUMENT_HOST_HEADINGS,
-        indexed: bool = True,
+        ticket_origin: bool = True,
+        **document_host_options: object,
     ) -> subprocess.CompletedProcess[str]:
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             home = root / "home"
             identity = ("home", "git@example.test:group/home.git", "main")
-            write_repository(home, *identity, role="Home", home=identity)
+            write_repository(
+                home,
+                *identity,
+                role="Home",
+                home=identity,
+                ticket_origin=ticket_origin,
+                **document_host_options,
+            )
             (home / "CONTEXT-MAP.md").write_text(
                 "# Map\n\n## Contexts\n\n- None.\n\n"
                 "## External Systems\n\n- None.\n\n"
                 "## Relationships\n\n- None.\n"
             )
-            if headings is not None:
-                sections = "\n\n".join(
-                    f"{heading}\n\nProvider-specific instructions."
-                    for heading in headings
-                )
-                (home / "docs" / "agents" / "document-host-wiki.md").write_text(
-                    f"# Document Host: Wiki\n\n{sections}\n"
-                )
-            if indexed:
-                agents = home / "AGENTS.md"
-                agents.write_text(
-                    agents.read_text()
-                    + "\n### Document host\n\n"
-                    "See `docs/agents/document-host-wiki.md`.\n"
-                )
-            return run(
-                [sys.executable, str(SCRIPT), "--home", f"home={home}"],
-                root,
-            )
+            command = [sys.executable, str(SCRIPT), "--home", f"home={home}"]
+            if ticket_origin:
+                command += ["--ticket-origin", "home"]
+            return run(command, root)
 
     def test_accepts_an_indexed_well_formed_binding(self) -> None:
+        result = self.validate_home(document_host=document_host_binding())
+
+        self.assertEqual(0, result.returncode, result.stderr)
+
+    def test_passes_unchanged_without_a_document_host_binding(self) -> None:
         result = self.validate_home()
 
         self.assertEqual(0, result.returncode, result.stderr)
@@ -780,30 +809,89 @@ class DocumentHostBindingTests(unittest.TestCase):
         for missing in REQUIRED_DOCUMENT_HOST_HEADINGS:
             with self.subTest(missing=missing):
                 result = self.validate_home(
-                    headings=tuple(
-                        h for h in REQUIRED_DOCUMENT_HOST_HEADINGS if h != missing
+                    document_host=document_host_binding(
+                        headings=tuple(
+                            heading
+                            for heading in REQUIRED_DOCUMENT_HOST_HEADINGS
+                            if heading != missing
+                        )
                     )
                 )
 
                 self.assertNotEqual(0, result.returncode)
-                self.assertIn("document-host-wiki.md", result.stderr)
-                self.assertIn(f"is missing {missing}", result.stderr)
+                self.assertIn(
+                    f"document-host-wiki.md is missing {missing}",
+                    result.stderr,
+                )
+
+    def test_rejects_a_binding_without_its_title(self) -> None:
+        result = self.validate_home(
+            document_host=document_host_binding(title="# Wiki")
+        )
+
+        self.assertNotEqual(0, result.returncode)
+        self.assertIn(
+            "document-host-wiki.md is missing # Document Host: <provider>",
+            result.stderr,
+        )
 
     def test_rejects_a_binding_that_repository_instructions_do_not_index(
         self,
     ) -> None:
-        result = self.validate_home(indexed=False)
+        result = self.validate_home(
+            document_host=document_host_binding(),
+            document_host_indexed=False,
+        )
 
         self.assertNotEqual(0, result.returncode)
         self.assertIn(
-            "AGENTS.md does not index docs/agents/document-host-wiki.md",
+            "home AGENTS.md does not index docs/agents/document-host-wiki.md",
             result.stderr,
         )
 
-    def test_passes_unchanged_without_a_document_host_binding(self) -> None:
-        result = self.validate_home(headings=None, indexed=False)
+    def test_requires_the_file_key_to_be_the_document_host_id(self) -> None:
+        result = self.validate_home(
+            document_host=document_host_binding("confluence"),
+            document_host_key="wiki",
+        )
 
-        self.assertEqual(0, result.returncode, result.stderr)
+        self.assertNotEqual(0, result.returncode)
+        self.assertIn(
+            "document-host-wiki.md records Document Host ID confluence, "
+            "not its file key wiki",
+            result.stderr,
+        )
+
+    def test_rejects_a_machine_local_path_and_names_the_binding(self) -> None:
+        result = self.validate_home(
+            document_host=document_host_binding(
+                section_content="Run /Users/someone/bin/wiki-read."
+            )
+        )
+
+        self.assertNotEqual(0, result.returncode)
+        self.assertIn(
+            "document-host-wiki.md contains a machine-local path",
+            result.stderr,
+        )
+
+    def test_rejects_a_binding_outside_a_confirmed_ticket_origin(self) -> None:
+        result = self.validate_home(
+            ticket_origin=False,
+            document_host=document_host_binding(),
+        )
+
+        self.assertNotEqual(0, result.returncode)
+        self.assertIn(
+            "home is not a confirmed Ticket Origin and must not own "
+            "document-host-wiki.md",
+            result.stderr,
+        )
+        self.assertIn(
+            "home is not a confirmed Ticket Origin but AGENTS.md indexes "
+            "docs/agents/document-host-wiki.md",
+            result.stderr,
+        )
 
 
 if __name__ == "__main__":
