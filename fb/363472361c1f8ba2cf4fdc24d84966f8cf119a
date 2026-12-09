@@ -1,0 +1,19 @@
+docs/workflow.md
+  s_94da1a35a861fb::t_31e04a84b98596 182,188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fb363472361c1f8ba2cf4fdc24d84966f8cf119a",
+  "prompts": {},
+  "sessions": {
+    "s_94da1a35a861fb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_94da1a35a861fb",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
