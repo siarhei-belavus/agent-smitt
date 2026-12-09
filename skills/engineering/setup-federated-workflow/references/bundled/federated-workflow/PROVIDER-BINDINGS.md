@@ -107,7 +107,7 @@ On a Document Host the owning ticket may write planned content as part of its wo
 1. **When the delivery's final Review Proposals are marked ready for human merge.** This is the handoff of a ticket that merges directly, and the final handoff of a Specification, which repeats each time a batch of corrections closes. The result is planned content carrying the delivery's key, and the handoff lists the documents beside the proposals. Without a declared marker this point writes nothing. It is also skipped when automatic merge into the Base Branch is allowed: nothing waits for a human merge, so reintegration performs the whole write right after the merge.
 2. **After the merge,** by the `reintegrate` skill. It runs when a human invokes it after merging, when `deliver-ticket` or `deliver-spec` completes an allowed automatic merge into the Base Branch, and when `closeout` finds that it has not run.
 
-Between these points, amendments of the Specification and corrections on the integration branch owe the Document Host nothing; the next reconciliation works from the authority as it then stands. A delivery that owes a Document Host update is not complete until reintegration has run after its final proposals merged.
+Between these points, amendments of the Specification and corrections on the integration branch owe the Document Host nothing; the next reconciliation works from the authority as it then stands. The delivery whose merge makes a Document Host update effective, a ticket that merges directly or a Specification, is not complete until reintegration has run after its final proposals merged; a ticket inside a Specification is completed without it.
 
 ### Reconciliation
 
