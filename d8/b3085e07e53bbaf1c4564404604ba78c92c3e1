@@ -1,0 +1,19 @@
+evals/results/2026-12-09-document-hosts.md
+  s_aa6b221b261c0f::t_9f4fa7fb4c8e37 1-120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d8b3085e07e53bbaf1c4564404604ba78c92c3e1",
+  "prompts": {},
+  "sessions": {
+    "s_aa6b221b261c0f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_aa6b221b261c0f",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
