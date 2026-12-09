@@ -1,0 +1,35 @@
+skills/engineering/change-walkthrough/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_0e51777e84fc91::t_a19c2cee22dc65 21
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_0e51777e84fc91::t_659d13f9310bce 21
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_0e51777e84fc91::t_54781b96543127 21
+skills/engineering/federated-workflow/PLANNING-ARTIFACTS.md
+  s_0e51777e84fc91::t_c240fc4144bb6c 21
+skills/engineering/review-feedback/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_0e51777e84fc91::t_f92cbb9f886089 21
+skills/engineering/setup-federated-workflow/references/document-host-research.md
+  s_0e51777e84fc91::t_b9676895ad61d4 3
+skills/engineering/to-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_0e51777e84fc91::t_9c4990b30f86fe 21
+skills/engineering/to-tickets/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_0e51777e84fc91::t_1b40533878041c 21
+skills/engineering/triage/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_0e51777e84fc91::t_b7f758e93deeba 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0d01951c486f6464826776fe0319317b333b04eb",
+  "prompts": {},
+  "sessions": {
+    "s_0e51777e84fc91": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_0e51777e84fc91",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
