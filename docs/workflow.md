@@ -87,7 +87,7 @@ Each ticket delivers a narrow, complete behavior. Prefer a slice that crosses th
 
 The ticket carries its relevant source decisions and acceptance criteria, repository references, writable scope, context scope, cross-repository seams, and blockers. It narrows settled authority without inventing another architecture or test strategy. You review the granularity and dependencies before publication.
 
-Configured trackers store the tickets using their established artifact mapping. Standalone Local Markdown tickets go under `.scratch/<feature>/issues/`. Readiness requires a complete Delivery Context. Tickets produced by `to-tickets` do not need to go through `triage` again.
+Configured trackers store the tickets using their established artifact mapping. Standalone Local Markdown tickets go under `.scratch/<feature>/issues/`. On a configured tracker, readiness requires a complete Delivery Context read back from the published ticket; local tickets are ready once written. Tickets produced by `to-tickets` do not need to go through `triage` again.
 
 `triage` is the other entry point for incoming bugs and requests. It clarifies raw reports and prepares executable Agent Briefs before marking them ready.
 
@@ -133,12 +133,12 @@ The coordinator:
 2. Consumes the published executable contract and records the chosen targets and merge permission.
 3. Resolves the repositories needed for the next implementation, pins selected-target commits, and prepares their isolated worktrees. Read-only sources needed only for later validation are resolved at that stage.
 4. Starts `implement` for each ready repository delivery while independent preparation continues. Each receives the accepted Context Pack entry and linked sources, its own scope, and instruction pointers. The implementer reads applicable domain context and ADRs before decisions that depend on them.
-5. Reviews each changed head once cheap automated checks pass: Standards review per delivery (dropping a duplicate preliminary Spec pass when Bundle Spec follows soon after) and Bundle Spec review across the complete changed set, correcting in-scope blocking findings.
+5. Reviews each changed head once cheap automated checks pass: Standards review per delivery (dropping a duplicate preliminary Spec pass when Bundle Spec follows soon after) and Bundle Spec review across the complete changed set, correcting in-scope blocking findings. A repeat review after a fix covers only the fix's diff, and two correction rounds are the limit before a loop that does not converge goes to the human.
 6. Publishes each changed delivery branch with one draft PR or MR and verifies the remote revisions. A delivery that will be fast-forwarded into a specification integration branch needs no proposal of its own.
-7. Runs expensive automated checks and declared cross-repository validation against the reviewed heads, leaving planned human manual checks for last. A failure triggers a fix, a Standards refresh on the changed head, and rerunning only the invalidated checks.
+7. Runs expensive automated checks and declared cross-repository validation against the reviewed heads, leaving planned human manual checks for last. A failure triggers a fix, fix reviews of its diff, and rerunning only the invalidated checks.
 8. Hands verified proposals to the human or completes authorized merges, records the result and remaining actions, changes the ticket to `ready-for-human`, and releases its claim.
 
-The coordinator stops for a human only at named boundaries: an environment it cannot prepare, contradictory or missing authority, a design alternative that would reopen a settled decision, planned human verification, or durable state that contradicts itself. It records a full checkpoint where another context may have to take over, and short progress notes in between.
+The coordinator stops for a human only at named boundaries: an environment it cannot prepare, contradictory or missing authority, a design alternative that would reopen a settled decision, a review loop that does not converge within two correction rounds, planned human verification, or durable state that contradicts itself. It records a full checkpoint where another context may have to take over, and short progress notes in between.
 
 The ticket stays open for acceptance and explicit `closeout`. All required checks and intermediate human checkpoints apply to both merge modes. Repositories used only for context or validation stay outside product write scope.
 

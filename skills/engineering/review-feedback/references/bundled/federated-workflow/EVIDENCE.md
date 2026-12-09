@@ -22,8 +22,8 @@ A review of uncommitted work also depends on its Worktree snapshot ID.
 - A changed Validation Source commit invalidates the cross-repository results that used it and the Spec review.
 - Changed governing authority invalidates the reviews that depend on it, and validation only where an obligation's meaning changed.
 - Target advancement alone changes merge readiness. It is neither a new delivery head nor proof of integration.
+- A **fix review** reviews only a fix's diff, from the previously reviewed head to the changed head, against the same Fixed Review Base, the same authority, and the earlier result of that axis with its findings and dispositions. It refreshes that axis's result for the changed head, so a fix needs neither a whole-delivery Standards review nor a whole-bundle Spec review. When the base or the authority changed, or the earlier result is no longer valid, review the complete diff instead.
 - A correction-level Standards review covers only that correction's diff. At batch close, Spec review over the batch replaces the pre-batch Spec result invalidated by the batch, and Standards review covers every commit in the batch not already covered by a valid Standards review.
-- A Spec review of a later fix's diff, against the same authority and the earlier Spec result, refreshes the Spec result for the changed head, so a late fix does not need a whole-bundle Spec review.
 
 When a dependency cannot be established, refresh the result instead of assuming it still holds. A refresh never erases implementation, publication, or a confirmed merge.
 
@@ -36,7 +36,11 @@ Order verification by cost so defects are caught before expensive harnesses run:
 3. **Expensive automated checks** after review passes: browser automation, computer use, end-to-end suites on a stand, slow full-repository suites, and live-model runs.
 4. **Human manual checklist** last, on the final reviewed and verified head.
 
-When an expensive automated check or human manual item fails, fix the defect, run cheap automated checks on the changed head, run a fresh Standards review of the changed head and a fresh Spec review of the fix's diff against the same authority, and rerun only the checks invalidated by the fix. After a manual failure is fixed, the human re-checks only the affected checklist items.
+When a review finding or a later check fails, return the specific failure to the implementer. After the fix, run cheap automated checks on the changed head, a fix review of each affected axis, and only the checks invalidated by the fix. After a manual failure is fixed, the human re-checks only the affected checklist items.
+
+## Correction rounds
+
+A **correction round** is one fix and the checks and fix reviews that follow it. Allow two rounds per delivery for the same review or check. When a third would be needed because a Blocking finding or failure persists, or each fix raises a new one, the loop is not converging: another round mostly spends review without settling the disagreement. Stop correcting and take the open findings, the attempted fixes, and the implementer's and reviewer's positions to whoever owns the delivery's decisions, with a recommendation: accept a finding as Advisory follow-up, direct a specific fix, or change the approach.
 
 ## Authority identity
 

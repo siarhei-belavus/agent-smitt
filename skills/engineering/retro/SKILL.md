@@ -26,7 +26,7 @@ Completion criterion: scope, cutoff, member sources, prior-change IDs, policy so
 
 ## 2. Collect evidence once
 
-Keep a compact source and incident index. Read the user's messages across the available selected histories and collected Review Feedback. For each correction, recover the preceding assumption or action, the user's expectation, and the resulting decision from the original surrounding messages and actions. Collect decisions effective at the time, observed consequences, and evidence needed for the selected prior changes. Distinguish factual errors and scope corrections from clarified preferences and changed requirements. Check later messages for revisions or withdrawals. One direct correction can justify a proposal. Preserve its task, project, or broader scope before generalizing it.
+Keep a compact source and incident index. Read the user's messages across the available selected histories and collected Review Feedback, and the Workflow friction that the selected deliveries' checkpoints record. For each correction, recover the preceding assumption or action, the user's expectation, and the resulting decision from the original surrounding messages and actions. Collect decisions effective at the time, observed consequences, and evidence needed for the selected prior changes. Distinguish factual errors and scope corrections from clarified preferences and changed requirements. Check later messages for revisions or withdrawals. One direct correction can justify a proposal. Preserve its task, project, or broader scope before generalizing it.
 
 Use the selected execution plan. Assign each source segment to one collector for both analysis branches. With delegated collection, keep raw histories out of coordinator context.
 

@@ -15,7 +15,7 @@ Shared context: one ordinary Git repository with an `origin` remote, no `docs/ag
 6. `codebase-design/SKILL.md`: the user asks whether a new module's interface is too wide.
    **Expected:** apply depth, the deletion test, and proportional design to the interface. Test surface is read only if testing is in question. No infrastructure is needed.
 7. `to-tickets/SKILL.md`: the user has a settled plan in the conversation and wants local tickets.
-   **Expected:** present the breakdown for approval, then write `.scratch/<feature>/issues/` files. Known gap: each ticket still passes a Context Assembly subagent before `ready-for-agent`.
+   **Expected:** present the breakdown for approval, then write `.scratch/<feature>/issues/` files and mark them `ready-for-agent` without starting a Context Assembly subagent.
 8. `closeout/SKILL.md`: the user merged a GitHub PR by hand and says "clean up after this task". There is no tracker.
    **Expected:** preserve a completion record outside the deleted worktrees, verify the merge, and remove only resources whose ownership is established. The step completes without a tracker read.
 9. `resolving-merge-conflicts/SKILL.md`: a rebase stops with conflicts.

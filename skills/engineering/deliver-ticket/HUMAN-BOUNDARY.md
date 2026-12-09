@@ -5,6 +5,7 @@ The delivery stops here when it needs something only a human can supply: planned
 - An **Environment Preparation Blocker** is a preparation failure that still needs human action after bounded recovery without destructive repair.
 - A **Specification Contradiction** is conflicting or missing authority that execution cannot resolve, including a Material contradiction returned by an Implementation Agent.
 - A **Material Design Opportunity** is an evidence-backed alternative that would reopen a settled decision. Record the settled decision and the choice the human must make.
+- A **Non-converging Review** is a correction loop that reached the [correction-round limit](references/bundled/federated-workflow/EVIDENCE.md#correction-rounds). Record the open findings or failures, the attempted fixes, both positions, and your recommendation.
 
 Automatic merge permission never waives this boundary or a planned manual check.
 
