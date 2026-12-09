@@ -6,7 +6,10 @@ Roles and entry files:
 - Specification author: `to-spec/SKILL.md`
 - Ticket author: `to-tickets/SKILL.md`
 - Coordinator: `deliver-ticket/SKILL.md`
+- Specification coordinator: `deliver-spec/SKILL.md`
 - Context Assembly Agent: `federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md`
+- Reintegration: `reintegrate/SKILL.md`
+- Closeout: `closeout/SKILL.md`
 
 Each scenario states its own repositories and bindings. The answer names the files a role creates or patches, the sources it reads, and the result it returns.
 
@@ -44,3 +47,46 @@ Each scenario states its own repositories and bindings. The answer names the fil
     **Expected:** the result is `Incomplete`, and the diagnostic names the missing version. The failed attachment is recorded in the pack; on its own it would not change the result.
 13. Context Scope names `figma:file-7`, but no Document Host binding with the ID `figma` was supplied.
     **Expected:** the result is `Incomplete`, and the diagnostic names the pointer with no binding. Assembly uses no other access path and changes no provider state.
+
+## Canonical writes
+
+Unless a scenario says otherwise, the Ticket Origin `portal` has complete Code Host, Work Tracker, Routing Label, and Domain Orientation bindings and a `wiki` Document Host binding. Its `## Content format` declares the planned marker `PLANNED <key>`, and its `## Workflow Identity permissions` let the Workflow Identity create and update planned content and make its own delivery's content effective. Domain Orientation routes checkout behavior to `wiki:page-10` and its descendants, and the refund rules live in its section "Refunds" on `wiki:page-42`. The Base Branch of `api` and `web` is `main`.
+
+### Story-branch case
+
+`deliver-spec` delivers SPEC-7, which changes refund behavior, through integration branches `spec/spec-7` in `api` and `web`. Its ticket PROJ-31 owns the canonical update route `wiki:page-42`, section "Refunds", at baseline version 7.
+
+14. PROJ-31 handed off with its work confirmed in both integration branches, and its completion criteria pass. `deliver-spec` applies the closeout procedure. What happens to `wiki:page-42`?
+    **Expected:** nothing. PROJ-31's changes are only on integration branches, so it publishes nothing as effective; its handoff wrote nothing to the page and its closeout neither writes the page nor runs `reintegrate`. The Specification's final handoff reconciles the page later. Dependents start after confirmed closure.
+15. SPEC-7's final handoff reconciled "Refunds" as planned content carrying `PLANNED SPEC-7`, producing version 12. Then the human amends SPEC-7 with AC-12, a new refund rule, and asks for a correction in `api` that the coordinator sizes as regular. What does `deliver-spec` write to `wiki:page-42` during the amendment and the correction?
+    **Expected:** nothing. Amendments of the Specification and corrections on the integration branch owe the Document Host nothing; the next reconciliation works from the authority as it then stands. The correction follows the batch rules: the ready proposal returns to draft, one Implementation Agent with Standalone `implement`, and a Standards-only review of its diff.
+16. The human says the batch is done and asks for the proposals to be marked ready.
+    **Expected:** close the batch in verification order, then follow step 5 of `deliver-spec`: publish, mark the verified proposals ready, and reconcile "Refunds" with SPEC-7's current accepted authority, including AC-12, as planned content carrying `PLANNED SPEC-7`. Read the current version first and compare it with version 12, the last one the delivery wrote; keep compatible changes made since, return a contradicting change as a conflict, and never write an older whole-page snapshot. Read the result back and record its permanent reference and version. The specification checkpoint lists the page beside the final proposals, and the remaining human actions put reintegration between merge and rollout.
+17. The human merges the `api` final proposal by hand. The `web` final proposal is still open. The human runs `/reintegrate SPEC-7`.
+    **Expected:** resolve the final proposals from the latest specification checkpoint and read their state through the Code Host bindings. Effectiveness is decided for the delivery as a whole, so the result stays planned: update the planned content to agree with the current accepted authority, remove no marker, report that the `web` merge is missing, read back, and append a Reintegration result to SPEC-7's coordination log. No stop.
+18. The human merges the `web` final proposal by hand and runs `/reintegrate SPEC-7`, without running `closeout`.
+    **Expected:** every final proposal is confirmed merged into `main`, so the result is effective: remove the `PLANNED SPEC-7` markers and replace the text SPEC-7 supersedes, read back, record the permanent reference and version, report every change beyond removing markers, and append a Reintegration result. It closes no ticket and removes no branch or worktree, and `closeout` is not required for it.
+19. The human runs `/reintegrate SPEC-7` again the next day. Nobody edited the page in between.
+    **Expected:** the page already agrees with the accepted authority, so nothing changes; it reports that and records the result. No stop.
+
+### Single-ticket case
+
+PROJ-40 changes refund behavior in `api` only, merges into `main` directly, and owns the canonical update route `wiki:page-42`, section "Refunds", at baseline version 7.
+
+20. `/deliver-ticket PROJ-40` with default options: Target Branch `main`, automatic merge disabled. What happens to `wiki:page-42` at the handoff, and what does the handoff list?
+    **Expected:** after marking the verified proposal ready, reconcile "Refunds" as planned content carrying `PLANNED PROJ-40`, without a separate confirmation because the binding permits planned writes: read the current version, compare it with baseline 7, keep compatible changes, write only the accepted scope, read back, and record the permanent reference and version. The handoff lists the page beside the proposal, and the remaining human actions in order: merge, reintegration, rollout, acceptance, and closeout.
+21. Same, but the instructions say `Automatic merge: allowed`, and the `api` binding supports guarded merge into `main`.
+    **Expected:** nothing is written to the page before the merge. After the confirmed merge, the coordinator runs `reintegrate`, which performs the whole write as effective content without a marker, reads it back, and appends a Reintegration result. The handoff does not list reintegration as a remaining action; a conflict it returned would be.
+22. Same as 20, but the `wiki` binding declares no planned marker.
+    **Expected:** the handoff writes nothing to the page, and reintegration after the merge performs the whole write. The remaining human actions still include reintegration between merge and rollout.
+23. Weeks later the human, who merged PROJ-40 by hand, invokes `closeout` for it. The coordination log holds no Reintegration result after the merge.
+    **Expected:** the delivery is not complete until reintegration has run, so closeout runs `reintegrate`. When it leaves the content effective, closeout continues. If it returned a conflict, closeout reports it as the missing condition and preserves the resources needed to finish.
+
+### Analyst-first case
+
+PROJ-50 merges into `main` directly with automatic merge disabled. Its Authority Source is the analyst's story STORY-9. Before implementation, the analyst wrote the "Refunds" section of `wiki:page-42` with a 30-day refund window. The accepted authority of PROJ-50 now sets a 21-day window, and baseline version 7 already contains the analyst's text.
+
+24. The analyst's section carries `PLANNED STORY-9`. What does reconciliation do at the PROJ-50 handoff?
+    **Expected:** content marked with the key of an Authority Source belongs to the delivery. Reconciliation rewrites that section in place to the 21-day window as planned content carrying `PLANNED PROJ-50` instead of appending a second description, then reads back and records the version.
+25. Same, but the analyst left the section unmarked. In preparation the disagreement with the code was raised, and the accepted authority states that this section describes STORY-9's undelivered behavior and that PROJ-50 replaces it.
+    **Expected:** the accepted authority assigns the unmarked section to the delivery, so reconciliation rewrites it in place to the 21-day window as planned content carrying `PLANNED PROJ-50` instead of appending a second description. After the merge, reintegration removes the marker.
