@@ -28,6 +28,8 @@ One writer works in a repository's specification worktree at a time. When indepe
 
 Before a batch first changes a repository whose final proposal is marked ready, return that proposal to draft so nobody merges a half-finished batch; closing the batch marks it ready again.
 
+A correction writes nothing to a Document Host, and neither does an amendment of the Specification; closing the batch reconciles the documents the Specification owes.
+
 After each correction, append a progress note to the Specification with the request, the repository, the new head, the checks that ran, and any Standards review result. Make sure whatever running build or preview the human is inspecting reflects the committed change before handing back. Publish the specification branch when the human wants to see the change on its proposal; publishing does not mark a proposal ready.
 
 ## Close the batch
@@ -38,6 +40,6 @@ When the human closes the batch or asks for the final proposals to be marked rea
 2. Run `code-review` as its caller with the Specification's Decision Context as authority: **Spec** over the complete batch (each changed repository from its pre-batch head to its current head), and **Standards** only for commits in the batch not yet covered by a valid Standards review (such as Small corrections or fixes made after an earlier review). Under [evidence](references/bundled/federated-workflow/EVIDENCE.md), this batch review replaces the pre-batch results invalidated by the batch. Treat Blocking findings as Regular corrections, refreshing cheap checks and running Standards and Spec fix reviews.
 3. Run expensive automated checks: full repository validation suites deferred earlier, browser automation, computer use, stand end-to-end checks, and every cross-repository Validation Obligation invalidated by the batch (with Validation Agents as in step 4 of `deliver-spec`). If a check fails, fix it, refresh cheap checks, run Standards and Spec fix reviews, and rerun only the checks invalidated by the fix.
 4. Run any planned human manual checklist last, on the final reviewed and verified head; if a manual item fails, fix it, run fix reviews and the invalidated automated checks, and have the human re-check only the affected items.
-5. Follow step 5 of `deliver-spec` to publish the heads to the same open proposals or the agreed follow-up proposals, mark verified proposals ready, and record the closed batch in a specification checkpoint.
+5. Follow step 5 of `deliver-spec` to publish the heads to the same open proposals or the agreed follow-up proposals, mark verified proposals ready, reconcile the Document Host updates the Specification owes with its current accepted authority, and record the closed batch in a specification checkpoint.
 
 **Complete when:** every correction in the batch has an attributable disposition, the batch passed its ordered validation and review, and the updated proposals and remaining human actions are recorded on the Specification.

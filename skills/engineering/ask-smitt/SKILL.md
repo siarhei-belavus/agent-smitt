@@ -41,7 +41,7 @@ Implementation starts from complete ticket authority, whether the ticket changes
 
 Use `change-walkthrough` to explore a result and `review-feedback` to draft or publish authorized feedback. Returning the ticket for correction is an explicit `review-feedback` operation. Use `code-review` for a separate review of fixed repository targets and `pr` to write a PR or MR description.
 
-After acceptance and any required deployment verification, direct the user to invoke `closeout` explicitly to record completion, transition the ticket, and remove verified disposable worktrees and branches. For an interrupted coordinated delivery, invoke `deliver-ticket` with the same ticket reference so it can reconcile existing state before resuming.
+After a human merges the final proposals of a delivery that updates a product specification on a Document Host, direct the user to invoke `reintegrate` with the ticket or Specification reference, before rollout; it makes the planned content effective. After acceptance and any required deployment verification, direct the user to invoke `closeout` explicitly to record completion, transition the ticket, and remove verified disposable worktrees and branches. For an interrupted coordinated delivery, invoke `deliver-ticket` with the same ticket reference so it can reconcile existing state before resuming.
 
 ## On-ramps
 

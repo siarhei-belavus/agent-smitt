@@ -48,7 +48,7 @@ Open with where work stopped, why, what was verified and preserved, and what per
 
 Workflow friction is read by retrospectives and pack checkups to find harness problems that transcripts hide, so record it in boundary and handoff checkpoints as it occurred. Record the authority identity in the first checkpoint, whenever it changes, and in every boundary and handoff checkpoint so a fresh context can verify freshness from that checkpoint alone. Ticket routing and claim state are read live when needed and are not snapshotted. When ticket authority or option resolution is incomplete, keep the supplied option instructions and mark their resolution pending.
 
-A **handoff** is the final Execution Checkpoint. Its opening separates proposals ready for human review and merge from confirmed merged results, links the proposals, summarizes verification, and lists the remaining human actions in their required order: merge, rollout, acceptance, and closeout.
+A **handoff** is the final Execution Checkpoint. Its opening separates proposals ready for human review and merge from confirmed merged results, links the proposals, lists beside them the Document Host documents written as planned content with their permanent references and versions, summarizes verification, and lists the remaining human actions in their required order: merge, reintegration, rollout, acceptance, and closeout. Reintegration is listed when the merge of these proposals makes a canonical update on a Document Host effective and reintegration has not run since, or returned a conflict.
 
 ## Human Action Request
 
@@ -71,3 +71,9 @@ A human-produced or explicitly delegated execution-ready plan for `replan`. Open
 The durable result of a successful Resume Gate, published and read back before the Execution Attempt it names. Open with the source authorizing resumption, where work restarts, what is reused, and which checks run again and why.
 
 Record its ID, ticket, next Execution Attempt ID, the single response, feedback, or runtime source, `continue` or `replan`, checkpoint, plan when applicable, affected and preserved deliveries, previous and launch delivery heads and Validation Source commits, reused proposals, invalidated and preserved evidence, required refresh, next step, and limitations. Carry over the restored execution choices, current review bases, and per-repository merge states, including any explicit reconciliation of changed options. Verify the launch heads against provider state. A merge result never stands in for the required source.
+
+## Reintegration result
+
+The record each run of `reintegrate` appends to the coordination log of the ticket or Specification it ran for, so `closeout` and later runs can tell what is effective. Open with whether the delivery's canonical changes are now effective, still planned, or already current, the merges still missing, and any conflict returned to the human with the decision it needs.
+
+Record its ID, the delivery reference and authority identity, each final Review Proposal with its merge state and, when merged, its source and result revisions, and for each document its permanent reference, the version read, the version written or `unchanged`, the result (`planned`, `effective`, or nothing written), every change beyond removing markers, and any conflict.

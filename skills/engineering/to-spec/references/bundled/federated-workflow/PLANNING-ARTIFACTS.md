@@ -33,6 +33,8 @@ Effective planning language is the oriented Canonical Context Documents plus the
 
 Before publication or revision, use `domain-modeling` in output-only mode for accepted domain-language or architecture decisions whose documentation destination is unresolved, including decisions supplied as conversation prose. Carry the resulting documentation obligations through the Delta routes and the composition invariants below. This classifies accepted decisions; it grants no design authority and no canonical write authority during planning. Ordinary implementation choices need no canonical record.
 
+A canonical update the work owes, such as a Product Specification update, is recorded and carried the way a Delta's route is: the Specification or ticket names it among its documentation obligations with its route and the sections it changes. A Product Specification update is such a route on either host; only the form of the route differs, `<Repository ID>:<path>` in Git or `<Document Host ID>:<permanent reference>` with its baseline version on a Document Host.
+
 ### Dependency
 
 A dependency is a durable Work Tracker reference represented through the configured native blocking relationship or its fallback. When an artifact requires the field and has no dependency, write its `None — <reason>` form.
@@ -42,7 +44,7 @@ A dependency is a durable Work Tracker reference represented through the configu
 - A specification carries the complete confirmed solution-level Repository References, grants no write authority, and has no Repository Scope. Its Testing Decisions are the sole owner of all repository-local and cross-repository Settled Seams.
 - An executable ticket or Agent Brief carries the minimal complete Repository References required by its writable scope, Context Scope, repository-backed Validation Sources, and explicit read-only authorities.
 - Ticket creation narrows Context Scope and Settled Seams from source authority. It performs no new discovery or design.
-- Every relevant requirement, constraint, exception, accepted decision and rationale, Domain Model Delta, architecture decision, Settled Seam, Validation Obligation, and provenance record survives transformation at full fidelity. A Delta's route survives with it, and exactly one executable ticket owns each unapplied canonical route.
+- Every relevant requirement, constraint, exception, accepted decision and rationale, Domain Model Delta, architecture decision, Settled Seam, Validation Obligation, and provenance record survives transformation at full fidelity. A Delta's route survives with it, and so does the route of a canonical update. Exactly one executable ticket owns each unapplied canonical route.
 - Portable repository descriptors, Context Pointers in either form with the baseline version of each Document Host pointer, canonical artifact pointers, and Settled Seam locations are durable contract data, not stale implementation-path guidance.
 - A Routing Label that asserts execution readiness is applied only after the complete public executable artifact and its dependency state satisfy these invariants.
 

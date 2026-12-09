@@ -1,6 +1,6 @@
 # Skill catalog
 
-The pack contains 32 stable skills. Install the complete pack for the composed workflow. Individual skills include their linked reference files, but the Skills CLI does not automatically install other skills they invoke by name.
+The pack contains 33 stable skills. Install the complete pack for the composed workflow. Individual skills include their linked reference files, but the Skills CLI does not automatically install other skills they invoke by name.
 
 Skills marked Explicit declare `disable-model-invocation: true`. Invoke them by name. Skills marked Agent or explicit allow agent selection as well as direct invocation. Agents differ in how they honor this metadata.
 
@@ -42,6 +42,7 @@ Skills marked Explicit declare `disable-model-invocation: true`. Invoke them by 
 | [review-feedback](../skills/engineering/review-feedback/SKILL.md) | Agent or explicit | Draft or publish human feedback and explicitly return a ticket for correction. |
 | [change-walkthrough](../skills/engineering/change-walkthrough/SKILL.md) | Explicit | Explore changes one scenario and logical step at a time. |
 | [pr](../skills/engineering/pr/SKILL.md) | Agent or explicit | Write a PR or MR description using repository templates and evidence. |
+| [reintegrate](../skills/engineering/reintegrate/SKILL.md) | Explicit | Make a merged delivery's product specification changes effective on a document host. |
 | [closeout](../skills/engineering/closeout/SKILL.md) | Explicit | Close an accepted delivery and clean up disposable resources. |
 | [wizard](../skills/engineering/wizard/SKILL.md) | Agent or explicit | Guide a human through provisioning, credentials, or other manual steps. |
 
