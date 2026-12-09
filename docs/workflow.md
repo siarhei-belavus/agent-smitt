@@ -179,13 +179,13 @@ Missing authority, a material design contradiction, or a persistent environment 
 
 ## Accept and close out
 
-After review, merge any proposals still awaiting human merge. When the delivery updates a product specification on a Document Host, then run reintegrate, before rollout and manual testing:
+After review, merge any proposals still awaiting human merge. When the delivery updates a product specification on a Document Host, then invoke [`reintegrate`](../skills/engineering/reintegrate/SKILL.md) with the ticket or specification reference, before rollout and manual testing:
 
 ```text
 Use reintegrate for <ticket or specification reference>.
 ```
 
-Once every final proposal is merged into the Base Branch, it makes the delivery's planned content effective. While some are still open, it refreshes the planned content and reports the missing merges. It changes nothing when the page already agrees, and another run after follow-up proposals merge brings the page up to date. The coordinator runs it for you after an automatic merge into the Base Branch, documentation in Git needs no such step, and `closeout` checks that reintegration ran.
+It makes the delivery's planned content effective once its final proposals are merged. After an automatic merge into the Base Branch, `deliver-ticket` runs it for you, and `closeout` checks that it ran. A project may also trigger it from its merge event. Documentation in Git needs no such step.
 
 Verify any required deployment. Automatic merge does not supply acceptance or deployment evidence. Once the result meets its completion criteria and you have accepted it, explicitly select `closeout` and identify the delivery.
 
