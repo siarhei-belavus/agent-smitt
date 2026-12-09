@@ -2,7 +2,7 @@
 
 When configuring a Work Tracker binding, read the [planning artifact model](ARTIFACT-MODEL.md) for artifact roles, Resolution succession, and reconciliation, and [Work Tracker context assembly](WORK-TRACKER-CONTEXT-ASSEMBLY.md) for what an authority read must acquire.
 
-Every configured Git repository owns `docs/agents/code-host.md`. Only a human-confirmed Ticket Origin Repository owns `docs/agents/issue-tracker.md` and `docs/agents/triage-labels.md`. `AGENTS.md` or `CLAUDE.md` indexes only the bindings that repository owns.
+Every configured Git repository owns `docs/agents/code-host.md`. Only a human-confirmed Ticket Origin Repository owns `docs/agents/issue-tracker.md` and `docs/agents/triage-labels.md`. `AGENTS.md` or `CLAUDE.md` indexes only the bindings that repository owns, including each `docs/agents/document-host-<name>.md` it owns. A repository with no documents outside Git owns no Document Host binding.
 
 A binding states project facts and provider operations: locators, identities, commands, formats, mappings, and the capabilities this provider does or does not offer. Workflow rules belong to the skills. Do not restate them in a binding, because a restated rule drifts from its source and every agent then reads it twice.
 
@@ -43,6 +43,51 @@ A supporting binding provides provider-native instructions to read mergeability,
 Describe how the operation protects the caller-validated source/target pair through merge. A queue or host policy must hold a changed combination until the caller's complete readiness requirements are satisfied for it; host CI alone does not establish workflow readiness. Specify the guard or hold mechanism and how to retrieve the resulting revision and evidence. A preflight read or source-only guard does not protect against target advancement. An unsupported guarantee or unmet host requirement stops automatic merge; it authorizes neither an administrative bypass nor invented approval.
 
 Validate capabilities through read-only metadata and documented operations. Record unavailable or unverified capabilities explicitly; create no probe merge, branch, or proposal. Execution still verifies current policy, checks, permission, and feedback before each merge.
+
+## Document Host
+
+A Document Host binding is optional and prose, one file per provider: `docs/agents/document-host-<name>.md`. Use this semantic structure:
+
+```markdown
+# Document Host: <provider>
+
+## Binding
+## Document operations
+## Content format
+## Workflow Identity permissions
+## Binding validation
+```
+
+These sections are the fixed questions the workflow asks a Document Host. Each answer may be as detailed as the project needs, including conditions that differ per document tree. The binding states project facts and provider operations only; it adds no rule, stage, or exception to the workflow. A project rule that cannot be expressed as an answer is a reason to revisit the port. It has no executable configuration language and no registry.
+
+- `## Binding` records the Document Host ID, provider, base locator, interface, credential source, permanent reference form, and version form.
+- `## Document operations` gives the port operations as ordinary instructions or helper invocations:
+  - locate the document for a topic, including what must not be taken as current, such as archives and drafts;
+  - read it with its permanent reference and, where the provider has one, its version;
+  - create a document or section;
+  - update a document or section without silently overwriting changes made since it was read;
+  - read back the result of a write.
+
+  It also states what acquisition attaches to a named document, such as linked documents to a stated depth or attachments, and the known gaps. Record each operation or kind of content the binding cannot handle, such as attachments or transcluded content, as an explicit gap; no consumer invents another access path. A deterministic helper is optional; when one exists, the binding names its exact invocation.
+- `## Content format` records the markup, the planned marker if the binding declares one, and links to project templates and style pages instead of restating them.
+- `## Workflow Identity permissions` states whether and how the Workflow Identity writes, including who publishes when a person owns the document. It records no credentials.
+- `## Binding validation` reads the locator and a representative document through non-destructive operations and records unverified capabilities as gaps.
+
+### State rule and planned marker
+
+Unmarked content of a Canonical Source describes behavior merged to the Base Branch. The skill pack fixes this meaning; no binding configures it. It makes no claim about release or deployment.
+
+In Git the rule holds by construction: undelivered canonical changes stay on the delivery branch and merge with the code.
+
+On a Document Host a binding may declare one planned marker: a form that marks undelivered content and carries the Work Tracker key of the delivery that will deliver it. Without a declared marker, the source is effective-only and canonical content is published by reintegration after merge. Where a marker is declared:
+
+- content marked with a delivery's key, or with the key of one of its Authority Sources, belongs to that delivery;
+- content marked with any other key is someone else's undelivered work;
+- marked content is never read as current behavior, whoever it belongs to;
+- a delivery writes its own canonical change before merge as planned content carrying its key, so the change is reviewed in place, and may rewrite it any number of times before merge;
+- reintegration makes that content effective after merge.
+
+The order of work is not configured. Without a declared marker nothing is written before merge, and reintegration performs the whole write.
 
 ## Work Tracker
 

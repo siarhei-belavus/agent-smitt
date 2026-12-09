@@ -6,7 +6,7 @@ Artifact roles, Authority Sources, and Resolution succession follow the [plannin
 
 ## Input and result
 
-You receive the Ticket Origin Repository, one profile, one permanent root reference, and a fresh private directory. Follow only that repository's Work Tracker binding. Write the pack into the directory and return exactly one result, `Complete`, `Incomplete`, or `Ambiguous`, with the path of the entry file. Mutate no Work Tracker state.
+You receive the Ticket Origin Repository, one profile, one permanent root reference, a fresh private directory, and the paths of the Document Host bindings of the supplied Repository References, if any. Follow only that repository's Work Tracker binding, and the supplied Document Host bindings for [Document Host sources](#document-host-sources). Write the pack into the directory and return exactly one result, `Complete`, `Incomplete`, or `Ambiguous`, with the path of the entry file. Mutate no Work Tracker state.
 
 The binding owns every provider-specific command, credential, relationship traversal, pagination rule, and authorized fallback. Its procedure acquires complete provider data and translates it deterministically into the records below, with exact bodies, permanent references, and technical diagnostics. The binding names the authorized procedure: a deterministic helper, a manual recipe, or both. You own semantic interpretation and the final classification, including whether a claimed `Supplements` Resolution conflicts with effective authority. A binding's acquisition report is your input, never your result.
 
@@ -104,6 +104,17 @@ The producing workflow decides where files and fields are written. This contract
 
 ## Canonical repository pointers
 
-Assembly stops at pointers to canonical repository documents. For each such document used as an Authority Source or named by Context Scope, validate and keep exactly one pointer of the form `<Repository ID>:<repo-relative path>`, whose Repository ID resolves uniquely through the supplied Repository References and configured repository identity. A missing or malformed pointer or an unresolved Repository ID is `Incomplete`; competing identities or pointers for one source are `Ambiguous`.
+Assembly stops at pointers to canonical Git-hosted documents. For each such document used as an Authority Source or named by Context Scope, validate and keep exactly one pointer of the form `<Repository ID>:<repo-relative path>`, whose Repository ID resolves uniquely through the supplied Repository References and configured repository identity. A missing or malformed pointer or an unresolved Repository ID is `Incomplete`; competing identities or pointers for one source are `Ambiguous`.
 
 Do not read, copy, summarize, or test the availability of the document itself. The consumer resolves the pointer against repository state during Domain Orientation, and a failure there does not change your result.
+
+## Document Host sources
+
+A pointer of the form `<Document Host ID>:<permanent reference>` in Context Scope names a source outside Git. Unlike a repository pointer, assembly reads it, because no checkout holds it. Acquire each named source through its Document Host binding's `## Document operations`, and read only what Context Scope names; never read a tree or follow a link on your own.
+
+Record in the pack the permanent reference, the version read, and the acquisition time of every such source, with its full content in a linked file. Compare the version read with the baseline version in the pointer. When they differ, the pack says so and records the current content. Whether a difference contradicts the change the artifact carries is a semantic classification you make: a contradiction is `Ambiguous` and the work returns to preparation; any other difference is recorded and the result stays `Complete`. Remaining drift is reconciled with the canonical write, the way an advanced target branch is reconciled at the final handoff and not at every ticket.
+
+- A named source that cannot be read, or whose version cannot be determined where the binding says it can, is `Incomplete`; name the gap in the diagnostic.
+- Required sources that contradict each other are `Ambiguous`, and the work returns to preparation.
+- What accompanies a named document is the binding's answer: linked documents on hosts that have a binding, to the depth the binding states, and attachments. Attached material is reference material. A failure to acquire it is recorded in the pack and does not make the result `Incomplete`. It becomes a requirement only when Context Scope names it, which preparation does when acceptance depends on it.
+- A link to a host without a binding stays a link.
