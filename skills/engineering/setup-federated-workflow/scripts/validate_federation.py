@@ -33,6 +33,13 @@ WORK_TRACKER_HEADINGS = (
     "## Workflow Identity permissions",
     "## Binding validation",
 )
+DOCUMENT_HOST_HEADINGS = (
+    "## Binding",
+    "## Document operations",
+    "## Content format",
+    "## Workflow Identity permissions",
+    "## Binding validation",
+)
 MAP_HEADINGS = ("## Contexts", "## External Systems", "## Relationships")
 LOCAL_PATH = re.compile(r"(?:/Users/|/home/|[A-Za-z]:\\\\)")
 FIELD = r"(?m)^-\s+{label}:\s+`([^`]+)`\s*$"
@@ -41,6 +48,8 @@ MAP_REPOSITORY = re.compile(
     r"Remote:\s+`([^`]+)`;\s+Base Branch:\s+`([^`]+)`\."
 )
 CONTEXT_POINTER = re.compile(r"\[[^\]]+\]\(([^():\s]+):([^)\s]+)\)")
+DOCUMENT_HOST_POINTER = re.compile(r"docs/agents/document-host-[^`\s)]+\.md")
+DOCUMENT_HOST_LOCATOR = re.compile(r"`([A-Za-z0-9._-]+):[^`]+`")
 
 
 @dataclass(frozen=True)
@@ -53,6 +62,7 @@ class Repository:
     home_id: str
     home_remote: str
     home_branch: str
+    product_specification_hosts: frozenset[str]
 
 
 def parse_location(value: str) -> tuple[str, Path]:
@@ -161,7 +171,47 @@ def load_repository(
         home_id,
         home_remote,
         home_branch,
+        product_specification_hosts(domain),
     )
+
+
+def product_specification_hosts(domain: str) -> frozenset[str]:
+    """Return the Document Host IDs that `## Product specification` names."""
+    section = re.search(r"(?ms)^## Product specification\s*$(.*?)(?=^## |\Z)", domain)
+    if not section:
+        return frozenset()
+    return frozenset(DOCUMENT_HOST_LOCATOR.findall(section.group(1)))
+
+
+def document_host_bindings(path: Path) -> list[Path]:
+    return sorted((path / "docs" / "agents").glob("document-host-*.md"))
+
+
+def validate_document_hosts(
+    repository: Repository,
+    agents: str,
+    errors: list[str],
+) -> None:
+    """Check every Document Host binding a Ticket Origin owns."""
+    for binding in document_host_bindings(repository.path):
+        text = read(binding, errors)
+        if not any(line.startswith("# Document Host:") for line in text.splitlines()):
+            errors.append(f"{binding} is missing # Document Host: <provider>")
+        require_markers(text, DOCUMENT_HOST_HEADINGS, binding, errors)
+        key = binding.stem.removeprefix("document-host-")
+        document_host_id = field(text, "Document Host ID", binding, errors)
+        if document_host_id and document_host_id != key:
+            errors.append(
+                f"{binding} records Document Host ID {document_host_id}, "
+                f"not its file key {key}"
+            )
+        pointer = f"docs/agents/{binding.name}"
+        if pointer not in agents:
+            errors.append(
+                f"{repository.repository_id} AGENTS.md does not index {pointer}"
+            )
+        if LOCAL_PATH.search(text):
+            errors.append(f"{binding} contains a machine-local path")
 
 
 def validate_ticket_origin(
@@ -184,6 +234,7 @@ def validate_ticket_origin(
             errors.append(
                 f"{repository.repository_id} AGENTS.md does not index {pointer}"
             )
+    validate_document_hosts(repository, agents, errors)
     persisted = "\n".join((agents, tracker, read(labels_path, errors)))
     if LOCAL_PATH.search(persisted):
         errors.append(
@@ -242,11 +293,20 @@ def validate(arguments: argparse.Namespace) -> list[str]:
                     f"{repository_id} is not a confirmed Ticket Origin but "
                     f"AGENTS.md indexes {pointer}"
                 )
-        for forbidden in ("issue-tracker.md", "triage-labels.md"):
-            if (repository.path / "docs" / "agents" / forbidden).exists():
+        for pointer in sorted(set(DOCUMENT_HOST_POINTER.findall(agents))):
+            errors.append(
+                f"{repository_id} is not a confirmed Ticket Origin but "
+                f"AGENTS.md indexes {pointer}"
+            )
+        forbidden = ["issue-tracker.md", "triage-labels.md"]
+        forbidden += [
+            binding.name for binding in document_host_bindings(repository.path)
+        ]
+        for name in forbidden:
+            if (repository.path / "docs" / "agents" / name).exists():
                 errors.append(
                     f"{repository_id} is not a confirmed Ticket Origin and "
-                    f"must not own {forbidden}"
+                    f"must not own {name}"
                 )
 
     for repository_id in member_locations:
@@ -260,6 +320,18 @@ def validate(arguments: argparse.Namespace) -> list[str]:
             home.base_branch,
         ):
             errors.append(f"{repository_id} Home identity is not portable and exact")
+
+    bound = {
+        binding.stem.removeprefix("document-host-")
+        for repository_id in ticket_origins
+        for binding in document_host_bindings(repositories[repository_id].path)
+    }
+    for repository_id, repository in repositories.items():
+        for document_host_id in sorted(repository.product_specification_hosts - bound):
+            errors.append(
+                f"{repository_id} Product specification names Document Host ID "
+                f"{document_host_id}, which no confirmed Ticket Origin binds"
+            )
 
     map_path = home.path / "CONTEXT-MAP.md"
     context_map = read(map_path, errors)

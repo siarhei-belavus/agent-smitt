@@ -20,7 +20,7 @@ Use the configured Work Tracker and Domain Orientation when their bindings exist
 
    Source selection is complete when every accepted conversation decision remains explicit in the session and every required Context Assembly gate has passed.
 
-2. Perform configured Domain Orientation, then explore the referenced repositories only as needed to understand current state. Use the loaded effective planning language and applicable ADRs throughout.
+2. Perform configured [Domain Orientation](references/bundled/federated-workflow/DOMAIN-ORIENTATION.md), then explore the referenced repositories only as needed to understand current state. Use the loaded effective planning language and applicable ADRs throughout.
 
 3. Materialize the complete solution-level Repository References and exhaustive Context Scope established by discovery or planning. Use bounded source validation to resolve their pointers; do not begin new open-ended discovery. Return unresolved material questions to discovery or planning.
 

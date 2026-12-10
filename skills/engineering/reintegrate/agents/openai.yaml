@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reintegrate"
+  short_description: "Make merged canonical changes effective"
+policy:
+  allow_implicit_invocation: false

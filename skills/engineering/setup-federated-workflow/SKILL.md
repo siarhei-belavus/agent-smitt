@@ -1,12 +1,14 @@
 ---
 name: setup-federated-workflow
-description: Configure independent Code Host bindings and human-confirmed Work Tracker, Routing Label, Domain Orientation, and Domain Federation bindings, including Establish and Join operations.
+description: Configure independent Code Host bindings and human-confirmed Work Tracker, Routing Label, Document Host, Domain Orientation, and Domain Federation bindings, including Establish and Join operations.
 disable-model-invocation: true
 ---
 
 # Setup Federated Workflow
 
 Prepare final-state repository-owned workflow configuration. Research and human confirmation establish authority; repository Markdown is the durable interface.
+
+The skill pack defines concepts, port operations and guarantees, and workflow rules. A repository holds adapters: bindings and optional helpers that this skill produces. Team conventions live in project documentation and are linked from bindings, not restated. Complexity is placed by cost: the workflow core is paid on every delivery and stays minimal, while setup and adapters are paid once per project, so setup is where project complexity is absorbed. Its questions are fixed; the depth of research and the detail of the answers are not. A binding answers the port's questions and adds no rule, stage, or exception to the workflow.
 
 ## Process
 
@@ -30,21 +32,25 @@ If an existing binding points to another Home, or the requested change would mov
 
 For a single repository without federation, research only that repository. For Establish, discover broadly but grant no membership from discovery. Spawn repository research subagents for candidate repositories, then context research subagents across every repository that may own or participate in each candidate context. For Join, research the joining repository and Home only.
 
+Always settle with the human where product behavior is specified, proposing the researched answer, and record it in `## Product specification` of Domain Orientation, including an explicit `None`. A repository that keeps no documents outside Git gets no Document Host binding, helper, or question beyond that. For each Document Host found, read [Document Host research](references/document-host-research.md) and answer its binding questions.
+
 Read [provider binding contracts](references/bundled/federated-workflow/PROVIDER-BINDINGS.md). Inspect repository identity, remote, Base Branch, instructions, existing bindings, maps, canonical contexts, ADRs, CI/deployment evidence, provider capabilities, and user changes.
 
 For every proposed Ticket Origin, inspect provider documentation, capability metadata, and representative existing artifacts against every Work Tracker requirement in the loaded contracts before asking the human about the mapping. Require one binding-directed Context Assembly acquisition and translation procedure for every public profile, with provider-specific commands, pagination, relationship traversal, credential use, diagnostics, and authorized fallbacks owned only by that binding. Prefer native operations and identify a durable body or comment fallback for every missing native mechanism.
 
 Establish **target-format awareness** for every human-facing provider field the workflow may write. Determine the field's actual storage and rendering format from provider documentation, API metadata, and representative existing artifacts. Distinguish formats such as Markdown dialects, provider-native wiki markup, structured document JSON, HTML, and plain text instead of inferring Markdown from a string-valued API field or from a workflow template. Record the native syntax, escaping rules, field-specific differences, and a non-destructive rendering-validation method in the repository-owned provider binding.
 
-Research is complete when the selected branch has evidence for every required artifact and decision: repository-owned provider and Domain Orientation bindings for the single-repository branch; full proposed topology, context ownership, participation, relationships, External Systems, and Ticket Origin roles for Establish or Join. Each Ticket Origin must also have one complete draft Work Tracker mapping that passes the loaded contracts. Missing evidence or ambiguity that prevents a complete proposal stops research. Supported alternatives remain explicit in the complete proposal for human confirmation.
+Setup is incremental. On an already configured repository, research only what is missing or no longer satisfies the current contract, patch the smallest sections, and list every existing binding accepted unchanged as one line of the plan.
+
+Research is complete when the selected branch has evidence for every required artifact and decision: repository-owned provider and Domain Orientation bindings, including the Product specification answer, for the single-repository branch; full proposed topology, context ownership, participation, relationships, External Systems, and Ticket Origin roles for Establish or Join. Each Ticket Origin must also have one complete draft Work Tracker mapping that passes the loaded contracts, and an evidenced answer to every question of each Document Host binding it will own. Missing evidence or ambiguity that prevents a complete proposal stops research. Supported alternatives remain explicit in the complete proposal for human confirmation.
 
 ### 3. Obtain branch authority
 
-For a repository without federation, present its portable repository identity, repository-owned Code Host binding, Work Tracker and Routing Label bindings, Domain Orientation, and required files. Present the complete Work Tracker artifact and Context Assembly mapping as one proposal. Confirm the current repository as the Ticket Origin. Do not propose a Home, member role, reciprocal binding, or federated map.
+For a repository without federation, present its portable repository identity, repository-owned Code Host binding, Work Tracker and Routing Label bindings, Document Host bindings and helpers if any, Domain Orientation with its Product specification answer, and required files. Present the complete Work Tracker artifact and Context Assembly mapping as one proposal. Confirm the current repository as the Ticket Origin. Do not propose a Home, member role, reciprocal binding, or federated map.
 
-For Establish or Join, present one recommended complete topology: Home, boundary, members, External Systems, the Ticket Origin status of each repository, contexts, owners, participants, responsibilities, relationships, and required domain documents. Include one complete Work Tracker artifact and Context Assembly mapping for every Ticket Origin. Discuss each material ambiguity separately. Unresolved ownership or provider mapping stops setup.
+For Establish or Join, present one recommended complete topology: Home, boundary, members, External Systems, the Ticket Origin status of each repository, contexts, owners, participants, responsibilities, relationships, and required domain documents. Include one complete Work Tracker artifact and Context Assembly mapping, and its Document Host bindings and helpers if any, for every Ticket Origin. Discuss each material ambiguity separately. Unresolved ownership or provider mapping stops setup.
 
-Confirmation is complete when the human has accepted every item required by the selected branch, including material provider ambiguities, and no placeholder, empty canonical document, partial Work Tracker binding, or `TODO` ownership remains.
+Confirmation is complete when the human has accepted every item required by the selected branch, including material provider ambiguities, and no placeholder, empty canonical document, partial Work Tracker or Document Host binding, missing Product specification answer, or `TODO` ownership remains.
 
 ### 4. Draft and preflight every write
 

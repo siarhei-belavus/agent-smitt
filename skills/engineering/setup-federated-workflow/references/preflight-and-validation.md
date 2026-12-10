@@ -4,6 +4,10 @@
 
 A Work Tracker binding passes when it satisfies every requirement in the loaded provider-binding and Context Assembly contracts against representative provider artifacts. Verify that its `## Context assembly` section owns complete provider-native acquisition and deterministic translation for every public profile, including commands, relationship traversal, pagination, credential handling, transport-metadata removal, diagnostics, and every authorized fallback. It must leave semantic comparison and final `Complete`, `Incomplete`, or `Ambiguous` classification to one dedicated Context Assembly Agent. Record each capability's contract-selected verification state.
 
+## Document Host binding check
+
+A Document Host binding passes when it satisfies the loaded Document Host contract against a representative document: it lives in the Ticket Origin Repository under its Document Host ID, which its `## Binding` records; that repository's `AGENTS.md` or `CLAUDE.md` indexes it; its locate and read operations return the document with its permanent reference and, where the provider has one, its version, through non-destructive operations only; any helper it names stays within the port's operations and passes the same non-destructive read; and every unverified capability or unhandled kind of content is a recorded gap. Every Document Host ID that a repository's `## Product specification` names has such a binding in each Ticket Origin whose tickets cover that repository; an unbound ID would only surface later as an `Incomplete` Context Assembly.
+
 ## Complete read-only preflight
 
 Resolve every target checkout and record, without writing:
@@ -11,8 +15,8 @@ Resolve every target checkout and record, without writing:
 1. repository ID, exact origin remote, configured Base Branch and current HEAD;
 2. current branch/worktree state and every user change;
 3. applicable root/nested instructions, canonical contexts, maps, and ADRs;
-4. each repository's independent Code Host binding; every human-confirmed Ticket Origin and its independent Work Tracker and Routing Label bindings; Domain Orientation and Home bindings; and conflicting or partial prior setup;
-5. each Ticket Origin's complete Work Tracker binding under the common check above, including its ordinary Delivery frontier prose;
+4. each repository's independent Code Host binding; every human-confirmed Ticket Origin and its independent Work Tracker, Routing Label, and Document Host bindings and helpers; Domain Orientation, including its Product specification answer, and Home bindings; and conflicting or partial prior setup;
+5. each Ticket Origin's complete Work Tracker binding under the Work Tracker binding check, including its ordinary Delivery frontier prose, and each drafted Document Host binding under the Document Host binding check;
 6. provider-readable locators, representative artifacts, complete bodies and comments, pagination, permanent references, relationships, labels, assignees, dependencies, accepted Resolution records, Workflow Identity when exposed, and capability metadata, with write scope marked verified or unverified rather than tested by mutation;
 7. every intended file, whether create/patch/preserve, and exact overlap with user changes;
 8. application-agent scopes, proving they do not overlap;
@@ -27,7 +31,8 @@ Fail closed on wrong identity/Base Branch, unresolved context ownership, conflic
 For every operation:
 
 - every provider binding satisfies the loaded provider contract and its locators and required metadata are readable non-destructively;
-- every Work Tracker binding passes the common check above with its human-confirmed mapping;
+- every Work Tracker binding passes the Work Tracker binding check with its human-confirmed mapping;
+- every Document Host binding passes the Document Host binding check, and every Domain Orientation records its Product specification answer, including an explicit `None`;
 - representative Context Assembly runs start one dedicated agent in a fresh context, use only the binding-directed provider procedure, return one entry path and final result, preserve all required payloads inline or in readable linked source files, and keep the pack private and immutable without a shared cache;
 - no credential, account binding, machine-local path, or registry entered repository configuration or durable workflow state, and no probe artifact, commit, branch, or Review Proposal was created;
 - a second preview produces an empty diff.
@@ -38,9 +43,9 @@ Validate only the current repository:
 
 - its Repository ID, origin remote, and Base Branch agree with Git and the repository-owned Code Host binding;
 - the Work Tracker locator and its required metadata are readable through its configured non-destructive validation operations;
-- representative provider artifacts pass the common Work Tracker binding check, including one `Complete` profile and a fail-closed `Incomplete` case when feasible without mutation;
+- representative provider artifacts pass the Work Tracker binding check, including one `Complete` profile and a fail-closed `Incomplete` case when feasible without mutation;
 - every Routing Label maps to a readable provider label;
-- `AGENTS.md` or `CLAUDE.md` points directly to the repository-owned Code Host, Work Tracker, Routing Label, and Domain Orientation bindings;
+- `AGENTS.md` or `CLAUDE.md` points directly to the repository-owned Code Host, Work Tracker, Routing Label, Domain Orientation, and Document Host bindings;
 - `docs/agents/domain.md` satisfies the loaded Domain Orientation contract and contains no `## Domain Federation` binding or Repository-qualified federated map.
 
 Execute the exact marker, Git-identity, and provider-read commands recorded by preflight. Do not run `validate_federation.py` or supply a synthetic `--home`: that validator accepts only materialized Home/member topology.

@@ -22,7 +22,7 @@ Setup supports three operations:
 | Establish Domain Federation | Several repositories share domain responsibilities and need one canonical context map. |
 | Join Domain Federation | One repository needs to join an existing federation. |
 
-The Code Host owns revisions and PRs or MRs. The Work Tracker owns planning artifacts, tickets, dependencies, claims, and workflow state. They can be different services. A Ticket Origin Repository owns the tracker binding for its tickets. Setup asks you to confirm that role rather than inferring it from Git remotes.
+The Code Host owns revisions and PRs or MRs. The Work Tracker owns planning artifacts, tickets, dependencies, claims, and workflow state. They can be different services. An optional Document Host, such as Confluence or Figma, holds maintained documents outside Git, such as a product specification. A Ticket Origin Repository owns the tracker and Document Host bindings for its tickets. Setup asks you to confirm that role rather than inferring it from Git remotes.
 
 Setup researches existing code, documentation, provider capabilities, and configuration. It presents the proposed mappings for confirmation, then drafts the complete file changes for a second confirmation before applying them. It validates the result and leaves the changes uncommitted.
 
@@ -31,7 +31,8 @@ Setup researches existing code, documentation, provider capabilities, and config
 | `docs/agents/code-host.md` | Repository identity, base branch, publication, review operations, and provider validation. |
 | `docs/agents/issue-tracker.md` | Tracker operations, artifact mapping, context acquisition, claims, and delivery selection. Only Ticket Origins own this binding. |
 | `docs/agents/triage-labels.md` | Mapping of workflow roles such as `ready-for-agent` to provider labels. Only Ticket Origins own this binding. |
-| `docs/agents/domain.md` | Routes domain sources and architecture decisions. Contains the federation binding when applicable. |
+| `docs/agents/document-host-<id>.md` | How to locate, read, and write documents on one Document Host, and what acquisition attaches. Only Ticket Origins whose project keeps documents outside Git own one. |
+| `docs/agents/domain.md` | Routes domain sources, architecture decisions, and the product specification, or records that none exists. Contains the federation binding when applicable. |
 | `AGENTS.md` or `CLAUDE.md` | Points the agent to the bindings that this repository owns. |
 
 For a federation, one Home repository owns the Federated Context Map and federation-wide architecture decisions. Each context has exactly one owner. Other repositories can participate in that context without copying its glossary. Members and Home record the same portable Home identity. Local checkout paths stay out of durable configuration.
@@ -105,9 +106,9 @@ The runtime must support ticket coordinators that can delegate their own impleme
 
 After each ticket meets its own completion criteria, the coordinator follows the bundled closeout procedure for that ticket. Confirmed closure releases its dependents before final specification merge. Required acceptance or deployment evidence still applies. Shared specification branches and worktrees survive ticket cleanup.
 
-When the agreed tickets are complete, `deliver-spec` verifies the assembled result in cost order (cheap automated checks, independent review in Both mode, expensive automated checks, then human manual checks last) and publishes one final proposal per changed repository to its recorded final target. You review and merge those proposals. The Specification stays open for explicit closeout.
+When the agreed tickets are complete, `deliver-spec` verifies the assembled result in cost order (cheap automated checks, independent review in Both mode, expensive automated checks, then human manual checks last) and publishes one final proposal per changed repository to its recorded final target. When the Specification updates a product specification on a Document Host, the final handoff also writes that update as planned content, for review beside the proposals. You review and merge those proposals. The Specification stays open for explicit closeout.
 
-Resume with the same specification reference for interruptions or final-review feedback. Overall checkpoints live on the Specification; ticket recovery stays in ticket checkpoints. Work that changes no delivered code runs directly without opening a correction batch. In-scope corrections run in a batch, sized by blast radius: small localized changes are applied directly by the coordinator, regular corrections run through Standalone `implement` with a fresh Standards-only review per correction, and requests that introduce new scope are offered as a new ticket rather than forced in-branch; after a change, make sure whatever the human is inspecting reflects it before handing back. Closing the batch runs ordered validation, Spec review of the batch, and Standards review for not-yet-reviewed commits, then updates the open proposals. Changes to requirements, writable repositories, or active execution choices require reconciliation. If an affected final proposal already merged, agree on a follow-up proposal while preserving its historical result.
+Resume with the same specification reference for interruptions or final-review feedback. Overall checkpoints live on the Specification; ticket recovery stays in ticket checkpoints. Work that changes no delivered code runs directly without opening a correction batch. In-scope corrections run in a batch, sized by blast radius: small localized changes are applied directly by the coordinator, regular corrections run through Standalone `implement` with a fresh Standards-only review per correction, and requests that introduce new scope are offered as a new ticket rather than forced in-branch; after a change, make sure whatever the human is inspecting reflects it before handing back. Corrections and amendments write nothing to a Document Host. Closing the batch runs ordered validation, Spec review of the batch, and Standards review for not-yet-reviewed commits, then updates the open proposals and refreshes the planned content. Changes to requirements, writable repositories, or active execution choices require reconciliation. If an affected final proposal already merged, agree on a follow-up proposal while preserving its historical result.
 
 ## Deliver a ticket
 
@@ -136,7 +137,7 @@ The coordinator:
 5. Reviews each changed head once cheap automated checks pass: Standards review per delivery (dropping a duplicate preliminary Spec pass when Bundle Spec follows soon after) and Bundle Spec review across the complete changed set, correcting in-scope blocking findings. A repeat review after a fix covers only the fix's diff, and two correction rounds are the limit before a loop that does not converge goes to the human.
 6. Publishes each changed delivery branch with one draft PR or MR and verifies the remote revisions. A delivery that will be fast-forwarded into a specification integration branch needs no proposal of its own.
 7. Runs expensive automated checks and declared cross-repository validation against the reviewed heads, leaving planned human manual checks for last. A failure triggers a fix, fix reviews of its diff, and rerunning only the invalidated checks.
-8. Hands verified proposals to the human or completes authorized merges, records the result and remaining actions, changes the ticket to `ready-for-human`, and releases its claim.
+8. Hands verified proposals to the human or completes authorized merges, records the result and remaining actions, changes the ticket to `ready-for-human`, and releases its claim. A product specification update the ticket owes on a Document Host follows the timing in [canonical updates](../skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates).
 
 The coordinator stops for a human only at named boundaries: an environment it cannot prepare, contradictory or missing authority, a design alternative that would reopen a settled decision, a review loop that does not converge within two correction rounds, planned human verification, or durable state that contradicts itself. It records a full checkpoint where another context may have to take over, and short progress notes in between.
 
@@ -178,7 +179,15 @@ Missing authority, a material design contradiction, or a persistent environment 
 
 ## Accept and close out
 
-After review, merge any proposals still awaiting human merge and verify any required deployment. Automatic merge does not supply acceptance or deployment evidence. Once the result meets its completion criteria and you have accepted it, explicitly select `closeout` and identify the delivery.
+After review, merge any proposals still awaiting human merge. When the delivery updates a product specification on a Document Host, then invoke [`reintegrate`](../skills/engineering/reintegrate/SKILL.md) with the ticket or specification reference, before rollout and manual testing:
+
+```text
+Use reintegrate for <ticket or specification reference>.
+```
+
+It makes the delivery's planned content effective once its final proposals are merged. After an automatic merge into the Base Branch, `deliver-ticket` runs it for you, and `closeout` checks that it ran. A project may also trigger it from its merge event. Documentation in Git needs no such step.
+
+Verify any required deployment. Automatic merge does not supply acceptance or deployment evidence. Once the result meets its completion criteria and you have accepted it, explicitly select `closeout` and identify the delivery.
 
 ```text
 Use closeout for this delivery.

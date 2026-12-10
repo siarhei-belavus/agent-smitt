@@ -25,3 +25,9 @@ its rules for conditional context pointers.
   generated copies directly. Run its `--check` mode before delivery.
 - When editing overview documentation, follow the
   [documentation guidance](CONTRIBUTING.md#documentation-and-attribution).
+
+## Agent skills
+
+### Code host
+
+Repository publication and review use the GitHub binding in `docs/agents/code-host.md`.

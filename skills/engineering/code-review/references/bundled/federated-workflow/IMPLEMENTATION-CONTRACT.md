@@ -16,7 +16,7 @@ A Repository Scope entry authorizes writes to exactly one referenced Repository 
 - the applicable repository-local Settled Seams; and
 - the repository-owned Validation Obligations.
 
-Every executable delivery artifact has a non-empty Repository Scope drawn from its Repository References. Read-only context, validation, and decision sources stay references outside the scope. A required canonical documentation change places its owning repository in scope, as a documentation-only Repository Delivery when no code changes there.
+Every executable delivery artifact has a non-empty Repository Scope drawn from its Repository References. Read-only context, validation, and decision sources stay references outside the scope. A required canonical documentation change in Git places its owning repository in scope, as a documentation-only Repository Delivery when no code changes there. A canonical update on a Document Host places no repository in scope; it is written outside every Repository Delivery.
 
 ## Repository Delivery
 

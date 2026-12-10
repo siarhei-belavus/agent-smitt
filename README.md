@@ -77,6 +77,8 @@ flowchart TD
     Delivery --> Human([Human acceptance<br/>Review and merge as needed])
     Implement --> Human
     Human --> Close([closeout<br/>Record and clean up])
+    Human -.->|Product specification on a Document Host| Reintegrate["reintegrate<br/>Make merged changes effective"]
+    Reintegrate -.-> Close
 
     classDef planning fill:#dbeafe,stroke:#3b82f6,color:#1e3a8a,stroke-width:1.5px
     classDef discovery fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95,stroke-width:1.5px
@@ -86,7 +88,7 @@ flowchart TD
 
     class Idea,Spec,Tickets planning
     class Wayfinder,Prototype discovery
-    class Implement,Delivery,Whole execution
+    class Implement,Delivery,Whole,Reintegrate execution
     class Human human
     class Setup,Effort,Evidence,Scope,Close neutral
 ```
@@ -95,7 +97,7 @@ Keep idea refinement, specification, and ticket preparation in one conversation.
 
 `deliver-ticket` prepares isolated repository worktrees, delegates implementation and review, publishes proposals, and validates one ticket's combined result. It leaves the ticket open for explicit closeout.
 
-`deliver-spec` schedules prepared tickets, merges their verified deliveries into one specification branch per writable repository, and closes tickets whose completion criteria pass. It validates the assembled specification and publishes final proposals for human review and merge. Final-review corrections stay with the same specification; specification closeout remains explicit.
+`deliver-spec` schedules prepared tickets, merges their verified deliveries into one specification branch per writable repository, and closes tickets whose completion criteria pass. It validates the assembled specification and publishes final proposals for human review and merge. A product specification kept on a Document Host gets the delivery's changes as planned content at the handoff, and `reintegrate` makes them effective after the merge. Final-review corrections stay with the same specification; specification closeout remains explicit.
 
 [Read the workflow guide](docs/workflow.md) for setup, specification preparation, multi-repository planning, recovery, and closeout.
 

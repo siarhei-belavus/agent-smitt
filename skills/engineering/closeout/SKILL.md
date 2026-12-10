@@ -18,6 +18,8 @@ Identify the delivery ticket, repositories, final MR or PR revisions, deployment
 
 Check the current ticket and merge states. Match the accepted delivery to its final revision and, when deployment is part of completion, the successful build and deployed artifact. Reuse recorded checks that still apply to that revision. Distinguish user acceptance from checks performed by the agent. Closeout authorization does not establish that a missing build, deployment, or acceptance check passed.
 
+When the delivery's own merge makes a [canonical update](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates) on a Document Host effective, which a ticket merged only into a specification integration branch never does, it is complete only after reintegration. Look in its coordination log for a [Reintegration result](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#reintegration-result) recorded after the latest merge of its final proposals that left no Document Host action. Without one, run [reintegrate](references/bundled/reintegrate/SKILL.reference.md); content it leaves planned or a Document Host action it returns is a missing condition to report.
+
 If delivery remains incomplete, preserve the resources needed to finish it and report the concrete missing condition. Close only tickets whose own completion criteria are satisfied. Leave parent specifications and unrelated tickets under their existing lifecycle.
 
 Done when every scoped delivery has a supported completion decision and every repository is identified.

@@ -40,6 +40,7 @@ Skills for planning, implementing, reviewing, and delivering software. See the [
 | [review-feedback](review-feedback/SKILL.md) | Draft and publish actionable human review feedback. |
 | [change-walkthrough](change-walkthrough/SKILL.md) | Explore a change through end-to-end scenarios. |
 | [pr](pr/SKILL.md) | Write a PR or MR description grounded in the final change. |
+| [reintegrate](reintegrate/SKILL.md) | Make merged canonical changes effective on a document host. |
 | [closeout](closeout/SKILL.md) | Record completion and remove verified disposable resources. |
 | [wizard](wizard/SKILL.md) | Generate a guided shell workflow for steps a human must perform. |
 
