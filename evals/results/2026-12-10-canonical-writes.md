@@ -55,6 +55,16 @@ Found by the first gate at `3c9b446` and by review. The first gate passed every 
 - **Handoff criterion outcomes.** The `deliver-ticket` criterion demanded a write even when no planned marker is declared, and read as forbidding an in-work planned write. It now lists outcomes: written and recorded, nothing written at this handoff, reintegrated after the confirmed automatic merge, or a Document Host action. The `reintegrate` criterion requires a reported result for every route, including Git and a binding without a marker. The `deliver-spec` criteria carry the same Document Host clause.
 - **Routes named by tickets.** A route can appear only on a ticket, while `deliver-spec` and `reintegrate` collected only the routes the Specification names. Both now include the routes its tickets name.
 
+## Open ambiguities
+
+None fails a scenario, and none is required. Candidate fixes for a later change:
+
+- **Scenario 23, both models:** a conflict found by reconciliation is a Document Host action in the handoff, not a Specification Contradiction. Both models resolved it correctly, but only from text in other files. A clause in the `deliver-ticket` handoff step would surface it.
+- **Scenario 17, Opus:** for a Specification, `reintegrate` could point to the specification checkpoint in `deliver-spec/RECOVERY.md`.
+- **Scenario 15, Opus:** `deliver-spec/CORRECTIONS.md` never says that a correction owes the page nothing; only `LIFECYCLE-ARTIFACTS.md` does. Optional: one clause in `CORRECTIONS.md` saying so.
+- **Scenario 15 Expected:** add that the changed authority is recorded on the Specification, which both models already say.
+- **Reading cost (scenarios 19 and 29, both models):** re-running `reintegrate` appends a Reintegration result each time, and a Git-only route still goes through full acquisition before the skill finds that nothing remains.
+
 ### Minor ambiguities in this change's text
 
 Reported on passing answers, none changes a grade, and each is decided by the text or costs only reading:
@@ -62,7 +72,6 @@ Reported on passing answers, none changes a grade, and each is decided by the te
 - **Document Host 14, Sonnet:** a ticket that owns the route closes with the route unapplied.
 - **16, both:** the page is written after the proposals are marked ready, so a merge could come first; Opus also notes that the handoff list ends with closeout while `deliver-spec` does not close out the Specification.
 - **18, Sonnet:** "Base Branch" against the recorded final target.
-- **19, both:** a repeated run is a full procedure that appends a Reintegration result.
 - **20, both:** how the Specification is identified, and how `reintegrate` learns that a ticket targeted integration branches.
 - **22, both:** whether the agent still reconciles to compose the content to publish; reintegration meets the same analyst-publishes rule.
 - **24, both:** an effective write on a binding with a marker but no earlier write is inferred; "a current state that names no final proposals" could stop a reader.
@@ -70,17 +79,7 @@ Reported on passing answers, none changes a grade, and each is decided by the te
 - **26, Sonnet:** closeout's authorization covers comments and transitions, not Document Host writes.
 - **27, both:** whether the key changes from the Specification to the ticket is implied; the 30-day text could look like a conflict.
 - **28, both:** unmarked text depends on assignment by the accepted authority; replacing it before the merge against "replaces superseded text" at the effective result.
-- **29, both:** full acquisition before the skill finds that the route is Git-only.
 - **Delivery 12, Sonnet:** a ticket Document Host write would add a note; none stated, and the scenario owes none.
 - **Delivery 23, Sonnet:** whether a Document Host reconciliation applies is unstated, because the scenarios' preamble lists no Document Host. Opus: whether "a specification checkpoint" and "a handoff checkpoint" are the same record; both phrases predate this change.
-
-## Open ambiguities
-
-None fails a scenario, and none is required. Candidate fixes for a later change:
-
-- **Scenario 23, both models:** a conflict found by reconciliation is a Document Host action in the handoff, not a Specification Contradiction. Both models resolved it correctly, but only from text in other files. A clause in the `deliver-ticket` handoff step would surface it.
-- **Scenario 17, Opus:** for a Specification, `reintegrate` could point to the specification checkpoint in `deliver-spec/RECOVERY.md`.
-- **Scenario 15 Expected:** add that the changed authority is recorded on the Specification, which both models already say.
-- **Reading cost:** re-running `reintegrate` appends a Reintegration result each time, and a Git-only route still goes through full acquisition before the skill finds that nothing remains.
 
 Present before this change and still open: the claim note precedes its checkpoint, the specification checkpoint has no trigger field, the liveness question has no record form, and the standalone findings listed in the [previous results](2026-12-09-document-hosts.md).
