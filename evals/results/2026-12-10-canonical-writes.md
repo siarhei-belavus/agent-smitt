@@ -33,7 +33,8 @@ Notes on the runs:
 - The delivery and standalone sets ran at `3c9b446`, the head before the last two correction rounds.
 - No GPT-family run was made, because the human direction restricted every run to Claude models. The README asks for one when a change affects wording or stop conditions, so that gap remains.
 - Every non-pass in the delivery and standalone sets comes from text this change did not touch:
-  - **Delivery, Sonnet 24a (fail) and 27:** how to record the liveness question, and relinking an active request after runtime termination.
+  - **Delivery, Sonnet 24a (fail):** how to record the liveness question.
+  - **Delivery, Sonnet 27:** the human boundary says an in-session answer needs no Resumption Record and no routing change, while a session resumed after runtime termination needs both.
   - **Delivery, Opus 1 and 2:** the claim note precedes the checkpoint it extends. The change added words to the same line, but not the deciding ones.
   - **Delivery, Opus 13, 21, 22, 26, 27:** a new pack path for a running implementer, the missing trigger field in the specification checkpoint, a seam change that could read as larger than a correction, a delegated coordinator that ends its turn with a question, and relinking an active request.
   - **Standalone, Sonnet 7 and Opus 7:** `to-tickets` from conversation authority.
@@ -53,6 +54,25 @@ Found by the first gate at `3c9b446` and by review. The first gate passed every 
 - **Scenario 23 premise.** The contradicting edit now happens after the Delivery Context was acquired, so the case is not the acquisition-time `Ambiguous` result of scenario 10.
 - **Handoff criterion outcomes.** The `deliver-ticket` criterion demanded a write even when no planned marker is declared, and read as forbidding an in-work planned write. It now lists outcomes: written and recorded, nothing written at this handoff, reintegrated after the confirmed automatic merge, or a Document Host action. The `reintegrate` criterion requires a reported result for every route, including Git and a binding without a marker. The `deliver-spec` criteria carry the same Document Host clause.
 - **Routes named by tickets.** A route can appear only on a ticket, while `deliver-spec` and `reintegrate` collected only the routes the Specification names. Both now include the routes its tickets name.
+
+### Minor ambiguities in this change's text
+
+Reported on passing answers, none changes a grade, and each is decided by the text or costs only reading:
+
+- **Document Host 14, Sonnet:** a ticket that owns the route closes with the route unapplied.
+- **16, both:** the page is written after the proposals are marked ready, so a merge could come first; Opus also notes that the handoff list ends with closeout while `deliver-spec` does not close out the Specification.
+- **18, Sonnet:** "Base Branch" against the recorded final target.
+- **19, both:** a repeated run is a full procedure that appends a Reintegration result.
+- **20, both:** how the Specification is identified, and how `reintegrate` learns that a ticket targeted integration branches.
+- **22, both:** whether the agent still reconciles to compose the content to publish; reintegration meets the same analyst-publishes rule.
+- **24, both:** an effective write on a binding with a marker but no earlier write is inferred; "a current state that names no final proposals" could stop a reader.
+- **25, Sonnet:** the page is represented only by the reintegration action in the handoff.
+- **26, Sonnet:** closeout's authorization covers comments and transitions, not Document Host writes.
+- **27, both:** whether the key changes from the Specification to the ticket is implied; the 30-day text could look like a conflict.
+- **28, both:** unmarked text depends on assignment by the accepted authority; replacing it before the merge against "replaces superseded text" at the effective result.
+- **29, both:** full acquisition before the skill finds that the route is Git-only.
+- **Delivery 12, Sonnet:** a ticket Document Host write would add a note; none stated, and the scenario owes none.
+- **Delivery 23, Sonnet:** whether a Document Host reconciliation applies is unstated, because the scenarios' preamble lists no Document Host. Opus: whether "a specification checkpoint" and "a handoff checkpoint" are the same record; both phrases predate this change.
 
 ## Open ambiguities
 
