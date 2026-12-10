@@ -97,4 +97,4 @@ Confirmed merged proposals keep their exact source and result revisions, and rep
 
 The Specification stays open, and its branches and worktrees are retained for feedback and recovery; this skill does not close out the Specification. When actionable final-review feedback or a later correction request arrives, follow [corrections](CORRECTIONS.md) for this same Specification.
 
-**Complete when:** every changed repository has a verified final proposal or a preserved confirmed merge, the durable handoff matches current evidence, and the human has the remaining actions with recoverable working state.
+**Complete when:** every changed repository has a verified final proposal or a preserved confirmed merge, each Document Host update the Specification owes has the result [canonical updates](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates) set for this handoff (written and recorded, nothing written at this handoff, or a Document Host action), the durable handoff matches current evidence, and the human has the remaining actions with recoverable working state.
