@@ -52,7 +52,7 @@ Emit each resolved term's complete Domain Model Delta immediately. Apply [Output
 
 ### Architecture decisions
 
-Record an ADR when a decision has significant rationale that cannot be reliably recovered from code and whose loss would make future changes harder to judge. Ordinary implementation choices need no ADR. Skipping an ADR does not justify copying its explanation into `CONTEXT.md` or `README.md`; the explanation may need no separate documentation.
+Record an ADR when a decision has significant rationale that cannot be reliably recovered from code and whose loss would make future changes harder to judge. Judge this with the reversal test: an agent reading only the code and current documents would choose differently and undo the decision as a mistake, because its reason is a human trade-off or a fact about an external system that the code cannot show. Ordinary implementation choices, and code corrected to match the existing specification and rules, pass no reversal test and need no ADR. Skipping an ADR does not justify copying its explanation into `CONTEXT.md` or `README.md`; the explanation may need no separate documentation.
 
 Check whether an existing ADR already covers the decision before creating one. Extend it when clarifying the same decision; preserve its history with a superseding ADR when an accepted decision changes.
 
