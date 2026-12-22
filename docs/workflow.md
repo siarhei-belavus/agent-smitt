@@ -54,6 +54,8 @@ Use grill-with-docs to work through team invitations.
 We need expiring invitations and must preserve existing membership rules.
 ```
 
+Both this skill and `grill-me` work in numbered rounds. The agent proposes an answer where it can defend one and asks an open question where only you know the answer. Reply tersely: `ok` accepts every proposal, `1-5 ok` accepts the proposals in that range, and `3b` picks an alternative for item 3 alone. Open questions always need your answer.
+
 Use `grill-me` for a plan without a codebase. If a question needs runnable evidence, use `prototype`. When the prototype needs a separate conversation or repository, use `handoff` to carry the question out and the findings back.
 
 Keep refinement, specification, and ticket breakdown in one conversation so each stage can use the accepted reasoning. Automatic context compaction continues that conversation. It does not require a handoff.

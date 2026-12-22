@@ -8,6 +8,8 @@ The workflow router is named `ask-smitt`, adapted from upstream's `ask-matt` to 
 
 The [PR skill's credits](../skills/engineering/pr/CREDITS.md) record its adaptation from Matt's version and the origin of its visual presentation guidance in Dex Horthy's `show-me` skill from Humanlayer. Keep that attribution with copies of the skill.
 
+The proposal form in `grilling`, with impact ordering, lettered alternatives, and terse replies, is inspired by Lucas Meijer's [lplan skill](https://github.com/lucasmeijer/lucas-skills). The instructions here are written independently and copy none of its text.
+
 ## Public repository references
 
 The public presentation was informed by these repositories:
