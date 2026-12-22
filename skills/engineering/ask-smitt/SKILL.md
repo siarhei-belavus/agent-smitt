@@ -18,7 +18,7 @@ For configured planning and delivery, direct the user to invoke `setup-federated
 
 The route most work travels. You have an idea and want it built. If the effort is too large or uncertain to settle in one session, start with the `wayfinder` on-ramp below, then return at `to-spec` once its decisions are settled.
 
-1. **`grill-with-docs`** — sharpen the idea by interview. Start here when you **have a codebase**: it applies the project's domain language and returns every confirmed language or architecture change with the sharpened result. In this flow, the current conversation retains that result as planning authority for `to-spec`. (No codebase? Use `grill-me` — see Standalone. Both run the same `grilling` primitive; `grill-with-docs` adds domain modeling.)
+1. **`grill-with-docs`** — sharpen the idea by interview. Start here when you **have a codebase**: it applies the project's domain language and returns every confirmed language or architecture change with the sharpened result. In this flow, the current conversation retains that result as planning authority for `to-spec`. (No codebase? Use `grill-me` — see Standalone. Both run the same `grilling` primitive, which proposes answers it can defend and asks what only the user knows, so an lplan request starts here too; `grill-with-docs` adds domain modeling.)
 2. **Branch — can you settle every question in conversation?** If a question needs runnable evidence, detour through `prototype`, bridged by **`handoff`** in both directions (see Phase boundaries):
    - **`handoff`** out, then open a separate task against that file,
    - run **`prototype`**,

@@ -51,7 +51,7 @@ Skills marked Explicit declare `disable-model-invocation: true`. Invoke them by 
 | Skill | Invocation | Use it to |
 | --- | --- | --- |
 | [grill-me](../skills/productivity/grill-me/SKILL.md) | Explicit | Interview a plan or design without a codebase. |
-| [grilling](../skills/productivity/grilling/SKILL.md) | Agent or explicit | Apply the shared questioning discipline directly or through another skill. |
+| [grilling](../skills/productivity/grilling/SKILL.md) | Agent or explicit | Settle a plan through rounds of proposals and open questions, directly or through another skill. |
 | [handoff](../skills/productivity/handoff/SKILL.md) | Explicit | Transfer decisions and remaining work to another conversation or repository. |
 | [teach](../skills/productivity/teach/SKILL.md) | Explicit | Learn over several sessions with local learning records. |
 | [to-questionnaire](../skills/productivity/to-questionnaire/SKILL.md) | Explicit | Turn unresolved decisions into questions for the person who can answer. |
