@@ -1,0 +1,37 @@
+docs/credits.md
+  s_86645d6ea07308::t_4b508535c13495 11-12
+docs/skills.md
+  s_86645d6ea07308::t_363bc42e023f62 54
+docs/workflow.md
+  s_86645d6ea07308::t_2e142a22dd4e57 57-58
+evals/README.md
+  s_86645d6ea07308::t_f08319ff792944 12
+evals/grilling-scenarios.md
+  s_86645d6ea07308::t_ba8ae75e040185 1-24
+evals/results/2026-12-22-grilling-proposals.md
+  s_86645d6ea07308::t_493b283625a131 1-27
+skills/engineering/ask-smitt/SKILL.md
+  s_86645d6ea07308::t_c4f822aa89abdb 21
+skills/productivity/README.md
+  s_86645d6ea07308::t_284f21aef62e77 8
+skills/productivity/grilling/SKILL.md
+  s_86645d6ea07308::t_82aa254d09a7d2 3,6,8,10,12-13,15,17-19,21-27,29-30,33-45,47,49
+skills/productivity/grilling/agents/openai.yaml
+  s_86645d6ea07308::t_20b07cbfe51f7e 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2da6d0c85aadb10fe85e3e9493a8b25531713387",
+  "prompts": {},
+  "sessions": {
+    "s_86645d6ea07308": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_86645d6ea07308",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
