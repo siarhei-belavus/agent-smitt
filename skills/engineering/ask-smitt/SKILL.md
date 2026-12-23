@@ -39,7 +39,7 @@ Implementation starts from complete ticket authority, whether the ticket changes
 
 `deliver-spec` schedules prepared tickets in separate contexts, runs independent tickets in parallel, and closes each ticket only when its completion criteria pass. It retains shared branches and validates the assembled specification for final human review and merge. Resume it with the same Specification for interruptions or final-review corrections without a mandatory new ticket. Specification closeout remains explicit.
 
-Use `change-walkthrough` to explore a result and `review-feedback` to draft or publish authorized feedback. Returning the ticket for correction is an explicit `review-feedback` operation. Use `code-review` for a separate review of fixed repository targets and `pr` to write a PR or MR description.
+Use `review-feedback` to draft or publish authorized feedback. Returning the ticket for correction is an explicit `review-feedback` operation. Use `code-review` for a separate review of fixed repository targets and `pr` to write a PR or MR description.
 
 After a human merges the final proposals of a delivery that updates a product specification on a Document Host, direct the user to invoke `reintegrate` with the ticket or Specification reference, before rollout; it makes the planned content effective. After acceptance and any required deployment verification, direct the user to invoke `closeout` explicitly to record completion, transition the ticket, and remove verified disposable worktrees and branches. For an interrupted coordinated delivery, invoke `deliver-ticket` with the same ticket reference so it can reconcile existing state before resuming.
 
@@ -54,12 +54,6 @@ A starting situation that generates work, then merges onto the main flow.
 - **A huge, foggy effort — a greenfield project or a huge feature build, too big for one session** → **`wayfinder`**, the most cognitively demanding flow here. When the way from here to the destination isn't visible yet, it charts a **shared map** of **decision tickets** on the issue tracker. Each ticket has one claimant; independent ready research may proceed in parallel, while dependent decisions wait for their blockers — producing **decisions, not deliverables** — until the fog is pushed back and the way is clear. Where **`grill-with-docs`** sharpens an idea you can hold in one session, wayfinder is for the idea you can't — and it's slower and denser, so save it for exactly that, never a well-scoped feature.
 
   When the map clears, **it hands off, it doesn't build**: merge onto the main flow at **`to-spec`**, which collapses the map's linked decisions into a buildable plan, then `to-tickets`. Each resulting ticket can use `implement` across all repositories it authorizes for change. Looping the map straight into `implement` skips the collapse and throws linked detail away — do that only when the effort turned out genuinely small and receives explicit execution authority.
-
-## Codebase health
-
-Not feature work — upkeep.
-
-- **`improve-codebase-architecture`** — run whenever you have a spare moment to keep the codebase good for agents to operate in. It surfaces **deepening opportunities**; picking one _generates an idea_ you can take into the main flow at `grill-with-docs`. The survey finds the candidates; **`codebase-design`** designs the selected one.
 
 ## Phase boundaries
 
@@ -78,6 +72,6 @@ Off the main flow entirely.
 
 - `retro` diagnoses selected work and evaluates applicable earlier changes against the same evidence. It follows related chats within the selected delivery, delegates bounded analysis, and proposes changes to project documentation, project-local workflow skills, checks, and tools. Accepted changes and later observations share a private journal.
 - **`grill-me`** — the same relentless interview as `grill-with-docs`, but for when you have **no codebase**. Stateless: it saves nothing locally, builds no `CONTEXT.md`. Reach for it to sharpen any plan or design that doesn't live in a repo.
-- **`wait-what`** — re-pitch the last answer when it did not land: add the missing context, use Simplified Technical English, and preserve the applicable canonical domain vocabulary.
+- **`codebase-design`** — design a module or deepen an existing one: its interface, ownership, and test seams.
 - **`teach`** — learn a concept over multiple sessions, using the current directory as a stateful workspace.
 - **`writing-for-agents`** — reference for writing documents agents consume, including skills and agent instructions.

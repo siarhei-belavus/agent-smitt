@@ -1,6 +1,6 @@
 # Skill catalog
 
-The pack contains 33 stable skills. Install the complete pack for the composed workflow. Individual skills include their linked reference files, but the Skills CLI does not automatically install other skills they invoke by name.
+The pack contains 28 stable skills. Install the complete pack for the composed workflow. Individual skills include their linked reference files, but the Skills CLI does not automatically install other skills they invoke by name.
 
 Skills marked Explicit declare `disable-model-invocation: true`. Invoke them by name. Skills marked Agent or explicit allow agent selection as well as direct invocation. Agents differ in how they honor this metadata.
 
@@ -24,11 +24,9 @@ Skills marked Explicit declare `disable-model-invocation: true`. Invoke them by 
 | --- | --- | --- |
 | [domain-modeling](../skills/engineering/domain-modeling/SKILL.md) | Agent or explicit | Clarify domain language and capture or route Domain Model Deltas. |
 | [codebase-design](../skills/engineering/codebase-design/SKILL.md) | Agent or explicit | Design module interfaces, ownership, private decomposition, and test seams. |
-| [improve-codebase-architecture](../skills/engineering/improve-codebase-architecture/SKILL.md) | Explicit | Survey a codebase for deepening opportunities before choosing a design. |
 | [implement](../skills/engineering/implement/SKILL.md) | Agent or explicit | Implement standalone deliveries or one coordinator-assigned repository scope. |
 | [tdd](../skills/engineering/tdd/SKILL.md) | Agent or explicit | Build one vertical slice at a time through public-interface tests. |
 | [diagnosing-bugs](../skills/engineering/diagnosing-bugs/SKILL.md) | Agent or explicit | Reproduce, isolate, instrument, and fix a failure with regression evidence. |
-| [resolving-merge-conflicts](../skills/engineering/resolving-merge-conflicts/SKILL.md) | Agent or explicit | Resolve an in-progress merge or rebase by understanding both sides. |
 
 ## Review and delivery
 
@@ -39,12 +37,10 @@ Skills marked Explicit declare `disable-model-invocation: true`. Invoke them by 
 | [code-review](../skills/engineering/code-review/SKILL.md) | Agent or explicit | Review fixed repository targets in Standards, Spec, or combined modes. |
 | [retro](../skills/engineering/retro/SKILL.md) | Explicit | Diagnose selected work, evaluate prior changes, and propose scoped improvements to project documentation, skills, checks, and tools. |
 | [skill-doctor](../skills/engineering/skill-doctor/SKILL.md) | Explicit | Periodically audit a skill pack, measure how agents used it, evaluate earlier changes, and open a pull request with evidence-backed fixes. |
-| [review-feedback](../skills/engineering/review-feedback/SKILL.md) | Agent or explicit | Draft or publish human feedback and explicitly return a ticket for correction. |
-| [change-walkthrough](../skills/engineering/change-walkthrough/SKILL.md) | Explicit | Explore changes one scenario and logical step at a time. |
+| [review-feedback](../skills/engineering/review-feedback/SKILL.md) | Explicit | Draft or publish human feedback and explicitly return a ticket for correction. |
 | [pr](../skills/engineering/pr/SKILL.md) | Agent or explicit | Write a PR or MR description using repository templates and evidence. |
 | [reintegrate](../skills/engineering/reintegrate/SKILL.md) | Explicit | Make a merged delivery's product specification changes effective on a document host. |
 | [closeout](../skills/engineering/closeout/SKILL.md) | Explicit | Close an accepted delivery and clean up disposable resources. |
-| [wizard](../skills/engineering/wizard/SKILL.md) | Agent or explicit | Guide a human through provisioning, credentials, or other manual steps. |
 
 ## Thinking and communication
 
@@ -52,10 +48,8 @@ Skills marked Explicit declare `disable-model-invocation: true`. Invoke them by 
 | --- | --- | --- |
 | [grill-me](../skills/productivity/grill-me/SKILL.md) | Explicit | Interview a plan or design without a codebase. |
 | [grilling](../skills/productivity/grilling/SKILL.md) | Agent or explicit | Settle a plan through rounds of proposals and open questions, directly or through another skill. |
-| [handoff](../skills/productivity/handoff/SKILL.md) | Explicit | Transfer decisions and remaining work to another conversation or repository. |
+| [handoff](../skills/productivity/handoff/SKILL.md) | Agent or explicit | Transfer decisions and remaining work to another conversation or repository. |
 | [teach](../skills/productivity/teach/SKILL.md) | Explicit | Learn over several sessions with local learning records. |
-| [to-questionnaire](../skills/productivity/to-questionnaire/SKILL.md) | Explicit | Turn unresolved decisions into questions for the person who can answer. |
-| [wait-what](../skills/productivity/wait-what/SKILL.md) | Explicit | Re-explain an answer in simpler language with its missing context. |
 | [writing-for-agents](../skills/productivity/writing-for-agents/SKILL.md) | Agent or explicit | Write instructions and reference documents agents can follow. |
 
 ## Scope of the public pack
