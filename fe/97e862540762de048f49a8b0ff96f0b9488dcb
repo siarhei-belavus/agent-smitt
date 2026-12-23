@@ -1,0 +1,31 @@
+docs/skills.md
+  s_c19ea446e37643::t_c05cfa0b82d6ec 3,40,51
+docs/workflow.md
+  s_c19ea446e37643::t_d9a4595ef70249 172,226
+evals/README.md
+  s_c19ea446e37643::t_265ab0d054789d 11
+evals/standalone-scenarios.md
+  s_c19ea446e37643::t_af3e38dc9186e1 21,23
+skills/engineering/ask-smitt/SKILL.md
+  s_c19ea446e37643::t_e03a39d345eba0 42,75
+skills/engineering/review-feedback/SKILL.md
+  s_c19ea446e37643::t_5469cc8f5d83c2 3-4
+skills/engineering/review-feedback/agents/openai.yaml
+  s_c19ea446e37643::t_8c56eb5f9f5407 4-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fe97e862540762de048f49a8b0ff96f0b9488dcb",
+  "prompts": {},
+  "sessions": {
+    "s_c19ea446e37643": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c19ea446e37643",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
