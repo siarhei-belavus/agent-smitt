@@ -169,7 +169,7 @@ Federation describes durable domain ownership. A Delivery Bundle describes the r
 
 ## Handle review and interruptions
 
-Use `change-walkthrough` to explore a change through end-to-end scenarios. Use `review-feedback` to draft actionable feedback and publish it when authorized. Returning a ticket for correction is an explicit review-feedback operation.
+Use `review-feedback` to draft actionable feedback and publish it when authorized. Returning a ticket for correction is an explicit review-feedback operation.
 
 For Standards review, the reviewer discovers the applicable `CODING_STANDARDS.md`, `CONTRIBUTING.md`, and linked or directory-specific rules, and reports the source versions it used. Proposed changes to standards govern the review only when the supplied authority accepts them.
 
@@ -223,4 +223,4 @@ A checkup audits every skill as each role reads it, measures how agents used the
 
 For a small, settled task, invoke `implement` directly with clear authority, writable scope, expected behavior, and verification decisions. It implements and validates the authorized deliveries. Standalone publication and tracker changes require separate authority.
 
-Use `diagnosing-bugs` for investigation, `codebase-design` for module boundaries and test interfaces, and `improve-codebase-architecture` to find candidates for future design work. For a large uncertain effort, `wayfinder` creates a map of decision tickets. Once decisions settle, return to `to-spec` and `to-tickets` before delivery.
+Use `diagnosing-bugs` for investigation and `codebase-design` for module boundaries and test interfaces. For a large uncertain effort, `wayfinder` creates a map of decision tickets. Once decisions settle, return to `to-spec` and `to-tickets` before delivery.

@@ -1,6 +1,7 @@
 ---
 name: review-feedback
-description: Draft and publish human review feedback on an existing MR or PR, or finish that review round and return its delivery ticket for correction. Use when the user wants a review comment made actionable without running a new review.
+description: Draft and publish human review feedback on an existing MR or PR, or finish that review round and return its delivery ticket for correction.
+disable-model-invocation: true
 ---
 
 # Review feedback
