@@ -1,0 +1,79 @@
+evals/results/2026-12-29-holdout-checks.md
+  s_98bbac25be9077::t_3eae312fa601ef 12,14,16
+evals/results/2026-12-29-open-decisions.md
+  s_98bbac25be9077::t_6cabdde44a94dc 15
+skills/engineering/closeout/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_98bbac25be9077::t_3763890a03e0b1 5,14,16,21,31,37,39
+skills/engineering/closeout/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_98bbac25be9077::t_72fdf6173cf943 80
+skills/engineering/code-review/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_98bbac25be9077::t_8789c791ab1299 5,14,16,21,31,37,39
+skills/engineering/code-review/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_98bbac25be9077::t_723ae26a25633b 80
+skills/engineering/deliver-spec/CORRECTIONS.md
+  s_98bbac25be9077::t_3a38cfde2f156d 21
+skills/engineering/deliver-spec/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_98bbac25be9077::t_5762f7561a5b5c 5,14,16,21,31,37,39
+skills/engineering/deliver-spec/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_98bbac25be9077::t_ec3810e4b0c38c 80
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_98bbac25be9077::t_b55dad8c7e850a 5,14,16,21,31,37,39
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_98bbac25be9077::t_8983b65e152a44 80
+skills/engineering/federated-workflow/HOLDOUT-CHECK.md
+  s_98bbac25be9077::t_e8295af66320fb 5,14,16,21,31,37,39
+skills/engineering/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_98bbac25be9077::t_865f04f2bfe76a 80
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_98bbac25be9077::t_255a5c6948449e 5,14,16,21,31,37,39
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_98bbac25be9077::t_9c705f0d52cfb1 80
+skills/engineering/implement/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_98bbac25be9077::t_a3c787ee1e2a18 5,14,16,21,31,37,39
+skills/engineering/implement/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_98bbac25be9077::t_e5a860508a8822 80
+skills/engineering/reintegrate/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_98bbac25be9077::t_0dfecc67194ac9 5,14,16,21,31,37,39
+skills/engineering/reintegrate/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_98bbac25be9077::t_d1f8add02da0f8 80
+skills/engineering/review-feedback/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_98bbac25be9077::t_560f214a5ac8a5 5,14,16,21,31,37,39
+skills/engineering/review-feedback/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_98bbac25be9077::t_5f87daa0167a56 80
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_98bbac25be9077::t_384d97f88ed285 5,14,16,21,31,37,39
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_98bbac25be9077::t_8235368f976cce 80
+skills/engineering/to-spec/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_98bbac25be9077::t_a13cd652525a37 5,14,16,21,31,37,39
+skills/engineering/to-spec/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_98bbac25be9077::t_36bbf3f11b8be5 80
+skills/engineering/to-tickets/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_98bbac25be9077::t_f8ccbb05705ed7 5,14,16,21,31,37,39
+skills/engineering/to-tickets/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_98bbac25be9077::t_915693d4e7e760 80
+skills/engineering/triage/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_98bbac25be9077::t_5c5951388af476 5,14,16,21,31,37,39
+skills/engineering/triage/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_98bbac25be9077::t_61060509ef6994 80
+skills/engineering/wayfinder/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_98bbac25be9077::t_ad7434adf80e85 5,14,16,21,31,37,39
+skills/engineering/wayfinder/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_98bbac25be9077::t_79a526d436f0a8 80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "78daba06cdd824002c540e0d7bb158ff750d490a",
+  "prompts": {},
+  "sessions": {
+    "s_98bbac25be9077": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_98bbac25be9077",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
