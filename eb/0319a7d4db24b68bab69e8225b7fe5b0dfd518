@@ -1,0 +1,21 @@
+AGENTS.md
+  s_77f67efbb5ab34::t_af18bef321cf3f 5-25
+README.md
+  s_77f67efbb5ab34::t_086ddaaf03e01e 8-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "eb0319a7d4db24b68bab69e8225b7fe5b0dfd518",
+  "prompts": {},
+  "sessions": {
+    "s_77f67efbb5ab34": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_77f67efbb5ab34",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
