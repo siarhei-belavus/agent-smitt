@@ -24,6 +24,8 @@ Every writable Repository Delivery supplies or resolves:
 
 Authority comes from the assignment, not from inference. Read-only context and validation repositories stay outside writable scope. Conflicting authority, a worktree that disagrees with the assignment, or a required change to approved scope, acceptance behavior, or a Settled Seam is a **Material contradiction**: keep safe work and return the conflicting sources. A fact that is merely missing is a question for whoever gave the assignment; a standalone assignment asks it as [Standalone assignments](STANDALONE.md) describes.
 
+When the assignment writes a holdout check, or says that one exists, [Holdout check](references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md#holdout-check) sets what you leave unopened and what you return.
+
 **Complete when:** the assignment mode is explicit and its authority gate passed, with the writable scope, authority, and every required delivery field complete; or a Material contradiction or explicit authority stop was returned without repository mutation.
 
 ## Prepare each delivery

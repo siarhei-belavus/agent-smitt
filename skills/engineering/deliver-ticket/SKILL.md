@@ -55,7 +55,7 @@ A claim is verified when the ticket is open, unblocked, exactly `ready-for-agent
 
 ## 2. Accept the prepared ticket
 
-Acquire or reuse `Complete` Delivery Context for the claimed ticket through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md). Its entry path is the **Authority input** of this execution; pass it unchanged to every consumer. Read the active ticket and the accepted decisions that apply to it, as [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md) describes. An `Incomplete` or `Ambiguous` result goes to the human boundary with the claim and safe state preserved.
+Acquire or reuse `Complete` Delivery Context for the claimed ticket through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md). Its entry path is the **Authority input** of this execution; pass it unchanged to every consumer. Read the active ticket and the accepted decisions that apply to it, as [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md) describes. An `Incomplete` or `Ambiguous` result goes to the human boundary with the claim and safe state preserved, except a [changed source](references/bundled/federated-workflow/ARTIFACT-MODEL.md#when-a-source-changes) that needs no question. Under `deliver-spec`, report a changed source to that coordinator instead: it settles the change for every ticket and continues you.
 
 The ticket is a prepared contract whose records the [implementation contract](references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md) defines. Confirm that its Repository Scope, outcomes, criteria, seams, and Validation Obligations identify the assignments you will make, and take a discovered gap or contradiction to the human boundary.
 
@@ -87,6 +87,8 @@ Start exactly one Implementation Agent for each prepared delivery that requires 
 
 Its assignment narrows the ticket to one Repository Scope entry. Include the Repository ID and Reference, Execution Worktree, branch, Fixed Review Base, the Authority input, the repository-specific outcome, the Settled Seams with their test approaches, the Validation Obligations, and pointers to repository instructions and validation sources. `implement` resolves the validation commands from those sources. A correction assignment adds the findings or Review Feedback to address, each under a stable identifier, which for Review Feedback is its permanent provider ID, and requires an attributable disposition for every item.
 
+When the ticket writes a holdout check or says that one exists, [Holdout check](references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md#holdout-check) sets what the assignments for the check and for the product code contain, here and in every correction.
+
 Each agent returns one Repository Delivery result. Verify it against the assigned worktree and base; an expected change with no diff is an unchanged delivery. Record validation-only and no-change deliveries yourself.
 
 **Complete when:** every scope entry has exactly one attributable result, and every changed worktree is clean at its exact local head with cheap repository validation bound to that head; or a contradiction entered the human boundary with dependent work paused.
@@ -95,7 +97,7 @@ Each agent returns one Repository Delivery result. Verify it against the assigne
 
 You are the caller of `code-review`: pin each target and start its reviewers as direct children with their role files; never hand the whole skill to one agent.
 
-Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order): review starts from a working result. For each changed delivery, check its diff from the Fixed Review Base and confirm cheap automated checks (focused and unit tests, lint, typecheck, fast build) pass at the exact head, or record what could not run. Run **Standards only** for each delivery as it finishes, dropping the preliminary Spec pass because step 8 runs Bundle Spec soon after; for a single-repository delivery with no cross-repository obligations, run **Both** mode here.
+Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order): review starts from a working result. For each changed delivery, check its diff from the Fixed Review Base and confirm cheap automated checks (focused and unit tests, lint, typecheck, fast build) pass at the exact head, or record what could not run. Run **Standards only** for each delivery as it finishes, dropping the preliminary Spec pass because step 8 runs Bundle Spec soon after; for a single-repository delivery with no cross-repository obligations, run **Both** mode here. Review the delivery of a holdout check here on its own, in **Both** mode with its scenario, and leave it out of the step 8 Spec review.
 
 Each Repository Target carries the Authority input from step 2, seams, evidence, and acceptance scenarios. Record Advisory findings and route each attributable in-scope Blocking finding to the delivery's Implementation Agent. After a fix, rerun cheap checks and run a Standards fix review over the fix's diff, from the previously reviewed head to the new exact head. Repeat within the [correction-round limit](references/bundled/federated-workflow/EVIDENCE.md#correction-rounds) until no Blocking finding remains; a loop that reaches the limit is a Non-converging Review at the human boundary.
 
@@ -113,13 +115,15 @@ Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#ve
 
 Prepare any deferred validation-only sources ([execution preparation](EXECUTION-PREPARATION.md#validation-sources)) and record their exact commits in a progress note before dispatch. Assign every expensive automated and cross-repository Validation Obligation (such as browser automation, computer use, stand end-to-end, slow suites, or live-model runs) to a Validation Agent against the stable Published Delivery Heads and recorded Validation Source commits; obligations share an agent only when they share one Validation Source commit with coherent setup and evidence ownership. Supply the Authority input with [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md). Each agent produces evidence, changes no product code, and makes no whole-ticket Spec judgment. Keep one-off validation code out of committed deliveries.
 
+A holdout check whose run belongs to the Specification does not run here. Judge the failure of any other one as [Run and failures](references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md#run-and-failures) says before routing it.
+
 When a review or later check fails, route the fix to the affected Implementation Agent, refresh cheap checks, run Standards and Spec fix reviews, republish as in step 7, and rerun only the checks invalidated by the fix, within the same correction-round limit. For a failed manual item, the human re-checks only the affected checklist items.
 
-**Complete when:** every declared obligation and fresh Bundle Spec result pass against one current set of exact delivery heads, Validation Source commits, and accepted authority, or planned human verification entered the human boundary.
+**Complete when:** every obligation this ticket runs and the fresh Bundle Spec result pass against one current set of exact delivery heads, Validation Source commits, and accepted authority, or planned human verification entered the human boundary.
 
 ## 9. Hand off idempotently
 
-Read the ticket, claim, heads, proposals, feedback, and evidence once more; drift returns the work to its earliest invalidated step. With Automatic merge allowed, complete [automatic merge](AUTOMATIC-MERGE.md) before the handoff. Otherwise mark every verified open proposal ready. Merged proposals stay as they are.
+Read the ticket, claim, heads, proposals, feedback, and evidence once more; drift returns the work to its earliest invalidated step. Unless the ticket merges into a specification integration branch, also reread its [sources that people maintain](references/bundled/federated-workflow/ARTIFACT-MODEL.md#when-a-source-changes). With Automatic merge allowed, complete [automatic merge](AUTOMATIC-MERGE.md) before the handoff. Otherwise mark every verified open proposal ready. Merged proposals stay as they are.
 
 Before the handoff, handle each canonical update the ticket owes on a Document Host at the point [canonical updates](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates) set for its target and merge state, which is none for a ticket merging into a specification integration branch: write planned content through [reconciliation](references/bundled/federated-workflow/PROVIDER-BINDINGS.md#reconciliation), or, after a confirmed automatic merge into the Base Branch, run [reintegrate](references/bundled/reintegrate/SKILL.reference.md) with this execution's Authority input.
 

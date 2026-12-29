@@ -35,7 +35,7 @@ Either section may be absent. Without `Decisions`, the user settles every questi
 - **Owns.** Match a question to this cell, not to the role's name. When no role fits, or two fit equally, the default role owns it.
 - **Reach.** A channel where the question has a permanent reference and the agent can read the answer and see who gave it. It links to the place where the team lists who holds the role.
 - **Governs.** A document that governs something is an [Authority Source](ARTIFACT-MODEL.md#authority-sources) for it. One that governs nothing is derived and never overrides the Specification.
-- **Follows.** A template, a good example, or the project's own skill or instruction. It guides writing only: read a source in whatever form it has. It says how the work is done, and the Specification says what must hold, so the Specification wins when the two disagree.
+- **Follows.** A template, a good example, or the project's own skill or instruction. It guides writing only: read a source in whatever form it has. It says how the work is done, and the Specification says what must hold, so the Specification and the rules for a [holdout check](IMPLEMENTATION-CONTRACT.md#holdout-check) win when they disagree. Name such an exception in this cell and leave the project's instruction as it is.
 - **Who writes.** Who changes the document on their own initiative. It does not restrict [recording an owner's answer](#record).
 
 The user may hold any role. Their personal agent instructions may name it in a line such as `Role in <project>: product`.
@@ -81,6 +81,12 @@ A settled answer is accepted authority at once, and the Human Response to its re
 4. [Reconcile](ARTIFACT-MODEL.md#reconcile-affected-work) a Specification or tickets that already exist. A ticket that only this answer held then becomes ready after its [readiness proof](PLANNING-ARTIFACTS.md#readiness-is-proven-at-publication) and a fresh `Complete` Delivery Context through [Context Pack ownership](CONTEXT-PACK.md).
 
 An answer reaches only as far as its owner's role. When a technical answer would change behavior that another role owns, leave the text as it is and raise a new Open Decision for that role. It supersedes the item.
+
+## Scenarios for people
+
+This applies when `Documents` lists a document for test scenarios. Planning writes or updates the scenario of an end-to-end or manual Validation Obligation there, in the format of `Follows`, once the user confirms, and links it from the [obligation](IMPLEMENTATION-CONTRACT.md#validation-obligation). Keep its steps and data out of the Specification, the tickets, and their comments.
+
+When `Who writes` names someone else to write or review it, ask them through a Human Action Request, posted on the scenario when it exists. It holds only the ticket that automates that scenario.
 
 ## A document that does not exist yet
 

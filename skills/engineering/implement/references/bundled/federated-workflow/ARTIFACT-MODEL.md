@@ -40,6 +40,17 @@ A `None` record never excuses omitting a source the artifact relies on.
 
 A ticket or document that people maintain, such as a business story, an issue, or a product page, may have any format and needs no artifact role. It keeps authority over the behavior it governs after artifacts are derived from it. An accepted answer applies at once, so source text that still shows the older rule is not a conflict of authority.
 
+### When a source changes
+
+People may change such a source after an artifact names it. A delivery rereads it twice: when the context of a ticket is assembled, and before the result is handed to a person. Look for changes made after the artifact was created, in the list that the binding or Git history gives, or by comparing the source with the artifact. A change the artifact already carries, or records as separate work, counts as none. Context Assembly keeps a source in Git as a pointer, so the workflow that requested the context checks that one itself.
+
+The workflow that finds a change settles it:
+
+- **Nothing or only the wording changed.** Say nothing.
+- **It is unclear whether behavior changed.** Ask the user.
+- **Behavior changed, and no code for it exists yet.** [Reconcile](#reconcile-affected-work) the Specification and its tickets, and tell the user in one line. The owner of the behavior has already decided, so ask for no confirmation. A ticket claimed by this run, or by a coordinator it started, counts as unclaimed here.
+- **Behavior changed, and code for it exists,** in this ticket or another one. Ask the user one question: include the change here, or in a separate ticket. Reconcile accordingly, and record the answer in the artifact so that the next reread finds it settled.
+
 ## Resolutions
 
 A **Resolution** is accepted decision content in the form the binding or the Local Markdown layout recognizes. Ordinary comments never change accepted authority.

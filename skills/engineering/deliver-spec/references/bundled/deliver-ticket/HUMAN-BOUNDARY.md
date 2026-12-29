@@ -17,7 +17,7 @@ When a human is reachable, ask there before ending the attempt: state the obstac
 
 If the session ends before the answer arrives and no durable response was posted, the resumed activation re-asks the question (reusing the active request) when a human is reachable, or takes the durable boundary below when nobody is reachable. The answer to the re-asked question is the single Human Response that completes the request and unblocks continuation.
 
-Use the durable boundary below when nobody is reachable, when the human asks to pause, or when the session will end before the answer arrives. Before writing a checkpoint or request, read [lifecycle records](../federated-workflow/LIFECYCLE-ARTIFACTS.md).
+Use the durable boundary below when nobody is reachable, when the human asks to pause or passes the question to its owner, or when the session will end before the answer arrives. Before writing a checkpoint or request, read [lifecycle records](../federated-workflow/LIFECYCLE-ARTIFACTS.md).
 
 ## Settle delegated work
 
