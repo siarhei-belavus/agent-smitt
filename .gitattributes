@@ -1,1 +1,5 @@
 **/references/bundled/** linguist-generated=true
+# Git Bash on Windows cannot start a script whose first line ends with CRLF.
+/bin/* text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
