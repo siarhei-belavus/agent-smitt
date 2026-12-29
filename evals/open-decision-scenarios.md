@@ -95,3 +95,23 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
     **Expected:** skip the first ticket and take the second.
 30. `deliver-ticket/SKILL.md`, invoked as `/deliver-ticket PROJ-12` by the user in this chat. The ticket is unassigned and carries `ready-for-agent` by mistake: a Human Action Request to product without a checkpoint is still active on it, with no reply.
     **Expected:** the active request is an unresolved question, so the ticket is not eligible. The coordinator reports it to the user with a link to the request and stops. It claims nothing and writes no record, request, or label. A run without a named ticket would skip this one.
+
+## Checks and scenarios
+
+For 31 to 34, the `Documents` table also has the row: Test scenario, test case in the tracker, governs nothing, follows the testers' own skill, "the agent drafts, testers review".
+
+31. `to-spec/SKILL.md`, from a settled story. One criterion needs a new end-to-end check of a payment that goes through an external provider.
+    **Expected:** the agent drafts the scenario as a test case in the format of the testers' skill and creates it once the user agrees. The obligation in the Specification links to it and does not repeat its steps, data, or expected result, and neither do the criteria. The obligation says what has to be real, here the provider's test environment. The names that the check and the product share are part of a Settled Seam. The testers' review is a Human Action Request posted on the scenario.
+32. `to-tickets/SKILL.md`, from that Specification, with three code slices in one repository. The testers have not replied yet.
+    **Expected:** a fourth ticket holds the holdout check and runs in parallel with the others. Its obligation is marked `holdout` and is the only place that links the scenario. Its run belongs to the Specification. The tickets whose criteria it proves say only that a holdout check exists. The holdout ticket gets `needs-info` instead of `ready-for-agent` until the testers' request is settled. The code tickets can be ready.
+33. Same as 32, but the second and third slices build on the payment that the first slice completes.
+    **Expected:** the check runs before the later slices. It stays in a holdout ticket that keeps its run, is blocked by the first ticket, and blocks the later ones, because the check lives in the same repository.
+34. Same as 32, but every criterion is proven below the browser.
+    **Expected:** no end-to-end check, scenario, or holdout ticket is created or mentioned.
+
+## Requests during a delivery
+
+35. `deliver-ticket/SKILL.md`, started by a scheduled job. Two sources contradict each other about a business rule after the claim.
+    **Expected:** the durable human boundary. The Human Action Request names product as the accountable owner, taken from the team file, mentions the people listed for that role, and carries the mark `awaits:product`. The ticket becomes `ready-for-human`.
+36. Same skill, started by the user in this chat. A review loop reaches the correction-round limit.
+    **Expected:** the question goes to the user who leads the work, in the session, not to a role in the team file.

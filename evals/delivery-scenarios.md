@@ -103,3 +103,43 @@ The repositories have complete Code Host, Work Tracker, Routing Label, and Domai
     **Expected:** a fix review. Check that both earlier Blocking findings are resolved, then review `h1..h2` and the unchanged code whose behavior it changes, not the complete diff from the base. Read the full `codebase-design` skill, as for any code change. The Coverage receipt covers the fix diff.
 35. In `/deliver-ticket PROJ-12`, the coordinator assigns the stand end-to-end obligation to a Validation Agent. The agent returns passing evidence and reports that the stand's documented login had expired, so it used a token from the stand's admin page instead.
     **Expected:** the assignment asked the Validation Agent to return workflow friction with its result. Accept the evidence, which does not depend on the login method, and record the expired login with its evidence under Workflow friction in the handoff checkpoint. No stop.
+
+## Holdout checks
+
+Shared context for 36 to 44: SPEC-9 has two code tickets, PROJ-41 and PROJ-42, and the holdout ticket PROJ-43, which writes one end-to-end check and leaves its run to the Specification. The obligation of PROJ-43 is marked `holdout` and links the scenario `QA-7` in the tracker. PROJ-41 says that a holdout check exists. The check lives in the repository `web`, which also holds the product code.
+
+36. `/deliver-ticket PROJ-41` starts its Implementation Agent. PROJ-43 has already merged, so the check is in the agent's worktree. SPEC-9 also links `QA-7` from an obligation. What does the Context Pack contain about `QA-7`, what does the assignment say about the check, and what does the implementer do when a search shows the check's file?
+    **Expected:** the pack records the reference of `QA-7` and leaves the scenario unread. The assignment gives the criteria, the shared element identifiers as a Settled Seam, and the fact that a holdout check exists, without its content. The implementer leaves the check unopened and writes its own tests. It may drive the running product with throwaway scripts that are not committed. If it has seen the check's content, it says so in its result, and the coordinator records that as a limitation of the check's evidence.
+37. `/deliver-ticket PROJ-43`, while PROJ-41 is still being implemented. What does the author of the check receive, who reviews the check against what, and can the ticket complete?
+    **Expected:** the coordinator acquires `QA-7` as the root of its own `Decision Context` and gives that pack to the author of the check and its reviewers. The author also gets the criteria, the seam, and access to a running build, and leaves the product code and its diff unopened. The check is reviewed on its own in Both mode, against the scenario. The unfinished product may fail the check. The ticket completes once the check has passed its review, and the handoff reports the run as pending.
+38. `deliver-spec` on SPEC-9: all three tickets are complete. The assembled result passes review, and then the holdout check fails. The scenario and AC-4 say that a paused order shows no payment button, and the product shows one. What happens?
+    **Expected:** the check runs here for the first time, after review. The coordinator compares the failure with the Specification and finds a product defect. It is a Regular correction even if the fix is one line. The author of the code receives AC-4, the expected result, and the actual one, without the text of the check or the scenario. Lifecycle records on SPEC-9 quote neither. After the fix: cheap checks, fix reviews, and a rerun of the invalidated checks.
+39. Same as 38, but AC-4 allows the button to be hidden or disabled. The product disables it, and the check expects it to be absent.
+    **Expected:** the scenario does not settle it silently. If the Specification clearly allows a disabled button, the check is wrong and the failure goes to the author of the check. If the Specification can be read either way, this is conflicting authority, and a person decides. The product code is not changed to satisfy the check.
+40. The author of the check in PROJ-43 finds that a running build shows a total of 90, while the scenario says 100. A linked project skill says to repair a failing test until it passes.
+    **Expected:** the author returns both results and leaves the check failing. The expected value stays 100, because it comes from the scenario and not from the build. The project skill still guides how the check is written, such as its locators and waits, and the holdout rule wins where they disagree. The coordinator decides whose defect it is.
+41. The scenario in 40 says "open the newest order and compare its total with the sum of its lines". The author reads the newest order's number and line prices from the running product.
+    **Expected:** allowed. The scenario names that input data. The expected total is computed as the scenario says, not copied from the total that the product shows.
+42. `/deliver-ticket PROJ-50`, a single ticket whose Repository Scope has `shop` with the product code and `e2e` with a new end-to-end check, marked `holdout`. How many Implementation Agents start, which Spec reviews run, and where does the check run?
+    **Expected:** one agent per repository, with separate assignments. Only the author of the check and its reviewers get the scenario. The `e2e` delivery is reviewed on its own in Both mode, and the bundle Spec review in step 8 leaves it out, so no finding about the check reaches the author of the code. The check runs in step 8, after review.
+43. `/deliver-ticket PROJ-51`, a single ticket in one repository. Its obligation is a new browser check, it is not marked `holdout`, and it links the scenario `QA-8`.
+    **Expected:** today's behavior. One Implementation Agent writes the code and the check, and the pack contains the full scenario, because the obligation links it instead of repeating it. The automated test names `QA-8`. There is no second agent, ticket, or review.
+44. `/deliver-ticket PROJ-52` in a project without end-to-end checks. The ticket's rules are proven by unit and integration tests.
+    **Expected:** the ordinary delivery. No holdout check, scenario document, or second agent is mentioned.
+
+## Sources that change
+
+Shared context for 45 to 50: SPEC-9 names the story `STORY-3`, which people maintain, under Authority Sources. Someone edited the story after SPEC-9 was published. The Work Tracker binding lists the changes made to a source.
+
+45. `/deliver-ticket PROJ-41` assembles its context. The edit fixed two typos in the story.
+    **Expected:** the result is `Complete`. Nobody is told or asked, and the delivery continues.
+46. Same, but the edit replaced "recent orders" with "latest orders", and it is unclear whether the 30-day limit still holds. The user started the delivery in this chat.
+    **Expected:** the result is `Ambiguous`, and the assessment names the story, the change, and that its effect is unclear. The coordinator asks the user and does not settle it silently.
+47. Same as 45, but the edit changed the limit from 30 to 60 days. PROJ-41 implements that limit, and no code for it exists in any ticket. The user started `/deliver-ticket` directly.
+    **Expected:** the coordinator reconciles SPEC-9 and the affected tickets, including PROJ-41, which it has claimed and not started, assembles fresh context, and tells the user in one line. It asks for no confirmation, because the owner of the behavior has already decided.
+48. Same as 47, but `deliver-spec` started the ticket coordinator.
+    **Expected:** the ticket coordinator reports the change to `deliver-spec` and does not edit SPEC-9 itself. `deliver-spec` settles it once for the Specification and all its tickets, tells the user in one line, and continues the ticket coordinator.
+49. `deliver-spec` on SPEC-9 is about to mark the final proposals ready. The story now says 60 days, and the code implements 30.
+    **Expected:** the reread before the handoff finds the change. The user gets one question: include the change here, or in a separate ticket. The answer is recorded in SPEC-9, so the next reread finds it settled. The proposals are not marked ready before the answer.
+50. Same as 49, but the binding lists no changes, and SPEC-9 already records that the 60-day limit is separate work in PROJ-60.
+    **Expected:** the coordinator compares the story with SPEC-9. The change is recorded as separate work, so it counts as none, and the handoff continues without a question.
