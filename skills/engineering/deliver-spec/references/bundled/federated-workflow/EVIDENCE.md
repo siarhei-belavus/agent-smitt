@@ -36,11 +36,11 @@ Order verification by cost so defects are caught before expensive harnesses run:
 3. **Expensive automated checks** after review passes: browser automation, computer use, end-to-end suites on a stand, slow full-repository suites, and live-model runs.
 4. **Human manual checklist** last, on the final reviewed and verified head.
 
-When a review finding or a later check fails, return the specific failure to the implementer; when a holdout check failed, [judge the failure](HOLDOUT-CHECK.md#run-it-and-judge-a-failure) first. After the fix, run cheap automated checks on the changed head, a fix review of each affected axis, and only the checks invalidated by the fix. After a manual failure is fixed, the human re-checks only the affected checklist items.
+When a review finding or a later check fails, return the specific failure to the implementer; when a holdout check failed, [judge the failure](HOLDOUT-CHECK.md#judge-a-failure) first. After the fix, run cheap automated checks on the changed head, a fix review of each affected axis, and only the checks invalidated by the fix. After a manual failure is fixed, the human re-checks only the affected checklist items.
 
 ## Correction rounds
 
-A **correction round** is one fix and the checks and fix reviews that follow it. Allow two rounds per delivery for the same review or check. When a third would be needed because a Blocking finding or failure persists, or each fix raises a new one, the loop is not converging: another round mostly spends review without settling the disagreement. Stop correcting and take the open findings, the attempted fixes, and the implementer's and reviewer's positions to whoever owns the delivery's decisions, with a recommendation: accept a finding as Advisory follow-up, direct a specific fix, or change the approach.
+A **correction round** is one fix and the checks and fix reviews that follow it. Allow two rounds per delivery for the same review or check. When a third would be needed because a Blocking finding or failure persists, or each fix raises a new one, the loop is not converging: another round mostly spends review without settling the disagreement. Stop correcting and take the open findings, the attempted fixes, and the implementer's and reviewer's positions to the user who leads the delivery, with a recommendation: accept a finding as Advisory follow-up, direct a specific fix, or change the approach.
 
 ## Authority identity
 

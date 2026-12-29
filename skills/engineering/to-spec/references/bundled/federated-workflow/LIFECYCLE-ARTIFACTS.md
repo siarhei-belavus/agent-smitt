@@ -54,7 +54,7 @@ A **handoff** is the final Execution Checkpoint. Its opening separates proposals
 
 A durable request for one accountable human action. Open with the action and how to respond. Record the request ID, status (`active`, `completed`, or `superseded`), reason, checkpoint, ticket, accountable owner, required action, response location, completion criteria, and next routing transition. Complete or supersede the current request before activating a successor; a successor explains what the previous response left unresolved and records both IDs.
 
-A question asked in the session goes to the user. When `docs/agents/team.md` exists, the accountable owner of any other decision is the role that [the team file](OPEN-DECISIONS.md#the-team-file) gives it to. The request mentions the people `Reach` leads to and carries that role's mark while it is active. A changed source and a loop that does not converge stay with the user who leads the work.
+A question asked in the session, a changed source, and a loop that does not converge go to the user who leads the work. When `docs/agents/team.md` exists, any other decision belongs to the role that [the team file](OPEN-DECISIONS.md#the-team-file) gives it to, and the request mentions the people `Reach` leads to and carries that role's mark.
 
 Planning may write a request before any delivery exists, for a question passed to the person who decides it or a scenario that someone has to confirm. It has no checkpoint, so that field is omitted, and one ticket may carry one active request per owner, each completed or superseded on its own. Such a planning request, recognized by the missing checkpoint and no earlier claim note on the ticket, and its response are not lifecycle records of a delivery.
 
@@ -64,7 +64,7 @@ A planned verification also records prerequisites, reproducible steps, pass and 
 
 ## Human Response
 
-One durable reply from the accountable human. On an unattended host it arrives on the request's Work Tracker surface. In an interactive session the human may answer in the conversation; record that answer as the response, with its source, before acting on it. Its prose has no schema. Record its permanent provider ID, or for an answer in the conversation the ID of the progress note that records it (for a planning request, of the reply written to it), and the request it answers, reconcile it against the requested action and completion criteria, and record whether it completes, supersedes, or leaves the request indeterminate, with the authority and evidence it accepts.
+One durable reply from the accountable human. On an unattended host it arrives on the request's Work Tracker surface. In an interactive session the human may answer in the conversation; record that answer as the response, with its source, before acting on it. Its prose has no schema. Record its permanent provider ID, or for an answer in the conversation the ID of the progress note that records it (for a planning request, of the reply written to it), and the request it answers, reconcile it against the requested action and completion criteria, and record whether it completes, supersedes, or leaves the request indeterminate, with the authority and evidence it accepts. Completing or superseding a request removes its role mark.
 
 ## Resumption Plan
 

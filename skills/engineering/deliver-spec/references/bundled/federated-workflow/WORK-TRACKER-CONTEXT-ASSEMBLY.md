@@ -29,7 +29,7 @@ For a prepared delivery, publication already audited source preservation and com
 
 Bodies are required for the active artifact, governing parents, explicit Authority Sources, required Decision Tickets, indexed accepted decisions, the profile's blocker closure, and the Document Host sources the active artifact's Context Scope names. Ordinary child or related descriptions are reference context. Decide which is which from explicit roles and relationships.
 
-A scenario document that a Validation Obligation links is required only in a Delivery Context whose active artifact owns that obligation, and only when the obligation is not marked `holdout`. Otherwise it stays a link, whatever else points to it: record its reference and leave it unread, because the pack may reach the author of the product code.
+A scenario document that a Validation Obligation links is required only in a Delivery Context whose active artifact owns the obligation, unless it is marked `holdout`. Otherwise record its reference and leave it unread, whatever else points to it, because the pack may reach the author of the product code.
 
 Keep readable reference content. Mark a missing or non-text reference description unavailable and record a warning with its permanent reference. Such warnings still permit `Complete`; they do not make the reference artifact executable. Metadata, comments, relationships, and pagination keep their completeness checks. When a later traversal makes a reference artifact required, check its body again.
 
@@ -77,7 +77,7 @@ Classify recognized Resolution succession before general missing-material checks
 - `Incomplete`: required material is missing, unreadable, unresolved, partly paginated, or too large to carry without loss, or no compatible root exists. This includes a named Document Host source whose Document Host ID has no supplied binding, that cannot be read, or whose version cannot be determined where its binding says it can.
 - `Ambiguous`: more than one root fits, authority conflicts, a recognized `Supersedes` or `Supplements` reference is broken or cyclic, succession has competing effective interpretations, or a claimed supplement conflicts with effective authority. Conflicting authority includes required sources that contradict each other and a Document Host source whose version read contradicts the change the artifact carries in content the artifact does not itself change; the work returns to preparation.
 
-Before returning `Complete`, look for [changes in a source](ARTIFACT-MODEL.md#when-a-source-changes) that people maintain and that the active artifact or its Specification names. When behavior changed, or it is unclear whether it did, the result is `Ambiguous`, and the assessment names the source, the change, and which of the two it is. The requesting workflow settles it.
+Before returning `Complete`, look for [changes in a source](ARTIFACT-MODEL.md#when-a-source-changes) that people maintain and that the active artifact or its Specification names as an Authority Source. When behavior changed, or it is unclear whether it did, the result is `Ambiguous`, and the assessment names the source, the change, and which of the two it is.
 
 For `Incomplete` and `Ambiguous`, keep all acquired input and name every known missing, unreadable, competing, or conflicting permanent reference in the assessment.
 

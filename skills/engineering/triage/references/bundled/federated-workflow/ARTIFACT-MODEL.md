@@ -42,13 +42,13 @@ A ticket or document that people maintain, such as a business story, an issue, o
 
 ### When a source changes
 
-People may change such a source after an artifact names it. A delivery rereads it twice: when the context of a ticket is assembled, and before the result is handed to a person. Look for changes made after the artifact was created, in the list that the binding or Git history gives, or by comparing the source with the artifact. A change the artifact already carries, or records as settled, counts as none.
+A delivery rereads each Authority Source that people maintain twice: when the context of a ticket is assembled, and before the result is handed to a person. Look for changes made after the artifact that names it was created, in the list that the binding or Git history gives, or by comparing the source with the artifact. A change the artifact already carries, or records as settled, counts as none. A document that Context Scope names follows the baseline rule for [Document Host sources](WORK-TRACKER-CONTEXT-ASSEMBLY.md#document-host-sources) instead.
 
 The workflow that finds a change settles it:
 
 - **Nothing or only the wording changed.** Say nothing.
 - **It is unclear whether behavior changed.** Ask the user.
-- **Behavior changed, and no code for it exists yet.** [Reconcile](#reconcile-affected-work) the Specification and its tickets, and tell the user in one line. The owner of the behavior has already decided, so ask for no confirmation. A ticket claimed by this run, or by a coordinator it started, counts as unclaimed here.
+- **Behavior changed, and no code for it exists yet.** [Reconcile](#reconcile-affected-work) the Specification and its tickets, and tell the user in one line. The behavior's owner has already decided, so ask for confirmation only when the change adds a writable repository or a ticket. A ticket claimed by this run, or by a coordinator it started, counts as unclaimed here and keeps its routing.
 - **Behavior changed, and code for it exists,** in this ticket or another one. Ask the user one question: include the change here, or in a separate ticket. Reconcile accordingly.
 
 Record the user's answer in the artifact, so that the next reread finds it settled.
