@@ -2,6 +2,27 @@
 
 This repository is the source of truth for the skills under `skills/`.
 
+## Philosophy: one core, many setups
+
+One process never fits every team. The pack is a conceptual core with project
+adapters, and it has to serve a multi-repo enterprise team, a solo pet project,
+and one skill used alone. This philosophy governs every design choice here.
+
+Check each addition to a skill or shared contract:
+
+- **Cost.** A setup that does not need the addition gets no extra question,
+  loaded file, or output from it.
+- **Place.** A fact or habit of one team lives in that project's bindings or
+  documentation. Setup reaches it through a general question that other teams
+  would answer in their own way.
+- **Reuse.** An existing concept that covers the need is used before a new one
+  is named.
+
+When an addition fails a check, redesign it. If the failure looks justified,
+bring the tradeoff to the user before writing it.
+
+## Working rules
+
 When creating or editing agent instructions, apply
 [writing-for-agents](skills/productivity/writing-for-agents/SKILL.md), including
 its rules for conditional context pointers.

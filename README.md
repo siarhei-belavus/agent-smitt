@@ -5,6 +5,8 @@
 
 Agent skills for taking an idea through design, specification, implementation, review, and delivery across one or several repositories.
 
+One process never fits every team, so Agent Smitt has a conceptual core and [project adapters](docs/workflow.md#configure-the-repositories). Multi-repo enterprise teams and solo pet projects need different setups, and sometimes one standalone skill is enough.
+
 This is my evolution of [Matt Pocock's skills](https://github.com/mattpocock/skills). It keeps the emphasis on asking hard questions, deep modules, and tests through public interfaces, and extends the workflow with repository-owned provider configuration, shared domain modeling, and coordinated delivery across repositories.
 
 ## Install
