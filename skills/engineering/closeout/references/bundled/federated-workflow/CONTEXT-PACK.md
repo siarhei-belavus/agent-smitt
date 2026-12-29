@@ -15,7 +15,7 @@ Select the profile by intent, not by provider issue type. These three are the wh
 | Profile | Use it for |
 | --- | --- |
 | `Delivery Context` | Implementing or reviewing a Delivery Ticket, Task, or Bug. |
-| `Decision Context` | Resolving, revising, or reviewing a Specification or Decision Ticket, or starting a Specification from a ticket or document that people maintain. |
+| `Decision Context` | Resolving, revising, or reviewing a Specification or Decision Ticket, or deriving a Specification or a single ticket from a ticket or document that people maintain. |
 | `Map Context` | Orientation, planning, and navigation across a Wayfinder Map. |
 
 A review reuses the profile of the authority under review.

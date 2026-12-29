@@ -36,7 +36,7 @@ Either section may be absent. Without `Decisions`, the user settles every questi
 - **Reach.** A channel where the question has a permanent reference and the agent can read the answer and see who gave it. It links to the place where the team lists who holds the role.
 - **Governs.** A document that governs something is an [Authority Source](ARTIFACT-MODEL.md#authority-sources) for it. One that governs nothing is derived and never overrides the Specification.
 - **Follows.** A template, a good example, or the project's own skill or instruction. It guides writing only: read a source in whatever form it has. It says how the work is done, and the Specification says what must hold, so the Specification wins when the two disagree.
-- **Who writes.** Who changes the document on their own initiative. Recording an owner's answer in it is always allowed.
+- **Who writes.** Who changes the document on their own initiative. It does not restrict [recording an owner's answer](#record).
 
 The user may hold any role. Their personal agent instructions may name it in a line such as `Role in <project>: product`.
 
@@ -53,7 +53,7 @@ While the session prepares a source that governs behavior, ask only what can cha
 - **The user's role is unknown.** Show every item with its owner. `3 pass` sends item 3 to its owner.
 - **The user's role is known.** Show the user's own items in full. Give all others one line, such as "6 and 7 go to backend", and pass them unless the user takes one.
 
-The user may answer any item, whoever owns it; record who answered. A passed item is a deferred branch: items that depend on it wait, and the rest of the work continues.
+The user may answer any item, whoever owns it. A passed item is a deferred branch: items that depend on it wait, and the rest of the work continues.
 
 Inside a Map, an Open Decision is a Decision Ticket. Elsewhere, once passed, it becomes a [Human Action Request](LIFECYCLE-ARTIFACTS.md#human-action-request).
 
@@ -75,12 +75,12 @@ In the channel, only the owner's decision settles an item. Follow up an unclear 
 
 A settled answer is accepted authority at once, and the Human Response to its request when one was posted. The run that receives it finishes the job:
 
-1. Write an answer given in the session as a reply to its posted request, naming who gave it.
+1. Write down an answer given in the session with the name of the person who gave it: as a reply to its request when one was posted, otherwise in the source or the artifact being written. When neither exists, put it in the session's result.
 2. Change the source text the answer affects and link the reply there. An answer that changes no text there, as most technical ones, stays a reply until the Specification takes it over.
-3. When every item of the request is settled, complete the request and remove its mark. Requests to other owners keep theirs.
-4. [Reconcile](ARTIFACT-MODEL.md#reconcile-affected-work) a Specification or tickets that already exist. Then make each ticket that only this answer held ready, after the checks its publication requires.
+3. When every item of the request is settled, record its completion as [Human Response](LIFECYCLE-ARTIFACTS.md#human-response) says, and remove its mark. Requests to other owners keep theirs.
+4. [Reconcile](ARTIFACT-MODEL.md#reconcile-affected-work) a Specification or tickets that already exist. A ticket that only this answer held then becomes ready after its [readiness proof](PLANNING-ARTIFACTS.md#readiness-is-proven-at-publication) and a fresh `Complete` Delivery Context through [Context Pack ownership](CONTEXT-PACK.md).
 
-An answer reaches only as far as its owner's role. When a technical answer would change behavior that another role owns, leave the text as it is and raise a new Open Decision for that role.
+An answer reaches only as far as its owner's role. When a technical answer would change behavior that another role owns, leave the text as it is and raise a new Open Decision for that role. It supersedes the item, and the original request no longer waits for it.
 
 ## A document that does not exist yet
 

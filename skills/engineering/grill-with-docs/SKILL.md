@@ -6,4 +6,4 @@ disable-model-invocation: true
 
 Run a `grilling` session with the `domain-modeling` skill in output-only mode. Return the complete accepted decisions and only their applicable Domain Model Deltas with the sharpened plan or design.
 
-When `docs/agents/team.md` exists, read [open decisions](references/bundled/federated-workflow/OPEN-DECISIONS.md) before the first round and apply it to every question: show owners, accept `pass`, and return the passed questions with the accepted decisions.
+When `docs/agents/team.md` exists, read [open decisions](references/bundled/federated-workflow/OPEN-DECISIONS.md) before the first round. It governs who settles each question, `pass`, active requests on the work, and an idea that no document covers yet. Return passed questions to the skill that started this one; when the user did, show and post them.

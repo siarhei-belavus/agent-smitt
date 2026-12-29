@@ -35,7 +35,7 @@ Select one ticket:
 
 For the selected ticket, read the dependencies, routing, assignee, coordination records, Review Feedback, and Code Host state needed to classify eligibility and recovery. Use the binding's coordination-log operation when it has one; page through all comments only when it has none. The ticket body and delivery authority come from Context Assembly in step 2.
 
-Classify what you found before any mutation, taking the first case that applies. A Human Action Request without a checkpoint comes from planning: it and its response are not records of an earlier delivery and select no case.
+Classify what you found before any mutation, taking the first case that applies. A Human Action Request without a checkpoint comes from planning, not from an earlier delivery. Once completed or superseded, it and its response select no case; an active one is an unresolved question and goes to the human boundary.
 
 1. **Matching terminal handoff.** A handoff matches provider state with no unresolved lifecycle record ([recovery](RECOVERY.md#terminal-handoff)), even if a human later assigned the ticket to themselves. Report it and return without mutation.
 2. **Assigned to the Workflow Identity, with lifecycle records or a recorded execution reference.** An earlier activation claimed the ticket. Read [runtime termination](RUNTIME-TERMINATION.md).

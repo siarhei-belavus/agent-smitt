@@ -17,7 +17,7 @@ Open supporting history and rationale when you need them to interpret a decision
 
 A prepared ticket is the complete contract for its slice: publication validated it against its planning sources. Work from its scope, outcomes, criteria, settled decisions, and validation obligations as written. Its parent Specification and source Maps are supporting sources; open them to interpret a decision or resolve a gap, not to re-derive the ticket. Decisions accepted after the ticket was published apply in full. Report any gap or conflict you find to the ticket's owner. A review whose coverage is the Specification itself reads the Specification in full.
 
-Lifecycle records in the pack, such as checkpoints, requests, and handoffs on this or other tickets, are coordination history. They are not requirements; read one only when your assignment points to it.
+Records the index marks as coordination history, such as checkpoints and handoffs on this or other tickets, are not requirements; read one only when your assignment points to it.
 
 ## Authority is not live state
 

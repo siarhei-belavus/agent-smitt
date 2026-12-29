@@ -32,7 +32,7 @@ Describe what the system should do, not a sequence of edits. Current behavior, d
 
 ### Authority Sources
 
-<permanent references to every governing Specification, Map, planning artifact, or canonical source, or `None — this standalone Task or Bug is self-contained`>
+<permanent references to every governing Specification, Map, planning artifact, canonical source, or ticket or document that people maintain, or `None — this standalone Task or Bug is self-contained`>
 
 ### What to build
 

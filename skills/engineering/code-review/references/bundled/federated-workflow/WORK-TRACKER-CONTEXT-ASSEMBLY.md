@@ -14,7 +14,7 @@ When the binding's procedure cannot produce the requested profile, return `Incom
 
 ## Assemble
 
-1. Resolve exactly one root compatible with the profile through the binding's artifact mapping. No compatible root is `Incomplete`; more than one is `Ambiguous`.
+1. Resolve exactly one root compatible with the [profile](#profiles), through the binding's artifact mapping unless the profile accepts a root without a role. No compatible root is `Incomplete`; more than one is `Ambiguous`.
 2. Read every required body and every human-visible comment. Follow every pagination mechanism to completion, including pagination of relationships, children, search results, and comments.
 3. Follow explicit Authority Sources and configured role relationships, keeping each permanent reference and the full payload it proves. For a canonical repository document, keep its pointer as described under [canonical repository pointers](#canonical-repository-pointers) without loading the document. Acquire each source on a Document Host that the active artifact's Context Scope names, as described under [Document Host sources](#document-host-sources).
 4. Resolve Resolution succession, then include every effective decision the profile requires, in full.
@@ -50,7 +50,7 @@ Keep readable reference content. Mark a missing or non-text reference descriptio
 
 A Decision Ticket's Decision Context always contains the Map Context of its one owning Map: no owning Map or an unreadable reference is `Incomplete`, and more than one owning Map is `Ambiguous`. A source-free Specification produces `Complete` Decision Context without Map Context only when its body passes the source-free check in the artifact model. A Map that is also the Specification is one artifact: include its body and comments once and keep both roles.
 
-A ticket or document that people maintain is also a compatible root, because a Specification may start from it. It needs no artifact role and no source-free check. Include its permanent identity, complete body, and human-visible comments; its ordinary links are reference material.
+A ticket or document that people maintain is also a compatible root, because a Specification or a single ticket may derive from it. It needs no artifact role and no source-free check. Include its permanent identity, complete body, and human-visible comments; its ordinary links are reference material.
 
 ### Delivery Context
 
@@ -91,7 +91,7 @@ The entry file contains, in order:
 
 Keep each artifact's full payload together in a linked Markdown file, or inline when the pack holds one small artifact. Preserve every acquired authoritative body, comment, relationship, permanent reference, effective Resolution, and required profile field without summarizing. Include acquisition time and the content revision or fingerprint of each source body when the binding supplies them, and always the permanent reference, version read, and acquisition time of a Document Host source; consumers bind their evidence to these identities. Index links resolve inside the directory; the index never substitutes for a payload.
 
-In the index, mark agent-authored lifecycle records, such as checkpoints, requests, resumption records, and handoffs, as coordination history, so consumers can tell them from requirements and human decisions without opening them.
+In the index, mark agent-authored lifecycle records, such as checkpoints, requests, resumption records, and handoffs, as coordination history, so consumers can tell them from requirements and human decisions without opening them. A request without a checkpoint comes from planning: index it as a question, and its owner's reply as a human decision.
 
 ## Local Markdown
 
