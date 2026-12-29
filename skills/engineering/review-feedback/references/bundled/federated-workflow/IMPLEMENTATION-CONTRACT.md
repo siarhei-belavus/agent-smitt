@@ -54,7 +54,7 @@ A Validation Obligation is an authority-backed behavior claim that one named own
 
 When an obligation proves acceptance criteria, it names their source and criterion identifiers. The reference supplements the behavior claim, scenario, and expected result; it does not replace them. Only a scenario kept in a document that people maintain is linked instead of repeated, together with its expected result. The automated test then names the same reference, and work that changes the behavior updates both.
 
-An end-to-end check runs in the nearest environment that can prove the behavior. Its prerequisites also name what has to be real there, such as the database or an external service.
+An end-to-end check runs in the nearest environment that can prove the behavior. Its prerequisites also name what has to be real there, such as the database or an external service. Read [holdout check](HOLDOUT-CHECK.md) when you write a Specification or ticket that needs a new or changed one, or when your ticket or assignment marks an obligation `holdout` or says that a holdout check exists.
 
 When the behavior depends on a nondeterministic component, such as an LLM provider, the obligation also records:
 
@@ -66,34 +66,3 @@ When the behavior depends on a nondeterministic component, such as an LLM provid
 An obligation missing any required field is incomplete. Return it to its planning owner or the user before implementation; execution does not choose the values.
 
 A **Validation Source** is the exact repository revision or identified external harness or environment used to produce the evidence. An unchanged repository may be a read-only Validation Source. Creating or changing its validation entrypoint, assertions, or setup requires a Repository Scope entry for that repository.
-
-## Holdout check
-
-A **holdout check** is a new or changed end-to-end check whose author works apart from the author of the product code, so that it tests the Specification and not one agent's reading of it. Every new or changed end-to-end check is one, except in work that is one ticket in one repository: there the code author writes it, unless the user asks for a holdout.
-
-The ticket that writes the check marks its obligation `holdout`. Planning records the names both sides rely on, such as element identifiers, as a Settled Seam. A scenario document is linked only from that obligation, because Context Assembly reads what Authority Sources and Context Scope name. Without such a document the scenario stands in the obligation, and only the check itself is held out.
-
-Each side is a separate assignment to its own agent, with its own review:
-
-| | Author of the product code | Author of the check |
-| --- | --- | --- |
-| Receives | the criteria, the seam, and the fact that a holdout check exists | the criteria, the seam, the scenario, and access to a running build |
-| Leaves unopened | the check, its linked scenario, and a ticket written only for it | the product code and its diff |
-| Reviewed against | the ticket | the scenario |
-
-- A worktree may still contain the other side's work, so the separation rests on this instruction. An agent that has seen it, or that had to do both sides, says so in its result, and the coordinator records a limitation of the check's evidence.
-- The coordinator acquires a scenario on a Work Tracker or Document Host as the root of its own `Decision Context`, and gives that pack only to the author and reviewers of the check. In Git they read it at its pointer.
-- Expected results come from the scenario. The check may read input data that the scenario names from the running product, but never a result the product computed as the expected one.
-- The author of the check may repair how it drives the product. When the product's result differs from the scenario, they return both results and leave the check failing, even when a project instruction says to repair a test until it passes, because the coordinator decides whose defect it is.
-
-### Run and failures
-
-A holdout check runs after review, once, on the assembled result: in `deliver-spec`, or in `deliver-ticket` when the ticket keeps the run. A ticket that leaves the run to the Specification completes once the check has passed its review, even while the unfinished product fails it, and its handoff reports the run as pending.
-
-The coordinator compares a failure with the Specification:
-
-- **The product is wrong.** The code author receives the broken criterion, the expected result, and the actual one.
-- **The check is wrong.** The failure goes to the author of the check.
-- **The Specification allows both.** This is conflicting authority, and a person decides.
-
-Nothing that reaches the code author quotes the check or its linked scenario. This covers review findings, correction assignments, and lifecycle records on a ticket or Specification that their Context Pack includes.

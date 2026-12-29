@@ -35,7 +35,7 @@ Either section may be absent. Without `Decisions`, the user settles every questi
 - **Owns.** Match a question to this cell, not to the role's name. When no role fits, or two fit equally, the default role owns it.
 - **Reach.** A channel where the question has a permanent reference and the agent can read the answer and see who gave it. It links to the place where the team lists who holds the role.
 - **Governs.** A document that governs something is an [Authority Source](ARTIFACT-MODEL.md#authority-sources) for it. One that governs nothing is derived and never overrides the Specification.
-- **Follows.** A template, a good example, or the project's own skill or instruction. It guides writing only: read a source in whatever form it has. It says how the work is done, and the Specification says what must hold, so the Specification and the rules for a [holdout check](IMPLEMENTATION-CONTRACT.md#holdout-check) win when they disagree. Name such an exception in this cell and leave the project's instruction as it is.
+- **Follows.** A template, a good example, or the project's own skill or instruction. It guides writing only: read a source in whatever form it has. It says how the work is done, and the Specification says what must hold, so the Specification wins when the two disagree. An instruction to repair a failing test until it passes does not apply to a holdout check, an end-to-end check written apart from the product code. Name such an exception in this cell and leave the project's instruction as it is.
 - **Who writes.** Who changes the document on their own initiative. It does not restrict [recording an owner's answer](#record).
 
 The user may hold any role. Their personal agent instructions may name it in a line such as `Role in <project>: product`.

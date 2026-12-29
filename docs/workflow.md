@@ -99,7 +99,7 @@ Each ticket delivers a narrow, complete behavior. Prefer a slice that crosses th
 
 The ticket carries its relevant source decisions and acceptance criteria, repository references, writable scope, context scope, cross-repository seams, and blockers. It narrows settled authority without inventing another architecture or test strategy. You review the granularity and dependencies before publication. With a Work Tracker binding, preparation also looks for open tickets and unmerged branches that change the same behavior or code, and an unanswered question holds back only the tickets its answer could change. A single ticket has no split to approve, so it is published without that question.
 
-New or changed end-to-end checks in work with several tickets get a ticket of their own. They are [holdout checks](../skills/engineering/federated-workflow/IMPLEMENTATION-CONTRACT.md#holdout-check): their author works from the scenario without the product code, and the author of the product code is told that the check exists but not to open it. For one ticket in one repository, ask for a holdout if you want one.
+New or changed end-to-end checks in work with several tickets get a ticket of their own. They are [holdout checks](../skills/engineering/federated-workflow/HOLDOUT-CHECK.md): their author works from the scenario without the product code, and the author of the product code is told that the check exists but not to open it. For one ticket in one repository, ask for a holdout if you want one.
 
 A small change can skip the specification. Give `to-tickets` a reference to a story or issue whose behavior is settled, and it prepares one complete ticket from it. Work that needs several tickets or an open technical decision goes back to planning or `to-spec`.
 

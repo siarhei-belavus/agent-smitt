@@ -36,7 +36,7 @@ Order verification by cost so defects are caught before expensive harnesses run:
 3. **Expensive automated checks** after review passes: browser automation, computer use, end-to-end suites on a stand, slow full-repository suites, and live-model runs.
 4. **Human manual checklist** last, on the final reviewed and verified head.
 
-When a review finding or a later check fails, return the specific failure to the implementer; a failed [holdout check](IMPLEMENTATION-CONTRACT.md#run-and-failures) is first compared with the Specification. After the fix, run cheap automated checks on the changed head, a fix review of each affected axis, and only the checks invalidated by the fix. After a manual failure is fixed, the human re-checks only the affected checklist items.
+When a review finding or a later check fails, return the specific failure to the implementer; when a holdout check failed, [judge the failure](HOLDOUT-CHECK.md#run-it-and-judge-a-failure) first. After the fix, run cheap automated checks on the changed head, a fix review of each affected axis, and only the checks invalidated by the fix. After a manual failure is fixed, the human re-checks only the affected checklist items.
 
 ## Correction rounds
 

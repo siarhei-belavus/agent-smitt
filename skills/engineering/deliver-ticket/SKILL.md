@@ -87,7 +87,7 @@ Start exactly one Implementation Agent for each prepared delivery that requires 
 
 Its assignment narrows the ticket to one Repository Scope entry. Include the Repository ID and Reference, Execution Worktree, branch, Fixed Review Base, the Authority input, the repository-specific outcome, the Settled Seams with their test approaches, the Validation Obligations, and pointers to repository instructions and validation sources. `implement` resolves the validation commands from those sources. A correction assignment adds the findings or Review Feedback to address, each under a stable identifier, which for Review Feedback is its permanent provider ID, and requires an attributable disposition for every item.
 
-When the ticket writes a holdout check or says that one exists, [Holdout check](references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md#holdout-check) sets what the assignments for the check and for the product code contain, here and in every correction.
+When the ticket marks an obligation `holdout` or says that a holdout check exists, read [holdout check](references/bundled/federated-workflow/HOLDOUT-CHECK.md) first: it sets what the assignments for the check and for the product code contain, here and in every correction.
 
 Each agent returns one Repository Delivery result. Verify it against the assigned worktree and base; an expected change with no diff is an unchanged delivery. Record validation-only and no-change deliveries yourself.
 
@@ -115,7 +115,7 @@ Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#ve
 
 Prepare any deferred validation-only sources ([execution preparation](EXECUTION-PREPARATION.md#validation-sources)) and record their exact commits in a progress note before dispatch. Assign every expensive automated and cross-repository Validation Obligation (such as browser automation, computer use, stand end-to-end, slow suites, or live-model runs) to a Validation Agent against the stable Published Delivery Heads and recorded Validation Source commits; obligations share an agent only when they share one Validation Source commit with coherent setup and evidence ownership. Supply the Authority input with [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md). Each agent produces evidence, changes no product code, and makes no whole-ticket Spec judgment. Keep one-off validation code out of committed deliveries.
 
-A holdout check whose run belongs to the Specification does not run here. Judge the failure of any other one as [Run and failures](references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md#run-and-failures) says before routing it.
+A holdout check whose run belongs to the Specification does not run here. When another holdout check fails, [judge the failure](references/bundled/federated-workflow/HOLDOUT-CHECK.md#run-it-and-judge-a-failure) before routing it.
 
 When a review or later check fails, route the fix to the affected Implementation Agent, refresh cheap checks, run Standards and Spec fix reviews, republish as in step 7, and rerun only the checks invalidated by the fix, within the same correction-round limit. For a failed manual item, the human re-checks only the affected checklist items.
 
