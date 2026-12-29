@@ -1,0 +1,21 @@
+evals/delivery-scenarios.md
+  s_0bb5cde13160ed::t_05c4b1497191e5 122
+evals/results/2026-12-29-holdout-checks.md
+  s_0bb5cde13160ed::t_047d904caeeda6 13,15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5b49d845d48ac90d34d26157ffd48bc736d6a803",
+  "prompts": {},
+  "sessions": {
+    "s_0bb5cde13160ed": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_0bb5cde13160ed",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
