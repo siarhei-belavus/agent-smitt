@@ -1,0 +1,21 @@
+skills/engineering/deliver-ticket/RECOVERY.md
+  s_40f84adf5be236::t_dd4f4eb2de95c0 41
+skills/engineering/triage/SKILL.md
+  s_40f84adf5be236::t_041b5527da3d70 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "822c8793fb83e37bb4caca8754c09ae9b8e43e4c",
+  "prompts": {},
+  "sessions": {
+    "s_40f84adf5be236": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_40f84adf5be236",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
