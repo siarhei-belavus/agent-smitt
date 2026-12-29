@@ -1,0 +1,117 @@
+evals/README.md
+  s_06aaa9eb9ac3e3::t_35e8420d230136 9
+evals/delivery-scenarios.md
+  s_06aaa9eb9ac3e3::t_91a62644f989bf 137-140
+evals/results/2026-12-29-holdout-checks.md
+  s_06aaa9eb9ac3e3::t_6eb6bbc6825aa4 14
+skills/engineering/closeout/SKILL.md
+  s_06aaa9eb9ac3e3::t_81efef3b8bf262 23-24
+skills/engineering/closeout/references/bundled/federated-workflow/EVIDENCE.md
+  s_06aaa9eb9ac3e3::t_d5250ff55280db 36,57
+skills/engineering/closeout/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_06aaa9eb9ac3e3::t_97f97f444acc16 8-9
+skills/engineering/closeout/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_06aaa9eb9ac3e3::t_41ff9eb282f5ae 57
+skills/engineering/code-review/references/bundled/federated-workflow/EVIDENCE.md
+  s_06aaa9eb9ac3e3::t_3387a268e22558 36,57
+skills/engineering/code-review/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_06aaa9eb9ac3e3::t_a2b8c901e5d81d 8-9
+skills/engineering/code-review/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_06aaa9eb9ac3e3::t_7285228b2730d8 57
+skills/engineering/deliver-spec/CORRECTIONS.md
+  s_06aaa9eb9ac3e3::t_98b587e0ec646c 17
+skills/engineering/deliver-spec/SKILL.md
+  s_06aaa9eb9ac3e3::t_db31c47e795002 88
+skills/engineering/deliver-spec/references/bundled/closeout/SKILL.reference.md
+  s_06aaa9eb9ac3e3::t_91157a2601b52b 23-24
+skills/engineering/deliver-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_06aaa9eb9ac3e3::t_09a642abe0ade8 36,57
+skills/engineering/deliver-spec/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_06aaa9eb9ac3e3::t_fe3d1641abd5b0 8-9
+skills/engineering/deliver-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_06aaa9eb9ac3e3::t_c66b9a07a601a2 57
+skills/engineering/deliver-ticket/SKILL.md
+  s_06aaa9eb9ac3e3::t_62e99cf6b32a93 115
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/EVIDENCE.md
+  s_06aaa9eb9ac3e3::t_588292d02f0879 36,57
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_06aaa9eb9ac3e3::t_1c92c144e42b20 8-9
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_06aaa9eb9ac3e3::t_0d8a2ed43a53c9 57
+skills/engineering/federated-workflow/EVIDENCE.md
+  s_06aaa9eb9ac3e3::t_3b46af18d6f361 36,57
+skills/engineering/federated-workflow/HOLDOUT-CHECK.md
+  s_06aaa9eb9ac3e3::t_bbb0730c230785 8-9
+skills/engineering/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_06aaa9eb9ac3e3::t_163a693b6b331c 57
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/EVIDENCE.md
+  s_06aaa9eb9ac3e3::t_c85c587b55f15c 36,57
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_06aaa9eb9ac3e3::t_e167c5020534d7 8-9
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_06aaa9eb9ac3e3::t_4de409196ef2e8 57
+skills/engineering/implement/references/bundled/federated-workflow/EVIDENCE.md
+  s_06aaa9eb9ac3e3::t_ecbf608b2a47d7 36,57
+skills/engineering/implement/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_06aaa9eb9ac3e3::t_bb8355959daea4 8-9
+skills/engineering/implement/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_06aaa9eb9ac3e3::t_ffa12d09f020c0 57
+skills/engineering/reintegrate/references/bundled/federated-workflow/EVIDENCE.md
+  s_06aaa9eb9ac3e3::t_0d0bf6c2e4f57d 36,57
+skills/engineering/reintegrate/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_06aaa9eb9ac3e3::t_73bd8e53e462a4 8-9
+skills/engineering/reintegrate/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_06aaa9eb9ac3e3::t_97e733468d8cb3 57
+skills/engineering/review-feedback/references/bundled/federated-workflow/EVIDENCE.md
+  s_06aaa9eb9ac3e3::t_c093ec5347830a 36,57
+skills/engineering/review-feedback/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_06aaa9eb9ac3e3::t_c5c0f6c53e9947 8-9
+skills/engineering/review-feedback/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_06aaa9eb9ac3e3::t_18c261ec64576b 57
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/EVIDENCE.md
+  s_06aaa9eb9ac3e3::t_bd00c12bb7134b 36,57
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_06aaa9eb9ac3e3::t_ce8db8d56e6641 8-9
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_06aaa9eb9ac3e3::t_5c1ce2fbab034a 57
+skills/engineering/to-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_06aaa9eb9ac3e3::t_fb0fdf7755897f 36,57
+skills/engineering/to-spec/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_06aaa9eb9ac3e3::t_c607870593f4b4 8-9
+skills/engineering/to-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_06aaa9eb9ac3e3::t_eca192e34dd7c1 57
+skills/engineering/to-tickets/references/bundled/federated-workflow/EVIDENCE.md
+  s_06aaa9eb9ac3e3::t_8273d92f214445 36,57
+skills/engineering/to-tickets/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_06aaa9eb9ac3e3::t_58a56ad89eb067 8-9
+skills/engineering/to-tickets/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_06aaa9eb9ac3e3::t_92a0b79c70a0ed 57
+skills/engineering/triage/references/bundled/federated-workflow/EVIDENCE.md
+  s_06aaa9eb9ac3e3::t_e9ae5165b17375 36,57
+skills/engineering/triage/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_06aaa9eb9ac3e3::t_961399d0da8d7f 8-9
+skills/engineering/triage/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_06aaa9eb9ac3e3::t_8545ee858a5d1d 57
+skills/engineering/wayfinder/references/bundled/federated-workflow/EVIDENCE.md
+  s_06aaa9eb9ac3e3::t_7ddff6d65ff25e 36,57
+skills/engineering/wayfinder/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_06aaa9eb9ac3e3::t_69d6152625238b 8-9
+skills/engineering/wayfinder/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_06aaa9eb9ac3e3::t_fed173c75200fb 57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c9360bf6f248142e7b7426b7975ca3c5c357f9b2",
+  "prompts": {},
+  "sessions": {
+    "s_06aaa9eb9ac3e3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_06aaa9eb9ac3e3",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
