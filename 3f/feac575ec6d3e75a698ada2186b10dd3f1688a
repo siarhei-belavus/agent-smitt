@@ -1,0 +1,41 @@
+skills/engineering/closeout/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_d90fb8b2d40bf2::t_74bc833f95df70 89
+skills/engineering/deliver-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_d90fb8b2d40bf2::t_8caa19d4473265 89
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_d90fb8b2d40bf2::t_7024e8478c7f03 89
+skills/engineering/federated-workflow/OPEN-DECISIONS.md
+  s_d90fb8b2d40bf2::t_762c3eed8e9b08 89
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_d90fb8b2d40bf2::t_a09cfaead8a29f 89
+skills/engineering/reintegrate/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_d90fb8b2d40bf2::t_20416483a3aa49 89
+skills/engineering/review-feedback/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_d90fb8b2d40bf2::t_c01173ada427fa 89
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_d90fb8b2d40bf2::t_c3c269f896c69a 89
+skills/engineering/to-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_d90fb8b2d40bf2::t_342f9066136e7f 89
+skills/engineering/to-tickets/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_d90fb8b2d40bf2::t_b3aad22914a061 89
+skills/engineering/triage/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_d90fb8b2d40bf2::t_0a67ef4dd22f85 89
+skills/engineering/wayfinder/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_d90fb8b2d40bf2::t_1bd3ab625a21ff 89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3ffeac575ec6d3e75a698ada2186b10dd3f1688a",
+  "prompts": {},
+  "sessions": {
+    "s_d90fb8b2d40bf2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_d90fb8b2d40bf2",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
