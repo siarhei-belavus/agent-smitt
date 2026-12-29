@@ -11,6 +11,8 @@ Break a plan, spec, or conversation into a set of **tickets** — tracer-bullet 
 Read [planning artifact contracts](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md) first. Wherever a step invokes Context Assembly, run it through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md).
 Use the configured Work Tracker, Routing Label mapping, and Domain Orientation when their bindings exist; preserve standalone Local Markdown behavior when they do not.
 
+When `docs/agents/team.md` exists, read [open decisions](references/bundled/federated-workflow/OPEN-DECISIONS.md) before step 1. A question this skill would return to clarification or planning is then an Open Decision, which the user answers or passes to its owner. Show in step 4 which tickets a passed question blocks, and publish those without `ready-for-agent`.
+
 ## Process
 
 ### 1. Gather context

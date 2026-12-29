@@ -1,6 +1,6 @@
 # Provider bindings
 
-When configuring a Work Tracker binding, read the [planning artifact model](ARTIFACT-MODEL.md) for artifact roles, Resolution succession, and reconciliation, and [Work Tracker context assembly](WORK-TRACKER-CONTEXT-ASSEMBLY.md) for what an authority read must acquire.
+When configuring a Work Tracker binding, read the [planning artifact model](ARTIFACT-MODEL.md) for artifact roles, Resolution succession, and reconciliation, and [Work Tracker context assembly](WORK-TRACKER-CONTEXT-ASSEMBLY.md) for what an authority read must acquire. When the repository being configured has `docs/agents/team.md`, also read [open decisions](OPEN-DECISIONS.md) for the requests to people that the binding has to make findable.
 
 Every configured Git repository owns `docs/agents/code-host.md`. Only a human-confirmed Ticket Origin Repository owns `docs/agents/issue-tracker.md`, `docs/agents/triage-labels.md`, and the [Document Host](#document-host) bindings its tickets read, because a workflow acquiring a ticket's authority knows only that repository before it reads the ticket. `AGENTS.md` or `CLAUDE.md` indexes every binding the repository owns, and only those.
 
@@ -146,7 +146,7 @@ Describe the operational sections as ordinary instructions an agent can read:
 - `## Dependencies` uses native blocking relationships when available and names any provider-required fallback. It normalizes provider direction to `blocker -> blocked`, defines complete relationship pagination and the provider's open or resolved state mapping, and bases decisions on current blocker state.
 - `## Claims` resolves the Workflow Identity, acquires a claim for only that identity, verifies authoritative assignee state after acquisition, and releases only that identity's claim at an authorized transition.
 - `## Delivery frontier` defines the provider query, eligibility and blocker treatment, ordering, authoritative exact-candidate re-read immediately before claim, race recovery, and successful empty-frontier behavior. It uses the claim procedure from `## Claims`; failed verification restarts selection from current provider state.
-- `## Coordination log` uses append-only comments and permanent provider references.
+- `## Coordination log` uses append-only comments and permanent provider references. When `docs/agents/team.md` exists, it also says how an active Human Action Request is marked with the role it awaits, and how that role finds it. The mark says who is awaited, and the Routing Label still says whether an agent may take the ticket; neither replaces the other.
 - `## Triage request surfaces` identifies the provider objects triage may use.
 - `## Wayfinding operations` defines its planning-only map and child-ticket operations separately from the Delivery frontier.
 - `## Workflow Identity permissions` grants least-privilege ticket and dependency reads, coordination comments, Routing Label transitions, and the identity's own claims. It excludes administration and records no credentials.

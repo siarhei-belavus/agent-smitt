@@ -50,6 +50,8 @@ Keep readable reference content. Mark a missing or non-text reference descriptio
 
 A Decision Ticket's Decision Context always contains the Map Context of its one owning Map: no owning Map or an unreadable reference is `Incomplete`, and more than one owning Map is `Ambiguous`. A source-free Specification produces `Complete` Decision Context without Map Context only when its body passes the source-free check in the artifact model. A Map that is also the Specification is one artifact: include its body and comments once and keep both roles.
 
+A ticket or document that people maintain is also a compatible root, because a Specification may start from it. It needs no artifact role and no source-free check. Include its permanent identity, complete body, and human-visible comments; its ordinary links are reference material.
+
 ### Delivery Context
 
 - the complete active artifact body and human-visible comments;
@@ -111,7 +113,7 @@ Do not read, copy, summarize, or test the availability of the document itself. T
 
 ## Document Host sources
 
-A pointer of the form `<Document Host ID>:<permanent reference>` in Context Scope names a source outside Git. Unlike a repository pointer, assembly reads it, because no checkout holds it. Resolve the Document Host ID to the supplied binding `docs/agents/document-host-<Document Host ID>.md`, and acquire the source through that binding's `## Document operations`. Read only what Context Scope names, with its full content in a linked file; never read a tree or follow a link on your own.
+A pointer of the form `<Document Host ID>:<permanent reference>` in Context Scope names a source outside Git. Unlike a repository pointer, assembly reads it, because no checkout holds it. Resolve the Document Host ID to the supplied binding `docs/agents/document-host-<Document Host ID>.md`, and acquire the source through that binding's `## Document operations`. Read a document the same way when it is the root or a named Authority Source, where no baseline version is needed. Read only these named documents, with their full content in a linked file; never read a tree or follow a link on your own.
 
 When the version read differs from the pointer's baseline version, say so in the assessment and judge whether the version read contradicts the change the artifact carries in content the artifact does not itself change. The artifact was prepared against the baseline, so content it changes is expected to differ from the page. Judge effective content only: where the binding's `## Content format` declares a planned marker, marked content is undelivered work, never current behavior, whoever it belongs to, so it cannot contradict the artifact as current behavior. Any other difference is recorded, and the remaining drift is reconciled when the delivery writes its canonical change, the way an advanced target branch is reconciled at the final handoff and not at every ticket.
 

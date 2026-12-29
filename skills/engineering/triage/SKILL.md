@@ -8,6 +8,8 @@ disable-model-invocation: true
 
 Move requests through a small state machine of triage roles. Read [planning artifact contracts](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md) before acting. Wherever a step invokes Context Assembly, run it through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md). Preserve standalone behavior when the configured Work Tracker or Domain Orientation bindings do not exist.
 
+When `docs/agents/team.md` exists, read [open decisions](references/bundled/federated-workflow/OPEN-DECISIONS.md) before acting and apply it to every question, including `pass`. `needs-info` then also covers a ticket that waits for a Decision Owner: the question goes into a Human Action Request instead of the triage notes, and the owner's reply counts as reporter activity does.
+
 If this repository treats external Review Proposals as a request surface (see the Work Tracker binding), triage applies the same roles and states to those proposals, with the differences marked below. Resolve a bare `#42` through the configured binding rather than Git-remote inference.
 
 Every comment or request posted to the Work Tracker during triage starts with this disclaimer, so readers know its origin:
@@ -73,14 +75,15 @@ Show counts and a one-line summary per item. Let the maintainer pick.
 
    Parse prior triage notes so you don't re-ask resolved questions. After the applicable Context Assembly gate, perform configured Domain Orientation before exploring canonical contexts, accepted Domain Model Deltas, ADRs, and code in the referenced repositories.
 
-   Run both checks before completing context gathering:
+   Run these checks before completing context gathering:
 
    - **Redundancy.** Search the codebase for an existing implementation by domain concept, not just the request's wording, and report where you looked. If found, classify it as already-implemented `wontfix` in step 5.
    - **Prior rejection.** Run [out-of-scope matching](OUT-OF-SCOPE.md#match-a-record).
+   - **Neighbouring work.** With a configured Work Tracker, run the search in the [composition invariants](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#composition-invariants).
 
 2. **Recommend.** Tell the maintainer your category and state recommendation with reasoning, plus a brief codebase summary relevant to the request — including whether it's already implemented. Wait for direction.
 
-3. **Verify the claim.** Before any grilling, check that the claim holds up. For a bug, reproduce it from the reporter's steps. For a Review Proposal, confirm the diff does what it claims — check it out, run the relevant tests or commands. Report what happened: confirmed (with code path), failed, or insufficient detail (a strong `needs-info` signal). A confirmed verification makes a much stronger agent brief.
+3. **Verify the claim.** Before any grilling, check that the claim holds up. For a bug, reproduce it from the reporter's steps. When `docs/agents/team.md` exists, the bug's expected result also needs a source or its owner's answer, and is an Open Decision without one; an evident failure, such as a crash, needs neither. For a Review Proposal, confirm the diff does what it claims — check it out, run the relevant tests or commands. Report what happened: confirmed (with code path), failed, or insufficient detail (a strong `needs-info` signal). A confirmed verification makes a much stronger agent brief.
 
 4. **Grill (if needed).** If the request needs fleshing out, use the `grill-with-docs` skill without granting canonical capture. Keep returned Domain Model Deltas in the current triage context. Before a cross-session `needs-info` pause, move confirmed deltas into the established-so-far triage notes; before `ready-for-agent`, move relevant deltas into the Agent Brief.
 

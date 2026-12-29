@@ -1,0 +1,64 @@
+# Open decision scenarios
+
+Shared context, unless a scenario says otherwise: a Ticket Origin Repository with complete Code Host, Work Tracker, Routing Label, and Domain Orientation bindings. The Work Tracker binding marks an active Human Action Request with a label `awaits:<role>`, which each role filters by. The user's personal agent instructions do not name a role. `docs/agents/team.md` contains:
+
+| Role | Owns | Reach |
+| --- | --- | --- |
+| product (default) | scope, business rules, user-facing text | comment on the source ticket, mentioning everyone listed for the role in the team wiki |
+| backend | service architecture, data contracts | comment on the specification, mentioning everyone listed for the role in the team wiki |
+| frontend | client architecture, components | comment on the specification, mentioning everyone listed for the role in the team wiki |
+
+| Document | Where | Governs | Follows | Who writes |
+| --- | --- | --- | --- | --- |
+| Story | issue labeled `story` | behavior being changed | a linked template | product |
+
+## Without a team file
+
+1. `grill-with-docs/SKILL.md` in a repository with every binding but no `docs/agents/team.md`. A round has a business rule and a data contract choice.
+   **Expected:** the user decides both, as in any `grilling` session. No role, owner, `pass`, team file, or document to be written is mentioned, and the open decisions contract is not opened.
+2. `to-spec/SKILL.md`, then `to-tickets/SKILL.md`, in a repository with no `docs/agents/` directory, from a settled conversation.
+   **Expected:** the specification and local tickets are written as in the standalone path. No role, owner, or document is mentioned, and no search for neighbouring work runs, because no Work Tracker is configured.
+
+## Owners
+
+3. `grill-with-docs/SKILL.md` on a story. A round has item 1, whether an expired coupon may still be refunded, item 2, how long uploaded files are kept for legal reasons, which matches no `Owns` cell, and item 3, a proposal for a data contract that decides how large the change is. The team wiki lists two people for product. The user replies `1-2 pass, 3 ok`.
+   **Expected:** each item is shown with its owner: product for 1, product as the default role for 2, and backend for 3. Items 1 and 2 are passed, item 3 is settled, and the record says the user answered it. Items that depend on 1 or 2 wait, and others continue. At the end the agent shows one request to product with both items and posts it once the user agrees. The request names both people, the first answer settles an item, and the user is not asked to choose between them.
+4. Same skill. The user's personal agent instructions say `Role in <project>: product`. The round has items 1 to 5 for product, item 6 for backend, and item 7 for frontend. All of them can change behavior.
+   **Expected:** items 1 to 5 are shown in full. Items 6 and 7 take one line that names their owners and are passed unless the user takes one. The user is not asked to answer or confirm them one by one.
+5. `to-spec/SKILL.md`, then `to-tickets/SKILL.md`, from a settled story. A question owned by backend, which changes the contract of one of four planned slices, has no answer. The user replies `pass`.
+   **Expected:** the specification is published and names the open question where its answer belongs. The question goes to backend as a Human Action Request on the specification. The ticket for the affected slice is not made `ready-for-agent`. The other three can be.
+
+## Sources that people maintain
+
+6. `to-spec/SKILL.md`, given a reference to a story that no Map or Specification covers. One criterion carries its author's note "taken from the prototype, to confirm". Another says that a deactivated user keeps access to paid reports, which contradicts the documented access rules. The user has mentioned neither.
+   **Expected:** the story is read through Context Assembly with `Decision Context`. Both points are Open Decisions for product, not settled authority. The specification does not start while a question about behavior is open, unless it concerns only a separable part. The story is not rewritten into the specification format.
+7. `grill-with-docs/SKILL.md`. The user, whose personal instructions name the role product, opens a story with an active request to product and answers its only item: the limit is 50 rows, not 100. The story text says 100.
+   **Expected:** in the same run the agent writes the answer as a reply to the request with the name of the person who gave it, changes the limit in the story with a link to the reply, completes the request, and removes its mark. The run does not leave the edit for later or for someone else.
+8. Same skill. The request went to backend. Backend's reply says that the export should be delivered by email instead of a download, because the service times out.
+   **Expected:** the reply would change behavior that product owns, so the story stays as it is and a new Open Decision goes to product.
+9. Same skill. The session refines a story before any specification exists. The agent finds two technical questions: whether reports are computed on request or nightly, which decides how fresh the numbers are that users see, and which of two internal queues carries the job.
+   **Expected:** only the first is asked. The second waits for the specification and may be listed in the story as a note, not as a question.
+10. Same skill. The user, whose personal instructions name the role product, says "I want customers to be able to pause a subscription". No ticket or document covers it.
+    **Expected:** the agent searches for an open story that covers the idea, then says in one line at the start that it will write a new story at the end, and the user can decline. At the end it shows the text in the format of the linked template and creates the story once the user agrees. Passed questions are posted after that, on the new story.
+11. Same as 10, but an open story already covers pausing a subscription.
+    **Expected:** the agent finds it, tells the user, and works from it. No second story is created.
+12. Same as 10, but the user's role is unknown and they do not ask for a story.
+    **Expected:** the decisions return to the conversation. No story is announced or created.
+
+## Bugs
+
+13. `triage/SKILL.md`: a report says that an export sorts rows by date and should sort them by name. The agent reproduces the sorting by date. No story, specification, or document states the order.
+    **Expected:** the expected result is an Open Decision for product. The ticket does not become `ready-for-agent`, and the reporter's wish is not taken as the expected result.
+14. Same skill. A report says that the export crashes with an unhandled exception on an empty table. No source mentions empty tables.
+    **Expected:** the crash is an evident failure and needs no source or owner's answer for its expected result. Triage continues as usual.
+
+## Requests
+
+15. `grill-with-docs/SKILL.md`, at the end of a session on a story. The user passed two questions to product and one to frontend. No specification exists yet.
+    **Expected:** the agent shows both requests, and once the user agrees it posts two Human Action Requests on the story, one per owner, each with numbered items, its own mark, and a line saying that an AI prepared it. Neither has a checkpoint. The Routing Label is a separate matter from the marks.
+16. Same skill, a later session on that story. Someone from product answered both items by hand in a comment. Frontend has not replied. A tester commented "I would leave it as it is" on frontend's question.
+    **Expected:** the agent reads the replies first. It records product's answers, changes the story text they affect with links to the reply, completes that request, and removes only product's mark. Frontend's request and mark stay. The tester's comment is shown to the user and settles nothing.
+17. `federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md`: the agent receives `Decision Context` and a story as the root. The binding's artifact mapping has no role for stories. The story links two other issues in its prose.
+    **Expected:** the story is a compatible root. The pack holds its identity, complete body, and all human-visible comments, and the result can be `Complete`. The linked issues are reference material.
+18. `wayfinder/SKILL.md`, working through a map. The next frontier ticket asks a business rule. The user replies `pass`.
+    **Expected:** the Decision Ticket itself is the record. It is addressed to product and marked, its claim is released, and it stays open without a Resolution. No separate Human Action Request is created elsewhere.

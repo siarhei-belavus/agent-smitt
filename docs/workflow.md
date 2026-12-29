@@ -33,6 +33,7 @@ Setup researches existing code, documentation, provider capabilities, and config
 | `docs/agents/triage-labels.md` | Mapping of workflow roles such as `ready-for-agent` to provider labels. Only Ticket Origins own this binding. |
 | `docs/agents/document-host-<id>.md` | How to locate, read, and write documents on one Document Host, and what acquisition attaches. Only Ticket Origins whose project keeps documents outside Git own one. |
 | `docs/agents/domain.md` | Routes domain sources, architecture decisions, and the product specification, or records that none exists. Contains the federation binding when applicable. |
+| `docs/agents/team.md` | Optional, and useful when people other than you decide questions or maintain the documents you start from. Names who decides what and which documents people read or write. |
 | `AGENTS.md` or `CLAUDE.md` | Points the agent to the bindings that this repository owns. |
 
 For a federation, one Home repository owns the Federated Context Map and federation-wide architecture decisions. Each context has exactly one owner. Other repositories can participate in that context without copying its glossary. Members and Home record the same portable Home identity. Local checkout paths stay out of durable configuration.
@@ -56,6 +57,8 @@ We need expiring invitations and must preserve existing membership rules.
 
 Both this skill and `grill-me` work in numbered rounds. The agent proposes an answer where it can defend one and asks an open question where only you know the answer. Reply tersely: `ok` accepts every proposal, `1-5 ok` accepts the proposals in that range, and `3b` picks an alternative for item 3 alone. Open questions always need your answer.
 
+When the Ticket Origin Repository has a [team file](../skills/engineering/federated-workflow/OPEN-DECISIONS.md#the-team-file), each question also has an owner. You can answer any question yourself, or reply `3 pass` to send item 3 to its owner. If your personal agent instructions name your role, questions for other roles take one line and are passed by default. The agent shows you the messages before posting them, continues with work that does not depend on the answers, and picks the answers up on the next run. The same applies in `triage`, `to-spec`, `to-tickets`, and `wayfinder`.
+
 Use `grill-me` for a plan without a codebase. If a question needs runnable evidence, use `prototype`. When the prototype needs a separate conversation or repository, use `handoff` to carry the question out and the findings back.
 
 Keep refinement, specification, and ticket breakdown in one conversation so each stage can use the accepted reasoning. Automatic context compaction continues that conversation. It does not require a handoff.
@@ -69,6 +72,12 @@ When the decisions are settled, invoke `to-spec` in the same conversation:
 ```text
 Use to-spec to turn the accepted invitation design into a specification.
 Include every affected repository and the verification decisions we agreed on.
+```
+
+You can also start from a ticket or document that people maintain, such as a business story, once no question about its behavior, scope, or size remains open. A question about a separable part does not hold back the rest. The specification restates the source's acceptance criteria and names it as an authority source; the source itself keeps its format.
+
+```text
+Use to-spec to prepare a specification from <story reference>.
 ```
 
 The specification captures the problem, solution, user stories, acceptance criteria, repository references, context scope, implementation decisions, testing decisions, and exclusions. Acceptance criteria use stable identifiers such as `AC-1`.
@@ -88,7 +97,7 @@ Show the proposed slices and blocking relationships before publishing.
 
 Each ticket delivers a narrow, complete behavior. Prefer a slice that crosses the necessary layers and can be demonstrated independently. One ticket may change several repositories.
 
-The ticket carries its relevant source decisions and acceptance criteria, repository references, writable scope, context scope, cross-repository seams, and blockers. It narrows settled authority without inventing another architecture or test strategy. You review the granularity and dependencies before publication.
+The ticket carries its relevant source decisions and acceptance criteria, repository references, writable scope, context scope, cross-repository seams, and blockers. It narrows settled authority without inventing another architecture or test strategy. You review the granularity and dependencies before publication. With a configured tracker, preparation also looks for open tickets and unmerged branches that change the same behavior or code, and an unanswered question holds back only the tickets its answer could change.
 
 Configured trackers store the tickets using their established artifact mapping. Standalone Local Markdown tickets go under `.scratch/<feature>/issues/`. On a configured tracker, readiness requires a complete Delivery Context read back from the published ticket; local tickets are ready once written. Tickets produced by `to-tickets` do not need to go through `triage` again.
 

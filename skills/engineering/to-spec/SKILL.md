@@ -4,17 +4,20 @@ description: Synthesize accepted planning authority into a Work Tracker specific
 disable-model-invocation: true
 ---
 
-Synthesize a specification from accepted planning authority and codebase understanding. Planning authority may be the current conversation, a supplied Wayfinder map reference, or both. Do not interview the user; use only what the selected sources establish.
+Synthesize a specification from accepted planning authority and codebase understanding. Planning authority may be the current conversation, a supplied Wayfinder map, a ticket or document that people maintain, or a combination. Do not interview the user; use only what the selected sources establish.
 
 Read [planning artifact contracts](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md) before producing the specification. Wherever a step invokes Context Assembly, run it through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md).
 Use the configured Work Tracker and Domain Orientation when their bindings exist; preserve standalone behavior when they do not.
+
+When `docs/agents/team.md` exists, read [open decisions](references/bundled/federated-workflow/OPEN-DECISIONS.md) before step 1. A question this skill would return to planning or the user is then an Open Decision, which the user answers or passes to its owner.
 
 ## Process
 
 1. Select and load the planning source:
 
-   - With no Work Tracker reference, use the accepted decisions and Domain Model Deltas in the current conversation. This path needs no Wayfinder Map.
+   - With no Work Tracker or Document Host reference, use the accepted decisions and Domain Model Deltas in the current conversation. This path needs no Wayfinder Map.
    - With a Wayfinder Map reference, invoke the shared Context Assembly contract with the Ticket Origin Repository, `Map Context`, and the Map's permanent reference. Accept only `Complete`. If the destination still has open decision tickets or material fog, return it to Wayfinder instead of guessing.
+   - With a Work Tracker or Document Host reference to a ticket or document that people maintain, such as a business story, invoke the shared contract with the Ticket Origin Repository, `Decision Context`, and its permanent reference. Accept only `Complete`. Before starting, return every question about behavior, scope, or size that is still open in it, except one whose answer affects only a separable part. Leave the source as it is and restate its criteria in this Specification.
    - When revising or reviewing an existing Specification, invoke the shared contract with the Ticket Origin Repository, `Decision Context`, and that artifact's permanent reference. Accept only `Complete`.
    - When conversation and durable sources are both supplied, use the accepted Context Pack file unchanged as the baseline and add only explicitly accepted decisions from the current conversation. Do not repeat provider reads. Return contradictions to planning instead of choosing silently.
 
@@ -74,7 +77,7 @@ The complete confirmed solution-level set of Repository Reference records. Refer
 
 ## Authority Sources
 
-Permanent references to every governing Map or other planning artifact, or `None — direct accepted authority is fully materialized in this Specification`.
+Permanent references to every governing Map, other planning artifact, or ticket or document that people maintain, or `None — direct accepted authority is fully materialized in this Specification`.
 
 ## Context Scope
 

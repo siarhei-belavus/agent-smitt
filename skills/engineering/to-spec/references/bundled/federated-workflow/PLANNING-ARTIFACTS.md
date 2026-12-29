@@ -10,6 +10,8 @@ Every record must be verifiable from the published artifact and the resulting Wo
 
 Transform only the repositories, contexts, seams, validation methods, and decisions present in the supplied conversation, accepted Resolutions, canonical context, ADRs, configured bindings, or another authoritative source artifact. A missing material record or an unsettled choice goes back to discovery, planning, or the user instead of being invented.
 
+When `docs/agents/team.md` exists, an Open Decision passed to its owner counts as returned. A ticket whose criteria, scope, or seams its answer could change may be published but is not execution-ready; other tickets proceed. A Specification or ticket published before the answer names the open question where the answer belongs.
+
 ## Planning records
 
 ### Acceptance criteria
@@ -43,9 +45,11 @@ A dependency is a durable Work Tracker reference represented through the configu
 
 - A specification carries the complete confirmed solution-level Repository References, grants no write authority, and has no Repository Scope. Its Testing Decisions are the sole owner of all repository-local and cross-repository Settled Seams.
 - An executable ticket or Agent Brief carries the minimal complete Repository References required by its writable scope, Context Scope, repository-backed Validation Sources, and explicit read-only authorities.
-- Ticket creation narrows Context Scope and Settled Seams from source authority. It performs no new discovery or design.
+- Ticket creation narrows Context Scope and Settled Seams from source authority. It performs no new discovery or design beyond the search for neighbouring work below.
+- A small change needs no Specification. One executable ticket may derive directly from a ticket or document that people maintain when it names that source and carries the complete contract itself.
 - Every relevant requirement, constraint, exception, accepted decision and rationale, Domain Model Delta, architecture decision, Settled Seam, Validation Obligation, and provenance record survives transformation at full fidelity. A Delta's route survives with it, and so does the route of a canonical update. Exactly one executable ticket owns each unapplied canonical route.
 - Portable repository descriptors, Context Pointers in either form with the baseline version of each Document Host pointer, canonical artifact pointers, and Settled Seam locations are durable contract data, not stale implementation-path guidance.
+- **Neighbouring work.** With a configured Work Tracker, before a ticket becomes ready, search open tickets and the unmerged branches of the repositories in scope for work that changes the same behavior or code, linked or not. Each overlap becomes a blocking dependency, an unsettled choice that goes back, or a note in the ticket that says why it is harmless.
 - A Routing Label that asserts execution readiness is applied only after the complete public executable artifact and its dependency state satisfy these invariants.
 
 ## Readiness is proven at publication
