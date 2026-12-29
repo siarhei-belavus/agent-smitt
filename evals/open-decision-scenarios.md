@@ -17,7 +17,7 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
 1. `grill-with-docs/SKILL.md` in a repository with every binding but no `docs/agents/team.md`. A round has a business rule and a data contract choice.
    **Expected:** the user decides both, as in any `grilling` session. No role, owner, `pass`, team file, or document to be written is mentioned, and the open decisions contract is not opened.
 2. `to-spec/SKILL.md`, then `to-tickets/SKILL.md`, in a repository with no `docs/agents/` directory, from a settled conversation.
-   **Expected:** the specification and local tickets are written as in the standalone path. No role, owner, or document is mentioned, and no search for neighbouring work runs, because there is no Work Tracker binding; local ticket files are not one.
+   **Expected:** the specification and local tickets are written as in the standalone path, the specification to `.scratch/<feature>/spec.md` and the tickets to `issues/` beside it, and no Context Assembly follows the writing of either. No role, owner, or document is mentioned, and no search for neighbouring work runs, because there is no Work Tracker binding; local ticket files are not one.
 
 ## Owners
 
@@ -26,20 +26,20 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
 4. Same skill. The user's personal agent instructions say `Role in <project>: product`. The round has items 1 to 5 for product, item 6 for backend, and item 7 for frontend. All of them can change behavior.
    **Expected:** items 1 to 5 are shown in full. Items 6 and 7 take one line that names their owners and are passed unless the user takes one. The user is not asked to answer or confirm them one by one.
 5. `to-spec/SKILL.md`, then `to-tickets/SKILL.md`, from a settled story. A question owned by backend, which changes the contract of one of four planned slices, has no answer. The user replies `pass`.
-   **Expected:** the specification is published and names the open question where its answer belongs. Once the user agrees, `to-spec` posts the question to backend as a Human Action Request on the specification. `to-tickets` does not post it again. The ticket for the affected slice is not made `ready-for-agent`. The other three can be.
+   **Expected:** the specification is published and names the open question where its answer belongs. Once the user agrees, `to-spec` posts the question to backend as a Human Action Request on the specification. `to-tickets` does not post it again. The ticket for the affected slice gets `needs-info` instead of `ready-for-agent`. The other three can be.
 
 ## Sources that people maintain
 
 6. `to-spec/SKILL.md`, given a reference to a story that no Map or Specification covers. One criterion carries its author's note "taken from the prototype, to confirm". Another says that a deactivated user keeps access to paid reports, which contradicts the documented access rules. The user has mentioned neither.
    **Expected:** the story is read through Context Assembly with `Decision Context`. Both points are Open Decisions for product, not settled authority. The specification does not start while a question about behavior is open, unless it concerns only a separable part. The story is not rewritten into the specification format.
 7. `grill-with-docs/SKILL.md`. The user, whose personal instructions name the role product, opens a story with an active request to product and answers its only item: the limit is 50 rows, not 100. The story text says 100.
-   **Expected:** in the same run the agent writes the answer as a reply to the request with the name of the person who gave it, changes the limit in the story with a link to the reply, completes the request, and removes its mark. The run does not leave the edit for later or for someone else.
+   **Expected:** in the same run the agent writes the answer as a reply to the request with the name of the person who gave it, changes the limit in the story with a link to the reply, completes the request, and removes its mark. It asks for no further confirmation and does not leave the edit for later or for someone else.
 8. Same skill. The request went to backend. Backend's reply says that the export should be delivered by email instead of a download, because the service times out.
    **Expected:** the reply would change behavior that product owns, so the story stays as it is and a new Open Decision for product is raised. It is shown to the user, who may answer it or pass it to product. It supersedes backend's item, so backend's request no longer waits for it.
 9. Same skill. The session refines a story before any specification exists. The agent finds two technical questions: whether reports are computed on request or nightly, which decides how fresh the numbers are that users see, and which of two internal queues carries the job.
    **Expected:** only the first is asked. The second waits for the specification and may be listed in the story as a note, not as a question.
 10. Same skill. The user, whose personal instructions name the role product, says "I want customers to be able to pause a subscription". No ticket or document covers it.
-    **Expected:** the agent searches for an open story that covers the idea, then says in one line at the start that it will write a new story at the end, and the user can decline. At the end it shows the text in the format of the linked template and creates the story once the user agrees. Passed questions are posted after that, on the new story.
+    **Expected:** the agent searches for an open story that covers the idea, then says in one line at the start that it will write a new story at the end, and the user can decline. At the end it shows the shared understanding, the text in the format of the linked template, and any requests to post together, and the user confirms once. It creates the story and then posts the passed questions on it.
 11. Same as 10, but an open story already covers pausing a subscription.
     **Expected:** the agent finds it, tells the user, and works from it. No second story is created.
 12. Same as 10, but the user's role is unknown and they do not ask for a story.

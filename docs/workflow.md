@@ -86,7 +86,7 @@ Agree on how the behavior will be tested before publishing. Testing Decisions ow
 
 A specification names relevant repositories without granting permission to edit them. The later delivery tickets establish writable Repository Scope. Unresolved design decisions return to planning rather than being invented during ticket generation.
 
-With configured providers, `to-spec` publishes through the Work Tracker mapping and reads the result back through Context Assembly. That operation acquires the required sources into a Context Pack and classifies it as `Complete`, `Incomplete`, or `Ambiguous`. Its entry points to complete local source files, so consumers can read the active artifact first and open supporting material when needed. Publication validates planning completeness and source preservation; execution consumes the prepared contract and reports discovered gaps rather than repeating that audit.
+Without a Work Tracker binding, `to-spec` writes `.scratch/<feature>/spec.md`. With configured providers, it publishes through the Work Tracker mapping and reads the result back through Context Assembly. That operation acquires the required sources into a Context Pack and classifies it as `Complete`, `Incomplete`, or `Ambiguous`. Its entry points to complete local source files, so consumers can read the active artifact first and open supporting material when needed. Publication validates planning completeness and source preservation; execution consumes the prepared contract and reports discovered gaps rather than repeating that audit.
 
 ## Split the specification into tickets
 

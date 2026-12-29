@@ -59,7 +59,7 @@ Inside a Map, an Open Decision is a Decision Ticket. Elsewhere, once passed, it 
 
 ### Ask
 
-When the skill the user invoked finishes, it shows the passed questions that are not posted yet and posts them once the user agrees: one request per owner through `Reach`, with numbered items and a line saying that an AI prepared it. When `Reach` names an artifact that does not exist yet, post on the source instead. With neither, return the questions to the user.
+When the skill the user invoked finishes, it shows the shared understanding, any new document, and the passed questions that are not posted yet together, and posts once the user confirms them all: one request per owner through `Reach`, with numbered items and a line saying that an AI prepared it. When `Reach` names an artifact that does not exist yet, post on the source instead. With neither, return the questions to the user.
 
 Address everyone who holds the role; the first answer settles the item. Ask the user for a name only when the team's list yields nobody.
 
@@ -73,7 +73,7 @@ In the channel, only the owner's decision settles an item. Follow up an unclear 
 
 ### Record
 
-A settled answer is accepted authority at once, and the Human Response to its request when one was posted. The run that receives it finishes the job:
+A settled answer is accepted authority at once, and the Human Response to its request when one was posted. The run that receives it finishes the job without further confirmation:
 
 1. Write down an answer given in the session with the name of the person who gave it: as a reply to its request when one was posted, otherwise in the artifact being written or in the source, as a note there when it changes no behavior. When neither exists, put it in the session's result.
 2. Change the source text the answer affects and link the reply there. A posted reply that changes no text there, as most technical ones, stays a reply until the Specification takes it over.
@@ -88,5 +88,5 @@ This applies when a session starts from an idea and the user's known role appear
 
 1. Search for an open document that already covers the idea. When one does, tell the user and work from it.
 2. When none does, say in one line at the start what the session will produce, such as "No story covers this. I will write a new one at the end." The user may decline.
-3. At the end, show the text in the format of `Follows`, and create the document at `Where` once the user agrees. Propose several documents when the result is several independent pieces.
+3. At the end, show the text in the format of `Follows`, and create the document at `Where` once the user confirms. Propose several documents when the result is several independent pieces.
 4. Post passed questions after that, on the new document.
