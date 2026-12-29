@@ -1,0 +1,19 @@
+skills/engineering/prototype/SKILL.md
+  s_7486dcda8b5205::t_2d8e21c4448f5d 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a068cce0d73fca08d3f3e305d83b49db828586fc",
+  "prompts": {},
+  "sessions": {
+    "s_7486dcda8b5205": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_7486dcda8b5205",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
