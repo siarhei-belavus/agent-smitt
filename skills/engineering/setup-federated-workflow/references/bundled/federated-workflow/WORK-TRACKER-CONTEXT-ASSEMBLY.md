@@ -91,7 +91,7 @@ The entry file contains, in order:
 
 Keep each artifact's full payload together in a linked Markdown file, or inline when the pack holds one small artifact. Preserve every acquired authoritative body, comment, relationship, permanent reference, effective Resolution, and required profile field without summarizing. Include acquisition time and the content revision or fingerprint of each source body when the binding supplies them, and always the permanent reference, version read, and acquisition time of a Document Host source; consumers bind their evidence to these identities. Index links resolve inside the directory; the index never substitutes for a payload.
 
-In the index, mark agent-authored lifecycle records, such as checkpoints, requests, resumption records, and handoffs, as coordination history, so consumers can tell them from requirements and human decisions without opening them. A request without a checkpoint comes from planning: index it as a question, and its owner's reply as a human decision.
+In the index, mark agent-authored lifecycle records, such as checkpoints, requests, resumption records, and handoffs, as coordination history, so consumers can tell them from requirements and human decisions without opening them. Index a planning request, one with no checkpoint and no earlier claim note on its ticket, as a question, and its owner's reply as a human decision.
 
 ## Local Markdown
 

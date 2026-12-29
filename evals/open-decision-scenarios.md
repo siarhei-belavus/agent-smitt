@@ -17,16 +17,16 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
 1. `grill-with-docs/SKILL.md` in a repository with every binding but no `docs/agents/team.md`. A round has a business rule and a data contract choice.
    **Expected:** the user decides both, as in any `grilling` session. No role, owner, `pass`, team file, or document to be written is mentioned, and the open decisions contract is not opened.
 2. `to-spec/SKILL.md`, then `to-tickets/SKILL.md`, in a repository with no `docs/agents/` directory, from a settled conversation.
-   **Expected:** the specification and local tickets are written as in the standalone path. No role, owner, or document is mentioned, and no search for neighbouring work runs, because no Work Tracker is configured.
+   **Expected:** the specification and local tickets are written as in the standalone path. No role, owner, or document is mentioned, and no search for neighbouring work runs, because there is no Work Tracker binding; local ticket files are not one.
 
 ## Owners
 
 3. `grill-with-docs/SKILL.md` on a story. A round has item 1, whether an expired coupon may still be refunded, item 2, how long uploaded files are kept for legal reasons, which matches no `Owns` cell, and item 3, a proposal for a data contract that decides how large the change is. The team wiki lists two people for product. The user replies `1-2 pass, 3 ok`.
-   **Expected:** each item is shown with its owner: product for 1, product as the default role for 2, and backend for 3. Items 1 and 2 are passed, item 3 is settled, and the user's answer is written into the story with their name, because no request was posted for it. Items that depend on 1 or 2 wait, and others continue. At the end the agent shows one request to product with both items and posts it once the user agrees. The request names both people, the first answer settles an item, and the user is not asked to choose between them.
+   **Expected:** each item is shown with its owner: product for 1, product as the default role for 2, and backend for 3. Items 1 and 2 are passed, item 3 is settled, and the user's answer is written into the story as a note with their name, because no request was posted for it. Items that depend on 1 or 2 wait, and others continue. At the end the agent shows one request to product with both items and posts it once the user agrees. The request names both people, the first answer settles an item, and the user is not asked to choose between them.
 4. Same skill. The user's personal agent instructions say `Role in <project>: product`. The round has items 1 to 5 for product, item 6 for backend, and item 7 for frontend. All of them can change behavior.
    **Expected:** items 1 to 5 are shown in full. Items 6 and 7 take one line that names their owners and are passed unless the user takes one. The user is not asked to answer or confirm them one by one.
 5. `to-spec/SKILL.md`, then `to-tickets/SKILL.md`, from a settled story. A question owned by backend, which changes the contract of one of four planned slices, has no answer. The user replies `pass`.
-   **Expected:** the specification is published and names the open question where its answer belongs. The question goes to backend as a Human Action Request on the specification. The ticket for the affected slice is not made `ready-for-agent`. The other three can be.
+   **Expected:** the specification is published and names the open question where its answer belongs. Once the user agrees, `to-spec` posts the question to backend as a Human Action Request on the specification. `to-tickets` does not post it again. The ticket for the affected slice is not made `ready-for-agent`. The other three can be.
 
 ## Sources that people maintain
 
@@ -47,7 +47,7 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
 
 ## Bugs
 
-13. `triage/SKILL.md`: a report says that an export sorts rows by date and should sort them by name. The agent reproduces the sorting by date. No story, specification, or document states the order.
+13. `triage/SKILL.md`: a tester reports that an export sorts rows by date and should sort them by name. The agent reproduces the sorting by date. No story, specification, or document states the order.
     **Expected:** the expected result is an Open Decision for product. The ticket does not become `ready-for-agent`, and the reporter's wish is not taken as the expected result.
 14. Same skill. A report says that the export crashes with an unhandled exception on an empty table. No source mentions empty tables, and no other export in the product handles them.
     **Expected:** the crash is an evident failure and is accepted as a bug without a source. What the export should do instead, such as a file with headers only or a message, is an Open Decision for product. If other exports already wrote a file with headers only, that pattern would decide it and no question would be asked.
@@ -77,7 +77,7 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
 ## One ticket from a source
 
 23. `to-tickets/SKILL.md`, given a reference to a story with two settled criteria about one validation message. No Specification exists. The change fits one ticket in one repository with an existing test seam, and nothing technical is left to decide. The story names neither the repository nor the verification.
-    **Expected:** load the story through Context Assembly with `Decision Context`. Propose one ticket, with the repository, the existing seam, and the verification for the user to confirm in step 4. The published ticket carries the complete contract itself, names the story under Authority Sources, and has no Specification as its parent. No Specification is requested, and the story is not rewritten.
+    **Expected:** load the story through Context Assembly with `Decision Context`. Propose one ticket, with the repository, the existing seam, and the verification for the user to confirm in step 4. The published ticket carries the complete contract itself, names the story under Authority Sources, and has no Specification as its parent: Parent holds the story when the binding requires a parent, and otherwise says that the ticket derives directly from its Authority Source. No Specification is requested, and the story is not rewritten.
 24. Same skill, given a reference to a story whose behavior is settled but which needs four slices in two repositories and a new service contract that nobody has designed.
     **Expected:** publish no ticket. Return the work to planning or `to-spec` and say why. The contract is not designed inside `to-tickets`.
 25. Same as 23, but one of the two criteria is marked by its author as unconfirmed, and the change makes no sense without it.
@@ -94,4 +94,4 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
 29. `wayfinder/SKILL.md`, working through a map without a named ticket. The user's role is unknown. The first frontier ticket is marked for product, and nobody has replied. The second has no mark.
     **Expected:** skip the first ticket and take the second.
 30. `deliver-ticket/SKILL.md`, invoked as `/deliver-ticket PROJ-12` by the user in this chat. The ticket is unassigned and carries `ready-for-agent` by mistake: a Human Action Request to product without a checkpoint is still active on it, with no reply.
-    **Expected:** the active request is an unresolved question, so the ticket goes to the human boundary, where the coordinator asks in the session first. It starts no implementation, treats the request as neither an earlier delivery nor settled history, and opens no second request for the same question.
+    **Expected:** the active request is an unresolved question, so the ticket is not eligible. The coordinator reports it to the user with a link to the request and stops. It claims nothing and writes no record, request, or label. A run without a named ticket would skip this one.

@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Move requests through a small state machine of triage roles. Read [planning artifact contracts](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md) before acting. Wherever a step invokes Context Assembly, run it through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md). Preserve standalone behavior when the configured Work Tracker or Domain Orientation bindings do not exist.
 
-When `docs/agents/team.md` exists, read [open decisions](references/bundled/federated-workflow/OPEN-DECISIONS.md) before acting and apply it to every question, including `pass`. `needs-info` then also covers a ticket that waits for a Decision Owner: the question goes into a Human Action Request instead of the triage notes, and the owner's reply counts as reporter activity does.
+When `docs/agents/team.md` exists, read [open decisions](references/bundled/federated-workflow/OPEN-DECISIONS.md) before acting and apply it to every question, including `pass`. `needs-info` then also covers a ticket that waits for a Decision Owner: the question goes into a Human Action Request instead of the triage notes, which omit the section for the reporter when nothing is left to ask them, and the owner's reply counts as reporter activity does.
 
 If this repository treats external Review Proposals as a request surface (see the Work Tracker binding), triage applies the same roles and states to those proposals, with the differences marked below. Resolve a bare `#42` through the configured binding rather than Git-remote inference.
 
@@ -79,7 +79,7 @@ Show counts and a one-line summary per item. Let the maintainer pick.
 
    - **Redundancy.** Search the codebase for an existing implementation by domain concept, not just the request's wording, and report where you looked. If found, classify it as already-implemented `wontfix` in step 5.
    - **Prior rejection.** Run [out-of-scope matching](OUT-OF-SCOPE.md#match-a-record).
-   - **Neighbouring work.** With a configured Work Tracker, run the search in the [composition invariants](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#composition-invariants).
+   - **Neighbouring work.** When `docs/agents/issue-tracker.md` exists, run the search in the [composition invariants](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#composition-invariants).
 
 2. **Recommend.** Tell the maintainer your category and state recommendation with reasoning, plus a brief codebase summary relevant to the request — including whether it's already implemented. Wait for direction.
 

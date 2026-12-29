@@ -9,7 +9,7 @@ Roles are independent of provider issue types. A binding may distinguish them wi
 - A **Map** is the durable index for one planning effort. It may also contain the complete Specification.
 - A **Decision Ticket** resolves one decision and belongs to exactly one Map through the configured relationship or fallback.
 - A **Specification** is durable solution-level planning authority. It may use zero or more Maps as sources.
-- A **Delivery Ticket** is executable work derived from planning authority. A binding may require a parent for this role.
+- A **Delivery Ticket** is executable work derived from planning authority. A binding may require a parent for this role; a ticket derived directly from a source that people maintain may use that source.
 - A **Task** or **Bug** may be standalone executable work. It needs no parent or planning source when its own content is self-contained.
 
 These shapes are equivalent:
@@ -38,7 +38,7 @@ Every artifact records its Authority Sources and preserves each as a permanent r
 
 A `None` record never excuses omitting a source the artifact relies on.
 
-A ticket or document that people maintain, such as a business story, an issue, or a product page, may have any format and needs no artifact role. It keeps authority over the behavior it governs after artifacts are derived from it.
+A ticket or document that people maintain, such as a business story, an issue, or a product page, may have any format and needs no artifact role. It keeps authority over the behavior it governs after artifacts are derived from it. An accepted answer applies at once, so source text that still shows the older rule is not a conflict of authority.
 
 ## Resolutions
 
@@ -65,7 +65,7 @@ Read the written artifacts back through the binding before treating the successi
 
 The same workflow then reconciles everything the change reaches:
 
-1. Find every open artifact whose Authority Sources or provenance reach the affected Map or source, across every role, following pagination to completion and keeping each permanent reference. Missing records or pages stop reconciliation as `Incomplete`; competing provenance or role interpretations stop it as `Ambiguous`.
+1. Find every open artifact whose Authority Sources or provenance reach the affected Map or source, across every role, following pagination to completion and keeping each permanent reference. Missing records or pages stop reconciliation as `Incomplete`; competing provenance or role interpretations stop it as `Ambiguous`. When a source or a single answer changed, rather than a Resolution, the set holds only the artifacts whose content the change affects; claimed work outside it continues.
 2. Update every open, unclaimed, mutable artifact in that set, including its content and routing, so stale work is not eligible. Stop every claimed or actively worked artifact at the configured human boundary before changing it.
 3. Leave completed planning and delivery history unchanged. Represent a required behavior change as follow-up work with explicit provenance from the effective authority.
 4. Acquire fresh context for every affected Map, Decision, and Delivery Context. Reconciliation is complete when each returns `Complete`.

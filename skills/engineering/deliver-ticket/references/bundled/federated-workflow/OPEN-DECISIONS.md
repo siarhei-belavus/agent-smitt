@@ -59,7 +59,7 @@ Inside a Map, an Open Decision is a Decision Ticket. Elsewhere, once passed, it 
 
 ### Ask
 
-At the end of the session, the skill the user invoked shows the passed questions and posts them once the user agrees: one request per owner through `Reach`, with numbered items and a line saying that an AI prepared it. When `Reach` names an artifact that does not exist yet, post on the source instead. With neither, return the questions to the user.
+When the skill the user invoked finishes, it shows the passed questions that are not posted yet and posts them once the user agrees: one request per owner through `Reach`, with numbered items and a line saying that an AI prepared it. When `Reach` names an artifact that does not exist yet, post on the source instead. With neither, return the questions to the user.
 
 Address everyone who holds the role; the first answer settles the item. Ask the user for a name only when the team's list yields nobody.
 
@@ -75,12 +75,12 @@ In the channel, only the owner's decision settles an item. Follow up an unclear 
 
 A settled answer is accepted authority at once, and the Human Response to its request when one was posted. The run that receives it finishes the job:
 
-1. Write down an answer given in the session with the name of the person who gave it: as a reply to its request when one was posted, otherwise in the source or the artifact being written. When neither exists, put it in the session's result.
-2. Change the source text the answer affects and link the reply there. An answer that changes no text there, as most technical ones, stays a reply until the Specification takes it over.
-3. When every item of the request is settled, record its completion as [Human Response](LIFECYCLE-ARTIFACTS.md#human-response) says, and remove its mark. Requests to other owners keep theirs.
+1. Write down an answer given in the session with the name of the person who gave it: as a reply to its request when one was posted, otherwise in the artifact being written or in the source, as a note there when it changes no behavior. When neither exists, put it in the session's result.
+2. Change the source text the answer affects and link the reply there. A posted reply that changes no text there, as most technical ones, stays a reply until the Specification takes it over.
+3. When every item of the request is settled or superseded, record the outcome as [Human Response](LIFECYCLE-ARTIFACTS.md#human-response) says, and remove its mark. Requests to other owners keep theirs.
 4. [Reconcile](ARTIFACT-MODEL.md#reconcile-affected-work) a Specification or tickets that already exist. A ticket that only this answer held then becomes ready after its [readiness proof](PLANNING-ARTIFACTS.md#readiness-is-proven-at-publication) and a fresh `Complete` Delivery Context through [Context Pack ownership](CONTEXT-PACK.md).
 
-An answer reaches only as far as its owner's role. When a technical answer would change behavior that another role owns, leave the text as it is and raise a new Open Decision for that role. It supersedes the item, and the original request no longer waits for it.
+An answer reaches only as far as its owner's role. When a technical answer would change behavior that another role owns, leave the text as it is and raise a new Open Decision for that role. It supersedes the item.
 
 ## A document that does not exist yet
 

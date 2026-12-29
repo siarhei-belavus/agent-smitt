@@ -97,7 +97,7 @@ Show the proposed slices and blocking relationships before publishing.
 
 Each ticket delivers a narrow, complete behavior. Prefer a slice that crosses the necessary layers and can be demonstrated independently. One ticket may change several repositories.
 
-The ticket carries its relevant source decisions and acceptance criteria, repository references, writable scope, context scope, cross-repository seams, and blockers. It narrows settled authority without inventing another architecture or test strategy. You review the granularity and dependencies before publication. With a configured tracker, preparation also looks for open tickets and unmerged branches that change the same behavior or code, and an unanswered question holds back only the tickets its answer could change.
+The ticket carries its relevant source decisions and acceptance criteria, repository references, writable scope, context scope, cross-repository seams, and blockers. It narrows settled authority without inventing another architecture or test strategy. You review the granularity and dependencies before publication. With a Work Tracker binding, preparation also looks for open tickets and unmerged branches that change the same behavior or code, and an unanswered question holds back only the tickets its answer could change.
 
 A small change can skip the specification. Give `to-tickets` a reference to a story or issue whose behavior is settled, and it prepares one complete ticket from it. Work that needs several tickets or an open technical decision goes back to planning or `to-spec`.
 

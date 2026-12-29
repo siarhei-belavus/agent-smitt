@@ -54,7 +54,7 @@ A **handoff** is the final Execution Checkpoint. Its opening separates proposals
 
 A durable request for one accountable human action. Open with the action and how to respond. Record the request ID, status (`active`, `completed`, or `superseded`), reason, checkpoint, ticket, accountable owner, required action, response location, completion criteria, and next routing transition. Complete or supersede the current request before activating a successor; a successor explains what the previous response left unresolved and records both IDs.
 
-Planning may write a request before any delivery exists, for a question passed to the person who decides it. It has no checkpoint, so that field is omitted, and one ticket may carry one active request per owner, each completed or superseded on its own. Such a request and its response are planning history, not lifecycle records of a delivery.
+Planning may write a request before any delivery exists, for a question passed to the person who decides it. It has no checkpoint, so that field is omitted, and one ticket may carry one active request per owner, each completed or superseded on its own. Such a planning request, recognized by the missing checkpoint and no earlier claim note on the ticket, and its response are not lifecycle records of a delivery.
 
 An escalation also records its trigger, observed evidence, affected decisions and deliveries, authoritative pointers, and the reconciliation required.
 

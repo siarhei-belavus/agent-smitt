@@ -10,9 +10,9 @@ Every record must be verifiable from the published artifact and the resulting Wo
 
 Transform only the repositories, contexts, seams, validation methods, and decisions present in the supplied conversation, accepted Resolutions, canonical context, ADRs, configured bindings, or another authoritative source artifact. A missing material record or an unsettled choice goes back to discovery, planning, or the user instead of being invented.
 
-A ticket or document that people maintain is ready to derive from once no question about behavior, scope, or size is open in it, except one whose answer affects only a separable part. A question the source contained counts even when it is found late, and a question passed to its owner is still open.
+A ticket or document that people maintain is ready to derive from once no question about behavior, scope, or size is open in it, except one whose answer affects only a separable part. A question the source contained counts even when it is found late, and a question that waits for an answer is still open.
 
-Planning proceeds around such a separable question, or one that planning itself raised and passed to its owner. The Specification or ticket names the open question where its answer belongs. A ticket whose criteria, scope, or seams the answer could change may be published but is not execution-ready; other tickets proceed.
+Planning proceeds around such a separable question, or one that planning itself raised and that waits for someone other than the user. The Specification or ticket names the open question where its answer belongs. A ticket whose criteria, scope, or seams the answer could change may be published but is not execution-ready; other tickets proceed.
 
 ## Planning records
 
@@ -51,7 +51,7 @@ A dependency is a durable Work Tracker reference represented through the configu
 - A small change needs no Specification. One executable ticket may derive directly from a ticket or document that people maintain when it names that source and carries the complete contract itself. When the source omits the repository, the existing seam, or the verification, propose them for the user to settle before publication.
 - Every relevant requirement, constraint, exception, accepted decision and rationale, Domain Model Delta, architecture decision, Settled Seam, Validation Obligation, and provenance record survives transformation at full fidelity. A Delta's route survives with it, and so does the route of a canonical update. Exactly one executable ticket owns each unapplied canonical route.
 - Portable repository descriptors, Context Pointers in either form with the baseline version of each Document Host pointer, canonical artifact pointers, and Settled Seam locations are durable contract data, not stale implementation-path guidance.
-- **Neighbouring work.** With a configured Work Tracker, before a ticket becomes ready, search open tickets and the unmerged branches of the repositories in scope for work that changes the same behavior or code, linked or not. When both results cannot hold, the overlap is an unsettled choice. When they can but one must come first, it is a dependency. Otherwise it is harmless: say why in the ticket's Blocked by section.
+- **Neighbouring work.** When `docs/agents/issue-tracker.md` exists, before a ticket becomes ready, search open tickets and the unmerged branches of the repositories in scope for work that changes the same behavior or code, or touches the same feature closely enough for a reader to ask, linked or not. When both results cannot hold, the overlap is an unsettled choice. When they can but one must come first, it is a dependency. Otherwise it is harmless: say why in What to build.
 - A Routing Label that asserts execution readiness is applied only after the complete public executable artifact and its dependency state satisfy these invariants.
 
 ## Readiness is proven at publication

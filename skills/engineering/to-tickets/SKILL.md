@@ -53,7 +53,7 @@ For each proposed slice, derive the complete executable contract from its source
 - narrow Context Scope without reducing any relevant Domain Model Delta; and
 - copy every created, changed, or materially relied-on cross-repository Settled Seam from Testing Decisions.
 
-Run the loaded Source authority and Composition invariants as a preflight. If either fails on anything but a proposal that step 4 will settle, return to clarification or planning instead of publishing the ticket.
+Run the loaded Source authority and Composition invariants, including the neighbouring work search when `docs/agents/issue-tracker.md` exists, as a preflight. If either fails on anything but a step 1 proposal for a ticket made directly from a source that people maintain, return to clarification or planning instead of publishing the ticket.
 
 Classify each proposed artifact through the confirmed provider mapping and validate it under the shared source-authority and composition contracts. Do not invent planning authority or relationships to make direct settled authority publishable.
 
@@ -89,7 +89,7 @@ Leave the parent issue open and unmodified.
 
 ## Parent
 
-<required durable Specification reference for mapped derived delivery, or `None — standalone Task or Bug`>
+<required durable Specification reference for mapped derived delivery, or `None — standalone Task or Bug`; for a ticket made directly from a source, that source when the binding requires a parent, or `None — derived directly from its Authority Source`>
 
 ## Authority Sources
 
@@ -97,7 +97,7 @@ Leave the parent issue open and unmodified.
 
 ## What to build
 
-<the end-to-end behaviour this ticket makes work, plus complete relevant source-authorized implementation and architecture decisions, not a layer-by-layer edit list>
+<the end-to-end behaviour this ticket makes work, plus complete relevant source-authorized implementation and architecture decisions and any note on harmless neighbouring work, not a layer-by-layer edit list>
 
 ## Acceptance criteria
 
