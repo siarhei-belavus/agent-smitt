@@ -1,0 +1,16 @@
+skills/engineering/review-feedback/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  h_bc87c8dce3742c 62,76,97
+skills/engineering/review-feedback/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  h_bc87c8dce3742c 104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6859a0e8d18682c143124e7853b05925365d2426",
+  "prompts": {},
+  "humans": {
+    "h_bc87c8dce3742c": {
+      "author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
