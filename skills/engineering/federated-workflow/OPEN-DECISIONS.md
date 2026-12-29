@@ -86,7 +86,7 @@ An answer reaches only as far as its owner's role. When a technical answer would
 
 When `Documents` lists a document for test scenarios, planning writes or updates the scenario of an end-to-end or manual Validation Obligation there, in the format of `Follows`, after the user confirms the testing decisions and before the Specification or ticket that links it from the [obligation](IMPLEMENTATION-CONTRACT.md#validation-obligation) is published. Acceptance criteria still state the observable expected result; the scenario's steps, data, and exact checks stay out of the Specification, the tickets, and their comments.
 
-When `Who writes` names someone else to write or review it, ask them through a Human Action Request: through that role's `Reach` when `Decisions` has the role, otherwise as a comment on the scenario. It holds only the ticket that automates that scenario.
+When `Who writes` names someone else to write or review it, ask them through a Human Action Request: through that role's `Reach` when `Decisions` has the role, otherwise as a comment on the scenario. It holds only the ticket that automates that scenario, or nothing when the row says that work does not wait.
 
 ## A document that does not exist yet
 
