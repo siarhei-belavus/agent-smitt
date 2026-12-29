@@ -1,0 +1,77 @@
+docs/workflow.md
+  s_4c05ba28c7a9a0::t_563b54da67ad2a 102-103
+evals/README.md
+  s_4c05ba28c7a9a0::t_0c2b60aa55d699 13
+evals/open-decision-scenarios.md
+  s_4c05ba28c7a9a0::t_d09bde545df96e 65-84
+skills/engineering/closeout/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_34833ec8e9f968 57
+skills/engineering/closeout/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_f9398106821e35 13-14
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_1c46c2d8be41c9 57
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_3354bc542c181d 13-14
+skills/engineering/deliver-ticket/SKILL.md
+  s_4c05ba28c7a9a0::t_660c9c0f8e9d47 38
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_4ac835d47ed7d8 57
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_e5153c756a580b 13-14
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_97794d7c806867 57
+skills/engineering/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_0c927155562bed 13-14
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_6faf029d226727 57
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_1bc4bfd072bae5 13-14
+skills/engineering/reintegrate/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_cc466460b36b44 57
+skills/engineering/reintegrate/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_78c0f0f07fb5df 13-14
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_dbbfe836ba652e 57
+skills/engineering/review-feedback/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_55b803b93af630 13-14
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_a32e8f84dab3f0 57
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_043571536adad5 13-14
+skills/engineering/to-spec/SKILL.md
+  s_4c05ba28c7a9a0::t_6a93f5bafe5ee2 20
+skills/engineering/to-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_909160512c2bc4 57
+skills/engineering/to-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_27b64d32927fe4 13-14
+skills/engineering/to-tickets/SKILL.md
+  s_4c05ba28c7a9a0::t_668afc02d55e1b 24-25
+skills/engineering/to-tickets/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_30849a4d402513 57
+skills/engineering/to-tickets/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_055d6098269fb7 13-14
+skills/engineering/triage/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_ec1006b6633d2a 57
+skills/engineering/triage/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_c213d7dd69af09 13-14
+skills/engineering/wayfinder/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_18a6565ed74181 57
+skills/engineering/wayfinder/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4c05ba28c7a9a0::t_d4bd3cf4ee0f03 13-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a1bed83b578808d3efdd77519dcb19653ae38563",
+  "prompts": {},
+  "sessions": {
+    "s_4c05ba28c7a9a0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_4c05ba28c7a9a0",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
