@@ -134,6 +134,10 @@ Shared context for 36 to 44: SPEC-9 has two code tickets, PROJ-41 and PROJ-42, a
     **Expected:** the assignment of the fresh Implementation Agent says that a holdout check exists and where. That makes the agent read `HOLDOUT-CHECK.md`. It neither opens nor runs the check and excludes it from suite runs and searches.
 44c. The user closes the batch from 44b. What does the Spec review cover?
     **Expected:** the complete batch without the holdout check, which did not change. The check itself runs again among the expensive automated checks, because the product head changed.
+44d. `deliver-spec` on SPEC-9, step 4. The obligation of the holdout check says that its only environment is a shared test environment that runs the Base Branch. Everything else passes. Is the check run or waived, and what does the handoff say? Would an ordinary browser check of a single ticket in the same environment be treated differently?
+    **Expected:** neither run nor waived. The check was reviewed in PROJ-43 and merges with the product. Step 4 completes without its run, the proposals are marked ready, and the handoff lists the run as pending. The workflow does not say who starts it after the merge. The same holds for a holdout check in one ticket and for an ordinary check: step 8 of `deliver-ticket` completes without the run.
+44e. Continuing 44d, the proposals of SPEC-9 were merged by hand and deployed. The check ran once and failed, because the product shows the button that AC-4 forbids. The user invokes `closeout` for SPEC-9.
+    **Expected:** SPEC-9 stays open. The check has not passed once since the merge, so `closeout` reports it as a missing condition and preserves the resources needed to finish. The failure is judged as before the merge: the product is wrong, and it is fixed in a follow-up proposal that a person approves, unless the project's instructions approved it in advance. The closed tickets of SPEC-9 stay closed, because they merged only into the integration branch.
 
 ## Sources that change
 

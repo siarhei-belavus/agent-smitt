@@ -5,6 +5,8 @@ The author of a holdout check works apart from the author of the product code, s
 - **The work has several tickets under a Specification,** even when one check covers one slice. A separate holdout ticket writes the checks, in parallel with the others, and blocks none of them. They run in `deliver-spec`, on the assembled result, and again only when a correction invalidates their evidence, so the ticket completes when they pass review and hands off with the run pending.
 - **The work is one ticket whose check lives in a repository of its own,** not in one of the product repositories. The check is a separate Repository Delivery and runs in step 8 of `deliver-ticket`.
 
+When its environment exists only after the merge, the run waits in both shapes, as [verification order](EVIDENCE.md#verification-order) says.
+
 ## Plan
 
 Mark the Validation Obligation `holdout` in the ticket that writes the check, and record the names both sides rely on, such as element identifiers, as a Settled Seam. Link a scenario document only from the check's obligation, in the Specification and in that ticket, because Context Assembly reads what Authority Sources and Context Scope name. Without such a document only the check itself is held out.

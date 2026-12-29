@@ -33,7 +33,7 @@ Order verification by cost so defects are caught before expensive harnesses run:
 
 1. **Cheap automated checks** before review: focused and unit tests, linting, typechecking, and fast builds, so every review starts from a working result.
 2. **Independent review** (`code-review`): Standards and Spec review catch design, standards, and requirement defects before slow verification runs. Drop a preliminary Spec pass when a full Spec review follows soon after.
-3. **Expensive automated checks** after review passes: browser automation, computer use, end-to-end suites on a stand, slow full-repository suites, and live-model runs.
+3. **Expensive automated checks** after review passes: browser automation, computer use, end-to-end suites on a stand, slow full-repository suites, and live-model runs. A check whose obligation names an environment that exists only after the merge into the Base Branch does not hold the merge: it is reviewed and merged with the product, and the handoff lists its run as pending. A later failure is judged like any other, and its fix follows [merged results](#merged-results).
 4. **Human manual checklist** last, on the final reviewed and verified head.
 
 When a review finding or a later check fails, return the specific failure to the implementer; when a holdout check failed, [judge the failure](HOLDOUT-CHECK.md#judge-a-failure) first. After the fix, run cheap automated checks on the changed head, a fix review of each affected axis, and only the checks invalidated by the fix. After a manual failure is fixed, the human re-checks only the affected checklist items.
@@ -54,7 +54,7 @@ A different Context Pack path or acquisition time changes nothing. Routing, clai
 
 A confirmed merge keeps its exact source revision and its provider-confirmed result revision as history. Later target advancement does not reopen it. Squash and rebase change commit IDs without changing validated content: show that the result matches the combination that was validated and reviewed. When that relationship cannot be shown, a human decides.
 
-Merges across repositories are not atomic. A merged repository stays merged: its revisions remain available for read-only checks and reviews, and it is never re-implemented, republished, or merged again. Completing a bundle by changing merged code needs an explicit human-approved follow-up.
+Merges across repositories are not atomic. A merged repository stays merged: its revisions remain available for read-only checks and reviews, and it is never re-implemented, republished, or merged again. Completing a bundle by changing merged code needs an explicit human-approved follow-up; a project's instructions may give that approval in advance.
 
 ## Mechanical comparison
 

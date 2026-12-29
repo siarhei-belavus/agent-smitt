@@ -6,7 +6,7 @@ Run them after changing a skill they cover, and compare the answers with the **E
 
 | Set | Covers |
 | --- | --- |
-| [Delivery scenarios](delivery-scenarios.md) | `deliver-ticket`, `deliver-spec`, the reviewer and implementer roles inside a delivery, holdout checks, and sources that change |
+| [Delivery scenarios](delivery-scenarios.md) | `deliver-ticket`, `deliver-spec`, `closeout`, the reviewer and implementer roles inside a delivery, holdout checks, and sources that change |
 | [Document Host scenarios](document-host-scenarios.md) | `setup-federated-workflow`, `to-spec`, `to-tickets`, Context Assembly as `deliver-ticket` requests it, and canonical writes by `deliver-ticket`, `deliver-spec`, `reintegrate`, and `closeout`, with Product Specifications in Git or on a Document Host; the team questions of setup |
 | [Standalone scenarios](standalone-scenarios.md) | `code-review`, `implement`, `tdd`, `codebase-design`, `to-tickets`, `prototype`, `closeout` in a repository with no workflow configuration |
 | [Grilling scenarios](grilling-scenarios.md) | `grilling`, directly and through `grill-with-docs` and `wayfinder`; use `skills/` as the skills root |

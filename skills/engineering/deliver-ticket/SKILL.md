@@ -117,7 +117,7 @@ Prepare any deferred validation-only sources ([execution preparation](EXECUTION-
 
 When a review or later check fails, route the fix to the affected Implementation Agent, refresh cheap checks, run Standards and Spec fix reviews, republish as in step 7, and rerun only the checks invalidated by the fix, within the same correction-round limit. For a failed manual item, the human re-checks only the affected checklist items.
 
-**Complete when:** every obligation this ticket runs and the fresh Bundle Spec result pass against one current set of exact delivery heads, Validation Source commits, and accepted authority, or planned human verification entered the human boundary.
+**Complete when:** every obligation this ticket runs before the merge and the fresh Bundle Spec result pass against one current set of exact delivery heads, Validation Source commits, and accepted authority, or planned human verification entered the human boundary.
 
 ## 9. Hand off idempotently
 

@@ -11,7 +11,7 @@ In work with several tickets under a specification, or in one ticket whose check
 | The 41 affected scenarios | `7859438` | no failures, remarks on five | open decision scenarios 31, 32, and 33 failed |
 | Rerun of the 35 affected scenarios | `613d645` | no failures, remarks on scenarios 39a, 40, 44a, 44c, and 52 | no failures, a remark on scenario 41 |
 
-The three failures had one cause: the condition for a separate check ticket was ambiguous. All three scenarios pass on `613d645`. The small wording fixes made after it, in the last commit of this change, were not run. There was no GPT run. Readers could see the Expected lines in the scenario files. The runs test comprehension, not execution.
+The three failures had one cause: the condition for a separate check ticket was ambiguous. All three scenarios pass on `613d645`. The changes made after it were not run: small wording fixes, and the rule for a check whose environment exists only after the merge (scenarios 44d and 44e). There was no GPT run. Readers could see the Expected lines in the scenario files. The runs test comprehension, not execution.
 
 Two reviews by Gemini 4 Neon returned five blocking findings and then three. All are fixed; the fixes after the second review were not reviewed again.
 

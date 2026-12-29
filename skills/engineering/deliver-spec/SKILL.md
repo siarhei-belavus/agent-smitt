@@ -85,7 +85,7 @@ Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#ve
 
 When a combined-result failure or Blocking finding needs an in-scope correction, make it as a [correction](CORRECTIONS.md#make-each-correction), refresh cheap checks and run Standards and Spec fix reviews, and rerun only the checks invalidated by the fix, within the [correction-round limit](references/bundled/federated-workflow/EVIDENCE.md#correction-rounds); a loop that reaches it goes to the human. For a failed manual item, the human re-checks only affected checklist items. A requirement or scope change goes to the human.
 
-**Complete when:** all specification criteria and obligations have current passing evidence for one fixed combined result, and independent review has no Blocking finding. Otherwise preserve the result with its exact failed or pending conditions.
+**Complete when:** all specification criteria and obligations have current passing evidence for one fixed combined result, except a run that waits for the merge, and independent review has no Blocking finding. Otherwise preserve the result with its exact failed or pending conditions.
 
 ## 5. Publish the final human handoff
 
