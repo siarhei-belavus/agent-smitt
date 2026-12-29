@@ -79,6 +79,6 @@ Read the written artifacts back through the binding before treating the successi
 The same workflow then reconciles everything the change reaches:
 
 1. Find every open artifact whose Authority Sources or provenance reach the affected Map or source, across every role, following pagination to completion and keeping each permanent reference. Missing records or pages stop reconciliation as `Incomplete`; competing provenance or role interpretations stop it as `Ambiguous`. When a source or a single answer changed, rather than a Resolution, the set holds only the artifacts whose content the change affects; claimed work outside it continues.
-2. Update every open, unclaimed, mutable artifact in that set, including its content and routing, so stale work is not eligible. Stop every claimed or actively worked artifact at the configured human boundary before changing it.
+2. Update every open, unclaimed, mutable artifact in that set, including its content and routing, so stale work is not eligible. Stop every claimed or actively worked artifact at the configured human boundary before changing it. Leave a ticket on which a delivery has already stopped as it is: the delivery takes up the change when it resumes.
 3. Leave completed planning and delivery history unchanged. Represent a required behavior change as follow-up work with explicit provenance from the effective authority.
 4. Acquire fresh context for every affected Map, Decision, and Delivery Context. Reconciliation is complete when each returns `Complete`.
