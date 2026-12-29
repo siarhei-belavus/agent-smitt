@@ -18,7 +18,7 @@ A change the human asks for is approved by that request. When it changes accepta
 
 ## Make each correction
 
-When a ticket wrote a holdout check, read [holdout check](references/bundled/federated-workflow/HOLDOUT-CHECK.md) before any correction. It overrides the rules below on what the code author is told, who fixes a defect, and how a changed check is reviewed.
+When a ticket wrote a holdout check, read [holdout check](references/bundled/federated-workflow/HOLDOUT-CHECK.md) before any correction. It overrides the rules below on what the code author is told, who fixes a defect that the check found, and how a changed check is reviewed.
 
 Size each correction before starting it by blast radius, not line count.
 

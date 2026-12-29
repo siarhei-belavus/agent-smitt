@@ -13,7 +13,7 @@ A repository can now name who decides what in `docs/agents/team.md`. Planning sk
 | Standalone 7 and Document Host 7 | `a289037` | pass | pass |
 | Standalone 7 and 7a, 7a without existing tickets, and a repository with a Work Tracker and old specification files | the commit that adds this row, before two wording fixes | no failures, remarks on naming and numbering | no failures, a remark on numbering |
 
-The small wording fixes made after `a289037`, in the commit that adds this file, were not run. The delivery set was not run for this part; it runs with the change that follows and touches the same skill. There was no GPT run. Readers could see the Expected lines in the scenario file. The runs test comprehension, not execution.
+The small wording fixes made after `a289037`, in the commit that adds this file, were not run. The delivery set was not run for this part; it ran with the [change that followed](2026-12-29-holdout-checks.md). There was no GPT run. Readers could see the Expected lines in the scenario file. The runs test comprehension, not execution.
 
 Two independent reviews by Gemini 4 Neon returned five blocking findings and then one. All are fixed; the fix for the last one was not reviewed again.
 
