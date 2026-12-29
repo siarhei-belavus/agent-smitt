@@ -21,6 +21,8 @@ Work from accepted authority already in the conversation, a supplied reference, 
 
 For a Work Tracker Specification, including a Map that is also the Specification, invoke the shared Context Assembly contract with the Ticket Origin Repository, `Decision Context`, and the Specification's permanent reference. For a local spec path, invoke the same shared contract with the repository, `Decision Context`, and its permanent Local Markdown reference. Accept only `Complete` and retain the returned file path unchanged. Use accepted planning Resolutions, Domain Model Deltas, and architecture decisions as authority rather than background summaries. Do not repeat provider reads. Return conflicts between conversation and durable authority to clarification instead of choosing one.
 
+For a small change, the reference may be a ticket or document that people maintain, such as a business story, on the Work Tracker or a Document Host. Load it the same way, with its own permanent reference, and continue once it is ready under [source authority](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#source-authority). On its own it is a source for exactly one ticket that carries the complete contract. When it omits the repository, the existing seam, or the verification, propose them in step 4 for the user to settle. When the work needs several tickets or a technical decision that nobody has settled, publish nothing and return it to planning or `to-spec`.
+
 Context gathering is complete when every selected source is accepted authority and every requested Context Assembly gate has passed.
 
 ### 2. Explore the codebase (optional)

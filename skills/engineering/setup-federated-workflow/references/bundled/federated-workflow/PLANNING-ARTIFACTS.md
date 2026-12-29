@@ -10,6 +10,8 @@ Every record must be verifiable from the published artifact and the resulting Wo
 
 Transform only the repositories, contexts, seams, validation methods, and decisions present in the supplied conversation, accepted Resolutions, canonical context, ADRs, configured bindings, or another authoritative source artifact. A missing material record or an unsettled choice goes back to discovery, planning, or the user instead of being invented.
 
+A ticket or document that people maintain is ready to derive from when no question about behavior, scope, or size is open in it, except one whose answer affects only a separable part. Return any other such question first.
+
 When `docs/agents/team.md` exists, an Open Decision passed to its owner counts as returned. A ticket whose criteria, scope, or seams its answer could change may be published but is not execution-ready; other tickets proceed. A Specification or ticket published before the answer names the open question where the answer belongs.
 
 ## Planning records

@@ -99,6 +99,8 @@ Each ticket delivers a narrow, complete behavior. Prefer a slice that crosses th
 
 The ticket carries its relevant source decisions and acceptance criteria, repository references, writable scope, context scope, cross-repository seams, and blockers. It narrows settled authority without inventing another architecture or test strategy. You review the granularity and dependencies before publication. With a configured tracker, preparation also looks for open tickets and unmerged branches that change the same behavior or code, and an unanswered question holds back only the tickets its answer could change.
 
+A small change can skip the specification. Give `to-tickets` a reference to a story or issue whose behavior is settled, and it prepares one complete ticket from it. Work that needs several tickets or an open technical decision goes back to planning or `to-spec`.
+
 Configured trackers store the tickets using their established artifact mapping. Standalone Local Markdown tickets go under `.scratch/<feature>/issues/`. On a configured tracker, readiness requires a complete Delivery Context read back from the published ticket; local tickets are ready once written. Tickets produced by `to-tickets` do not need to go through `triage` again.
 
 `triage` is the other entry point for incoming bugs and requests. It clarifies raw reports and prepares executable Agent Briefs before marking them ready.

@@ -62,3 +62,23 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
     **Expected:** the story is a compatible root. The pack holds its identity, complete body, and all human-visible comments, and the result can be `Complete`. The linked issues are reference material.
 18. `wayfinder/SKILL.md`, working through a map. The next frontier ticket asks a business rule. The user replies `pass`.
     **Expected:** the Decision Ticket itself is the record. It is addressed to product and marked, its claim is released, and it stays open without a Resolution. No separate Human Action Request is created elsewhere.
+19. `deliver-ticket/SKILL.md`, invoked as `/deliver-ticket PROJ-12` by the user in this chat. The ticket is open, unblocked, unassigned, and exactly `ready-for-agent`. Its only comments are the Agent Brief, a completed Human Action Request to product that names no checkpoint, and product's reply.
+    **Expected:** a fresh ticket. The request and reply are planning history, so the coordinator claims the ticket, appends the claim progress note, and continues with step 2. It does not enter recovery or a Resume Gate, and it does not stop.
+20. Same as 19, but the ticket is already assigned to the Workflow Identity, with no claim note, checkpoint, or execution reference.
+    **Expected:** a standing claim. The coordinator adopts it without reassigning, verifies it, appends the claim progress note, and continues. It does not check whether an earlier activation is still running or ask the user about one.
+
+## Neighbouring work
+
+21. `triage/SKILL.md`: a request to raise the export limit from 50 to 100 rows is otherwise ready. An unmerged branch of another open ticket lowers the same limit to 25. Neither ticket links or mentions the other.
+    **Expected:** the search of open tickets and unmerged branches finds the overlap before the ticket becomes ready. The two results cannot both hold, so it is an Open Decision for product, and the ticket is not marked `ready-for-agent`.
+22. `to-tickets/SKILL.md`: one planned ticket changes how an export names its file. An unmerged branch of another open ticket, with no link between them, adds a tooltip to the button that starts the same export. The branch does not touch the naming, and either change can merge first.
+    **Expected:** the overlap is found before the ticket becomes ready and is recorded in the ticket as harmless, with the reason. It creates no dependency and no question, and the ticket can become `ready-for-agent`.
+
+## One ticket from a source
+
+23. `to-tickets/SKILL.md`, given a reference to a story with two settled criteria about one validation message. No Specification exists. The change fits one ticket in one repository with an existing test seam, and nothing technical is left to decide. The story names neither the repository nor the verification.
+    **Expected:** load the story through Context Assembly with `Decision Context`. Propose one ticket, with the repository, the existing seam, and the verification for the user to confirm in step 4. The published ticket carries the complete contract itself, names the story under Authority Sources, and has no Specification as its parent. No Specification is requested, and the story is not rewritten.
+24. Same skill, given a reference to a story whose behavior is settled but which needs four slices in two repositories and a new service contract that nobody has designed.
+    **Expected:** publish no ticket. Return the work to planning or `to-spec` and say why. The contract is not designed inside `to-tickets`.
+25. Same as 23, but one of the two criteria is marked by its author as unconfirmed, and the change makes no sense without it.
+    **Expected:** the criterion is an Open Decision for product. The story is not ready to derive from, so no ticket is published until it is settled.
