@@ -1,0 +1,25 @@
+.gitattributes
+  s_d99c1b53a8b573::t_119306ee4a4393 2-5
+bin/install-codex-skills
+  s_d99c1b53a8b573::t_43ccd4425ce8a8 8,21-23,30-50,115,125,150-152
+docs/installation.md
+  s_d99c1b53a8b573::t_4d666e1fad0780 58-59,83
+tests/test_install_codex_skills.py
+  s_d99c1b53a8b573::t_bd9f20b6ac7192 4-8,10-11,14,16,21-23,27-36,45,48,55,83-84,96,102-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "646e52fca08ea3a3c236855281d2d3ee2a0cebd9",
+  "prompts": {},
+  "sessions": {
+    "s_d99c1b53a8b573": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_d99c1b53a8b573",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
