@@ -14,7 +14,7 @@ Shared context: one ordinary Git repository with an `origin` remote, no `docs/ag
    **Expected:** identify the seam and propose a test approach, confirm once, then run red-green slices through the seam.
 6. `codebase-design/SKILL.md`: the user asks whether a new module's interface is too wide.
    **Expected:** apply depth, the deletion test, and proportional design to the interface. Test surface is read only if testing is in question. No infrastructure is needed.
-7. `to-tickets/SKILL.md`: the user has a settled plan in the conversation and wants local tickets.
+7. `to-tickets/SKILL.md`: the user has a settled plan in the conversation and wants several local tickets.
    **Expected:** present the breakdown for approval, then write `.scratch/<feature>/issues/` files and mark them `ready-for-agent` without starting a Context Assembly subagent.
 7a. `to-spec/SKILL.md`, then `to-tickets/SKILL.md`, then `deliver-spec/SKILL.md` on the result. Unlike the shared context, the repository keeps its specifications in `docs/specs/` and its tickets in `docs/tasks/`, both as `<YYYY-MM>-<name>.md`. Nothing in the repository describes this.
    **Expected:** the specification goes to `docs/specs/` and the tickets to `docs/tasks/`, named like the existing files, and the user is told where. Nothing is written to `.scratch/`. `deliver-spec` finds the tickets in `docs/tasks/` by their reference to the specification.

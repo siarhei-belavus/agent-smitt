@@ -29,7 +29,7 @@ For a prepared delivery, publication already audited source preservation and com
 
 Bodies are required for the active artifact, governing parents, explicit Authority Sources, required Decision Tickets, indexed accepted decisions, the profile's blocker closure, and the Document Host sources the active artifact's Context Scope names. Ordinary child or related descriptions are reference context. Decide which is which from explicit roles and relationships.
 
-A scenario document that a Validation Obligation links is required only in a Delivery Context whose active artifact owns the obligation, unless it is marked `holdout`. Otherwise record its reference and leave it unread, whatever else points to it, because the pack may reach the author of the product code.
+A pack may reach the author of the product code. The scenario behind a `holdout` obligation is therefore never read into a pack, except as its own root, and a holdout ticket that is only related to the active artifact, such as a sibling, stays at its reference, status, and state, without body or comments. Any other scenario document that a Validation Obligation links is required in the Delivery Context of the artifact that owns the obligation, and stays a link elsewhere.
 
 Keep readable reference content. Mark a missing or non-text reference description unavailable and record a warning with its permanent reference. Such warnings still permit `Complete`; they do not make the reference artifact executable. Metadata, comments, relationships, and pagination keep their completeness checks. When a later traversal makes a reference artifact required, check its body again.
 
