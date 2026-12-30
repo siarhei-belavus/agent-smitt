@@ -40,19 +40,6 @@ A `None` record never excuses omitting a source the artifact relies on.
 
 A **living source** is a ticket or document that people, not this workflow, keep editing, such as a business story, an issue, or a product page. It may have any format and needs no artifact role. It keeps authority over the behavior it governs after artifacts are derived from it. An accepted answer applies at once, so source text that still shows the older rule is not a conflict of authority.
 
-### Source drift
-
-**Source drift** is a change in a living source that the artifact naming it as an Authority Source neither carries nor records as settled. A delivery checks for it twice: when the context of a ticket is assembled, and before the result is handed to a person. Look at the changes made after that artifact was created, in the list that the binding or Git history gives, or compare the two. A document that Context Scope names follows the baseline rule for [Document Host sources](WORK-TRACKER-CONTEXT-ASSEMBLY.md#document-host-sources) instead.
-
-The workflow that finds drift settles it:
-
-- **Nothing or only the wording changed.** Say nothing.
-- **It is unclear whether behavior changed.** Ask the user.
-- **Behavior changed, and this artifact's code for it is not written yet.** [Reconcile](#reconcile-affected-work) the Specification and its tickets, and tell the user in one line. The behavior's owner has already decided, so ask for confirmation only when the change adds a writable repository or a ticket. A ticket claimed by this run, or by a coordinator it started, counts as unclaimed here and keeps its routing.
-- **Behavior changed, and this artifact's code for it is written,** in any of its tickets and for whichever version of the behavior. Ask the user one question before any rework: include the change here, or in a separate ticket. The answer to a question that this delivery asked belongs here and needs no such question. Reconcile accordingly.
-
-Record the user's answer in the artifact that names the source, so that the next check finds it settled.
-
 ## Agent Brief
 
 An **Agent Brief** is the contract that triage publishes for one request, as a `## Agent Brief` record among its comments. Unlike an ordinary comment, the current brief states the artifact's expected behavior, scope, and acceptance criteria; the original body and the other comments are context.

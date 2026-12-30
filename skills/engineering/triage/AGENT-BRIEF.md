@@ -1,6 +1,6 @@
 # Writing Agent Briefs
 
-An Agent Brief is the self-contained public executable contract attached to one triaged request before it becomes `ready-for-agent`. The original body and discussion remain context. To revise a brief, post a complete new one: the [current brief](references/bundled/federated-workflow/ARTIFACT-MODEL.md#agent-brief) replaces earlier ones.
+An Agent Brief is the self-contained public executable contract attached to one triaged request before it becomes `ready-for-agent`. To revise a brief, post a complete new one: the [current brief](references/bundled/federated-workflow/ARTIFACT-MODEL.md#agent-brief) replaces earlier ones.
 
 Read the [acceptance criteria contract](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#acceptance-criteria) before drafting or validating criteria, including for standalone requests without a Specification.
 

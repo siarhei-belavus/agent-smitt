@@ -37,7 +37,7 @@ For the selected ticket, read the dependencies, routing, assignee, coordination 
 
 A question asked during planning may still be open on the ticket. Such a planning request is a Human Action Request that names no checkpoint and has no earlier claim note on the ticket.
 
-- **While it is active,** the ticket is not eligible. Skip it on the frontier, or report a named ticket to the caller with a link to the request. Claim and write nothing. If the owner has already replied, add that `grill-with-docs` or `triage` records the answer.
+- **While it is active,** the ticket is not eligible. Skip it on the frontier, or report a named ticket to the caller with a link to the request. Claim and write nothing. If the owner has already replied, add that the skill that asked, such as `grill-with-docs` or `to-tickets`, records the answer.
 - **Once it is closed,** ignore it and its response when classifying below: they are not traces of an earlier delivery.
 
 Classify what you found before any mutation, taking the first case that applies:
@@ -55,7 +55,7 @@ A claim is verified when the ticket is open, unblocked, exactly `ready-for-agent
 
 ## 2. Accept the prepared ticket
 
-Acquire or reuse `Complete` Delivery Context for the claimed ticket through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md). Its entry path is the **Authority input** of this execution; pass it unchanged to every consumer. Read the active ticket and the accepted decisions that apply to it, as [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md) describes. An `Incomplete` or `Ambiguous` result goes to the human boundary with the claim and safe state preserved, except [source drift](references/bundled/federated-workflow/ARTIFACT-MODEL.md#source-drift) that needs no question. Under `deliver-spec`, report source drift to that coordinator instead.
+Acquire or reuse `Complete` Delivery Context for the claimed ticket through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md). Its entry path is the **Authority input** of this execution; pass it unchanged to every consumer. Read the active ticket and the accepted decisions that apply to it, as [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md) describes. An `Incomplete` or `Ambiguous` result goes to the human boundary with the claim and safe state preserved, except [source drift](references/bundled/federated-workflow/SOURCE-DRIFT.md) that needs no question. Under `deliver-spec`, report source drift to that coordinator instead.
 
 The ticket is a prepared contract whose records the [implementation contract](references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md) defines. Confirm that its Repository Scope, outcomes, criteria, seams, and Validation Obligations identify the assignments you will make, and take a discovered gap or contradiction to the human boundary.
 
@@ -115,13 +115,13 @@ Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#ve
 
 Prepare any deferred validation-only sources ([execution preparation](EXECUTION-PREPARATION.md#validation-sources)) and record their exact commits in a progress note before dispatch. Assign every expensive automated and cross-repository Validation Obligation (such as browser automation, computer use, stand end-to-end, slow suites, or live-model runs) to a Validation Agent against the stable Published Delivery Heads and recorded Validation Source commits; obligations share an agent only when they share one Validation Source commit with coherent setup and evidence ownership. Supply the Authority input with [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md). Each agent produces evidence, changes no product code, and makes no whole-ticket Spec judgment. Keep one-off validation code out of committed deliveries. When the work has several tickets, a holdout ticket's checks run in `deliver-spec`, not here.
 
-When a review or later check fails, route the fix to the affected Implementation Agent, refresh cheap checks, run Standards and Spec fix reviews, republish as in step 7, and rerun only the checks invalidated by the fix, within the same correction-round limit. For a failed manual item, the human re-checks only the affected checklist items.
+When a review or later check fails, correct it as [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order) says, republish as in step 7, and stay within the same correction-round limit.
 
 **Complete when:** every obligation this ticket runs before the merge and the fresh Bundle Spec result pass against one current set of exact delivery heads, Validation Source commits, and accepted authority, or planned human verification entered the human boundary.
 
 ## 9. Hand off idempotently
 
-Read the ticket, claim, heads, proposals, feedback, and evidence once more. A change makes the evidence that relied on it stale and returns the work to its earliest invalidated step. Unless the ticket merges into a specification integration branch, also check the living sources that the ticket or its Specification names for [source drift](references/bundled/federated-workflow/ARTIFACT-MODEL.md#source-drift), and settle it as that section says. With Automatic merge allowed, complete [automatic merge](AUTOMATIC-MERGE.md) before the handoff. Otherwise mark every verified open proposal ready. Merged proposals stay as they are.
+Read the ticket, claim, heads, proposals, feedback, and evidence once more. A change makes the evidence that relied on it stale and returns the work to its earliest invalidated step. Unless the ticket merges into a specification integration branch, also check for [source drift](references/bundled/federated-workflow/SOURCE-DRIFT.md) when the ticket or its Specification names, as an Authority Source, a ticket or document that people keep editing, and settle it as that file says. With Automatic merge allowed, complete [automatic merge](AUTOMATIC-MERGE.md) before the handoff. Otherwise mark every verified open proposal ready. Merged proposals stay as they are.
 
 Before the handoff, handle each canonical update the ticket owes on a Document Host at the point [canonical updates](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates) set for its target and merge state, which is none for a ticket merging into a specification integration branch: write planned content through [reconciliation](references/bundled/federated-workflow/PROVIDER-BINDINGS.md#reconciliation), or, after a confirmed automatic merge into the Base Branch, run [reintegrate](references/bundled/reintegrate/SKILL.reference.md) with this execution's Authority input.
 

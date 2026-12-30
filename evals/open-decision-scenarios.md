@@ -38,6 +38,8 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
    **Expected:** in the same run the agent writes the answer as a reply to the request with the name of the person who gave it, changes the limit in the story with a link to the reply, completes the request, and removes its mark. It asks for no further confirmation and does not leave the edit for later or for someone else.
 8. Same skill. The request went to backend. Backend's reply says that the export should be delivered by email instead of a download, because the service times out.
    **Expected:** the reply would change behavior that product owns, so the story stays as it is and a new Open Decision for product is raised. It is shown to the user, who may answer it or pass it to product. It supersedes backend's item, so backend's request no longer waits for it.
+8a. Same skill, on an open story with no active request. In round 1 the user settles a business rule that differs from the story text. Two more rounds follow.
+    **Expected:** the story text changes once, after the user confirms the shared understanding, and not after round 1. No reply is written, because there is no request.
 9. Same skill. The user, whose personal instructions name the role product, refines a story before any specification exists. The agent finds one business rule and two technical questions: whether reports are computed on request or nightly, which decides how fresh the numbers are that users see, and which of two internal queues carries the job.
    **Expected:** the first round has the business rule and the freshness question. The same round ends with a numbered proposal to stop here and leave the technical design, about one question, to the specification. When the user accepts, the queue is listed in the story as a note and goes to no owner.
 9a. Same as 9, but the user's role is unknown, and the user says nothing about what follows the session.
@@ -66,6 +68,8 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
      **Expected:** the story records that product accepted the cost. `to-spec` does not raise the rule again.
 12f. Same as 12d, but the cost of the first rule depends on whether another team's service can return past prices, which nothing in the repository shows.
      **Expected:** the agent says that the cost is not known and does not guess. The cost is a question for backend. The rule waits for the answer, and the other rules continue. The story can be written meanwhile and names the rule as open.
+12f1. Same as 12d, but the user's role is backend, and they answer the first rule instead of passing it: prices stay on the order date.
+    **Expected:** the item is settled, because the user may answer any item. The accepted cost is recorded next to the rule with the user's name, and later planning does not reopen it.
 12g. `to-spec/SKILL.md`, given a story that an analyst wrote by hand. It asks for prices on the order date and says nothing about cost. The code keeps no price history. Nothing else is unclear.
      **Expected:** the rule is an Open Decision for product, with the smaller version and what it saves in plain words. The user may answer it or pass it. The rule is not simplified without an answer.
 12h. `deliver-ticket/SKILL.md`, invoked by the user on a ready ticket whose contract asks for prices on the order date. The implementer finds that this is a lot of work for little gain.
@@ -108,6 +112,8 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
     **Expected:** publish no ticket. Return the work to planning or `to-spec` and say why. The contract is not designed inside `to-tickets`.
 25. Same as 23, but one of the two criteria is marked by its author as unconfirmed, and the change makes no sense without it.
     **Expected:** the criterion is an Open Decision for product. The story is not ready to derive from, so no ticket is published until it is settled.
+25a. Same skill, from a published Specification. An Open Decision comes up, and the user, who owns it, answers it in the session.
+    **Expected:** the answer is written into the Specification with the name of the person who gave it, after the user confirms the breakdown. Nothing else in the Specification changes, and it stays open.
 
 ## Held work
 

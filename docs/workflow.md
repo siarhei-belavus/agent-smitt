@@ -78,7 +78,7 @@ Use to-spec to turn the accepted invitation design into a specification.
 Include every affected repository and the verification decisions we agreed on.
 ```
 
-You can also start from a ticket or document that people maintain, such as a business story, once no question about its behavior, scope, or size remains open. A question about a separable part does not hold back the rest. The specification restates the source's acceptance criteria and names it as an authority source; the source itself keeps its format. If people change the source later, the delivery notices it. You are asked only when it is unclear whether behavior changed, or when code for the changed behavior already exists.
+You can also start from a ticket or document that people maintain, such as a business story, once no question about its behavior, scope, or size remains open. A question about a separable part does not hold back the rest. The specification restates the source's acceptance criteria and names it as an authority source; the source itself keeps its format. If people change the source later, the delivery notices it. You are asked only when it is unclear whether behavior changed, when code for the changed behavior already exists, or when the change adds a repository or a ticket.
 
 ```text
 Use to-spec to prepare a specification from <story reference>.

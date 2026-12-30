@@ -59,9 +59,7 @@ Classify each proposed artifact through the confirmed provider mapping and valid
 
 **Wide refactors are the exception to vertical slicing.** A **wide refactor** is one mechanical change — rename a column, retype a shared symbol — whose **blast radius** fans across the whole codebase, so no independently green vertical slice can contain it. Sequence the migration as a coordinated cutover: divide mechanical work into batches sized by blast radius (per package, per directory) on an integration branch, then block one final integrate-and-verify ticket on every batch. Individual batches may be temporarily red; the final ticket establishes the single new form and restores green CI. Carry an old and new form together only when the source specification explicitly records approved external compatibility and its removal condition.
 
-**A holdout check gets its own author.** When a new or changed end-to-end check is needed and the work has several tickets under a Specification, make a separate ticket for the check, even when it covers one slice; that ticket blocks no slice. When the work is one ticket whose check lives in a repository of its own, give the check its own Repository Scope entry. Read [holdout check](references/bundled/federated-workflow/HOLDOUT-CHECK.md) in both cases. Another ticket whose criteria the check proves says only that it exists.
-
-Any other end-to-end check is an ordinary part of its ticket. A holdout that the user asks for there needs a Specification with a ticket for the code and one for the check; without a Specification, publish nothing and send them to `to-spec`.
+**A holdout check gets its own author.** When the composition invariants make an end-to-end check a holdout, several tickets get a separate ticket for the check, even when it covers one slice, and that ticket blocks no slice. One ticket gets a Repository Scope entry for the check. Another ticket whose criteria the check proves says only that it exists.
 
 ### 4. Quiz the user
 
@@ -86,10 +84,10 @@ Iterate until the user approves the breakdown.
 
 Publish the approved tickets in dependency order, with `needs-info` instead of `ready-for-agent` on a ticket that an open question holds:
 
-- **Local Markdown** → write one file per ticket, numbered from `01` in dependency order (blockers first). Put the files where the repository already keeps its tickets, following its naming, or else under `.scratch/<feature-slug>/issues/<NN>-<slug>.md`, and tell the user the path. Prepend `# <NN> — <Ticket title>` to the body. Its Blocked by section names the numbers/titles it depends on. Add `**Status:** ready-for-agent` once every file is written: the files you wrote are the artifact and passed the preflight, so they need no separate read-back. `deliver-ticket` acquires Delivery Context when it runs.
+- **Local Markdown** → write one file per ticket, numbered from `01` in dependency order (blockers first). Put the files where the repository already keeps its tickets, following its naming, or else under `.scratch/<feature-slug>/issues/<NN>-<slug>.md`, and tell the user the path. Prepend `# <NN> — <Ticket title>` to the body. Its Blocked by section names the numbers/titles it depends on. Add the `**Status:**` line once every file is written: the files you wrote are the artifact and passed the preflight, so they need no separate read-back. `deliver-ticket` acquires Delivery Context when it runs.
 - **Configured Work Tracker** → publish one mapped artifact per ticket in dependency order so blocking edges can reference durable identifiers. Use the configured native relationships and documented fallbacks. Invoke fresh shared Context Assembly with the Ticket Origin Repository, `Delivery Context`, and each exact permanent artifact reference. Apply the mapped `ready-for-agent` Routing Label only when the returned file says `Complete`.
 
-Leave the parent issue open and unmodified.
+Leave the parent issue open, and change it only to record an answer.
 
 <ticket-body-template>
 

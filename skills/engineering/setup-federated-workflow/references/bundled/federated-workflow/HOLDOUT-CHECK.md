@@ -5,6 +5,8 @@ The author of a holdout check works apart from the author of the product code, s
 - **The work has several tickets under a Specification,** even when one check covers one slice. A separate holdout ticket writes the checks, in parallel with the others, and blocks none of them. They run in `deliver-spec`, on the assembled result, and again only when a correction invalidates their evidence, so the ticket completes when they pass review and hands off with the run pending.
 - **The work is one ticket whose check lives in a repository of its own,** not in one of the product repositories. The check is a separate Repository Delivery and runs in step 8 of `deliver-ticket`.
 
+When the user asks for a holdout in other work, it first needs a Specification with a ticket for the code and one for the check. Without a Specification, publish nothing and send them to `to-spec`.
+
 When its environment exists only after the merge, the run waits in both shapes, as [verification order](EVIDENCE.md#verification-order) says.
 
 ## Plan
@@ -38,7 +40,7 @@ The coordinator compares a failure with the Specification and fixes neither side
 
 - **The product is wrong.** The code author receives the broken criterion, the expected result, and the actual one, in `deliver-spec` always as a Regular correction.
 - **The check is wrong:** it departs from the scenario, or expects more than the scenario and the Specification do. The failure goes to its author: after the ticket has closed, a fresh one with the obligation and the scenario. A defect that a reviewer finds in the check goes the same way.
-- **The scenario is wrong or contradicts the Specification.** This is an Open Decision for whoever reviews that document, or for the user only when nobody does, and the check follows the corrected scenario.
+- **The scenario is wrong or contradicts the Specification.** This is an Open Decision for whoever [reviews that document](OPEN-DECISIONS.md#scenarios-for-people), or for the user when nobody does, and the check follows the corrected scenario.
 - **The Specification is unclear about which result is right.** A person decides.
 
 Nothing that reaches the code author quotes the check or its linked scenario, including review findings, corrections, and lifecycle records in their Context Pack.

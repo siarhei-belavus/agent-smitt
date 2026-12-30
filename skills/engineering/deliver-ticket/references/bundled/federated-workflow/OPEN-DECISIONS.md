@@ -5,7 +5,7 @@ An **Open Decision** is a question whose answer changes what is built or verifie
 - a rule that looks wrong;
 - a criterion its author marked as proposed or unconfirmed;
 - two sources that contradict each other;
-- while planning, a rule past the knee of its cost-value curve, where a little less behavior would save a lot of work, unless its owner has accepted the cost. Show the smaller version and what it saves, in the owner's words.
+- while planning, a rule past the knee of its cost-value curve, where a little less behavior would save a lot of work, unless its cost was already accepted. Show the smaller version and what it saves, in the owner's words.
 
 A **Decision Owner** is the one role whose answer settles an Open Decision. A question that needs two owners is two questions.
 
@@ -36,7 +36,7 @@ Either section may be absent. Without `Decisions`, the user settles every questi
 - **Owns.** Match a question to this cell, not to the role's name. When no role fits, or two fit equally, the default role owns it.
 - **Reach.** A channel where the question has a permanent reference and the agent can read the answer and see who gave it. It links to the place where the team lists who holds the role.
 - **Governs.** A document that governs something is an [Authority Source](ARTIFACT-MODEL.md#authority-sources) for it. One that governs nothing is derived and never overrides the Specification.
-- **Follows.** A template, a good example, or the project's own skill or instruction. It guides writing only: read a source in whatever form it has. Where such an instruction and the Specification disagree, the Specification wins. A project skill that repairs a failing test until it passes belongs in this cell of the test scenario row, with the exception that it does not apply to a holdout check, an end-to-end check written apart from the product code.
+- **Follows.** A template, a good example, or the project's own skill or instruction. It guides writing only: read a source in whatever form it has. Where such an instruction and the Specification disagree, the Specification wins.
 - **Who writes.** Who changes the document on their own initiative. It does not restrict [recording an owner's answer](#record).
 
 The user may hold any role. Their personal agent instructions may name it in a line such as `Role in <project>: product`.
@@ -74,14 +74,14 @@ In the channel, only the owner's decision settles an item. Follow up an unclear 
 
 ### Record
 
-A settled answer is accepted authority at once, and the Human Response to its request when one was posted. The run that receives it finishes the job at once, without waiting for the session's final confirmation:
+A settled answer is accepted authority at once, and the Human Response to its request when one was posted. The run that receives the answer to a posted request records it at once, without waiting for the session's final confirmation. Any other answer is recorded after the confirmation that the skill itself asks for, if it asks for one:
 
 1. Write down an answer given in the session with the name of the person who gave it: as a reply to its request when one was posted, otherwise in the artifact being written or in the source, as a note there when it changes no behavior. When neither exists, put it in the session's result.
 2. Change the source text the answer affects and link the reply there. A posted reply that changes no text there, as most technical ones, stays a reply until the Specification takes it over.
 3. When every item of the request is settled or superseded, record the outcome as [Human Response](LIFECYCLE-ARTIFACTS.md#human-response) says. Requests to other owners keep their marks.
 4. [Reconcile](ARTIFACT-MODEL.md#reconcile-affected-work) a Specification or tickets that already exist. A ticket that only this answer held then becomes ready after its [readiness proof](PLANNING-ARTIFACTS.md#readiness-is-proven-at-publication) and a fresh `Complete` Delivery Context through [Context Pack ownership](CONTEXT-PACK.md).
 
-An answer reaches only as far as its owner's role. When a technical answer would change behavior that another role owns, leave the text as it is and raise a new Open Decision for that role. It supersedes the item.
+An answer settles only the question it was given to. When a technical answer would change behavior that another role owns, leave the text as it is and raise a new Open Decision for that role. It supersedes the item.
 
 ## Scenarios for people
 
