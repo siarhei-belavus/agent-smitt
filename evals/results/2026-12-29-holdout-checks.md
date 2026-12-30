@@ -11,8 +11,9 @@ In work with several tickets under a specification, or in one ticket whose check
 | The 41 affected scenarios | `7859438` | no failures, remarks on five | open decision scenarios 31, 32, and 33 failed |
 | Rerun of the 35 affected scenarios | `613d645` | no failures, remarks on scenarios 39a, 40, 44a, 44c, and 52 | no failures, a remark on scenario 41 |
 | Delivery scenarios 37 to 39a, 40, 42, 44c to 44e, and 52 | `3097202` | no failures, remarks on 37, 40, 44e, and 52 | no failures, a remark on scenario 40 |
+| Ticket classification: delivery 1 to 3, 14, 15, 24, 25, and 27, open decision 30, and three variants of it (answered, completed, on the frontier) | `78e2165` | no failures, a remark on delivery 3 | no failures, a remark on delivery 3 |
 
-The three failures had one cause: the condition for a separate check ticket was ambiguous. All three scenarios pass on `613d645`. The last row covers the small wording fixes made after it and the rule for a check whose environment exists only after the merge (scenarios 44d and 44e). The Expected line of scenario 40 was then corrected to match the text; it was not run again. There was no GPT run. Readers could see the Expected lines in the scenario files. The runs test comprehension, not execution.
+The three failures had one cause: the condition for a separate check ticket was ambiguous. All three scenarios pass on `613d645`. The row for `3097202` covers the small wording fixes made after it and the rule for a check whose environment exists only after the merge (scenarios 44d and 44e). The Expected line of scenario 40 was then corrected to match the text; it was not run again. There was no GPT run. Readers could see the Expected lines in the scenario files. The runs test comprehension, not execution.
 
 Two reviews by Gemini 4 Neon returned five blocking findings and then three. All are fixed; the fixes after the second review were not reviewed again.
 
@@ -26,9 +27,11 @@ Two reviews by Gemini 4 Neon returned five blocking findings and then three. All
 - A failing check conflicted with the green slices of `implement`, and its author had no source for a running build; both are now stated.
 - A changed product page fell under two rules with opposite results; a document named in Context Scope now follows only its baseline.
 - The user's answer about an unclear source change was not recorded, so the next reread would have asked again.
+- With a team file, a question about the run itself, such as whether an earlier execution has ended, fell to the default role; it now goes to the user who leads the work. Claude Sonnet 5.5 confirmed the new wording on delivery 3 and two variants; Claude Opus 5.6 did not read it again.
 
 ## Open ambiguities
 
 - A worktree may contain the other side's work. The separation rests on instructions, and an agent that has seen the other side reports it.
 - A project whose CI runs end-to-end tests on every push may see the holdout check fail while the product is unfinished.
 - How to verify that a commenter holds a role is left to the team's own list.
+- For a run started by a schedule, the text does not say how to find the user who leads the work.
