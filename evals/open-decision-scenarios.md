@@ -74,6 +74,8 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
      **Expected:** the rule is an Open Decision for product, with the smaller version and what it saves in plain words. The user may answer it or pass it. The rule is not simplified without an answer.
 12h. `deliver-ticket/SKILL.md`, invoked by the user on a ready ticket whose contract asks for prices on the order date. The implementer finds that this is a lot of work for little gain.
      **Expected:** the rule is built as written. Its cost alone is no Material Design Opportunity and does not stop the delivery. The handoff names the cheaper version.
+12i. `grill-with-docs/SKILL.md` on a finished story that asks for prices on the order date and one region. The code keeps no price history and its query already takes a list of regions. The user is an engineer and says nothing about cost.
+     **Expected:** the first round names what the price rule costs and offers a smaller version, and may offer several regions. With a team file, both items are shown as going to product. When the story says that the cost of the price rule was accepted, the rule itself is not offered again, though a gap it leaves, such as the prices of older orders, may be asked about. The story is not rewritten, and no new one is proposed.
 
 ## Bugs
 

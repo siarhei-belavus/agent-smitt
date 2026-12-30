@@ -16,8 +16,20 @@ In the first run both models reported a contradiction in 12h, which by the rules
 - "Past" and "far past" the knee were both used.
 - A passed cost question seemed to hold the story. The story can now be written and names the rule as open.
 
+## First round on a finished story
+
+Scenario 12i was run and not only asked about: each model got a small repository with code and a finished story, started `/grill-with-docs` on it, and returned its first message. The task did not mention cost.
+
+| Repository | Claude Sonnet 5.5 | Claude Opus 5.6 |
+| --- | --- | --- |
+| Team file, user is backend | price rule with its cost and a smaller version, sent to product; no offer of several regions | the same, and several regions offered |
+| The same, and the story says that the cost was accepted | price rule not reopened; asks what older orders show; several regions offered | price rule not reopened; asks whether old prices can be recovered; several regions offered |
+| No team file | price rule and several regions, both with their cost | the same |
+
+Nobody proposed a new story. In the first run Sonnet did not open `grilling`, because it looked for it in the wrong folder of the test copy. It is one run per case, and only the first message.
+
 ## Open
 
 - After `pass` on a cost question in `to-spec`, the text does not say whether the source still counts as ready.
 - The cost is an agent's reading of the code. Nothing here measures how often it is right.
-- No live session has used the change, and there was no cross-vendor review.
+- No live session on a real project has used the change.
