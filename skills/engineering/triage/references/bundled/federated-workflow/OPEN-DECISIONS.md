@@ -46,7 +46,7 @@ The user may hold any role. Their personal agent instructions may name it in a l
 
 Record the question with its evidence, and with a recommendation where one can be defended.
 
-While the session prepares a source that governs behavior, ask only what can change behavior, scope, or the size of the work, including a technical question with such an effect. Leave the rest of the technical design to the Specification; the source may list it as a note. When the Specification later uncovers something that changes behavior, it is a new Open Decision for the owner of that behavior.
+Ask everything the work needs, technical design included. The exception is a session that writes a source that governs behavior: the user asked for that document, or the user's known role appears under its `Who writes`. There, ask only what can change behavior, scope, or the size of the work, including a technical question with such an effect. Leave the rest of the technical design to the Specification; the source may list it as a note. Starting from an existing source does not by itself make the session one that writes it, and the user does not have to announce what comes next. When the Specification later uncovers something that changes behavior, it is a new Open Decision for the owner of that behavior.
 
 ### Settle or pass on
 

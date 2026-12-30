@@ -16,3 +16,7 @@ The change was written before those two and then merged with them. Twelve scenar
 Both found one gap: when the person who decides the behavior changed it in a comment after the brief, a delivery could silently build the older version. Such a comment now makes the authority `Ambiguous`, which is delivery scenario 55. Both models confirmed the new wording.
 
 Open: the text does not say whether `deliver-ticket` may publish the new brief after the answer or returns the ticket to `triage`, and the Context Assembly Agent is not told who holds a role.
+
+## Depth of an interview
+
+A session on an idea or a story now asks everything, technical design included, unless it writes the story: the user asked for one or writes stories by role. Before, a session that started from a story could be read as one that prepares it, and an engineer would have had to say that a specification follows. Eight scenarios ran on both models without failures, including a story requested only at the end and `to-spec` in the same chat, which asks none of the settled questions again. Open decision scenario 9 now names the user's role, and 9a is new.
