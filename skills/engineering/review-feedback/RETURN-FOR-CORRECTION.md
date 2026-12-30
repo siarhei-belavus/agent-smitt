@@ -19,7 +19,7 @@ Require all of the following before mutation:
 - the ticket is open, unassigned, and carries exactly `ready-for-human` among Routing Labels;
 - its dependencies remain resolved and no unresolved lifecycle record or competing recovery source exists.
 
-An existing assignee is a recovery condition, not permission to unassign that identity. Preserve the state and report the conflict. Do the same for a changed proposal head, contradictory handoff, ambiguous feedback attribution, active request, or dependency drift.
+An existing assignee is a recovery condition, not permission to unassign that identity. Preserve the state and report the conflict. Do the same for a changed proposal head, contradictory handoff, ambiguous feedback attribution, active request, or changed dependency.
 
 Feedback on a merged proposal can still be recorded, but this operation cannot return it for correction through the same proposal. Preserve the accepted result and report that an explicit follow-up plan is required.
 

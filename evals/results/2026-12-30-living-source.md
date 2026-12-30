@@ -9,7 +9,7 @@ Change: two terms replace phrases that were spelled out in every file. A **livin
 
 ## Fixed after the first run
 
-- `deliver-ticket` step 9 already used "drift" for a moved head or proposal, which returns the work to an earlier step. Next to it, source drift could be read the same way, so that finished code would be reworked without the question. The step now says that source drift is settled by its own section.
+- `deliver-ticket` step 9 already used "drift" for a moved head or proposal, which returns the work to an earlier step. Next to it, source drift could be read the same way, so that finished code would be reworked without the question. Moved heads and proposals are now called stale, the word the pack already used for evidence that no longer holds, and "drift" as a term means source drift only. After that change both models answered the four questions again, and two more about `deliver-spec` and automatic merge, without failures.
 - The definition could cover a Specification that a person edits. It now says that people, not this workflow, keep editing a living source.
 
 ## Open

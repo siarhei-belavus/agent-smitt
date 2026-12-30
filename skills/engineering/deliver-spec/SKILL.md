@@ -89,7 +89,7 @@ When a combined-result failure or Blocking finding needs an in-scope correction,
 
 ## 5. Publish the final human handoff
 
-For each unmerged changed repository, publish the specification branch through its binding and create or update its one final Review Proposal to the recorded final target, reconciling existing proposals first. Read the source, target, remote head, draft state, feedback, and host checks, and check the Specification's living sources for [source drift](references/bundled/federated-workflow/ARTIFACT-MODEL.md#source-drift). Settle source drift as that section says; any other drift returns to the earliest invalidated prerequisite. Mark verified proposals ready for human review. The final proposals are merged by a human and host policy is never bypassed.
+For each unmerged changed repository, publish the specification branch through its binding and create or update its one final Review Proposal to the recorded final target, reconciling existing proposals first. Read the source, target, remote head, draft state, feedback, and host checks; anything stale returns to the earliest invalidated prerequisite. Also check the Specification's living sources for [source drift](references/bundled/federated-workflow/ARTIFACT-MODEL.md#source-drift), and settle it as that section says. Mark verified proposals ready for human review. The final proposals are merged by a human and host policy is never bypassed.
 
 Then reconcile each canonical update the Specification or its tickets owe on a Document Host through [reconciliation](references/bundled/federated-workflow/PROVIDER-BINDINGS.md#reconciliation), as [canonical updates](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates) require at this handoff.
 
