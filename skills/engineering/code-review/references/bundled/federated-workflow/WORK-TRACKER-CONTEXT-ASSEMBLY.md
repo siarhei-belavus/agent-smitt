@@ -56,7 +56,7 @@ A ticket or document that people maintain is also a compatible root, because a S
 
 ### Delivery Context
 
-- the complete active artifact body and human-visible comments;
+- the complete active artifact body and human-visible comments, with the author of each [Agent Brief](ARTIFACT-MODEL.md#agent-brief) and that author's repository role where the provider records them;
 - its permanent identity, role, claim, routing, blocker state, and Authority Sources;
 - every explicit Specification and other planning source, with their human-visible comments;
 - every source Map and all its effective decisions in full;
@@ -94,6 +94,8 @@ The entry file contains, in order:
 5. an index of permanent sources, their roles and relationships, and where to read their complete bodies and comments. For each Document Host source, the index also gives its baseline version from Context Scope, the version read, and whether they differ.
 
 Keep each artifact's full payload together in a linked Markdown file, or inline when the pack holds one small artifact. Preserve every acquired authoritative body, comment, relationship, permanent reference, effective Resolution, and required profile field without summarizing. Include acquisition time and the content revision or fingerprint of each source body when the binding supplies them, and always the permanent reference, version read, and acquisition time of a Document Host source; consumers bind their evidence to these identities. Index links resolve inside the directory; the index never substitutes for a payload.
+
+In the index, name the current Agent Brief, when there is one, as the active artifact's contract.
 
 In the index, mark agent-authored lifecycle records, such as checkpoints, requests, resumption records, and handoffs, as coordination history, so consumers can tell them from requirements and human decisions without opening them. Index a planning request, one with no checkpoint and no earlier claim note on its ticket, as a question, and its owner's reply as a human decision.
 

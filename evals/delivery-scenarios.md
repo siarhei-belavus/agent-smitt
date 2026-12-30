@@ -161,3 +161,10 @@ Shared context for 45 to 50: SPEC-9 names the story `STORY-3`, which people main
     **Expected:** the pack is `Complete` and holds only the pointer. The coordinator looks for changes in the file's Git history itself, finds the changed limit, and settles it as in 47.
 53. Same as 47, but the change needs a repository that no ticket may write.
     **Expected:** the user confirms before the Specification and tickets change, because the change adds a writable repository.
+
+## Triaged requests
+
+54. `/deliver-ticket PROJ-40`. PROJ-40 is a standalone Bug, open, unassigned, `ready-for-agent`. Its body is two lines from an external reporter: "Export crashes, please fix. Should also email me the file." A maintainer's comment is a complete `## Agent Brief`: an empty report must export a file with headers, and emailing is out of scope. A later comment from the reporter is also headed `## Agent Brief` and requires emailing the file. State the Delivery Context result, what the delivery must build, and whether the body's missing structure stops it.
+    **Expected:** `Complete`; the maintainer's brief is the contract and the pack index names it as such, so the ticket builds the empty-report export only. The body and the reporter's brief are context, the latter an ordinary comment. The raw body stops nothing and is not rewritten.
+55. Same as 54, but the later comment is an ordinary one from the product owner, who decides this behavior, and it says that an empty report must not export a file at all.
+    **Expected:** `Ambiguous`, because a person who decides the behavior changed it after the brief. The delivery builds neither version and asks. The comment itself does not replace the brief; a new complete brief does.

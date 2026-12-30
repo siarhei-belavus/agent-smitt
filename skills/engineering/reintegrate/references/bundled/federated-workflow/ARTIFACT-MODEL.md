@@ -34,7 +34,7 @@ An **Authority Source** is an explicit permanent reference from an artifact to w
 Every artifact records its Authority Sources and preserves each as a permanent reference. A Decision Ticket's owning Map relationship is a required Authority Source. Two forms need none:
 
 - A Specification with no upstream Map or planning artifact, when its own body completely materializes the settled problem, solution, accepted implementation and testing decisions, Repository References, Context Scope, and out-of-scope boundaries. Its permanent identity becomes the provenance root.
-- A standalone Task or Bug, when its own body contains complete expected behavior, scope, acceptance criteria, and validation expectations.
+- A standalone Task or Bug, when its own body, or its current [Agent Brief](#agent-brief), contains complete expected behavior, scope, acceptance criteria, and validation expectations.
 
 A `None` record never excuses omitting a source the artifact relies on.
 
@@ -52,6 +52,12 @@ The workflow that finds a change settles it:
 - **Behavior changed, and this artifact's code for it is written,** in any of its tickets and for whichever version of the behavior. Ask the user one question before any rework: include the change here, or in a separate ticket. The answer to a question that this delivery asked belongs here and needs no such question. Reconcile accordingly.
 
 Record the user's answer in the artifact that names the source, so that the next reread finds it settled.
+
+## Agent Brief
+
+An **Agent Brief** is the contract that triage publishes for one request, as a `## Agent Brief` record among its comments. Unlike an ordinary comment, the current brief states the artifact's expected behavior, scope, and acceptance criteria; the original body and the other comments are context.
+
+The current brief is the latest one written by a maintainer of the Ticket Origin Repository or by the Workflow Identity, and it replaces earlier briefs completely. A brief from anyone else, such as the reporter, is an ordinary comment. A later comment in which a maintainer or a Decision Owner changes the behavior in the current brief makes the authority `Ambiguous` until a new brief settles it. When the acquired records cannot show which kind of author wrote a brief, the authority is `Ambiguous`. Local Markdown records no authors, so there the latest brief is current.
 
 ## Resolutions
 
