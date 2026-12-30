@@ -1,0 +1,81 @@
+evals/document-host-scenarios.md
+  s_e9a2981863ba60::t_56f03488a304b1 46
+evals/results/2026-12-30-living-source.md
+  s_e9a2981863ba60::t_9a9bd1e8dc0eef 12
+skills/engineering/closeout/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e9a2981863ba60::t_dd3fa4401aa850 25
+skills/engineering/closeout/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e9a2981863ba60::t_6d3525e1b2ec50 124
+skills/engineering/code-review/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e9a2981863ba60::t_3895b058e463e5 124
+skills/engineering/deliver-spec/SKILL.md
+  s_e9a2981863ba60::t_5eb5b8b2e6c8e7 92
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e9a2981863ba60::t_2ec88b059074c7 25
+skills/engineering/deliver-spec/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e9a2981863ba60::t_978b00123f521d 124
+skills/engineering/deliver-ticket/AUTOMATIC-MERGE.md
+  s_e9a2981863ba60::t_474c025762ce39 27
+skills/engineering/deliver-ticket/SKILL.md
+  s_e9a2981863ba60::t_276ccac10b242f 124
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e9a2981863ba60::t_f0427d8118c5ad 25
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e9a2981863ba60::t_a87397e1b0b388 124
+skills/engineering/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e9a2981863ba60::t_0a773f4db81c3c 25
+skills/engineering/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e9a2981863ba60::t_fba016ea2c2c32 124
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e9a2981863ba60::t_a759721db0547d 25
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e9a2981863ba60::t_223a8bf7cdc817 124
+skills/engineering/implement/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e9a2981863ba60::t_35cdb259f248f2 124
+skills/engineering/reintegrate/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e9a2981863ba60::t_1b045854d986b2 25
+skills/engineering/reintegrate/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e9a2981863ba60::t_135c692998e728 124
+skills/engineering/review-feedback/RETURN-FOR-CORRECTION.md
+  s_e9a2981863ba60::t_145d0b9689a713 22
+skills/engineering/review-feedback/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e9a2981863ba60::t_da5731655f44a5 25
+skills/engineering/review-feedback/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e9a2981863ba60::t_24f3f7b329f352 124
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e9a2981863ba60::t_b53ad8b43c7046 25
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e9a2981863ba60::t_081cc12defc925 124
+skills/engineering/to-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e9a2981863ba60::t_4d77841617dfca 25
+skills/engineering/to-spec/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e9a2981863ba60::t_aebe36ee97dbc9 124
+skills/engineering/to-tickets/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e9a2981863ba60::t_6fbc5f3ed822a5 25
+skills/engineering/to-tickets/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e9a2981863ba60::t_5e1739342fe161 124
+skills/engineering/triage/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e9a2981863ba60::t_9a134d0febc857 25
+skills/engineering/triage/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e9a2981863ba60::t_ef59a1226f3587 124
+skills/engineering/wayfinder/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_e9a2981863ba60::t_c5ce5909db0a6e 25
+skills/engineering/wayfinder/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_e9a2981863ba60::t_4565f026554817 124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fec3a1448554b78b71297521f0b6516d72ae68c5",
+  "prompts": {},
+  "sessions": {
+    "s_e9a2981863ba60": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_e9a2981863ba60",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
