@@ -1,0 +1,21 @@
+evals/open-decision-scenarios.md
+  s_3c867bda762468::t_5e3f11d91bdd29 77-78
+evals/results/2026-12-30-knee-of-a-rule.md
+  s_3c867bda762468::t_a910c11a77cd81 19-30,35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "db7d6bac72838fd98a62685e6f6756271074b944",
+  "prompts": {},
+  "sessions": {
+    "s_3c867bda762468": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_3c867bda762468",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
