@@ -1,0 +1,29 @@
+docs/workflow.md
+  s_ef6bc0c192a7fe::t_5ffa281f9d7cc8 89,104
+evals/results/2026-12-29-open-decisions.md
+  s_ef6bc0c192a7fe::t_4f755658365fae 14,29
+evals/standalone-scenarios.md
+  s_ef6bc0c192a7fe::t_c3bc5b8e96164f 19-20
+skills/engineering/deliver-spec/SKILL.md
+  s_ef6bc0c192a7fe::t_4b4db53d4ae649 28
+skills/engineering/to-spec/SKILL.md
+  s_ef6bc0c192a7fe::t_312e02245bd73b 36
+skills/engineering/to-tickets/SKILL.md
+  s_ef6bc0c192a7fe::t_dde114d987e8ee 83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "953afaa451faed39bc16cf2901241fa5639c782f",
+  "prompts": {},
+  "sessions": {
+    "s_ef6bc0c192a7fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_ef6bc0c192a7fe",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
