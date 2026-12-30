@@ -46,6 +46,17 @@ Nine findings, all fixed:
 
 The wordings changed after the first run: who may accept the cost of a rule, when an answer outside an interview is recorded, and what to recommend when the story already exists. Scenarios 8a, 12f1, 25a, 39b, and 44c1 are new. The Expected line of Document Host 3b no longer asks setup to write the exception for holdout checks into the team file, because `HOLDOUT-CHECK.md` states it.
 
+## What counts as an end-to-end check
+
+A later question from a user showed that no text defined the term, while some repositories call a container test of one service "e2e". Four questions, with scenario 34a among them, were asked on the text before and after a definition was added to the composition invariants:
+
+| Text | Claude Sonnet 5.5 | Claude Opus 5.6 |
+| --- | --- | --- |
+| Without the definition | 34a: a separate holdout ticket and a scenario for the testers, reported as a guess | the same |
+| With the definition | 34a as expected, and the other three too | the same |
+
+`HOLDOUT-CHECK.md` and `OPEN-DECISIONS.md` use the term without the definition. Planning skills read the composition invariants before either of them.
+
 ## Open
 
 - When the user keeps an expensive rule and no document is written, the accepted cost lives only in the session's result, and a later run does not see it.
