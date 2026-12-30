@@ -1,0 +1,83 @@
+evals/results/2026-12-30-tail-principles.md
+  s_76fd952e659a8b::t_73802d409f58d9 1-52
+skills/engineering/closeout/references/bundled/federated-workflow/EVIDENCE.md
+  s_76fd952e659a8b::t_e13f67989c81dd 46
+skills/engineering/closeout/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_76fd952e659a8b::t_555b357c29c6b8 9,47
+skills/engineering/code-review/references/bundled/federated-workflow/EVIDENCE.md
+  s_76fd952e659a8b::t_c2113056da89b5 46
+skills/engineering/code-review/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_76fd952e659a8b::t_94879c23f1fde0 9,47
+skills/engineering/deliver-spec/RECOVERY.md
+  s_76fd952e659a8b::t_3c34d7d0c235f4 38
+skills/engineering/deliver-spec/SKILL.md
+  s_76fd952e659a8b::t_4694fa43b4d9b1 81,99
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/SKILL.reference.md
+  s_76fd952e659a8b::t_7d2e1586f0c228 114
+skills/engineering/deliver-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_76fd952e659a8b::t_d316fa29604bad 46
+skills/engineering/deliver-spec/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_76fd952e659a8b::t_69711daa0607fe 9,47
+skills/engineering/deliver-ticket/SKILL.md
+  s_76fd952e659a8b::t_ae76c97a6cb5f5 114
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/EVIDENCE.md
+  s_76fd952e659a8b::t_be48a213bba088 46
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_76fd952e659a8b::t_e3f29385f184b6 9,47
+skills/engineering/federated-workflow/EVIDENCE.md
+  s_76fd952e659a8b::t_a6114cdcf1f0d6 46
+skills/engineering/federated-workflow/HOLDOUT-CHECK.md
+  s_76fd952e659a8b::t_f7b2dd81cf6bc5 9,47
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/EVIDENCE.md
+  s_76fd952e659a8b::t_968aacc6e1849b 46
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_76fd952e659a8b::t_5f98aeac794343 9,47
+skills/engineering/implement/references/bundled/federated-workflow/EVIDENCE.md
+  s_76fd952e659a8b::t_a6e1182c1531ad 46
+skills/engineering/implement/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_76fd952e659a8b::t_83b7ff2c781266 9,47
+skills/engineering/reintegrate/references/bundled/federated-workflow/EVIDENCE.md
+  s_76fd952e659a8b::t_753bb1ba91c471 46
+skills/engineering/reintegrate/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_76fd952e659a8b::t_9ef6941efc2b14 9,47
+skills/engineering/review-feedback/references/bundled/federated-workflow/EVIDENCE.md
+  s_76fd952e659a8b::t_ac02df93c826f9 46
+skills/engineering/review-feedback/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_76fd952e659a8b::t_e9ee323ce806c5 9,47
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/EVIDENCE.md
+  s_76fd952e659a8b::t_c8d7c3e93c07d4 46
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_76fd952e659a8b::t_54e3c86d439406 9,47
+skills/engineering/to-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_76fd952e659a8b::t_a6ecb84ba43d2c 46
+skills/engineering/to-spec/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_76fd952e659a8b::t_403c479bff88fa 9,47
+skills/engineering/to-tickets/references/bundled/federated-workflow/EVIDENCE.md
+  s_76fd952e659a8b::t_279f884e03cb06 46
+skills/engineering/to-tickets/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_76fd952e659a8b::t_81c02e5c7a5065 9,47
+skills/engineering/triage/references/bundled/federated-workflow/EVIDENCE.md
+  s_76fd952e659a8b::t_e637817f2215fd 46
+skills/engineering/triage/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_76fd952e659a8b::t_877416f7cb5121 9,47
+skills/engineering/wayfinder/references/bundled/federated-workflow/EVIDENCE.md
+  s_76fd952e659a8b::t_6d6adda9da73fa 46
+skills/engineering/wayfinder/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_76fd952e659a8b::t_769116a0250a0f 9,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f6e70c544cc875cf7b2ff40051c80351862463d5",
+  "prompts": {},
+  "sessions": {
+    "s_76fd952e659a8b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_76fd952e659a8b",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
