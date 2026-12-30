@@ -1,6 +1,6 @@
 # Actionable Review Feedback
 
-Re-read the affected Review Proposals and enumerate attributable feedback by permanent provider ID. A change the user asks for in the conversation is feedback too: its ID is that of the progress note that records it, and the request itself returns the ticket. When feedback changes accepted behavior, [the source changes first](references/bundled/federated-workflow/ARTIFACT-MODEL.md#the-source-changes-first). Another fix of the same behavior is its next [correction round](references/bundled/federated-workflow/EVIDENCE.md#correction-rounds).
+Re-read the affected Review Proposals and enumerate attributable feedback by permanent provider ID. A change the user asks for in the conversation is feedback too: its ID is that of the progress note that records it, and the request itself completes the review round and returns the ticket. When feedback changes accepted behavior, [the source changes first](references/bundled/federated-workflow/ARTIFACT-MODEL.md#the-source-changes-first). Another fix of the same behavior is its next [correction round](references/bundled/federated-workflow/EVIDENCE.md#correction-rounds).
 
 Return the open ticket to unassigned `ready-for-agent` through human authority, then return to the [Resume Gate](RECOVERY.md) with Review Feedback qualified as the sole source.
 

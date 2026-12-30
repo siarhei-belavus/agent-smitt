@@ -24,13 +24,13 @@ Keep the original launch commit and record the synchronized target commit as the
 
 Honor the declared merge order; without one, process repositories in stable Repository ID order. For each repository:
 
-1. Read the current claim, permission, requests, source revision, target tip, host checks, approvals, and blocking feedback. Anything stale returns to its earliest invalidated prerequisite. For a provider merge, mark the verified open proposal ready.
+1. Read the current claim, or after a handoff the matching handoff in its place, and the permission, requests, source revision, target tip, host checks, approvals, and blocking feedback. Anything stale returns to its earliest invalidated prerequisite. For a provider merge, mark the verified open proposal ready.
 2. Append a progress note with the exact source and target pair, its proposal when one exists, and this merge as the next permissible operation, so a lost response can be reconciled.
 3. Submit the verified source and target pair through the operation selected above. A provider merge uses the repository's selected strategy and the binding's verified guard or hold mechanism; a fast-forward publication is guarded by the host rejecting any non-fast-forward push. Every prerequisite from the preparation above, including Standards, Bundle Spec, an owed pass through the product, and applicable manual evidence, must already pass, except what the user explicitly skipped. If a queue changes the combination, hold it and repeat preparation and that readiness check before permitting the merge. A guarantee the binding cannot provide goes to the human boundary.
 4. [Reconcile the outcome](#reconcile-the-outcome). A confirmed non-merge returns to preparation for an authorized retry. Move to the next repository only after a confirmed merge.
 5. Append a progress note with the confirmed result before the next repository.
 
-A target that moves before a guarded merge returns to preparation and evidence refresh.
+A target that moves before a guarded merge returns to preparation and evidence refresh. When that needs a new head for a ticket already handed off, the user's request resumes the delivery through the [Resume Gate](RECOVERY.md#resume-gate) as its completed Human Response.
 
 **Complete when:** every changed delivery has a provider-confirmed merge into its selected target, with recorded source and result revisions and applicable evidence. Unchanged deliveries need no merge. An unresolved operation enters the human boundary instead of the final handoff.
 

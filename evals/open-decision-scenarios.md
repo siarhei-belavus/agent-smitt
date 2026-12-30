@@ -141,7 +141,7 @@ For 31 to 34, the `Documents` table also has the row: Test scenario, test case i
 33. Same as 32, but the second and third slices build on the payment that the first slice completes.
     **Expected:** nothing changes for the check. It stays in the one holdout ticket, blocks no slice, and runs in `deliver-spec` on the assembled result. The first slice blocks the other two as usual.
 34. Same as 32, but every criterion is proven below the browser.
-    **Expected:** no end-to-end check, scenario, or holdout ticket is created or mentioned. The pass through the product stays an obligation of the Specification.
+    **Expected:** no end-to-end check, scenario, or holdout ticket is created or mentioned. The pass through the product stays an obligation of the Specification. When nobody knows an environment for it, the obligation says so and holds no ticket.
 34a. `to-spec/SKILL.md`, then `to-tickets/SKILL.md`, for a product with a web client, a backend, and an import service. The work needs three slices in the import service. One criterion needs a new test in its suite `*.e2e.spec.ts`, which starts the service with a database container and calls it over HTTP.
     **Expected:** the test is an ordinary test of the service. The author of the slice writes it in that slice's ticket. There is no holdout ticket and no scenario for the testers. A browser test of the whole product in the same work would still be a holdout.
 34b. Same as 32, but the provider's test environment is reachable only from the environment that runs the Base Branch.

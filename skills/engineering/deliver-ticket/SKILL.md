@@ -42,7 +42,7 @@ A question asked during planning may still be open on the ticket. Such a plannin
 
 Classify what you found before any mutation, taking the first case that applies:
 
-1. **Matching terminal handoff.** A handoff matches provider state with no unresolved lifecycle record ([recovery](RECOVERY.md#terminal-handoff)), even if a human later assigned the ticket to themselves. Report it and return without mutation, except for a check it owes [after the user accepts](references/bundled/federated-workflow/HOLDOUT-CHECK.md#after-the-user-accepts).
+1. **Matching terminal handoff.** A handoff matches provider state with no unresolved lifecycle record ([recovery](RECOVERY.md#terminal-handoff)), even if a human later assigned the ticket to themselves. Report it and return without mutation, unless something from [after the handoff](#after-the-handoff) is asked for or owed.
 2. **Assigned to the Workflow Identity, with lifecycle records or a recorded execution reference.** An earlier activation claimed the ticket. Read [runtime termination](RUNTIME-TERMINATION.md).
 3. **Assigned to the Workflow Identity, with neither.** A standing claim (for example, a human on the same account naming this ticket). Adopt it without reassigning: verify the claim below, append a short claim progress note with this activation's execution reference and trigger so it is not mistaken for a standing claim again, and continue with step 2.
 4. **Unassigned, with an earlier checkpoint, request, response, Resumption Record, Review Proposal, or handoff.** Read [recovery](RECOVERY.md).
@@ -97,7 +97,7 @@ Each agent returns one Repository Delivery result. Verify it against the assigne
 
 You are the caller of `code-review`: pin each target and start its reviewers as direct children with their role files; never hand the whole skill to one agent.
 
-Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order). For each changed delivery, check its diff from the Fixed Review Base and confirm that the cheap checks pass at the exact head, or record what could not run. Run **Standards only** for each delivery as it finishes, because step 8 runs Bundle Spec soon after; for a single-repository delivery with no cross-repository obligations, run **Both** mode here. Review a [holdout check](references/bundled/federated-workflow/HOLDOUT-CHECK.md#keep-the-sides-apart) on its own.
+Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order). For each changed delivery, check its diff from the Fixed Review Base and confirm that the cheap checks pass at the exact head, or record what could not run. Run **Standards only** for each delivery as it finishes, because step 8 runs Bundle Spec soon after; for a single-repository delivery with no cross-repository obligation that runs before the merge, run **Both** mode here. Review a [holdout check](references/bundled/federated-workflow/HOLDOUT-CHECK.md#keep-the-sides-apart) on its own.
 
 Each Repository Target carries the Authority input from step 2, seams, evidence, and acceptance scenarios. Record Advisory findings and route each attributable in-scope Blocking finding to the delivery's Implementation Agent. After a fix, rerun cheap checks and run a Standards fix review, within the [correction-round limit](references/bundled/federated-workflow/EVIDENCE.md#correction-rounds); a loop that reaches it is a Non-converging Review at the human boundary.
 
@@ -125,10 +125,16 @@ Read the ticket, claim, heads, proposals, feedback, and evidence once more. A ch
 
 Before the handoff, handle each canonical update the ticket owes on a Document Host at the point [canonical updates](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates) set for its target and merge state, which is none for a ticket merging into a specification integration branch: write planned content through [reconciliation](references/bundled/federated-workflow/PROVIDER-BINDINGS.md#reconciliation), or, after a confirmed automatic merge into the Base Branch, run [reintegrate](references/bundled/reintegrate/SKILL.reference.md) with this execution's Authority input.
 
-A handoff matches when its ticket, per-repository exact heads, execution choices, proposal states, and evidence equal the current ones and no lifecycle record is unresolved. Reuse a matching handoff. Otherwise append one final Execution Checkpoint as the handoff, with everything that did not run, each check not written yet, the Advisory findings, the human decisions taken during the delivery, and the remaining human actions in their required order. Then apply only the missing final effects, in order: replace `ready-for-agent` with exactly `ready-for-human`, release the Workflow Identity claim, and read both back. The ticket stays open.
+A handoff matches when its ticket, per-repository exact heads, execution choices, proposal states, and evidence equal the current ones and no lifecycle record is unresolved. Reuse a matching handoff. Otherwise append one final Execution Checkpoint as the handoff, with everything that did not run, each check not written yet, the Advisory findings, the human decisions taken during the delivery, and the remaining human actions in their required order. Then apply only the missing final effects, in order: replace `ready-for-agent` with exactly `ready-for-human`, release the Workflow Identity claim, and read both back.
 
 **Complete when:** exactly one matching handoff exists and names what did not run; the ticket is open, unassigned, and exactly `ready-for-human`; every changed delivery is ready for review or, with automatic merge allowed, confirmed merged; and each Document Host update the ticket owes has the result [canonical updates](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates) set for its target and merge state.
 
 Report the ticket, worktree disposition, bases and heads, validation, what did not run, proposals, Document Host documents written, review outcomes, and final Work Tracker state, for a reader who has not followed the run.
 
-After the handoff, a change the user asks for is [review feedback](REVIEW-FEEDBACK.md). For a request to merge, finish open corrections, [name what did not run](references/bundled/federated-workflow/EVIDENCE.md#before-a-person-accepts), then use [automatic merge](AUTOMATIC-MERGE.md) with the permission recorded as `allowed`. Once the user accepts, start the checks that [wait for it](references/bundled/federated-workflow/HOLDOUT-CHECK.md#after-the-user-accepts).
+## After the handoff
+
+These apply in the same session and in a new one:
+
+- **The user asks for a change.** It is [review feedback](REVIEW-FEEDBACK.md).
+- **The user asks you to merge.** Finish open corrections and [name what did not run](references/bundled/federated-workflow/EVIDENCE.md#before-a-person-accepts). When the binding offers a merge, the request is the permission: record it as `allowed` and repeat step 9. Otherwise the merge stays with the user.
+- **The user accepted, or merged.** Start or continue the [checks that wait for it](references/bundled/federated-workflow/HOLDOUT-CHECK.md#after-the-user-accepts).

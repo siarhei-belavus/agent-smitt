@@ -27,7 +27,7 @@ Without a coordinator, the author of the product code starts the check's author.
 
 When the scenario lives on a Work Tracker or Document Host, the coordinator acquires it as the root of its own `Decision Context`, and gives that pack only to the check's side.
 
-The check is reviewed on its own, in **Both** mode against its scenario, or against the criteria without one, and again whenever it changes. It stays out of every other Spec review, and no finding about product code is based on it.
+The check is reviewed on its own, in **Both** mode against its scenario, or against the criteria without one, and again on its own whenever it changes. No other review covers it, including the review of the assembled result, and no finding about product code is based on it.
 
 ## Write the check
 
@@ -44,11 +44,11 @@ When a correction changes the behavior, the scenario [changes first](ARTIFACT-MO
 Checks that can run only after the merge hold neither the handoff nor the merge of the product.
 
 1. The handoff names each one that is not written yet.
-2. The user accepts by closing a batch of corrections, asking to merge, which an Automatic merge permission for the Base Branch also does, or merging. The coordinator then starts the check's author, from the final scenarios, and records the execution reference in a progress note so that a later run does not start a second one. When a person merged without telling the agent, the next run on that work starts here.
-3. The check gets a branch from its repository's Base Branch, its own review, and its own Review Proposal.
-4. Once the merged product runs in the check's environment, an agent other than the code author runs the check.
+2. The user accepts by closing a batch of corrections, asking to merge, which an Automatic merge permission for the Base Branch also does, or merging. The coordinator then starts the check's author, from the final scenarios, and records the execution reference in a progress note so that a later run continues it instead of starting a second one. When a person merged without telling the agent, the next run on that work starts here, once the proposals that the check needs are merged.
+3. The check gets a branch from its repository's Base Branch, its own review, and its own Review Proposal, recorded in a progress note. That proposal is not one of the delivery's final proposals, so [canonical updates](LIFECYCLE-ARTIFACTS.md#canonical-updates) do not wait for it.
+4. Once the merged product runs in the check's environment, an agent other than the code author runs the check. When it passes, its proposal is marked ready and merged like any other.
 
-**Complete when:** every such check has passed once on the merged product. Until then the obligation stays open, and `closeout` reports it.
+**Complete when:** every such check has passed once on the merged product, and its proposal is merged into its Base Branch. Until then the obligation stays open, and `closeout` reports it.
 
 ## Judge a failure
 
