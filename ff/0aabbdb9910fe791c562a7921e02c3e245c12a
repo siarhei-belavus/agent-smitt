@@ -1,0 +1,49 @@
+evals/open-decision-scenarios.md
+  s_bc4a933839250a::t_7bedae9e242683 145-146
+evals/results/2026-12-30-review-for-size-and-conflicts.md
+  s_bc4a933839250a::t_56f76c3f55e471 49-59
+skills/engineering/closeout/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_bc4a933839250a::t_aa55115f987d84 55
+skills/engineering/code-review/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_bc4a933839250a::t_53b69fb86fd151 55
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_bc4a933839250a::t_a59d4347bf46be 55
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_bc4a933839250a::t_ca5827ca8bedf4 55
+skills/engineering/federated-workflow/PLANNING-ARTIFACTS.md
+  s_bc4a933839250a::t_bef4e1ad262982 55
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_bc4a933839250a::t_d19f533a90f9b1 55
+skills/engineering/implement/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_bc4a933839250a::t_39407ae42c9a65 55
+skills/engineering/reintegrate/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_bc4a933839250a::t_144cf9ed1416cd 55
+skills/engineering/review-feedback/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_bc4a933839250a::t_381c1daf3fbb73 55
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_bc4a933839250a::t_cd0e425d9b8f38 55
+skills/engineering/to-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_bc4a933839250a::t_88686a723c73bf 55
+skills/engineering/to-tickets/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_bc4a933839250a::t_9dee532f3c946c 55
+skills/engineering/triage/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_bc4a933839250a::t_da661f6309eaaa 55
+skills/engineering/wayfinder/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_bc4a933839250a::t_661f5305bd489c 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ff0aabbdb9910fe791c562a7921e02c3e245c12a",
+  "prompts": {},
+  "sessions": {
+    "s_bc4a933839250a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_bc4a933839250a",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
