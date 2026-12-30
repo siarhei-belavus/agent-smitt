@@ -6,7 +6,7 @@ Work that changes no delivered code, such as questions, audits, or environment m
 
 ## Resume cheaply
 
-Resume through [recovery](RECOVERY.md), but read only what the next correction needs. The latest specification checkpoint and the progress notes after it give the branches, heads, open proposals, and open batch. Acquire the Specification's Decision Context for the first Regular correction and reuse it until the Specification changes. A Small correction needs none, and no correction needs ticket packs.
+Resume through [recovery](RECOVERY.md), but read only what the next correction needs. The latest specification checkpoint and the progress notes after it give the branches, heads, open proposals, and open batch. Acquire the Specification's Decision Context for the first Regular correction, or at the latest for the batch review, and reuse it until the Specification changes. A Small correction needs none, and no correction needs ticket packs.
 
 Find each repository's specification worktree at its [deterministic path](SKILL.md#2-prepare-shared-branches-and-execution-contexts) and verify its branch and head against the published branch. Commits on top of the published head are earlier corrections from this batch: keep them. Unknown uncommitted changes are preserved and reported, not discarded. When the worktree is missing, recreate it from the published branch.
 
@@ -18,7 +18,7 @@ A change the human asks for is approved by that request. When it changes accepte
 
 ## Make each correction
 
-When the Specification has or owes an end-to-end check, read [holdout check](references/bundled/federated-workflow/HOLDOUT-CHECK.md) before any correction. It overrides the rules below on what the code author is told, who fixes a defect that the check found, and how a changed check is reviewed.
+When the Specification has or owes a holdout check, read [holdout check](references/bundled/federated-workflow/HOLDOUT-CHECK.md) before any correction. It overrides the rules below on what the code author is told, who fixes a defect that the check found, and how a changed check is reviewed.
 
 When earlier corrections already fixed the same behavior, this one is its next [correction round](references/bundled/federated-workflow/EVIDENCE.md#correction-rounds); look for them in the progress notes and in Git. At the limit, list the states of that behavior for the human before changing code.
 
@@ -38,8 +38,8 @@ After each correction, append a progress note to the Specification with the requ
 
 The close takes its facts from Git, not from the notes or from memory, so that it catches whatever was skipped or lost on the way.
 
-1. In every repository of the Specification, list the commits since the head that the last handoff recorded. All of them are the batch, with or without a note. Bring the Specification and the scenarios up to date with every change of behavior among them, and have the author of each affected end-to-end check that runs before the merge update it.
-2. Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order) on the current heads. Run `code-review` as its caller in **Both** mode over the complete batch, with the Decision Context as authority and without the end-to-end checks. Treat Blocking findings as Regular corrections. Run every expensive check that the batch invalidated or that an earlier correction deferred, and make the [pass through the product](references/bundled/federated-workflow/EVIDENCE.md#before-a-person-accepts) once, for the scenarios that the corrections affect.
+1. In every repository of the Specification, list the commits since the head that the last handoff recorded. All of them are the batch, with or without a note. Bring the Specification and the scenarios up to date with every change of behavior among them, and have the author of each affected holdout check that runs before the merge update it.
+2. Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order) on the current heads. Run `code-review` as its caller in **Both** mode over the complete batch, with the Decision Context as authority and without the holdout checks. Treat Blocking findings as Regular corrections. Run every expensive check and Validation Obligation that the batch invalidated or that an earlier correction deferred, and make the [pass through the product](references/bundled/federated-workflow/EVIDENCE.md#before-a-person-accepts) once, for the scenarios that the corrections affect.
 3. Follow [step 5 of `deliver-spec`](SKILL.md#5-publish-the-final-human-handoff), with the same open proposals or the agreed follow-up proposals, and record the closed batch in a specification checkpoint. A request to merge continues there.
 
 **Complete when:** every commit since the last handoff is covered by one review of the complete batch on both axes, every correction has an attributable disposition, each change of behavior is in the text of the Specification and its scenario, every check and the pass passed or is named as not run, and step 5 is complete for the updated proposals.

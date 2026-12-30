@@ -22,7 +22,7 @@ A review reuses the profile of the authority under review.
 
 ## Share and retain
 
-Pass the entry path unchanged to every consumer, and supply [Context reading](CONTEXT-READING.md) to delegated ones. Consumers read the pack instead of the provider.
+Pass the entry path unchanged to every consumer, and supply [Context reading](CONTEXT-READING.md) to delegated ones.
 
 Keep packs outside worktrees and out of durable records. Parallel coordinators may read an explicitly shared pack; each owns any acquisition it starts. Acquire a ticket's pack when the ticket becomes eligible, without delaying work that is already ready.
 

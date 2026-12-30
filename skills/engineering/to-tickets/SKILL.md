@@ -59,7 +59,7 @@ Classify each proposed artifact through the confirmed provider mapping and valid
 
 **Wide refactors are the exception to vertical slicing.** A **wide refactor** is one mechanical change — rename a column, retype a shared symbol — whose **blast radius** fans across the whole codebase, so no independently green vertical slice can contain it. Sequence the migration as a coordinated cutover: divide mechanical work into batches sized by blast radius (per package, per directory) on an integration branch, then block one final integrate-and-verify ticket on every batch. Individual batches may be temporarily red; the final ticket establishes the single new form and restores green CI. Carry an old and new form together only when the source specification explicitly records approved external compatibility and its removal condition.
 
-**An end-to-end check has its own author.** [Holdout check](references/bundled/federated-workflow/HOLDOUT-CHECK.md#plan) says which ticket, if any, writes it.
+**A holdout check has its own author.** When the composition invariants make an end-to-end check a holdout, [its plan](references/bundled/federated-workflow/HOLDOUT-CHECK.md#plan) says which ticket, if any, writes it.
 
 ### 4. Quiz the user
 

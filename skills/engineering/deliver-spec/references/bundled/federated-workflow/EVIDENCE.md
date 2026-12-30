@@ -4,7 +4,7 @@ Evidence is a validation or review result bound to the exact inputs it was produ
 
 ## Dependencies
 
-Record each result's dependencies with the result.
+Record each result's dependencies with the result, not in a separate registry.
 
 | Result | Depends on |
 | --- | --- |
@@ -25,15 +25,15 @@ A review of uncommitted work also depends on its Worktree snapshot ID.
 - A **fix review** reviews only a fix's diff, from the previously reviewed head to the changed head, against the same Fixed Review Base, the same authority, and the earlier result of that axis with its findings and dispositions. It refreshes that axis's result for the changed head. When the base or the authority changed, or the earlier result is no longer valid, review the complete diff instead.
 - The review of one correction after a handoff covers that correction's diff. The review at batch close covers the complete batch and replaces the results that the batch invalidated.
 
-When a dependency cannot be established, refresh the result instead of assuming it still holds.
+When a dependency cannot be established, refresh the result instead of assuming it still holds. A refresh never erases implementation, publication, or a confirmed merge.
 
 ## Verification order
 
 Order verification by cost so defects are caught before expensive harnesses run:
 
 1. **Cheap automated checks:** focused and unit tests, linting, typechecking, and fast builds, so every review starts from a working result.
-2. **Independent review** (`code-review`). **A review judges the behavior and the whole of what changed,** on both the Spec and the Standards axis, because serious defects are mostly in behavior, and many come from an earlier fix. Drop a preliminary Spec pass when a full Spec review follows soon after.
-3. **Expensive automated checks:** browser automation, computer use, end-to-end suites on a stand, slow full-repository suites, and live-model runs. A check that can run only after the merge is written and run [after the user accepts](HOLDOUT-CHECK.md#after-the-user-accepts).
+2. **Independent review** (`code-review`). **A review judges the behavior and the whole of what changed,** on both the Spec and the Standards axis, because many defects come from an earlier fix. Drop a preliminary Spec pass when a full Spec review follows soon after.
+3. **Expensive automated checks** after review passes: browser automation, computer use, end-to-end suites on a stand, slow full-repository suites, and live-model runs. A check that can run only after the merge is written and run [after the user accepts](HOLDOUT-CHECK.md#after-the-user-accepts).
 4. **[Pass through the product](#before-a-person-accepts).**
 5. **Human manual checklist** last, on the final reviewed and verified head.
 
@@ -41,7 +41,7 @@ When a review finding or a later check fails, return the specific failure to the
 
 ## Before a person accepts
 
-**Before a person accepts a change, an agent has used the product through the surface its users see,** such as a browser, a command line, or an API, because a journey that breaks between tested parts shows at the first use. After the reviews, an agent that wrote neither the code nor its checks makes this pass, even when the plan forgot it. It follows the scenarios, or the acceptance criteria when there are none, and any accepted prototype. An end-to-end check that passed on the same head through the same surface already covers its journey. A change that users cannot notice needs no pass. A ticket that merges into a specification integration branch leaves it to the Specification, and Standalone `implement` to its caller.
+**Before a person accepts a change, an agent has used the product through the surface its users see,** such as a browser, a command line, or an API, because a journey that breaks between tested parts shows at the first use. After the reviews, an agent that wrote neither the code nor its checks makes this pass, even when the plan forgot it, along the scenarios, or the acceptance criteria without them, and any accepted prototype. An end-to-end check that passed on the same head through the same surface already covers its journey, unless the code's author wrote it. A change that users cannot notice needs no pass. A ticket that merges into a specification integration branch leaves it to the Specification, and Standalone `implement` to its caller.
 
 **What did not run is named before the decision.** When no environment can run the pass, the handoff still happens and says so. Before you merge into the Base Branch, name it again and merge only once the user explicitly skips it; a merge permission given earlier does not count.
 

@@ -14,7 +14,7 @@ A specification checkpoint is an orchestration snapshot, not a ticket Execution 
 | Overall result | Final proposals, Document Host documents written with their permanent references, versions, and planned or effective result, correction assignments and their feedback references, validation and review evidence with exact revision and authority dependencies, invalidated or pending evidence. |
 | Continuation | Pending operations and their lookup references, next permissible actions and prerequisites, affected and independent work, open specification decisions and responses, retained resources and limitations. |
 
-Credentials, local worktree paths, and Context Pack paths stay out of durable records; authority and reusable results are recorded by their [identity](references/bundled/federated-workflow/EVIDENCE.md#authority-identity). Successors are appended without erasing history.
+Authority and reusable results are recorded by their [identity](references/bundled/federated-workflow/EVIDENCE.md#authority-identity). Successors are appended without erasing history.
 
 ## Reconcile observed state
 

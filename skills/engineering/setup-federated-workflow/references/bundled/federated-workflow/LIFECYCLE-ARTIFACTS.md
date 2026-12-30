@@ -29,7 +29,7 @@ Before publishing, check that the opening agrees with the recorded evidence and 
 - Every record ID is unique, and every relationship resolves in both directions.
 - Successors are appended; history stays, and the current record is identifiable.
 - One current Execution Checkpoint has at most one active Human Action Request and one linked Human Response.
-- Evidence names the inputs it depends on, as [evidence](EVIDENCE.md#dependencies) defines. A mismatch with current state is stale evidence.
+- Evidence names the inputs it depends on, as [evidence](EVIDENCE.md#dependencies) defines.
 - Runtime termination evidence names the provider record, the [execution reference](EXECUTION-HOST.md#capabilities) and its scope when available, the checkpoint, and the observed outcome. A runtime reference supports liveness diagnosis only; it establishes neither a claim nor recovery authority.
 
 ## Execution Checkpoint

@@ -1,18 +1,20 @@
 # Holdout check
 
-**Nobody confirms their own work.** The product code, its end-to-end check, and the [pass through the product](EVIDENCE.md#before-a-person-accepts) have different agents, because an author who checks their own work repeats their own reading of the Specification. A check written this way is a **holdout**.
+**Nobody confirms their own work,** because an author who checks it repeats their own reading of the Specification. An agent that wrote none of the work makes the [pass through the product](EVIDENCE.md#before-a-person-accepts), and an end-to-end check replaces that pass only when its author did not write the product code. Such a check is a **holdout**. A check that the implementer writes with the code is an ordinary test.
 
 **A check is written when it can first give a signal.** One that can run before the merge is written beside the code, because it catches a misread requirement before the user looks. One whose only environment exists after the merge is written [after the user accepts](#after-the-user-accepts), because earlier its first run is expected to fail and every change of behavior rewrites it.
 
 ## Plan
 
-Mark the Validation Obligation of every new or changed end-to-end check `holdout`, and record the names both sides rely on, such as element identifiers, as a Settled Seam. Link a scenario document only from that obligation, because Context Assembly reads what Authority Sources and Context Scope name. Without such a document only the check itself is held out. A ticket whose criteria the check proves, and which does not write it, says only that it exists.
+Mark the Validation Obligation of a holdout check `holdout`, and record the names both sides rely on, such as element identifiers, as a Settled Seam. Link a scenario document only from that obligation, because Context Assembly reads what Authority Sources and Context Scope name. Without such a document only the check itself is held out. A ticket whose criteria the check proves, and which does not write it, says only that it exists.
 
-Where the check goes depends on when it can run:
+A new or changed end-to-end check is a holdout in these cases:
 
-- **Before the merge, several tickets under a Specification:** a ticket of its own, even when the check covers one slice. It runs in parallel with the others and blocks none. Its check runs in `deliver-spec`, on the assembled result, so the ticket completes when the check passes review and hands off with the run pending.
-- **Before the merge, any other work:** the ticket whose criteria it proves, where it runs in step 8 of `deliver-ticket`. In a repository without product changes it is a Repository Delivery of its own; otherwise its author adds it to the delivery branch after the code author has finished.
-- **Only after the merge:** no ticket and no Repository Scope entry. The obligation stays in the Specification, or in the ticket without one, and authorizes the writes in the check's repository.
+- **It can run before the merge, and the work has several tickets under a Specification.** It gets a ticket of its own, even when the check covers one slice. That ticket runs in parallel with the others and blocks none. The check runs in `deliver-spec`, on the assembled result, so the ticket completes when the check passes review and hands off with the run pending.
+- **It can run before the merge and lives in a repository without product changes.** It is a Repository Delivery of its own in the ticket whose criteria it proves, and runs in step 8 of `deliver-ticket`.
+- **It can run only after the merge.** It gets no ticket and no Repository Scope entry. The obligation stays in the Specification, or in the ticket without one, and authorizes the writes in the check's repository.
+
+When the user asks for a holdout in other work, it first needs a Specification with a ticket for the code and one for the check. Without a Specification, publish nothing and send them to `to-spec`.
 
 ## Keep the sides apart
 
