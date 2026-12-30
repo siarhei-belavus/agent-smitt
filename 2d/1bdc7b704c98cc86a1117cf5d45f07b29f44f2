@@ -1,0 +1,55 @@
+docs/workflow.md
+  s_77b5dd14e2400e::t_d317042c98e7aa 64-65
+evals/open-decision-scenarios.md
+  s_77b5dd14e2400e::t_55c4c87356071a 19-20,61-73
+evals/results/2026-12-30-knee-of-a-rule.md
+  s_77b5dd14e2400e::t_76c588afbf361c 1-23
+skills/engineering/closeout/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_77b5dd14e2400e::t_533bb741fb3612 7-8
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/HUMAN-BOUNDARY.md
+  s_77b5dd14e2400e::t_85edbfde62bd42 7
+skills/engineering/deliver-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_77b5dd14e2400e::t_a114fb70f969e5 7-8
+skills/engineering/deliver-ticket/HUMAN-BOUNDARY.md
+  s_77b5dd14e2400e::t_678b0fab269c38 7
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_77b5dd14e2400e::t_eaad76572b2cf2 7-8
+skills/engineering/federated-workflow/OPEN-DECISIONS.md
+  s_77b5dd14e2400e::t_2ea75261f02330 7-8
+skills/engineering/grill-with-docs/SKILL.md
+  s_77b5dd14e2400e::t_6c14311fec7df5 11-23,30
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_77b5dd14e2400e::t_a13f21baae11b2 7-8
+skills/engineering/reintegrate/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_77b5dd14e2400e::t_48c7b6d2b69976 7-8
+skills/engineering/review-feedback/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_77b5dd14e2400e::t_a25bc57c4b3290 7-8
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_77b5dd14e2400e::t_fc58934ca9ca7b 7-8
+skills/engineering/to-spec/SKILL.md
+  s_77b5dd14e2400e::t_efd5f9b1c8d936 26
+skills/engineering/to-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_77b5dd14e2400e::t_a342663fe99a1c 7-8
+skills/engineering/to-tickets/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_77b5dd14e2400e::t_4eea9be00a2b06 7-8
+skills/engineering/triage/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_77b5dd14e2400e::t_03d8a620597e54 7-8
+skills/engineering/wayfinder/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_77b5dd14e2400e::t_435006f0062e61 7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2d1bdc7b704c98cc86a1117cf5d45f07b29f44f2",
+  "prompts": {},
+  "sessions": {
+    "s_77b5dd14e2400e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_77b5dd14e2400e",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
