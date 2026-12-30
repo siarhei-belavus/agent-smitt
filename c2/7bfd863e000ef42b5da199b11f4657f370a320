@@ -1,0 +1,43 @@
+evals/results/2026-12-29-holdout-checks.md
+  s_87a1055d3e973e::t_5fd19ea9923e8d 14,16,30,37
+skills/engineering/closeout/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_87a1055d3e973e::t_45774fcc7fd90c 57
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_87a1055d3e973e::t_10010c68d41412 57
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_87a1055d3e973e::t_6020ae09b71e93 57
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_87a1055d3e973e::t_34a76a306eb834 57
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_87a1055d3e973e::t_022059be7b387f 57
+skills/engineering/reintegrate/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_87a1055d3e973e::t_0b75e32335aabe 57
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_87a1055d3e973e::t_a4df9324de9f26 57
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_87a1055d3e973e::t_73496ec948866b 57
+skills/engineering/to-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_87a1055d3e973e::t_a5358b5959db1d 57
+skills/engineering/to-tickets/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_87a1055d3e973e::t_5d4069fa910035 57
+skills/engineering/triage/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_87a1055d3e973e::t_9665371708e824 57
+skills/engineering/wayfinder/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_87a1055d3e973e::t_d67a9dfb286c48 57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c27bfd863e000ef42b5da199b11f4657f370a320",
+  "prompts": {},
+  "sessions": {
+    "s_87a1055d3e973e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_87a1055d3e973e",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
