@@ -58,6 +58,12 @@ Confirmation is complete when the human has accepted every item required by the 
 
 Draft final content against the loaded provider and domain contracts. Preserve compatible files and patch the smallest coherent sections; never regenerate an existing file merely because its layout differs. Treat workflow templates as semantic shapes and render each provider-bound field in its configured native format. Translate headings, lists, links, code, tables, and placeholders before constructing the API payload. The draft is incomplete while it contains unsupported source markup or lacks a way to verify the target rendering.
 
+Add this rule to the `AGENTS.md` or `CLAUDE.md` of every configured repository, because that file outlives the summary of a long conversation, which keeps a skill's name and loses its rules:
+
+```markdown
+Before changing code of an open delivery, marking it ready, or merging it, read the correction rules of its skill unless they are in your context: `CORRECTIONS.md` of `deliver-spec`, or `REVIEW-FEEDBACK.md` and step 9 of `deliver-ticket`.
+```
+
 Run the [complete read-only preflight](references/preflight-and-validation.md#complete-read-only-preflight) against every target. Begin confirmation only after the gate passes.
 
 ### 5. Confirm the exact change

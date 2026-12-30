@@ -24,7 +24,7 @@ A review reuses the profile of the authority under review.
 
 Pass the entry path unchanged to every consumer, and supply [Context reading](CONTEXT-READING.md) to delegated ones. Consumers read the pack instead of the provider.
 
-Keep packs outside worktrees and out of durable records. Parallel coordinators may read an explicitly shared pack; each owns any acquisition it starts, so no shared cache, directory search, or lock is needed. Acquire a ticket's pack when the ticket becomes eligible, without delaying work that is already ready.
+Keep packs outside worktrees and out of durable records. Parallel coordinators may read an explicitly shared pack; each owns any acquisition it starts. Acquire a ticket's pack when the ticket becomes eligible, without delaying work that is already ready.
 
 Retain the directory until its last consumer finishes, including a paused coordinator that can still resume. The acquiring workflow cleans it up; borrowers leave shared files alone. To use a pack on another host, copy the complete directory unchanged and pass that host's entry path. A lost directory is simply reacquired from its permanent sources and consumers receive the new entry path, while results bound to unchanged content identities stay valid; inside a live activation that is not a recovery event and needs no Resumption Record.
 

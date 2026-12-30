@@ -34,7 +34,7 @@ Setup researches existing code, documentation, provider capabilities, and config
 | `docs/agents/document-host-<id>.md` | How to locate, read, and write documents on one Document Host, and what acquisition attaches. Only Ticket Origins whose project keeps documents outside Git own one. |
 | `docs/agents/domain.md` | Routes domain sources, architecture decisions, and the product specification, or records that none exists. Contains the federation binding when applicable. |
 | `docs/agents/team.md` | Optional, and useful when people other than you decide questions or maintain the documents you start from. Names who decides what and which documents people read or write. Setup asks about both and writes the file only when there is something to record. |
-| `AGENTS.md` or `CLAUDE.md` | Points the agent to the bindings that this repository owns. |
+| `AGENTS.md` or `CLAUDE.md` | Points the agent to the bindings that this repository owns. Reminds it to read the correction rules before it changes, hands over, or merges an open delivery, because a long conversation can lose them. |
 
 For a federation, one Home repository owns the Federated Context Map and federation-wide architecture decisions. Each context has exactly one owner. Other repositories can participate in that context without copying its glossary. Members and Home record the same portable Home identity. Local checkout paths stay out of durable configuration.
 
@@ -86,7 +86,7 @@ Use to-spec to prepare a specification from <story reference>.
 
 The specification captures the problem, solution, user stories, acceptance criteria, repository references, context scope, implementation decisions, testing decisions, and exclusions. Acceptance criteria use stable identifiers such as `AC-1`.
 
-Agree on how the behavior will be tested before publishing. Testing Decisions own the Settled Seams, the agreed interfaces and observable behavior through which the feature will be verified. They include the test approach, ownership, prerequisites, and required evidence. Cross-repository verification belongs here too.
+Agree on how the behavior will be tested before publishing. Testing Decisions own the Settled Seams, the agreed interfaces and observable behavior through which the feature will be verified. They include the test approach, ownership, prerequisites, and required evidence. Cross-repository verification belongs here too. When users can notice the change, they also name the environment in which an agent can use the product before you do.
 
 A specification names relevant repositories without granting permission to edit them. The later delivery tickets establish writable Repository Scope. Unresolved design decisions return to planning rather than being invented during ticket generation.
 
@@ -103,7 +103,7 @@ Each ticket delivers a narrow, complete behavior. Prefer a slice that crosses th
 
 The ticket carries its relevant source decisions and acceptance criteria, repository references, writable scope, context scope, cross-repository seams, and blockers. It narrows settled authority without inventing another architecture or test strategy. You review the granularity and dependencies before publication. With a Work Tracker binding, preparation also looks for open tickets and unmerged branches that change the same behavior or code, and an unanswered question holds back only the tickets its answer could change. A single ticket has no split to approve, so it is published without that question.
 
-When the work has several tickets under a specification, a new or changed end-to-end check gets a separate ticket. When the work is one ticket whose check lives in a repository of its own, the check is a separate delivery in that ticket. Both are [holdout checks](../skills/engineering/federated-workflow/HOLDOUT-CHECK.md): their author works from the scenario without the product code, and the author of the product code is told that the check exists but not to open it. In other work the code author writes such a check. If you want a holdout there, prepare a specification first.
+Nobody confirms their own work, so a new or changed end-to-end check is a [holdout check](../skills/engineering/federated-workflow/HOLDOUT-CHECK.md): its author works from the scenario without the product code, and the author of the product code is told that the check exists but not to open it. When the work has several tickets under a specification, the check gets a ticket of its own. In other work it belongs to the ticket whose criteria it proves. A check whose only environment exists after the merge gets no ticket: it is written once you accept the result.
 
 A small change can skip the specification. Give `to-tickets` a reference to a story or issue whose behavior is settled, and it prepares one complete ticket from it. Work that needs several tickets or an open technical decision goes back to planning or `to-spec`.
 
@@ -125,9 +125,20 @@ The runtime must support ticket coordinators that can delegate their own impleme
 
 After each ticket meets its own completion criteria, the coordinator follows the bundled closeout procedure for that ticket. Confirmed closure releases its dependents before final specification merge. Required acceptance or deployment evidence still applies. Shared specification branches and worktrees survive ticket cleanup.
 
-When the agreed tickets are complete, `deliver-spec` verifies the assembled result in cost order (cheap automated checks, independent review in Both mode, expensive automated checks including the holdout checks, then human manual checks last) and publishes one final proposal per changed repository to its recorded final target. When the Specification updates a product specification on a Document Host, the final handoff also writes that update as planned content, for review beside the proposals. You review and merge those proposals. The Specification stays open for explicit closeout.
+When the agreed tickets are complete, `deliver-spec` verifies the assembled result in cost order (cheap automated checks, independent review in Both mode, expensive automated checks including the holdout checks, a pass through the product, then human manual checks last) and publishes one final proposal per changed repository to its recorded final target. When the Specification updates a product specification on a Document Host, the final handoff also writes that update as planned content, for review beside the proposals. You review and merge those proposals, or ask the coordinator to merge them where the host allows it. The Specification stays open for explicit closeout.
 
-Resume with the same specification reference for interruptions or final-review feedback. Overall checkpoints live on the Specification; ticket recovery stays in ticket checkpoints. Work that changes no delivered code runs directly without opening a correction batch. In-scope corrections run in a batch, sized by blast radius: small localized changes are applied directly by the coordinator, regular corrections run through Standalone `implement` with a fresh Standards-only review per correction, and requests that introduce new scope are offered as a new ticket rather than forced in-branch; after a change, make sure whatever the human is inspecting reflects it before handing back. Corrections and amendments write nothing to a Document Host. Closing the batch runs ordered validation, Spec review of the batch, and Standards review for not-yet-reviewed commits, then updates the open proposals and refreshes the planned content. Changes to requirements, writable repositories, or active execution choices require reconciliation. If an affected final proposal already merged, agree on a follow-up proposal while preserving its historical result.
+**The pass through the product.** Before you are asked to accept a change that users can notice, an agent that did not write it has used the product the way its users do, along the scenarios or the acceptance criteria. The handoff names everything that did not run, such as a pass without an environment, and the agent names it again before it merges. Only you can skip it.
+
+Resume with the same specification reference for interruptions or final-review feedback. Overall checkpoints live on the Specification; ticket recovery stays in ticket checkpoints. Work that changes no delivered code runs directly without opening a correction batch. In-scope corrections run in a batch, sized by blast radius: small localized changes are applied directly by the coordinator, regular corrections run through Standalone `implement` with a fresh review of both behavior and standards per correction, and requests that introduce new scope are offered as a new ticket rather than forced in-branch. After each change the coordinator makes sure that whatever you are inspecting reflects it. Corrections and amendments write nothing to a Document Host.
+
+- **A changed behavior is written down first,** in the text of the Specification and in its scenario, and then built.
+- **The third fix of one behavior stops.** The coordinator lists the states of that behavior and what should happen in each, and agrees them with you before it changes code again.
+- **You close the batch** by saying that it is done, or by asking for the proposals to be marked ready or merged. The coordinator takes every commit since the last handoff from Git, reviews them together, runs the checks that they invalidated, and passes through the affected scenarios once. Then it updates the open proposals and refreshes the planned content.
+- **A check that can run only after the merge is written now,** because your acceptance settles its scenario. It holds neither the handoff nor the merge. If you merged without telling the coordinator, invoke `deliver-spec` again and it writes the missing checks.
+
+For a new batch after a long conversation, start a new chat with `deliver-spec` and the same reference. It loads the rules fresh and takes the state from the records.
+
+Changes to requirements, writable repositories, or active execution choices require reconciliation. If an affected final proposal already merged, agree on a follow-up proposal while preserving its historical result.
 
 ## Deliver a ticket
 
@@ -155,10 +166,12 @@ The coordinator:
 4. Starts `implement` for each ready repository delivery while independent preparation continues. Each receives the accepted Context Pack entry and linked sources, its own scope, and instruction pointers. The implementer reads applicable domain context and ADRs before decisions that depend on them.
 5. Reviews each changed head once cheap automated checks pass: Standards review per delivery (dropping a duplicate preliminary Spec pass when Bundle Spec follows soon after) and Bundle Spec review across the complete changed set, correcting in-scope blocking findings. A repeat review after a fix covers only the fix's diff, and two correction rounds are the limit before a loop that does not converge goes to the human.
 6. Publishes each changed delivery branch with one draft PR or MR and verifies the remote revisions. A delivery that will be fast-forwarded into a specification integration branch needs no proposal of its own.
-7. Runs expensive automated checks and declared cross-repository validation against the reviewed heads, leaving planned human manual checks for last. A failure triggers a fix, fix reviews of its diff, and rerunning only the invalidated checks.
+7. Runs expensive automated checks and declared cross-repository validation against the reviewed heads, then has a fresh agent use the product as its users do, leaving planned human manual checks for last. A failure triggers a fix, fix reviews of its diff, and rerunning only the invalidated checks.
 8. Hands verified proposals to the human or completes authorized merges, records the result and remaining actions, changes the ticket to `ready-for-human`, and releases its claim. A product specification update the ticket owes on a Document Host follows the timing in [canonical updates](../skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates).
 
 The coordinator stops for a human only at named boundaries: an environment it cannot prepare, contradictory or missing authority, a design alternative that would reopen a settled decision, a review loop that does not converge within two correction rounds, planned human verification, or durable state that contradicts itself. It records a full checkpoint where another context may have to take over, and short progress notes in between.
+
+Changes you ask for after the handoff resume the same ticket, and the rules for corrections of a specification apply: the changed behavior is written down first, repeated fixes of one behavior count together, and a check that can run only after the merge is written once you accept.
 
 The ticket stays open for acceptance and explicit `closeout`. All required checks and intermediate human checkpoints apply to both merge modes. Repositories used only for context or validation stay outside product write scope.
 
@@ -212,7 +225,7 @@ Verify any required deployment. Automatic merge does not supply acceptance or de
 Use closeout for this delivery.
 ```
 
-That invocation authorizes the scoped completion record, tracker transition, and cleanup of disposable worktrees and local and remote branches. `closeout` verifies ownership and final revisions, preserves unexplained edits and unrelated resources, and reports anything it retained. It does not supply missing acceptance or deployment evidence.
+That invocation authorizes the scoped completion record, tracker transition, and cleanup of disposable worktrees and local and remote branches. `closeout` verifies ownership and final revisions, preserves unexplained edits and unrelated resources, and reports anything it retained. It does not supply missing acceptance or deployment evidence, and it keeps the delivery open while a check that waited for the merge is unwritten or has not passed.
 
 ## Learn from selected work
 

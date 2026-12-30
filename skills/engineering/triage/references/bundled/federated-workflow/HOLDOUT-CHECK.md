@@ -1,30 +1,31 @@
 # Holdout check
 
-The author of a holdout check works apart from the author of the product code, so that the check tests the Specification and not one agent's reading of it. A new or changed end-to-end check is a holdout in exactly two shapes:
+**Nobody confirms their own work.** The product code, its end-to-end check, and the [pass through the product](EVIDENCE.md#before-a-person-accepts) have different agents, because an author who checks their own work repeats their own reading of the Specification. A check written this way is a **holdout**.
 
-- **The work has several tickets under a Specification,** even when one check covers one slice. A separate holdout ticket writes the checks, in parallel with the others, and blocks none of them. They run in `deliver-spec`, on the assembled result, and again only when a correction invalidates their evidence, so the ticket completes when they pass review and hands off with the run pending.
-- **The work is one ticket whose check lives in a repository of its own,** not in one of the product repositories. The check is a separate Repository Delivery and runs in step 8 of `deliver-ticket`.
-
-When the user asks for a holdout in other work, it first needs a Specification with a ticket for the code and one for the check. Without a Specification, publish nothing and send them to `to-spec`.
-
-When its environment exists only after the merge, the run waits in both shapes, as [verification order](EVIDENCE.md#verification-order) says.
+**A check is written when it can first give a signal.** One that can run before the merge is written beside the code, because it catches a misread requirement before the user looks. One whose only environment exists after the merge is written [after the user accepts](#after-the-user-accepts), because earlier its first run is expected to fail and every change of behavior rewrites it.
 
 ## Plan
 
-Mark the Validation Obligation `holdout` in the ticket that writes the check, and record the names both sides rely on, such as element identifiers, as a Settled Seam. Link a scenario document only from the check's obligation, in the Specification and in that ticket, because Context Assembly reads what Authority Sources and Context Scope name. Without such a document only the check itself is held out.
+Mark the Validation Obligation of every new or changed end-to-end check `holdout`, and record the names both sides rely on, such as element identifiers, as a Settled Seam. Link a scenario document only from that obligation, because Context Assembly reads what Authority Sources and Context Scope name. Without such a document only the check itself is held out. A ticket whose criteria the check proves, and which does not write it, says only that it exists.
+
+Where the check goes depends on when it can run:
+
+- **Before the merge, several tickets under a Specification:** a ticket of its own, even when the check covers one slice. It runs in parallel with the others and blocks none. Its check runs in `deliver-spec`, on the assembled result, so the ticket completes when the check passes review and hands off with the run pending.
+- **Before the merge, any other work:** the ticket whose criteria it proves, where it runs in step 8 of `deliver-ticket`. In a repository without product changes it is a Repository Delivery of its own; otherwise its author adds it to the delivery branch after the code author has finished.
+- **Only after the merge:** no ticket and no Repository Scope entry. The obligation stays in the Specification, or in the ticket without one, and authorizes the writes in the check's repository.
 
 ## Keep the sides apart
 
-Each side has its own assignment and its own agent. The assignments of the check's reviewers and of the agent that runs it name this file and supply the ticket's pack and the scenario.
+Each side has its own assignment and its own agent. The check's reviewers, the agent that runs it, and the agent that makes the pass belong to the check's side: their assignments name this file and supply the scenario and the accepted pack.
 
 - **The author of the product code** receives the criteria, the seam, and the fact that a holdout check exists, with its location when known. They neither open nor run the check, exclude it from searches and, by the runner's own filter, from suite runs, and leave its linked scenario and a ticket written only for it unopened. When the runner has no filter, they run only the suites without the check and say so.
 - **The author of the check** receives the criteria, the seam, the scenario, and a running build, and leaves the product code and its diff unopened.
 
-An agent that has seen the other side's work, or did both sides, says so, and the coordinator records it as a limitation of the check's evidence.
+Without a coordinator, the author of the product code starts the check's author. An agent that has seen the other side's work, or did both sides, says so, and that is recorded as a limitation of the check's evidence.
 
 When the scenario lives on a Work Tracker or Document Host, the coordinator acquires it as the root of its own `Decision Context`, and gives that pack only to the check's side.
 
-The check is reviewed on its own, in **Both** mode against its scenario, and again whenever it changes. It stays out of every other Spec review, and no finding about product code is based on it.
+The check is reviewed on its own, in **Both** mode against its scenario, or against the criteria without one, and again whenever it changes. It stays out of every other Spec review, and no finding about product code is based on it.
 
 ## Write the check
 
@@ -32,11 +33,24 @@ The scenario states each expected result, or the rule and input from which the a
 
 The coordinator provides the build, normally from the current integration branch, or from the product delivery when the work is one ticket. While the product cannot run the scenario yet, the author works from the scenario and the seam and says what was not exercised. A check that fails only because the product is unfinished counts as delivered, which overrides the green slices of `implement`.
 
-The author may repair how the check drives the product. When the product's result differs from the scenario, they return both results and leave the check failing, even when a project instruction says to repair a test until it passes. In a holdout ticket the difference waits for the assembled run and is noted in the handoff; in the one-ticket shape the coordinator routes it at once.
+The author may repair how the check drives the product. When the product's result differs from the scenario, they return both results and leave the check failing, even when a project instruction says to repair a test until it passes. In a ticket of its own the difference waits for the assembled run and is noted in the handoff; otherwise the coordinator routes it at once.
+
+When a correction changes the behavior, the scenario [changes first](ARTIFACT-MODEL.md#the-source-changes-first), and the check's author updates the check once, when the batch closes.
+
+## After the user accepts
+
+Checks that can run only after the merge hold neither the handoff nor the merge of the product.
+
+1. The handoff names each one that is not written yet.
+2. The user accepts by closing a batch of corrections, asking to merge, which an Automatic merge permission for the Base Branch also does, or merging. The coordinator then starts the check's author, from the final scenarios, and records the execution reference in a progress note so that a later run does not start a second one. When a person merged without telling the agent, the next run on that work starts here.
+3. The check gets a branch from its repository's Base Branch, its own review, and its own Review Proposal.
+4. Once the merged product runs in the check's environment, an agent other than the code author runs the check.
+
+**Complete when:** every such check has passed once on the merged product. Until then the obligation stays open, and `closeout` reports it.
 
 ## Judge a failure
 
-The coordinator compares a failure with the Specification and fixes neither side, because they know both:
+The coordinator compares a failure of the check or of the pass with the Specification and fixes neither side, because they know both:
 
 - **The product is wrong.** The code author receives the broken criterion, the expected result, and the actual one, in `deliver-spec` always as a Regular correction.
 - **The check is wrong:** it departs from the scenario, or expects more than the scenario and the Specification do. The failure goes to its author: after the ticket has closed, a fresh one with the obligation and the scenario. A defect that a reviewer finds in the check goes the same way.

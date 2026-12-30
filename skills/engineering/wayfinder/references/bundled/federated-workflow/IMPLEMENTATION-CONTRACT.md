@@ -52,7 +52,7 @@ A cross-repository seam uses the same record with providers or consumers in diff
 
 A Validation Obligation is an authority-backed behavior claim that one named owner must prove with reproducible evidence. It records the behavior to prove, its owner, affected Repository Deliveries, Validation Source, prerequisites, method, scenario, expected result, and required evidence. A cross-repository obligation uses the same record.
 
-When an obligation proves acceptance criteria, it names their source and criterion identifiers. The reference supplements the behavior claim, scenario, and expected result; it does not replace them. Only a scenario kept in a scenario document is linked instead of repeated, together with its expected result. The automated test then names the same reference, and work that changes the behavior updates both.
+When an obligation proves acceptance criteria, it names their source and criterion identifiers. The reference supplements the behavior claim, scenario, and expected result; it does not replace them. Only a scenario kept in a scenario document is linked instead of repeated, together with its expected result. The automated test then names the same reference.
 
 An end-to-end check runs in the nearest environment that can prove the behavior. Its prerequisites also name what has to be real there, such as the database or an external service, and say when the only such environment exists after the merge into the Base Branch. Read [holdout check](HOLDOUT-CHECK.md) when your ticket or assignment marks an obligation `holdout` or says that a holdout check exists.
 
@@ -65,4 +65,4 @@ When the behavior depends on a nondeterministic component, such as an LLM provid
 
 An obligation missing any required field is incomplete. Return it to its planning owner or the user before implementation; execution does not choose the values.
 
-A **Validation Source** is the exact repository revision or identified external harness or environment used to produce the evidence. An unchanged repository may be a read-only Validation Source. Creating or changing its validation entrypoint, assertions, or setup requires a Repository Scope entry for that repository.
+A **Validation Source** is the exact repository revision or identified external harness or environment used to produce the evidence. An unchanged repository may be a read-only Validation Source. Creating or changing its validation entrypoint, assertions, or setup requires a Repository Scope entry for that repository, except for a check that runs only after the merge, whose obligation authorizes those writes.

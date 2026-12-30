@@ -12,7 +12,7 @@ An **Execution Checkpoint** is a complete snapshot of the Delivery Bundle. Write
 
 A **progress note** records what changed since the latest checkpoint inside one Execution Attempt, with its own ID, the checkpoint it extends, and only the changed facts. Append one where the workflow names it: a verified claim with its execution reference and trigger so a live claim is never mistaken for a standing claim, a prepared delivery with its branch and launch commit, published heads and proposals with the gate results bound to them, a pending merge or publication operation, a [Document Host write](#canonical-updates) with the document, its permanent reference and version, and whether the content is planned or effective, and a question asked in the session with its answer. A question and answer recorded this way are the Human Action Request and Human Response, and keep their IDs and status. The current state is the latest checkpoint plus the progress notes after it.
 
-Write what applies. A group or field with nothing to report is omitted, and its absence means none; do not add statements about what was left out. A field that is expected and not yet established is recorded as pending, never as an invented value. Pending and absent fields grant no permission.
+Write what applies. A group or field with nothing to report is omitted, and its absence means none. A field that is expected and not yet established is recorded as pending, never as an invented value. Pending and absent fields grant no permission.
 
 ## Writing a record
 
@@ -85,7 +85,7 @@ A canonical update a delivery owes is a route that [planning records in Context 
 
 Planned content carries the key of the delivery whose merge that is: a ticket that merges directly uses its own key, and a ticket that merges into a specification integration branch uses its Specification's key.
 
-In Git the owning ticket changes the document on its delivery branch. Review and merge do the rest, and no separate step exists.
+In Git the owning ticket changes the document on its delivery branch, and no separate step exists.
 
 On a Document Host the delivery may write planned content as part of its work, as it would edit a file. A page belongs to no Review Proposal, so nothing would catch a missed or stale update. Reconciliation, as the Document Host contract defines it, is therefore required at two points, whoever wrote first:
 

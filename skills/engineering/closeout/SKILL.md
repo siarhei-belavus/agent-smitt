@@ -20,11 +20,11 @@ Check the current ticket and merge states. Match the accepted delivery to its fi
 
 When the delivery's own merge makes a [canonical update](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates) on a Document Host effective, which a ticket merged only into a specification integration branch never does, it is complete only after reintegration. Look in its coordination log for a [Reintegration result](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#reintegration-result) recorded after the latest merge of its final proposals that left no Document Host action. Without one, run [reintegrate](references/bundled/reintegrate/SKILL.reference.md); content it leaves planned or a Document Host action it returns is a missing condition to report.
 
-A check whose run [waited for the merge](references/bundled/federated-workflow/EVIDENCE.md#verification-order) and has not passed once since is a missing condition of the delivery that merged into the Base Branch, not of a ticket merged only into a specification integration branch.
+Look for unwritten checks in the obligations of the Specification or ticket. A check that can run [only after the merge](references/bundled/federated-workflow/HOLDOUT-CHECK.md#after-the-user-accepts) and is unwritten or has not passed since is a missing condition of the delivery that merged into the Base Branch, not of a ticket merged only into a specification integration branch. `deliver-spec` or `deliver-ticket` on that delivery supplies it.
 
 If delivery remains incomplete, preserve the resources needed to finish it and report the concrete missing condition. Close only tickets whose own completion criteria are satisfied. Leave parent specifications and unrelated tickets under their existing lifecycle.
 
-Done when every scoped delivery has a supported completion decision and every repository is identified.
+Done when every scoped delivery has a supported completion decision, every obligation has passed evidence, was skipped by the user, or is reported as missing, and every repository is identified.
 
 ## 2. Inventory cleanup candidates
 

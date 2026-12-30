@@ -30,6 +30,7 @@ Fail closed on wrong identity/Base Branch, unresolved context ownership, conflic
 
 For every operation:
 
+- the `AGENTS.md` or `CLAUDE.md` of every configured repository carries the rule about an open delivery;
 - every provider binding satisfies the loaded provider contract and its locators and required metadata are readable non-destructively;
 - every Work Tracker binding passes the Work Tracker binding check with its human-confirmed mapping;
 - every Document Host binding passes the Document Host binding check, and every Domain Orientation records its Product specification answer, including an explicit `None`;

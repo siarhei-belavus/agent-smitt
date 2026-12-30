@@ -40,6 +40,10 @@ A `None` record never excuses omitting a source the artifact relies on.
 
 A **living source** is a ticket or document that people, not this workflow, keep editing, such as a business story, an issue, or a product page. It may have any format and needs no artifact role. It keeps authority over the behavior it governs after artifacts are derived from it. An accepted answer applies at once, so source text that still shows the older rule is not a conflict of authority.
 
+## The source changes first
+
+**When accepted behavior changes, its source changes first, and the code, scenarios, and checks follow it,** because they are all judged against that text. The source is the Specification, or the ticket without one. Change the text of the criterion itself: a comment beside superseded text leaves two versions in force. Give new behavior a criterion and its verification, or the reason for none. Change an existing scenario in the same step; when [someone else writes it](OPEN-DECISIONS.md#the-team-file), propose the text to them.
+
 ## Agent Brief
 
 An **Agent Brief** is the contract that triage publishes for one request, as a `## Agent Brief` record among its comments. Unlike an ordinary comment, the current brief states the artifact's expected behavior, scope, and acceptance criteria; the original body and the other comments are context.

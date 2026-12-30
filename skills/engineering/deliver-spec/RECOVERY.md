@@ -34,7 +34,7 @@ Establish whether an existing specification coordinator is still active before s
 | Ticket handoff complete, closure pending | Apply the [closeout procedure](references/bundled/closeout/SKILL.reference.md) only after its completion conditions pass. Retain missing acceptance or deployment as a human boundary. |
 | Tracker closure confirmed, cleanup or spec checkpoint absent | Preserve closure and dependent eligibility. Apply the [closeout procedure](references/bundled/closeout/SKILL.reference.md) for remaining safe ticket cleanup, retain specification resources, and record observed completion without duplicating records. |
 | Final proposal or checkpoint response lost | Read actual proposal or coordination-log state before retry. Reuse the matching result, or perform only the proven missing authorized effect. |
-| Some final proposals merged | Preserve exact source/result revisions and current open proposals. Correct only affected repositories through the correction branch; a historical target tip is not today's tip. |
+| Some final proposals merged | Preserve exact source/result revisions and current open proposals. A person's merge accepts the result: start the [checks that wait for it](references/bundled/federated-workflow/HOLDOUT-CHECK.md#after-the-user-accepts). Correct only affected repositories through the correction branch; a historical target tip is not today's tip. |
 | Repeated matching handoff or unchanged human boundary | Report the existing state and next human action without another launch, proposal, request, or equivalent checkpoint. |
 
 Confirm partial success per repository. No multi-repository operation is atomic; failure elsewhere authorizes neither rollback nor replay of a completed effect. Reconcile changed composition or requirements before affected mutation, preserving valid independent progress. Persist the reconciled snapshot and next action before resuming side effects.
@@ -43,6 +43,6 @@ Confirm partial success per repository. No multi-repository operation is atomic;
 
 ## Evidence freshness
 
-[Evidence](references/bundled/federated-workflow/EVIDENCE.md) defines what each result depends on, what a change invalidates, how authority is identified across a reacquired pack, and how confirmed merges are preserved. Refresh only the results a changed or unverifiable dependency affects. A changed final target or review bound also needs a renewed integration and readiness assessment. Reacquire a pack when the next action needs authority and no usable pack remains.
+Refresh only what [evidence](references/bundled/federated-workflow/EVIDENCE.md) says a changed or unverifiable dependency affects. A changed final target or review bound also needs a renewed integration and readiness assessment. Reacquire a pack when the next action needs authority and no usable pack remains.
 
 In the specification checkpoint, distinguish three groups: checks whose passing evidence still has valid dependencies; earlier passes that need a targeted rerun, with the reason; and checks that have yet to pass, each with why it failed or remains pending. Before reporting final readiness, check the full evidence set and the actual source, target, and head of every proposal again.
