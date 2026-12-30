@@ -1,0 +1,301 @@
+docs/workflow.md
+  s_4e9fa8e62a02f2::t_83973c7fb0d27c 81
+evals/delivery-scenarios.md
+  s_4e9fa8e62a02f2::t_adce0835ccc235 121-122,139-140
+evals/document-host-scenarios.md
+  s_4e9fa8e62a02f2::t_c34861d60a6924 28
+evals/open-decision-scenarios.md
+  s_4e9fa8e62a02f2::t_54dbe3274b7852 41-42,71-72,115-116
+evals/results/2026-12-30-review-for-size-and-conflicts.md
+  s_4e9fa8e62a02f2::t_0ac20b5dbffde9 1-54
+skills/engineering/closeout/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_4e9fa8e62a02f2::t_dd1f4d1e7f03d0 11
+skills/engineering/closeout/references/bundled/federated-workflow/EVIDENCE.md
+  s_4e9fa8e62a02f2::t_55c69c128e0bb5 36
+skills/engineering/closeout/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4e9fa8e62a02f2::t_de923f9f408906 8-9,43
+skills/engineering/closeout/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_4e9fa8e62a02f2::t_cb6fb51deb3a01 55,57
+skills/engineering/closeout/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_e19fc19c5abfb4 57
+skills/engineering/closeout/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_4e9fa8e62a02f2::t_0fe017ceeeb74f 8,39,77,84
+skills/engineering/closeout/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_79e5cf5406b8c1 55
+skills/engineering/closeout/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_4e9fa8e62a02f2::t_020f67a8b2a8a9 1-12
+skills/engineering/closeout/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_4e9fa8e62a02f2::t_b128c9923e9181 55,80
+skills/engineering/code-review/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_4e9fa8e62a02f2::t_26880d74fce19a 11
+skills/engineering/code-review/references/bundled/federated-workflow/EVIDENCE.md
+  s_4e9fa8e62a02f2::t_7b135aff93ff08 36
+skills/engineering/code-review/references/bundled/federated-workflow/EXECUTION-HOST.md
+  s_4e9fa8e62a02f2::t_0b91e931d737d9 1-35
+skills/engineering/code-review/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4e9fa8e62a02f2::t_cd2a3861071cf0 8-9,43
+skills/engineering/code-review/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_4e9fa8e62a02f2::t_3164dcd68cadc0 55,57
+skills/engineering/code-review/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_0f0c5bddf7a384 1-103
+skills/engineering/code-review/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_4e9fa8e62a02f2::t_c688325c680b85 1-90
+skills/engineering/code-review/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_13a362039de545 1-62
+skills/engineering/code-review/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_4e9fa8e62a02f2::t_7ac2c5002cd6d7 1-12
+skills/engineering/code-review/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_4e9fa8e62a02f2::t_45feba4ac92279 55,80
+skills/engineering/deliver-spec/CORRECTIONS.md
+  s_4e9fa8e62a02f2::t_ad81adf844f09d 41-42
+skills/engineering/deliver-spec/SKILL.md
+  s_4e9fa8e62a02f2::t_bc1c92f1322b75 18,79,92
+skills/engineering/deliver-spec/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_4e9fa8e62a02f2::t_2f7a1ef57e6ed5 11
+skills/engineering/deliver-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_4e9fa8e62a02f2::t_7a14a533d7ba51 36
+skills/engineering/deliver-spec/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4e9fa8e62a02f2::t_1c0efd6546c0bb 8-9,43
+skills/engineering/deliver-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_4e9fa8e62a02f2::t_f9fa6b34c96637 55,57
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_4b00b230a5b0ed 57
+skills/engineering/deliver-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_4e9fa8e62a02f2::t_dc5c1602e10a7f 8,39,77,84
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_9884ca7bedad70 55
+skills/engineering/deliver-spec/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_4e9fa8e62a02f2::t_4bb92f15d8a14d 1-12
+skills/engineering/deliver-spec/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_4e9fa8e62a02f2::t_a6b555f2b468be 55,80
+skills/engineering/deliver-ticket/SKILL.md
+  s_4e9fa8e62a02f2::t_2812d9b36aee8f 40,58,118,124
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_4e9fa8e62a02f2::t_4e9aab659f27ee 11
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/EVIDENCE.md
+  s_4e9fa8e62a02f2::t_1421c00f7a49fe 36
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4e9fa8e62a02f2::t_fe28a1ea81d85e 8-9,43
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_4e9fa8e62a02f2::t_164ba4172f8c36 55,57
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_92fad92e85a726 57
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_4e9fa8e62a02f2::t_30e5e0aa181683 8,39,77,84
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_17e678ec28f004 55
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_4e9fa8e62a02f2::t_71c30c59f0aa69 1-12
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_4e9fa8e62a02f2::t_65c75f7a44110a 55,80
+skills/engineering/federated-workflow/CONTEXT-PACK.md
+  s_4e9fa8e62a02f2::t_80f928316e5308 11
+skills/engineering/federated-workflow/EVIDENCE.md
+  s_4e9fa8e62a02f2::t_eba7f3de9327fe 36
+skills/engineering/federated-workflow/HOLDOUT-CHECK.md
+  s_4e9fa8e62a02f2::t_dcf7501b8a561d 8-9,43
+skills/engineering/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_4e9fa8e62a02f2::t_c600c9ae67697b 55,57
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_3409b2f6a41fed 57
+skills/engineering/federated-workflow/OPEN-DECISIONS.md
+  s_4e9fa8e62a02f2::t_ea604bff709834 8,39,77,84
+skills/engineering/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_b8c0ec6b63d12a 55
+skills/engineering/federated-workflow/SOURCE-DRIFT.md
+  s_4e9fa8e62a02f2::t_fdd61dac002147 1-12
+skills/engineering/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_4e9fa8e62a02f2::t_9d169420164037 55,80
+skills/engineering/grill-with-docs/BEHAVIOR-FIRST.md
+  s_4e9fa8e62a02f2::t_722abe89f89c43 1-9
+skills/engineering/grill-with-docs/SKILL.md
+  s_4e9fa8e62a02f2::t_28fda6f4145cd0 9-11,15,20,22
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_4e9fa8e62a02f2::t_73546d32ad7546 11
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/EVIDENCE.md
+  s_4e9fa8e62a02f2::t_ffc24007b5de2e 36
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4e9fa8e62a02f2::t_bac0cfed75fb45 8-9,43
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_4e9fa8e62a02f2::t_e81390551d5f1e 55,57
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_9b0bd313b91017 57
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_4e9fa8e62a02f2::t_709c8096a2a932 8,39,77,84
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_ffb1bf030baa7c 55
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_4e9fa8e62a02f2::t_f2afcda572060a 1-12
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_4e9fa8e62a02f2::t_4d1b1daa90c4d9 55,80
+skills/engineering/implement/references/bundled/domain-modeling/DOMAIN-MODEL-DELTA.md
+  s_4e9fa8e62a02f2::t_145b46d4924ce7 1-7
+skills/engineering/implement/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_4e9fa8e62a02f2::t_678a92b4f0bca3 11
+skills/engineering/implement/references/bundled/federated-workflow/EVIDENCE.md
+  s_4e9fa8e62a02f2::t_00dc0840751bdd 36
+skills/engineering/implement/references/bundled/federated-workflow/EXECUTION-HOST.md
+  s_4e9fa8e62a02f2::t_831dce00518737 1-35
+skills/engineering/implement/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4e9fa8e62a02f2::t_0e0532e7176d51 8-9,43
+skills/engineering/implement/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_4e9fa8e62a02f2::t_3ca623176eb4a9 55,57
+skills/engineering/implement/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_d9fe23b8a1d3b4 1-103
+skills/engineering/implement/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_4e9fa8e62a02f2::t_faaadca1e6eac4 1-90
+skills/engineering/implement/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_8908640afeccea 1-62
+skills/engineering/implement/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_4e9fa8e62a02f2::t_83ad20806288ed 1-12
+skills/engineering/implement/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_4e9fa8e62a02f2::t_7b965679726df6 55,80
+skills/engineering/reintegrate/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_4e9fa8e62a02f2::t_480c21203faa07 11
+skills/engineering/reintegrate/references/bundled/federated-workflow/EVIDENCE.md
+  s_4e9fa8e62a02f2::t_645f01ac824e54 36
+skills/engineering/reintegrate/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4e9fa8e62a02f2::t_91ad79988896be 8-9,43
+skills/engineering/reintegrate/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_4e9fa8e62a02f2::t_775859e9323d5d 55,57
+skills/engineering/reintegrate/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_8ebedbbdcc5e27 57
+skills/engineering/reintegrate/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_4e9fa8e62a02f2::t_1934b4c4ff3efa 8,39,77,84
+skills/engineering/reintegrate/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_82a74cdb27138d 55
+skills/engineering/reintegrate/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_4e9fa8e62a02f2::t_078df4122af59d 1-12
+skills/engineering/reintegrate/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_4e9fa8e62a02f2::t_d5273cf919729b 55,80
+skills/engineering/review-feedback/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_4e9fa8e62a02f2::t_98c24c54859a59 11
+skills/engineering/review-feedback/references/bundled/federated-workflow/EVIDENCE.md
+  s_4e9fa8e62a02f2::t_db07ab03fa3ba9 36
+skills/engineering/review-feedback/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4e9fa8e62a02f2::t_f09579b8367213 8-9,43
+skills/engineering/review-feedback/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_4e9fa8e62a02f2::t_ceba8e31e3d568 55,57
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_3497ed8388f43c 57
+skills/engineering/review-feedback/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_4e9fa8e62a02f2::t_c100d7172e3048 8,39,77,84
+skills/engineering/review-feedback/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_11be389bb601fa 55
+skills/engineering/review-feedback/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_4e9fa8e62a02f2::t_640ffa17eb222a 1-12
+skills/engineering/review-feedback/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_4e9fa8e62a02f2::t_187fcbb9048943 55,80
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_4e9fa8e62a02f2::t_de0e2ea71fbbb5 11
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/EVIDENCE.md
+  s_4e9fa8e62a02f2::t_cb30a14d05c472 36
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4e9fa8e62a02f2::t_06e443fb309024 8-9,43
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_4e9fa8e62a02f2::t_6629dfaa75827b 55,57
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_d6a1c2f406882d 57
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_4e9fa8e62a02f2::t_469e2ae1e6821f 8,39,77,84
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_c0644fd844fa3a 55
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_4e9fa8e62a02f2::t_6591039e90f654 1-12
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_4e9fa8e62a02f2::t_1aae4870f354e5 55,80
+skills/engineering/to-spec/SKILL.md
+  s_4e9fa8e62a02f2::t_714719cc9f1927 32
+skills/engineering/to-spec/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_4e9fa8e62a02f2::t_26bda378d8072e 11
+skills/engineering/to-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_4e9fa8e62a02f2::t_bf088007b5aaad 36
+skills/engineering/to-spec/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4e9fa8e62a02f2::t_7fbff1a4eed1a1 8-9,43
+skills/engineering/to-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_4e9fa8e62a02f2::t_c7e6a1814c1be0 55,57
+skills/engineering/to-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_69113479fbf0db 57
+skills/engineering/to-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_4e9fa8e62a02f2::t_f02102d0fc333e 8,39,77,84
+skills/engineering/to-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_3000a4cd0bb614 55
+skills/engineering/to-spec/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_4e9fa8e62a02f2::t_02886eb0d6a7e3 1-12
+skills/engineering/to-spec/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_4e9fa8e62a02f2::t_7c6429e1c7bb60 55,80
+skills/engineering/to-tickets/SKILL.md
+  s_4e9fa8e62a02f2::t_b92c8b6e3023ad 62,87,90
+skills/engineering/to-tickets/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_4e9fa8e62a02f2::t_3001f774280633 11
+skills/engineering/to-tickets/references/bundled/federated-workflow/EVIDENCE.md
+  s_4e9fa8e62a02f2::t_785c29d72d459d 36
+skills/engineering/to-tickets/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4e9fa8e62a02f2::t_86b494668ec01c 8-9,43
+skills/engineering/to-tickets/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_4e9fa8e62a02f2::t_63349a83663897 55,57
+skills/engineering/to-tickets/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_3382e7af7c226f 57
+skills/engineering/to-tickets/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_4e9fa8e62a02f2::t_0d153d5847b764 8,39,77,84
+skills/engineering/to-tickets/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_41d37992dc3c3c 55
+skills/engineering/to-tickets/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_4e9fa8e62a02f2::t_efeeb323886144 1-12
+skills/engineering/to-tickets/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_4e9fa8e62a02f2::t_21503bfad9e4ef 55,80
+skills/engineering/triage/AGENT-BRIEF.md
+  s_4e9fa8e62a02f2::t_583a8620bb6db3 3
+skills/engineering/triage/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_4e9fa8e62a02f2::t_7d49c609e66262 11
+skills/engineering/triage/references/bundled/federated-workflow/EVIDENCE.md
+  s_4e9fa8e62a02f2::t_b7eb81602c1215 36
+skills/engineering/triage/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4e9fa8e62a02f2::t_25b1829fdf2f19 8-9,43
+skills/engineering/triage/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_4e9fa8e62a02f2::t_53a83887d9af2b 55,57
+skills/engineering/triage/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_a64b618264d16a 57
+skills/engineering/triage/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_4e9fa8e62a02f2::t_2689abf76bb051 8,39,77,84
+skills/engineering/triage/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_d7ac6d3e74749c 55
+skills/engineering/triage/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_4e9fa8e62a02f2::t_69debb40c349a6 1-12
+skills/engineering/triage/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_4e9fa8e62a02f2::t_a7eee55e59f715 55,80
+skills/engineering/wayfinder/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_4e9fa8e62a02f2::t_83f631f1d016df 11
+skills/engineering/wayfinder/references/bundled/federated-workflow/EVIDENCE.md
+  s_4e9fa8e62a02f2::t_670db48b80c5e4 36
+skills/engineering/wayfinder/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4e9fa8e62a02f2::t_f545a3c15fd77f 8-9,43
+skills/engineering/wayfinder/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_4e9fa8e62a02f2::t_5226a7fe8b68ce 55,57
+skills/engineering/wayfinder/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_24bccec0c499cc 57
+skills/engineering/wayfinder/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_4e9fa8e62a02f2::t_c543ec9b04e20c 8,39,77,84
+skills/engineering/wayfinder/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_4e9fa8e62a02f2::t_39046a32a7258c 55
+skills/engineering/wayfinder/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_4e9fa8e62a02f2::t_60b3e7ad857dbb 1-12
+skills/engineering/wayfinder/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_4e9fa8e62a02f2::t_547e7e1a756903 55,80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "04ee5f868f7f2f71dd574ae4736a025192099731",
+  "prompts": {},
+  "sessions": {
+    "s_4e9fa8e62a02f2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_4e9fa8e62a02f2",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
