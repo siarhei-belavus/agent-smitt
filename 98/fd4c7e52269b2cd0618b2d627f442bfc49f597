@@ -1,0 +1,19 @@
+skills/engineering/deliver-ticket/SKILL.md
+  s_3098a315021cae::t_eef264b74507e0 38-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "98fd4c7e52269b2cd0618b2d627f442bfc49f597",
+  "prompts": {},
+  "sessions": {
+    "s_3098a315021cae": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_3098a315021cae",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
