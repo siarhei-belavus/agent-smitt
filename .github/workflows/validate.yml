@@ -19,6 +19,7 @@ jobs:
         with:
           python-version: '3.10'
       - run: python -m unittest discover -s tests -p 'test_delivery_validator.py' -v
+      - run: python -m unittest discover -s tests -p 'test_install_codex_skills.py' -v
   repository:
     runs-on: ubuntu-latest
     steps:

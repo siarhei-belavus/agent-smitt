@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -17,10 +18,34 @@ SKILLS = ROOT / "skills"
 SHARED_RESOURCES = {
     "federated-workflow": SKILLS / "engineering" / "federated-workflow",
 }
+# Windows codes. Python names the second one only on Windows, and `Path.is_junction` needs Python 3.12.
+PRIVILEGE_NOT_HELD = 1314
+JUNCTION_TAG = 0xA0000003
 
 
 class InstallError(RuntimeError):
     pass
+
+
+def link_directory(link: Path, source: Path) -> None:
+    """Make a symbolic link, or a junction where Windows allows no symbolic link without Developer Mode."""
+    try:
+        link.symlink_to(source, target_is_directory=True)
+    except OSError as error:
+        if getattr(error, "winerror", None) != PRIVILEGE_NOT_HELD:
+            raise
+        # `mklink` belongs to cmd, so the paths are quoted by its rules. No Windows path contains a quote.
+        command = f'"{os.environ.get("COMSPEC", "cmd.exe")}" /d /c mklink /J "{link}" "{source}"'
+        if subprocess.run(command, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=False).returncode != 0:
+            raise InstallError(
+                f"Windows allowed neither a symbolic link nor a junction at {link}. "
+                "A junction needs both folders on a local disk."
+            ) from None
+
+
+def is_directory_link(path: Path) -> bool:
+    """Recognize both kinds of link that `link_directory` makes."""
+    return path.is_symlink() or getattr(path.lstat(), "st_reparse_tag", None) == JUNCTION_TAG
 
 
 def skill_name(skill_file: Path) -> str:
@@ -87,7 +112,7 @@ def install(target: Path) -> int:
     for name, source in sources.items():
         destination = target / name
         if os.path.lexists(destination) and not (
-            destination.is_symlink() and destination.resolve() == source
+            is_directory_link(destination) and destination.resolve() == source
         ):
             conflicts.append(str(destination))
     if conflicts:
@@ -97,7 +122,7 @@ def install(target: Path) -> int:
     for name, source in sources.items():
         destination = target / name
         if not os.path.lexists(destination):
-            destination.symlink_to(source, target_is_directory=True)
+            link_directory(destination, source)
 
     print(
         f"Installed {len(skills)} Codex skill links and "
@@ -122,6 +147,9 @@ def main(argv: list[str]) -> int:
 
 
 if __name__ == "__main__":
+    # Windows encodes redirected output for one language only, and a user's folder can have a name in another.
+    for stream in (sys.stdout, sys.stderr):
+        stream.reconfigure(encoding="utf-8", errors="backslashreplace")
     try:
         raise SystemExit(main(sys.argv[1:]))
     except InstallError as error:

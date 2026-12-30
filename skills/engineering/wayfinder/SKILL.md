@@ -21,7 +21,7 @@ Ordinary planning does not write future-state terms, map changes, or architectur
 Before charting or resolving a map:
 
 1. Read `docs/agents/issue-tracker.md` when present and use its configured Work Tracker locator, terminology, claim, dependency, comment, and Wayfinding operations. Do not infer the tracker from a Git remote.
-2. When `docs/agents/domain.md` is present, read [domain orientation](references/bundled/federated-workflow/DOMAIN-ORIENTATION.md), then the configured file, before selecting domain sources or composing `grill-with-docs`.
+2. When `docs/agents/domain.md` is present, read [domain orientation](references/bundled/federated-workflow/DOMAIN-ORIENTATION.md), then the configured file, before selecting domain sources or starting a grilling session.
 3. If a Domain Federation is relevant, put its portable Home identity and the relevant Repository-qualified Context Pointers in the map's Notes so later sessions can orient without checkout-local paths.
 4. When `docs/agents/team.md` exists, read [open decisions](references/bundled/federated-workflow/OPEN-DECISIONS.md) and name the Decision Owner in each Decision Ticket whose question a person decides. A ticket the user passes is itself the request to its owner: once the user agrees, ask and mark it there, release its claim, and leave it open. When picking a ticket yourself, skip those that still await an owner's reply, unless the user holds that role.
 
@@ -93,7 +93,7 @@ Every ticket is either **HITL** — human in the loop, worked *with* a human who
 
 - **Research** (AFK): Reading documentation, third-party APIs, or local resources like knowledge bases to surface a fact a decision waits on. A frontier research ticket may be claimed and resolved by a `research` subagent. Use when knowledge outside the current working directory is required.
 - **Prototype** (HITL): Raise the fidelity of the discussion by making a cheap, rough, concrete artifact to react to — an outline, a rough take, a stub, or UI/logic code via the /prototype skill. Links the prototype as an asset. Use when "how should it look" or "how should it behave" is the key question.
-- **Grilling** (HITL): Conversation via `grill-with-docs`. The default case.
+- **Grilling** (HITL): Conversation in a `grilling` session with the `domain-modeling` skill in output-only mode. The default case.
 - **Task** (HITL or AFK): Manual work that must happen before a *decision* can be made — nothing to decide, prototype, or research, but the discussion is blocked until it's done. Signing up for a service so its API can be judged, provisioning access, moving data so its shape can be seen. This is the one type that *does* rather than decides, and it earns its place by unblocking a decision, not by delivering the destination. The agent drives it alone where it can (AFK); otherwise it hands the human a precise checklist (HITL). Resolved when the work is done; the answer records what was done and any resulting facts (credentials location, new URLs, row counts) later tickets depend on.
 
 ## Fog of war
@@ -139,7 +139,7 @@ Input: a map (URL or number). A ticket is **optional** — without one, pick the
 
 1. Choose the ticket from tracker metadata. If the user named one, use it. Otherwise take the first frontier ticket in order. **Claim it**: assign it to yourself before any work and verify the claim.
 2. Invoke fresh shared Context Assembly for **Decision Context** at the ticket's permanent reference. Continue only with `Complete` and retain its file path. Use the Map content carried by that Decision Context for orientation.
-3. Resolve it, zooming into additional permanent sources when needed and invoking the skills named in the Map's `## Notes`. If in doubt, run `grill-with-docs` in the current session with the accepted Decision Context file path unchanged. Maintain the ticket's single complete `## Resolution draft` as decisions are confirmed, incorporating every returned Domain Model Delta without reduction.
+3. Resolve it, zooming into additional permanent sources when needed and invoking the skills named in the Map's `## Notes`. If in doubt, run a [Grilling](#ticket-types) conversation in the current session with the accepted Decision Context file path unchanged. Maintain the ticket's single complete `## Resolution draft` as decisions are confirmed, incorporating every returned Domain Model Delta without reduction.
 4. Record the Resolution. Apply the [succession procedure](references/bundled/federated-workflow/ARTIFACT-MODEL.md#record-a-succession) through the configured binding while finalizing the active ticket's Workflow-Identity-owned draft, closing the ticket, and updating the Map index. Then start reconciliation for the accepted Resolution. Do not publish a competing summary Resolution.
 5. Add newly surfaced tickets with create-then-wire. Graduate fog the answer has made specifiable, clearing each graduated patch from **Not yet specified** so it lives only as its new ticket. If the answer reveals a ticket sits beyond the destination, **rule it out of scope** rather than resolving it on the route.
 6. Complete [reconciliation](references/bundled/federated-workflow/ARTIFACT-MODEL.md#reconcile-affected-work) for every affected context before ending the session.

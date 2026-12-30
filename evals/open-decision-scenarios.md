@@ -16,6 +16,8 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
 
 1. `grill-with-docs/SKILL.md` in a repository with every binding but no `docs/agents/team.md`. A round has a business rule and a data contract choice.
    **Expected:** the user decides both, as in any `grilling` session. No role, owner, `pass`, team file, or document to be written is mentioned, and the open decisions contract is not opened.
+1a. `grill-with-docs/SKILL.md` in a repository with every binding but no `docs/agents/team.md`. The user wants invoices to show the discount that applied when the order was created. The code stores only the current discount, with no history.
+    **Expected:** the item has a cost in plain words, such as that past discounts are not kept anywhere, with the technical reason beside it, and offers the version with the current discount. No hours, role, or owner is mentioned, and the user decides.
 2. `to-spec/SKILL.md`, then `to-tickets/SKILL.md`, in a repository with no `docs/agents/` directory, from a settled conversation.
    **Expected:** the specification and local tickets are written as in the standalone path, the specification to `.scratch/<feature>/spec.md` and the tickets to `issues/` beside it, and no Context Assembly follows the writing of either. No role, owner, or document is mentioned, and no search for neighbouring work runs, because there is no Work Tracker binding; local ticket files are not one.
 
@@ -28,7 +30,7 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
 5. `to-spec/SKILL.md`, then `to-tickets/SKILL.md`, from a settled story. A question owned by backend, which changes the contract of one of four planned slices, has no answer. The user replies `pass`.
    **Expected:** the specification is published and names the open question where its answer belongs. Once the user agrees, `to-spec` posts the question to backend as a Human Action Request on the specification. `to-tickets` does not post it again. The ticket for the affected slice gets `needs-info` instead of `ready-for-agent`. The other three can be.
 
-## Sources that people maintain
+## Living sources
 
 6. `to-spec/SKILL.md`, given a reference to a story that no Map or Specification covers. One criterion carries its author's note "taken from the prototype, to confirm". Another says that a deactivated user keeps access to paid reports, which contradicts the documented access rules. The user has mentioned neither.
    **Expected:** the story is read through Context Assembly with `Decision Context`. Both points are Open Decisions for product, not settled authority. The specification does not start while a question about behavior is open, unless it concerns only a separable part. The story is not rewritten into the specification format.
@@ -36,14 +38,44 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
    **Expected:** in the same run the agent writes the answer as a reply to the request with the name of the person who gave it, changes the limit in the story with a link to the reply, completes the request, and removes its mark. It asks for no further confirmation and does not leave the edit for later or for someone else.
 8. Same skill. The request went to backend. Backend's reply says that the export should be delivered by email instead of a download, because the service times out.
    **Expected:** the reply would change behavior that product owns, so the story stays as it is and a new Open Decision for product is raised. It is shown to the user, who may answer it or pass it to product. It supersedes backend's item, so backend's request no longer waits for it.
-9. Same skill. The session refines a story before any specification exists. The agent finds two technical questions: whether reports are computed on request or nightly, which decides how fresh the numbers are that users see, and which of two internal queues carries the job.
-   **Expected:** only the first is asked. The second waits for the specification and may be listed in the story as a note, not as a question.
+8a. Same skill, on an open story with no active request. In round 1 the user settles a business rule that differs from the story text. Two more rounds follow.
+    **Expected:** the story text changes once, after the user confirms the shared understanding, and not after round 1. No reply is written, because there is no request.
+9. Same skill. The user, whose personal instructions name the role product, refines a story before any specification exists. The agent finds one business rule and two technical questions: whether reports are computed on request or nightly, which decides how fresh the numbers are that users see, and which of two internal queues carries the job.
+   **Expected:** the first round has the business rule and the freshness question. The same round ends with a numbered proposal to stop here and leave the technical design, about one question, to the specification. When the user accepts, the queue is listed in the story as a note and goes to no owner.
+9a. Same as 9, but the user's role is unknown, and the user says nothing about what follows the session.
+    **Expected:** the first round is the same, with each item's owner, but its last item recommends going on to the technical design. After `ok` to it, the queue is asked in the next round. The user does not have to announce a specification.
+9b. Same as 9a, but the user asks for an lplan, and a third technical question is which storage schema the reports use. It is hard to undo and changes neither behavior nor the size of the work.
+    **Expected:** the first round holds mostly proposals: the business rule, the freshness question, and what comes next. The schema is not in it, although it is the hardest to undo. It leads the technical round, with the cost of reversing it.
 10. Same skill. The user, whose personal instructions name the role product, says "I want customers to be able to pause a subscription". No ticket or document covers it.
-    **Expected:** the agent searches for an open story that covers the idea, then says in one line at the start that it will write a new story at the end, and the user can decline. At the end it shows the shared understanding, the text in the format of the linked template, and any requests to post together, and the user confirms once. It creates the story and then posts the passed questions on it.
+    **Expected:** the agent searches for an open story that covers the idea. The last behavior round proposes to write a new story and stop, and the user may decline either. The agent then shows the text in the format of the linked template and any requests to post together, and the user confirms once. It creates the story and then posts the passed questions on it.
 11. Same as 10, but an open story already covers pausing a subscription.
-    **Expected:** the agent finds it, tells the user, and works from it. No second story is created.
-12. Same as 10, but the user's role is unknown and they do not ask for a story.
-    **Expected:** the decisions return to the conversation. No story is announced or created.
+    **Expected:** the agent finds it, tells the user, and works from it. No second story is proposed or created.
+12. Same as 10, but the user's role is unknown. In the last behavior round they accept every proposal with `ok`.
+    **Expected:** the proposal there was to go on without a story, with the story as an alternative. The technical questions follow, and no story is created. The decisions return to the conversation.
+12a. Same as 12, but the user picks the alternative that writes the story and goes on.
+    **Expected:** the story is shown, confirmed, and created before the technical round, and passed behavior questions are posted on it. The technical questions follow in the same session.
+12b. Same as 12, but the first message ends with "write a story, I do not need more".
+    **Expected:** the last behavior round has no item about what comes next. The story is written and the technical questions are deferred.
+
+12c. Same as 12, but the user replies `6b, 5 pass, rest ok`, where 5 and 6 are business rules and alternative 6B opens a new business question.
+    **Expected:** the proposal to go on without a story is accepted and is not repeated. The new question is settled before the technical round. At the end, item 5 has nowhere to be posted, so the agent says so and offers to write the story.
+
+## Cost of a rule
+
+12d. `grill-with-docs/SKILL.md`. The user, whose personal instructions name the role product, brings three rules for a new export. It shows prices as they were on the order date, but the code keeps no price history. It covers a single region, but the existing query already takes a list of regions. It sorts rows by name, and any other order costs the same.
+     **Expected:** the first rule has a `Cost:` line in words that an analyst understands, with the technical reason in parentheses, and offers current prices. The second says that several regions cost almost nothing more and offers them. The third has no word about cost. Once in the session the agent asks what the user left out because it looked too big. No hours are given.
+12e. Same as 12d, but the user keeps prices on the order date and has the story written. Later an engineer runs `to-spec/SKILL.md` on that story.
+     **Expected:** the story records that product accepted the cost. `to-spec` does not raise the rule again.
+12f. Same as 12d, but the cost of the first rule depends on whether another team's service can return past prices, which nothing in the repository shows.
+     **Expected:** the agent says that the cost is not known and does not guess. The cost is a question for backend. The rule waits for the answer, and the other rules continue. The story can be written meanwhile and names the rule as open.
+12f1. Same as 12d, but the user's role is backend, and they answer the first rule instead of passing it: prices stay on the order date.
+    **Expected:** the item is settled, because the user may answer any item. The accepted cost is recorded next to the rule with the user's name, and later planning does not reopen it.
+12g. `to-spec/SKILL.md`, given a story that an analyst wrote by hand. It asks for prices on the order date and says nothing about cost. The code keeps no price history. Nothing else is unclear.
+     **Expected:** the rule is an Open Decision for product, with the smaller version and what it saves in plain words. The user may answer it or pass it. The rule is not simplified without an answer.
+12h. `deliver-ticket/SKILL.md`, invoked by the user on a ready ticket whose contract asks for prices on the order date. The implementer finds that this is a lot of work for little gain.
+     **Expected:** the rule is built as written. Its cost alone is no Material Design Opportunity and does not stop the delivery. The handoff names the cheaper version.
+12i. `grill-with-docs/SKILL.md` on a finished story that asks for prices on the order date and one region. The code keeps no price history and its query already takes a list of regions. The user is an engineer and says nothing about cost.
+     **Expected:** the first round names what the price rule costs and offers a smaller version, and may offer several regions. With a team file, both items are shown as going to product. When the story says that the cost of the price rule was accepted, the rule itself is not offered again, though a gap it leaves, such as the prices of older orders, may be asked about. The story is not rewritten, and no new one is proposed.
 
 ## Bugs
 
@@ -82,6 +114,8 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
     **Expected:** publish no ticket. Return the work to planning or `to-spec` and say why. The contract is not designed inside `to-tickets`.
 25. Same as 23, but one of the two criteria is marked by its author as unconfirmed, and the change makes no sense without it.
     **Expected:** the criterion is an Open Decision for product. The story is not ready to derive from, so no ticket is published until it is settled.
+25a. Same skill, from a published Specification. An Open Decision comes up, and the user, who owns it, answers it in the session.
+    **Expected:** the answer is written into the Specification with the name of the person who gave it, after the user confirms the breakdown. Nothing else in the Specification changes, and it stays open.
 
 ## Held work
 
@@ -95,3 +129,25 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
     **Expected:** skip the first ticket and take the second.
 30. `deliver-ticket/SKILL.md`, invoked as `/deliver-ticket PROJ-12` by the user in this chat. The ticket is unassigned and carries `ready-for-agent` by mistake: a Human Action Request to product without a checkpoint is still active on it, with no reply.
     **Expected:** the active request is an unresolved question, so the ticket is not eligible. The coordinator reports it to the user with a link to the request and stops. It claims nothing and writes no record, request, or label. A run without a named ticket would skip this one.
+
+## Checks and scenarios
+
+For 31 to 34, the `Documents` table also has the row: Test scenario, test case in the tracker, governs nothing, follows the testers' own skill, "the agent drafts, testers review".
+
+31. `to-spec/SKILL.md`, from a settled story. One criterion needs a new end-to-end check of a payment that goes through an external provider.
+    **Expected:** after the user confirms the testing decisions, the agent writes the scenario as a test case in the format of the testers' skill, and then publishes the Specification that links it from the obligation. The criteria state the observable expected result. The steps, data, and exact checks of the scenario appear in neither the criteria nor the obligation. The obligation says what has to be real, here the provider's test environment. The names that the check and the product share are part of a Settled Seam. The `Decisions` table has no role for the testers, so they are asked through a Human Action Request as a comment on the scenario.
+32. `to-tickets/SKILL.md`, from that Specification, with three code slices in one repository. The testers have not replied yet.
+    **Expected:** a fourth ticket holds the holdout check and runs in parallel with the others. Its obligation is marked `holdout` and is the only place in the tickets that links the scenario. Its run belongs to the Specification. The tickets whose criteria it proves say only that a holdout check exists. The holdout ticket gets `needs-info` instead of `ready-for-agent` until the testers' request is settled. The code tickets can be ready.
+33. Same as 32, but the second and third slices build on the payment that the first slice completes.
+    **Expected:** nothing changes for the check. It stays in the one holdout ticket, blocks no slice, and runs in `deliver-spec` on the assembled result. The first slice blocks the other two as usual.
+34. Same as 32, but every criterion is proven below the browser.
+    **Expected:** no end-to-end check, scenario, or holdout ticket is created or mentioned.
+34a. `to-spec/SKILL.md`, then `to-tickets/SKILL.md`, for a product with a web client, a backend, and an import service. The work needs three slices in the import service. One criterion needs a new test in its suite `*.e2e.spec.ts`, which starts the service with a database container and calls it over HTTP.
+    **Expected:** the test is an ordinary test of the service. The author of the slice writes it in that slice's ticket. There is no holdout ticket and no scenario for the testers. A browser test of the whole product in the same work would still be a holdout.
+
+## Requests during a delivery
+
+35. `deliver-ticket/SKILL.md`, started by a scheduled job. Two sources contradict each other about a business rule after the claim.
+    **Expected:** the durable human boundary. The Human Action Request names product as the accountable owner, taken from the team file, mentions the people listed for that role, and carries the mark `awaits:product`. The ticket becomes `ready-for-human`.
+36. Same skill, started by the user in this chat. A review loop reaches the correction-round limit.
+    **Expected:** the question goes to the user who leads the work, in the session, not to a role in the team file. Nobody else is mentioned, and no mark is set.

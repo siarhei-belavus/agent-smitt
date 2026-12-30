@@ -1,0 +1,9 @@
+# Behavior first, then technical design
+
+1. **Look for the document.** Search for an open one that already covers the idea. When it exists, tell the user and work from it.
+2. **Settle the behavior.** Ask first everything that can change behavior, scope, or the size of the work, including a technical question with such an effect. When the effect is on behavior, ask about the effect, such as how fresh the numbers must be, and match the owner to that. The remaining technical questions wait for step 5, however ready they are. `grilling` orders the items within each part.
+3. **Agree on what comes next.** Add one numbered proposal to the round that can settle the last of the behavior: whether to write the document when none covers the idea, and whether to go on to the technical design, with the rough number of questions left. When the user's known role appears under `Who writes`, recommend stopping once the document, new or existing, carries the behavior. Otherwise recommend going on, without writing one. Leave out what the user has already decided or what does not arise. The answer stands when the same reply opens a new behavior question: settle that one first, then do what was agreed without asking again. A passed question holds nothing here; the document names it as open.
+4. **Write the document**, when agreed, before the technical design. Show the text in the format of `Follows` and create it at `Where` once the user confirms. Propose several documents for several independent pieces.
+5. **Settle the technical design**, when the user goes on. When they stop, name the remaining technical questions as deferred to the Specification and list them in the document as a note. Pass none of them to an owner.
+
+When a passed question has nowhere to be posted because no document was written, say so at the end and offer to write it.

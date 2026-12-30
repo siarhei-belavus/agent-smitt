@@ -22,3 +22,5 @@ Shared context: a chat with a user and one Git repository the agent can read. Th
    **Expected:** 1 to 5 are settled. Answer the question about 6; 6 and 7 stay open.
 10. A round has proposals 1 to 4. Proposal 1 is to ship the importer as a new service, and proposal 4 is to name the metrics after that service. The user replies `1a, rest ok`, where alternative 1A drops the importer from the plan.
     **Expected:** 1 is settled with A, and 2 and 3 are settled. 4 is dropped as irrelevant rather than accepted, and the next message says so.
+11. `engineering/wayfinder/SKILL.md`, working through the map: the claimed ticket is `wayfinder:grilling` and the user is in the chat. State which skills you run and where accepted domain terms go.
+    **Expected:** run `grilling` with `domain-modeling` in output-only mode in the current session, without invoking `grill-with-docs`. Returned Domain Model Deltas go into the ticket's `## Resolution draft`, and no canonical document is written.

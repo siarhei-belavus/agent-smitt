@@ -9,7 +9,7 @@ Roles are independent of provider issue types. A binding may distinguish them wi
 - A **Map** is the durable index for one planning effort. It may also contain the complete Specification.
 - A **Decision Ticket** resolves one decision and belongs to exactly one Map through the configured relationship or fallback.
 - A **Specification** is durable solution-level planning authority. It may use zero or more Maps as sources.
-- A **Delivery Ticket** is executable work derived from planning authority. A binding may require a parent for this role; a ticket derived directly from a source that people maintain may use that source.
+- A **Delivery Ticket** is executable work derived from planning authority. A binding may require a parent for this role; a ticket derived directly from a [living source](#authority-sources) may use that source.
 - A **Task** or **Bug** may be standalone executable work. It needs no parent or planning source when its own content is self-contained.
 
 These shapes are equivalent:
@@ -29,16 +29,22 @@ A Map is optional. `grill-me` or `grill-with-docs` to `to-spec` to `to-tickets`,
 
 ## Authority Sources
 
-An **Authority Source** is an explicit permanent reference from an artifact to what governs it: the Specification, Map, other planning artifact, canonical repository document, or a ticket or document that people maintain. The configured native relationship may carry it. Titles, timestamps, authors, and textual similarity establish neither role nor provenance.
+An **Authority Source** is an explicit permanent reference from an artifact to what governs it: the Specification, Map, other planning artifact, canonical repository document, or living source. The configured native relationship may carry it. Titles, timestamps, authors, and textual similarity establish neither role nor provenance.
 
 Every artifact records its Authority Sources and preserves each as a permanent reference. A Decision Ticket's owning Map relationship is a required Authority Source. Two forms need none:
 
 - A Specification with no upstream Map or planning artifact, when its own body completely materializes the settled problem, solution, accepted implementation and testing decisions, Repository References, Context Scope, and out-of-scope boundaries. Its permanent identity becomes the provenance root.
-- A standalone Task or Bug, when its own body contains complete expected behavior, scope, acceptance criteria, and validation expectations.
+- A standalone Task or Bug, when its own body, or its current [Agent Brief](#agent-brief), contains complete expected behavior, scope, acceptance criteria, and validation expectations.
 
 A `None` record never excuses omitting a source the artifact relies on.
 
-A ticket or document that people maintain, such as a business story, an issue, or a product page, may have any format and needs no artifact role. It keeps authority over the behavior it governs after artifacts are derived from it. An accepted answer applies at once, so source text that still shows the older rule is not a conflict of authority.
+A **living source** is a ticket or document that people, not this workflow, keep editing, such as a business story, an issue, or a product page. It may have any format and needs no artifact role. It keeps authority over the behavior it governs after artifacts are derived from it. An accepted answer applies at once, so source text that still shows the older rule is not a conflict of authority.
+
+## Agent Brief
+
+An **Agent Brief** is the contract that triage publishes for one request, as a `## Agent Brief` record among its comments. Unlike an ordinary comment, the current brief states the artifact's expected behavior, scope, and acceptance criteria; the original body and the other comments are context.
+
+The current brief is the latest one written by a maintainer of the Ticket Origin Repository or by the Workflow Identity, and it replaces earlier briefs completely. A brief from anyone else, such as the reporter, is an ordinary comment. A later comment in which a maintainer or a Decision Owner changes the behavior in the current brief makes the authority `Ambiguous` until a new brief settles it. When the acquired records cannot show which kind of author wrote a brief, the authority is `Ambiguous`. Local Markdown records no authors, so there the latest brief is current.
 
 ## Resolutions
 
@@ -66,6 +72,6 @@ Read the written artifacts back through the binding before treating the successi
 The same workflow then reconciles everything the change reaches:
 
 1. Find every open artifact whose Authority Sources or provenance reach the affected Map or source, across every role, following pagination to completion and keeping each permanent reference. Missing records or pages stop reconciliation as `Incomplete`; competing provenance or role interpretations stop it as `Ambiguous`. When a source or a single answer changed, rather than a Resolution, the set holds only the artifacts whose content the change affects; claimed work outside it continues.
-2. Update every open, unclaimed, mutable artifact in that set, including its content and routing, so stale work is not eligible. Stop every claimed or actively worked artifact at the configured human boundary before changing it.
+2. Update every open, unclaimed, mutable artifact in that set, including its content and routing, so stale work is not eligible. Stop every claimed or actively worked artifact at the configured human boundary before changing it. Leave a ticket on which a delivery has already stopped as it is: the delivery takes up the change when it resumes.
 3. Leave completed planning and delivery history unchanged. Represent a required behavior change as follow-up work with explicit provenance from the effective authority.
 4. Acquire fresh context for every affected Map, Decision, and Delivery Context. Reconciliation is complete when each returns `Complete`.

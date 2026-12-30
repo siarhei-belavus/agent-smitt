@@ -33,7 +33,7 @@ Setup researches existing code, documentation, provider capabilities, and config
 | `docs/agents/triage-labels.md` | Mapping of workflow roles such as `ready-for-agent` to provider labels. Only Ticket Origins own this binding. |
 | `docs/agents/document-host-<id>.md` | How to locate, read, and write documents on one Document Host, and what acquisition attaches. Only Ticket Origins whose project keeps documents outside Git own one. |
 | `docs/agents/domain.md` | Routes domain sources, architecture decisions, and the product specification, or records that none exists. Contains the federation binding when applicable. |
-| `docs/agents/team.md` | Optional, and useful when people other than you decide questions or maintain the documents you start from. Names who decides what and which documents people read or write. |
+| `docs/agents/team.md` | Optional, and useful when people other than you decide questions or maintain the documents you start from. Names who decides what and which documents people read or write. Setup asks about both and writes the file only when there is something to record. |
 | `AGENTS.md` or `CLAUDE.md` | Points the agent to the bindings that this repository owns. |
 
 For a federation, one Home repository owns the Federated Context Map and federation-wide architecture decisions. Each context has exactly one owner. Other repositories can participate in that context without copying its glossary. Members and Home record the same portable Home identity. Local checkout paths stay out of durable configuration.
@@ -59,6 +59,10 @@ Both this skill and `grill-me` work in numbered rounds. The agent proposes an an
 
 When the Ticket Origin Repository has a [team file](../skills/engineering/federated-workflow/OPEN-DECISIONS.md#the-team-file), each question also has an owner. You can answer any question yourself, or reply `3 pass` to send item 3 to its owner. If your personal agent instructions name your role, questions for other roles take one line and are passed by default. The agent shows you the messages before posting them, continues with work that does not depend on the answers, and picks the answers up on the next run. The same applies in `triage`, `to-spec`, `to-tickets`, and `wayfinder`.
 
+When the team file also lists a document that governs behavior, such as a story, `grill-with-docs` settles the behavior first. Its last behavior round has one more item: whether to write the story, and whether to go on to the technical design or stop there. You do not have to say at the start what the session is for.
+
+The agent also checks each rule against the code. When a slightly simpler rule would save a lot of work, or a broader one would cost almost nothing, the item says so and offers that version. You still choose.
+
 Use `grill-me` for a plan without a codebase. If a question needs runnable evidence, use `prototype`. When the prototype needs a separate conversation or repository, use `handoff` to carry the question out and the findings back.
 
 Keep refinement, specification, and ticket breakdown in one conversation so each stage can use the accepted reasoning. Automatic context compaction continues that conversation. It does not require a handoff.
@@ -74,7 +78,7 @@ Use to-spec to turn the accepted invitation design into a specification.
 Include every affected repository and the verification decisions we agreed on.
 ```
 
-You can also start from a ticket or document that people maintain, such as a business story, once no question about its behavior, scope, or size remains open. A question about a separable part does not hold back the rest. The specification restates the source's acceptance criteria and names it as an authority source; the source itself keeps its format.
+You can also start from a ticket or document that people maintain, such as a business story, once no question about its behavior, scope, or size remains open. A question about a separable part does not hold back the rest. The specification restates the source's acceptance criteria and names it as an authority source; the source itself keeps its format. If people change the source later, the delivery notices it. You are asked only when it is unclear whether behavior changed, when code for the changed behavior already exists, or when the change adds a repository or a ticket.
 
 ```text
 Use to-spec to prepare a specification from <story reference>.
@@ -97,7 +101,9 @@ Show the proposed slices and blocking relationships before publishing.
 
 Each ticket delivers a narrow, complete behavior. Prefer a slice that crosses the necessary layers and can be demonstrated independently. One ticket may change several repositories.
 
-The ticket carries its relevant source decisions and acceptance criteria, repository references, writable scope, context scope, cross-repository seams, and blockers. It narrows settled authority without inventing another architecture or test strategy. You review the granularity and dependencies before publication. With a Work Tracker binding, preparation also looks for open tickets and unmerged branches that change the same behavior or code, and an unanswered question holds back only the tickets its answer could change.
+The ticket carries its relevant source decisions and acceptance criteria, repository references, writable scope, context scope, cross-repository seams, and blockers. It narrows settled authority without inventing another architecture or test strategy. You review the granularity and dependencies before publication. With a Work Tracker binding, preparation also looks for open tickets and unmerged branches that change the same behavior or code, and an unanswered question holds back only the tickets its answer could change. A single ticket has no split to approve, so it is published without that question.
+
+When the work has several tickets under a specification, a new or changed end-to-end check gets a separate ticket. When the work is one ticket whose check lives in a repository of its own, the check is a separate delivery in that ticket. Both are [holdout checks](../skills/engineering/federated-workflow/HOLDOUT-CHECK.md): their author works from the scenario without the product code, and the author of the product code is told that the check exists but not to open it. In other work the code author writes such a check. If you want a holdout there, prepare a specification first.
 
 A small change can skip the specification. Give `to-tickets` a reference to a story or issue whose behavior is settled, and it prepares one complete ticket from it. Work that needs several tickets or an open technical decision goes back to planning or `to-spec`.
 
@@ -119,7 +125,7 @@ The runtime must support ticket coordinators that can delegate their own impleme
 
 After each ticket meets its own completion criteria, the coordinator follows the bundled closeout procedure for that ticket. Confirmed closure releases its dependents before final specification merge. Required acceptance or deployment evidence still applies. Shared specification branches and worktrees survive ticket cleanup.
 
-When the agreed tickets are complete, `deliver-spec` verifies the assembled result in cost order (cheap automated checks, independent review in Both mode, expensive automated checks, then human manual checks last) and publishes one final proposal per changed repository to its recorded final target. When the Specification updates a product specification on a Document Host, the final handoff also writes that update as planned content, for review beside the proposals. You review and merge those proposals. The Specification stays open for explicit closeout.
+When the agreed tickets are complete, `deliver-spec` verifies the assembled result in cost order (cheap automated checks, independent review in Both mode, expensive automated checks including the holdout checks, then human manual checks last) and publishes one final proposal per changed repository to its recorded final target. When the Specification updates a product specification on a Document Host, the final handoff also writes that update as planned content, for review beside the proposals. You review and merge those proposals. The Specification stays open for explicit closeout.
 
 Resume with the same specification reference for interruptions or final-review feedback. Overall checkpoints live on the Specification; ticket recovery stays in ticket checkpoints. Work that changes no delivered code runs directly without opening a correction batch. In-scope corrections run in a batch, sized by blast radius: small localized changes are applied directly by the coordinator, regular corrections run through Standalone `implement` with a fresh Standards-only review per correction, and requests that introduce new scope are offered as a new ticket rather than forced in-branch; after a change, make sure whatever the human is inspecting reflects it before handing back. Corrections and amendments write nothing to a Document Host. Closing the batch runs ordered validation, Spec review of the batch, and Standards review for not-yet-reviewed commits, then updates the open proposals and refreshes the planned content. Changes to requirements, writable repositories, or active execution choices require reconciliation. If an affected final proposal already merged, agree on a follow-up proposal while preserving its historical result.
 

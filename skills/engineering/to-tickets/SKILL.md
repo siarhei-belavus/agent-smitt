@@ -21,7 +21,7 @@ Work from accepted authority already in the conversation, a supplied reference, 
 
 For a Work Tracker Specification, including a Map that is also the Specification, invoke the shared Context Assembly contract with the Ticket Origin Repository, `Decision Context`, and the Specification's permanent reference. For a local spec path, invoke the same shared contract with the repository, `Decision Context`, and its permanent Local Markdown reference. Accept only `Complete` and retain the returned file path unchanged. Use accepted planning Resolutions, Domain Model Deltas, and architecture decisions as authority rather than background summaries. Do not repeat provider reads. Return conflicts between conversation and durable authority to clarification instead of choosing one.
 
-For a small change, the reference may be a ticket or document that people maintain, such as a business story, on the Work Tracker or a Document Host. Load it the same way, with its own permanent reference, and publish nothing until it is ready under [source authority](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#source-authority). On its own it is a source for exactly one ticket, with the proposals the [composition invariants](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#composition-invariants) allow shown in step 4. When the work needs several tickets or a technical decision that nobody has settled, publish nothing and return it to planning or `to-spec`.
+For a small change, the reference may be a [living source](references/bundled/federated-workflow/ARTIFACT-MODEL.md#authority-sources), such as a business story, on the Work Tracker or a Document Host. Load it the same way, with its own permanent reference, and publish nothing until it is ready under [source authority](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#source-authority). On its own it is a source for exactly one ticket, with the proposals the [composition invariants](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#composition-invariants) allow shown in step 4. When the work needs several tickets or a technical decision that nobody has settled, publish nothing and return it to planning or `to-spec`.
 
 Context gathering is complete when every selected source is accepted authority and every requested Context Assembly gate has passed.
 
@@ -53,15 +53,19 @@ For each proposed slice, derive the complete executable contract from its source
 - narrow Context Scope without reducing any relevant Domain Model Delta; and
 - copy every created, changed, or materially relied-on cross-repository Settled Seam from Testing Decisions.
 
-Run the loaded Source authority and Composition invariants, including the neighbouring work search when `docs/agents/issue-tracker.md` exists, as a preflight. If either fails on anything but a step 1 proposal for a ticket made directly from a source that people maintain, return to clarification or planning instead of publishing the ticket.
+Run the loaded Source authority and Composition invariants, including the neighbouring work search when `docs/agents/issue-tracker.md` exists, as a preflight. If either fails on anything but a step 1 proposal for a ticket made directly from a living source, return to clarification or planning instead of publishing the ticket.
 
 Classify each proposed artifact through the confirmed provider mapping and validate it under the shared source-authority and composition contracts. Do not invent planning authority or relationships to make direct settled authority publishable.
 
 **Wide refactors are the exception to vertical slicing.** A **wide refactor** is one mechanical change — rename a column, retype a shared symbol — whose **blast radius** fans across the whole codebase, so no independently green vertical slice can contain it. Sequence the migration as a coordinated cutover: divide mechanical work into batches sized by blast radius (per package, per directory) on an integration branch, then block one final integrate-and-verify ticket on every batch. Individual batches may be temporarily red; the final ticket establishes the single new form and restores green CI. Carry an old and new form together only when the source specification explicitly records approved external compatibility and its removal condition.
 
+**A holdout check gets its own author.** When the composition invariants make an end-to-end check a holdout, several tickets get a separate ticket for the check, even when it covers one slice, and that ticket blocks no slice. One ticket gets a Repository Scope entry for the check. Another ticket whose criteria the check proves says only that it exists.
+
 ### 4. Quiz the user
 
-Present the proposed breakdown as a numbered list. For each ticket, show:
+One ticket has no split to confirm: ask only about the proposals step 1 allows, or publish it.
+
+For several tickets, present the proposed breakdown as a numbered list. For each ticket, show:
 
 - **Title**: short descriptive name
 - **Blocked by**: which other tickets or open questions (if any) must be settled first
@@ -80,10 +84,10 @@ Iterate until the user approves the breakdown.
 
 Publish the approved tickets in dependency order, with `needs-info` instead of `ready-for-agent` on a ticket that an open question holds:
 
-- **Local Markdown** → write one file per ticket, numbered from `01` in dependency order (blockers first). Put the files where the repository already keeps its tickets, following its naming, or else under `.scratch/<feature-slug>/issues/<NN>-<slug>.md`, and tell the user the path. Prepend `# <NN> — <Ticket title>` to the body. Its Blocked by section names the numbers/titles it depends on. Add `**Status:** ready-for-agent` once every file is written: the files you wrote are the artifact and passed the preflight, so they need no separate read-back. `deliver-ticket` acquires Delivery Context when it runs.
+- **Local Markdown** → write one file per ticket, numbered from `01` in dependency order (blockers first). Put the files where the repository already keeps its tickets, following its naming, or else under `.scratch/<feature-slug>/issues/<NN>-<slug>.md`, and tell the user the path. Prepend `# <NN> — <Ticket title>` to the body. Its Blocked by section names the numbers/titles it depends on. Add the `**Status:**` line once every file is written: the files you wrote are the artifact and passed the preflight, so they need no separate read-back. `deliver-ticket` acquires Delivery Context when it runs.
 - **Configured Work Tracker** → publish one mapped artifact per ticket in dependency order so blocking edges can reference durable identifiers. Use the configured native relationships and documented fallbacks. Invoke fresh shared Context Assembly with the Ticket Origin Repository, `Delivery Context`, and each exact permanent artifact reference. Apply the mapped `ready-for-agent` Routing Label only when the returned file says `Complete`.
 
-Leave the parent issue open and unmodified.
+Leave the parent issue open, and change it only to record an answer.
 
 <ticket-body-template>
 
@@ -93,7 +97,7 @@ Leave the parent issue open and unmodified.
 
 ## Authority Sources
 
-<permanent references to every governing Specification, Map, planning artifact, canonical source, or ticket or document that people maintain, or `None — this standalone Task or Bug is self-contained`>
+<permanent references to every governing Specification, Map, planning artifact, canonical source, or living source, or `None — this standalone Task or Bug is self-contained`>
 
 ## What to build
 

@@ -55,6 +55,8 @@ The repository also keeps a dependency-free Python installer for contributors wh
 
 It links skills into `~/.agents/skills`, the Codex default, along with the shared workflow contract directory. For Claude Code, pass `--target "$HOME/.claude/skills"`. Edits in the checkout are immediately visible through these links. It is idempotent and refuses to replace an unrelated existing path. Use `--target /path/to/skills` for an isolated installation. Inspect existing entries before switching installation methods over the same destination.
 
+On Windows, run it in Git Bash and keep the checkout on a local disk. Where Windows refuses symbolic links, the installer makes directory junctions, which need neither Developer Mode nor administrator rights.
+
 ## Prepare your agent
 
 Installing instructions does not configure a project or grant provider access. Planning and delivery need:
@@ -78,4 +80,4 @@ git -C agent-smitt checkout "$SKILLS_REF"
 agent-smitt/bin/install-codex-skills --target "$HOME/.agents/skills"
 ```
 
-Set `SKILLS_REF` to the revision you reviewed. Python 3.10 or later is required for the local installer and repository checks.
+Set `SKILLS_REF` to the revision you reviewed. Python 3.10 or later is required for the local installer and repository checks. Both start it as `python3`. On Windows, the [Python install manager](https://docs.python.org/3/using/windows.html) provides that command. The older python.org installer provides only `python` and `py`, and then `python3` may start a Windows stand-in that points to the Microsoft Store.

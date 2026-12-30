@@ -4,7 +4,7 @@ The delivery stops here when it needs something only a human can supply: planned
 
 - An **Environment Preparation Blocker** is a preparation failure that still needs human action after bounded recovery without destructive repair.
 - A **Specification Contradiction** is conflicting or missing authority that execution cannot resolve, including a Material contradiction returned by an Implementation Agent.
-- A **Material Design Opportunity** is an evidence-backed alternative that would reopen a settled decision. Record the settled decision and the choice the human must make.
+- A **Material Design Opportunity** is an evidence-backed alternative that would reopen a settled decision. Record the settled decision and the choice the human must make. The cost of a behavior rule is not one by itself: build the rule as written and name a much cheaper version in the handoff.
 - A **Non-converging Review** is a correction loop that reached the [correction-round limit](references/bundled/federated-workflow/EVIDENCE.md#correction-rounds). Record the open findings or failures, the attempted fixes, both positions, and your recommendation.
 
 Automatic merge permission never waives this boundary or a planned manual check.
@@ -17,7 +17,7 @@ When a human is reachable, ask there before ending the attempt: state the obstac
 
 If the session ends before the answer arrives and no durable response was posted, the resumed activation re-asks the question (reusing the active request) when a human is reachable, or takes the durable boundary below when nobody is reachable. The answer to the re-asked question is the single Human Response that completes the request and unblocks continuation.
 
-Use the durable boundary below when nobody is reachable, when the human asks to pause, or when the session will end before the answer arrives. Before writing a checkpoint or request, read [lifecycle records](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md).
+Use the durable boundary below when nobody is reachable, when the human asks to pause or passes the question to its owner, or when the session will end before the answer arrives. Before writing a checkpoint or request, read [lifecycle records](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md).
 
 ## Settle delegated work
 

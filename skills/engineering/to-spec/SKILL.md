@@ -4,7 +4,7 @@ description: Synthesize accepted planning authority into a Work Tracker specific
 disable-model-invocation: true
 ---
 
-Synthesize a specification from accepted planning authority and codebase understanding. Planning authority may be the current conversation, a supplied Wayfinder map, a ticket or document that people maintain, or a combination. Do not interview the user; use only what the selected sources establish.
+Synthesize a specification from accepted planning authority and codebase understanding. Planning authority may be the current conversation, a supplied Wayfinder map, a [living source](references/bundled/federated-workflow/ARTIFACT-MODEL.md#authority-sources) such as a business story, or a combination. Do not interview the user; use only what the selected sources establish.
 
 Read [planning artifact contracts](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md) before producing the specification. Wherever a step invokes Context Assembly, run it through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md).
 Use the configured Work Tracker and Domain Orientation when their bindings exist; preserve standalone behavior when they do not.
@@ -17,19 +17,19 @@ When `docs/agents/team.md` exists, read [open decisions](references/bundled/fede
 
    - With no Work Tracker or Document Host reference, use the accepted decisions and Domain Model Deltas in the current conversation. This path needs no Wayfinder Map.
    - With a Wayfinder Map reference, invoke the shared Context Assembly contract with the Ticket Origin Repository, `Map Context`, and the Map's permanent reference. Accept only `Complete`. If the destination still has open decision tickets or material fog, return it to Wayfinder instead of guessing.
-   - With a Work Tracker or Document Host reference to a ticket or document that people maintain, such as a business story, invoke the shared contract with the Ticket Origin Repository, `Decision Context`, and its permanent reference. Accept only `Complete`, and start once the source is ready under [source authority](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#source-authority). The source keeps its own format; restate its criteria in this Specification.
+   - With a Work Tracker or Document Host reference to a living source, invoke the shared contract with the Ticket Origin Repository, `Decision Context`, and its permanent reference. Accept only `Complete`, and start once the source is ready under [source authority](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#source-authority). The source keeps its own format; restate its criteria in this Specification.
    - When revising or reviewing an existing Specification, invoke the shared contract with the Ticket Origin Repository, `Decision Context`, and that artifact's permanent reference. Accept only `Complete`.
    - When conversation and durable sources are both supplied, use the accepted Context Pack file unchanged as the baseline and add only explicitly accepted decisions from the current conversation. Do not repeat provider reads. Return contradictions to planning instead of choosing silently.
 
    Source selection is complete when every accepted conversation decision remains explicit in the session and every required Context Assembly gate has passed.
 
-2. Perform configured [Domain Orientation](references/bundled/federated-workflow/DOMAIN-ORIENTATION.md), then explore the referenced repositories only as needed to understand current state. Use the loaded effective planning language and applicable ADRs throughout.
+2. Perform configured [Domain Orientation](references/bundled/federated-workflow/DOMAIN-ORIENTATION.md), then explore the referenced repositories only as needed to understand current state and, with a team file, to see whether a behavior rule is past the knee of its cost-value curve. Use the loaded effective planning language and applicable ADRs throughout.
 
 3. Materialize the complete solution-level Repository References and exhaustive Context Scope established by discovery or planning. Use bounded source validation to resolve their pointers; do not begin new open-ended discovery. Return unresolved material questions to discovery or planning.
 
 4. Sketch out the complete set of seams at which you're going to test the feature. Existing seams should be preferred to new ones. Use the highest seam possible. If new seams are needed, propose them at the highest point you can. The fewer seams across the codebase, the better - the ideal number is one.
 
-When materially different caller-facing ownership, interface, seam, or contract choices remain possible, use the `codebase-design` skill before proposing the set. A seam fixes where acceptance is observed, not the tier of every test. For each seam, propose the smallest faithful repository-native test approach: name its high-tier proof (wiring plus a representative journey) and leave rules to the cheapest faithful seam per [Test surface](references/bundled/codebase-design/TEST-SURFACE.md#tiers-and-stand-ins). When a seam's module owns time (polls, retries, debounce, expiry), name the clock or scheduler seam its tests drive, per [Time](references/bundled/codebase-design/TEST-SURFACE.md#time). Name the nearest prior art as the source of conventions, not as the suite to grow. Verify removal of a superseded mechanism by review or static checks unless its absence is a current runtime invariant. Check with the user that the complete seam set and proposed approaches match their expectations; the confirmed records are settled.
+When materially different caller-facing ownership, interface, seam, or contract choices remain possible, use the `codebase-design` skill before proposing the set. A seam fixes where acceptance is observed, not the tier of every test. For each seam, propose the smallest faithful repository-native test approach: name its high-tier proof (wiring plus a representative journey) and leave rules to the cheapest faithful seam per [Test surface](references/bundled/codebase-design/TEST-SURFACE.md#tiers-and-stand-ins). When a seam's module owns time (polls, retries, debounce, expiry), name the clock or scheduler seam its tests drive, per [Time](references/bundled/codebase-design/TEST-SURFACE.md#time). Name the nearest prior art as the source of conventions, not as the suite to grow. Plan a new or changed end-to-end check under the holdout rule of the [composition invariants](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#composition-invariants). Verify removal of a superseded mechanism by review or static checks unless its absence is a current runtime invariant. Check with the user that the complete seam set and proposed approaches match their expectations; the confirmed records are settled.
 
 5. Record every confirmed repository-local and cross-repository Settled Seam only in Testing Decisions. Preserve full-fidelity Domain Model Deltas, architecture rationale, provenance, and canonical documentation obligations in Context Scope and the applicable decisions.
 
@@ -77,7 +77,7 @@ The complete confirmed solution-level set of Repository Reference records. Refer
 
 ## Authority Sources
 
-Permanent references to every governing Map, other planning artifact, or ticket or document that people maintain, or `None — direct accepted authority is fully materialized in this Specification`.
+Permanent references to every governing Map, other planning artifact, or living source, or `None — direct accepted authority is fully materialized in this Specification`.
 
 ## Context Scope
 
