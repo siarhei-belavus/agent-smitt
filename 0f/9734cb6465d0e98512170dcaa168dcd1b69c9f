@@ -1,0 +1,27 @@
+.gitattributes
+  s_23df1c134c0398::t_7b058fed05b3d3 2-5
+.github/workflows/validate.yml
+  s_23df1c134c0398::t_6a9c04291b69d1 22
+bin/install-codex-skills
+  s_23df1c134c0398::t_5a97f608cab22a 8,21-23,30-50,115,125,150-152
+docs/installation.md
+  s_23df1c134c0398::t_4144b4436153db 58-59,83
+tests/test_install_codex_skills.py
+  s_23df1c134c0398::t_80fe0228780d63 4-8,10-11,14,16,21-23,27-36,45,48,55,83-84,96,102-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0f9734cb6465d0e98512170dcaa168dcd1b69c9f",
+  "prompts": {},
+  "sessions": {
+    "s_23df1c134c0398": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_23df1c134c0398",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
