@@ -4,7 +4,8 @@ An **Open Decision** is a question whose answer changes what is built or verifie
 
 - a rule that looks wrong;
 - a criterion its author marked as proposed or unconfirmed;
-- two sources that contradict each other.
+- two sources that contradict each other;
+- while planning, a rule past the knee of its cost-value curve, where a little less behavior would save a lot of work, unless its owner has accepted the cost. Show the smaller version and what it saves, in the owner's words.
 
 A **Decision Owner** is the one role whose answer settles an Open Decision. A question that needs two owners is two questions.
 

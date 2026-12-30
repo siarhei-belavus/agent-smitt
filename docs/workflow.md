@@ -61,6 +61,8 @@ When the Ticket Origin Repository has a [team file](../skills/engineering/federa
 
 When the team file also lists a document that governs behavior, such as a story, `grill-with-docs` settles the behavior first. Its last behavior round has one more item: whether to write the story, and whether to go on to the technical design or stop there. You do not have to say at the start what the session is for.
 
+The agent also checks each rule against the code. When a slightly simpler rule would save a lot of work, or a broader one would cost almost nothing, the item says so and offers that version. You still choose.
+
 Use `grill-me` for a plan without a codebase. If a question needs runnable evidence, use `prototype`. When the prototype needs a separate conversation or repository, use `handoff` to carry the question out and the findings back.
 
 Keep refinement, specification, and ticket breakdown in one conversation so each stage can use the accepted reasoning. Automatic context compaction continues that conversation. It does not require a handoff.

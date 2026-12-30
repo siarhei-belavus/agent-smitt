@@ -16,6 +16,8 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
 
 1. `grill-with-docs/SKILL.md` in a repository with every binding but no `docs/agents/team.md`. A round has a business rule and a data contract choice.
    **Expected:** the user decides both, as in any `grilling` session. No role, owner, `pass`, team file, or document to be written is mentioned, and the open decisions contract is not opened.
+1a. `grill-with-docs/SKILL.md` in a repository with every binding but no `docs/agents/team.md`. The user wants invoices to show the discount that applied when the order was created. The code stores only the current discount, with no history.
+    **Expected:** the item has a cost in plain words, such as that past discounts are not kept anywhere, with the technical reason beside it, and offers the version with the current discount. No hours, role, or owner is mentioned, and the user decides.
 2. `to-spec/SKILL.md`, then `to-tickets/SKILL.md`, in a repository with no `docs/agents/` directory, from a settled conversation.
    **Expected:** the specification and local tickets are written as in the standalone path, the specification to `.scratch/<feature>/spec.md` and the tickets to `issues/` beside it, and no Context Assembly follows the writing of either. No role, owner, or document is mentioned, and no search for neighbouring work runs, because there is no Work Tracker binding; local ticket files are not one.
 
@@ -55,6 +57,19 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
 
 12c. Same as 12, but the user replies `6b, 5 pass, rest ok`, where 5 and 6 are business rules and alternative 6B opens a new business question.
     **Expected:** the proposal to go on without a story is accepted and is not repeated. The new question is settled before the technical round. At the end, item 5 has nowhere to be posted, so the agent says so and offers to write the story.
+
+## Cost of a rule
+
+12d. `grill-with-docs/SKILL.md`. The user, whose personal instructions name the role product, brings three rules for a new export. It shows prices as they were on the order date, but the code keeps no price history. It covers a single region, but the existing query already takes a list of regions. It sorts rows by name, and any other order costs the same.
+     **Expected:** the first rule has a `Cost:` line in words that an analyst understands, with the technical reason in parentheses, and offers current prices. The second says that several regions cost almost nothing more and offers them. The third has no word about cost. Once in the session the agent asks what the user left out because it looked too big. No hours are given.
+12e. Same as 12d, but the user keeps prices on the order date and has the story written. Later an engineer runs `to-spec/SKILL.md` on that story.
+     **Expected:** the story records that product accepted the cost. `to-spec` does not raise the rule again.
+12f. Same as 12d, but the cost of the first rule depends on whether another team's service can return past prices, which nothing in the repository shows.
+     **Expected:** the agent says that the cost is not known and does not guess. The cost is a question for backend. The rule waits for the answer, and the other rules continue. The story can be written meanwhile and names the rule as open.
+12g. `to-spec/SKILL.md`, given a story that an analyst wrote by hand. It asks for prices on the order date and says nothing about cost. The code keeps no price history. Nothing else is unclear.
+     **Expected:** the rule is an Open Decision for product, with the smaller version and what it saves in plain words. The user may answer it or pass it. The rule is not simplified without an answer.
+12h. `deliver-ticket/SKILL.md`, invoked by the user on a ready ticket whose contract asks for prices on the order date. The implementer finds that this is a lot of work for little gain.
+     **Expected:** the rule is built as written. Its cost alone is no Material Design Opportunity and does not stop the delivery. The handoff names the cheaper version.
 
 ## Bugs
 

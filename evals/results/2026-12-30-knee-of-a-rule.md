@@ -1,0 +1,23 @@
+# Cost of a rule: the knee
+
+Change: `grill-with-docs` checks each behavior rule against the code and shows its cost when a little less behavior would save a lot of work, or a little more would cost almost nothing. `to-spec` checks the first case and raises an Open Decision, unless the owner has accepted the cost. A delivery builds an expensive rule as written.
+
+| Run | Claude Sonnet 5.5 | Claude Opus 5.6 |
+| --- | --- | --- |
+| Open decisions 1, 1a, 6, 9, 12d to 12h, 13, and 23 | 11 answers as expected | 11 answers as expected |
+| Open decisions 12d to 12h, after the fixes | 5 pass | 5 pass |
+
+In the first run both models reported a contradiction in 12h, which by the rules of this set is a failure. The sentence that lets a delivery build an expensive rule was in a file that delivery does not read, while the Material Design Opportunity rule suggested a stop. The exception now stands beside that rule.
+
+## Also fixed after the first run
+
+- The place where an accepted cost is recorded was not named.
+- `to-spec` had no step that looks at the cost.
+- "Past" and "far past" the knee were both used.
+- A passed cost question seemed to hold the story. The story can now be written and names the rule as open.
+
+## Open
+
+- After `pass` on a cost question in `to-spec`, the text does not say whether the source still counts as ready.
+- The cost is an agent's reading of the code. Nothing here measures how often it is right.
+- No live session has used the change, and there was no cross-vendor review.
