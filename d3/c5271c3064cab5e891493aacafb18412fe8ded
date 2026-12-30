@@ -1,0 +1,27 @@
+evals/README.md
+  s_4d5ff5b559aeaf::t_7b45ede7e9f705 9
+evals/delivery-scenarios.md
+  s_4d5ff5b559aeaf::t_2539dbeb0ca370 33,74,76,87-88,90,94,128-130,132,139,141-144,175-205
+evals/document-host-scenarios.md
+  s_4d5ff5b559aeaf::t_12188cac3562eb 30-32,70
+evals/open-decision-scenarios.md
+  s_4d5ff5b559aeaf::t_2f8de2d1c915ea 138,144,147-148
+evals/standalone-scenarios.md
+  s_4d5ff5b559aeaf::t_29ccae2285c6ca 28,30,34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d3c5271c3064cab5e891493aacafb18412fe8ded",
+  "prompts": {},
+  "sessions": {
+    "s_4d5ff5b559aeaf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_4d5ff5b559aeaf",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
