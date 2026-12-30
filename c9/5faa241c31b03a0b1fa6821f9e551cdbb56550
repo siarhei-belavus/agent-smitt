@@ -1,0 +1,45 @@
+evals/open-decision-scenarios.md
+  s_572f1d46b27521::t_82b660b75f0f9a 39,41-42
+evals/results/2026-12-30-triage-agent-brief.md
+  s_572f1d46b27521::t_cf6b87ca173438 19-22
+skills/engineering/closeout/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_572f1d46b27521::t_f07fdcb30641c7 49
+skills/engineering/deliver-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_572f1d46b27521::t_09b69988249f16 49
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_572f1d46b27521::t_33ecdd750d14a6 49
+skills/engineering/federated-workflow/OPEN-DECISIONS.md
+  s_572f1d46b27521::t_178e56a5e6a2e8 49
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_572f1d46b27521::t_c38a0b1a1ce6d9 49
+skills/engineering/reintegrate/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_572f1d46b27521::t_18f4d510c5e134 49
+skills/engineering/review-feedback/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_572f1d46b27521::t_1d5ae9d75addb1 49
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_572f1d46b27521::t_e6a179db258f1e 49
+skills/engineering/to-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_572f1d46b27521::t_78dd04df4cec0c 49
+skills/engineering/to-tickets/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_572f1d46b27521::t_16255fbd7dfa60 49
+skills/engineering/triage/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_572f1d46b27521::t_6cb8d7be5c1861 49
+skills/engineering/wayfinder/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_572f1d46b27521::t_23d469b3e2bb3d 49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c95faa241c31b03a0b1fa6821f9e551cdbb56550",
+  "prompts": {},
+  "sessions": {
+    "s_572f1d46b27521": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_572f1d46b27521",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
