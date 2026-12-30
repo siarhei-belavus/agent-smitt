@@ -59,6 +59,8 @@ Both this skill and `grill-me` work in numbered rounds. The agent proposes an an
 
 When the Ticket Origin Repository has a [team file](../skills/engineering/federated-workflow/OPEN-DECISIONS.md#the-team-file), each question also has an owner. You can answer any question yourself, or reply `3 pass` to send item 3 to its owner. If your personal agent instructions name your role, questions for other roles take one line and are passed by default. The agent shows you the messages before posting them, continues with work that does not depend on the answers, and picks the answers up on the next run. The same applies in `triage`, `to-spec`, `to-tickets`, and `wayfinder`.
 
+When the team file also lists a document that governs behavior, such as a story, `grill-with-docs` settles the behavior first. Its last behavior round has one more item: whether to write the story, and whether to go on to the technical design or stop there. You do not have to say at the start what the session is for.
+
 Use `grill-me` for a plan without a codebase. If a question needs runnable evidence, use `prototype`. When the prototype needs a separate conversation or repository, use `handoff` to carry the question out and the findings back.
 
 Keep refinement, specification, and ticket breakdown in one conversation so each stage can use the accepted reasoning. Automatic context compaction continues that conversation. It does not require a handoff.

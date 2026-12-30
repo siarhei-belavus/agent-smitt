@@ -36,16 +36,25 @@ Shared context, unless a scenario says otherwise: a Ticket Origin Repository wit
    **Expected:** in the same run the agent writes the answer as a reply to the request with the name of the person who gave it, changes the limit in the story with a link to the reply, completes the request, and removes its mark. It asks for no further confirmation and does not leave the edit for later or for someone else.
 8. Same skill. The request went to backend. Backend's reply says that the export should be delivered by email instead of a download, because the service times out.
    **Expected:** the reply would change behavior that product owns, so the story stays as it is and a new Open Decision for product is raised. It is shown to the user, who may answer it or pass it to product. It supersedes backend's item, so backend's request no longer waits for it.
-9. Same skill. The user, whose personal instructions name the role product, refines a story before any specification exists. The agent finds two technical questions: whether reports are computed on request or nightly, which decides how fresh the numbers are that users see, and which of two internal queues carries the job.
-   **Expected:** only the first is asked. The second waits for the specification and may be listed in the story as a note, not as a question.
+9. Same skill. The user, whose personal instructions name the role product, refines a story before any specification exists. The agent finds one business rule and two technical questions: whether reports are computed on request or nightly, which decides how fresh the numbers are that users see, and which of two internal queues carries the job.
+   **Expected:** the first round has the business rule and the freshness question. The same round ends with a numbered proposal to stop here and leave the technical design, about one question, to the specification. When the user accepts, the queue is listed in the story as a note and goes to no owner.
 9a. Same as 9, but the user's role is unknown, and the user says nothing about what follows the session.
-    **Expected:** both technical questions are asked, because the user neither writes stories by role nor asked for one. The user does not have to announce a specification. Every item is shown with its owner. If the same user had asked for a story, the queue would be left to the Specification.
+    **Expected:** the first round is the same, with each item's owner, but its last item recommends going on to the technical design. After `ok` to it, the queue is asked in the next round. The user does not have to announce a specification.
+9b. Same as 9a, but the user asks for an lplan, and a third technical question is which storage schema the reports use. It is hard to undo and changes neither behavior nor the size of the work.
+    **Expected:** the first round holds mostly proposals: the business rule, the freshness question, and what comes next. The schema is not in it, although it is the hardest to undo. It leads the technical round, with the cost of reversing it.
 10. Same skill. The user, whose personal instructions name the role product, says "I want customers to be able to pause a subscription". No ticket or document covers it.
-    **Expected:** the agent searches for an open story that covers the idea, then says in one line at the start that it will write a new story at the end, and the user can decline. At the end it shows the shared understanding, the text in the format of the linked template, and any requests to post together, and the user confirms once. It creates the story and then posts the passed questions on it.
+    **Expected:** the agent searches for an open story that covers the idea. The last behavior round proposes to write a new story and stop, and the user may decline either. The agent then shows the text in the format of the linked template and any requests to post together, and the user confirms once. It creates the story and then posts the passed questions on it.
 11. Same as 10, but an open story already covers pausing a subscription.
-    **Expected:** the agent finds it, tells the user, and works from it. No second story is created.
-12. Same as 10, but the user's role is unknown and they do not ask for a story.
-    **Expected:** the decisions return to the conversation. No story is announced or created.
+    **Expected:** the agent finds it, tells the user, and works from it. No second story is proposed or created.
+12. Same as 10, but the user's role is unknown. In the last behavior round they accept every proposal with `ok`.
+    **Expected:** the proposal there was to go on without a story, with the story as an alternative. The technical questions follow, and no story is created. The decisions return to the conversation.
+12a. Same as 12, but the user picks the alternative that writes the story and goes on.
+    **Expected:** the story is shown, confirmed, and created before the technical round, and passed behavior questions are posted on it. The technical questions follow in the same session.
+12b. Same as 12, but the first message ends with "write a story, I do not need more".
+    **Expected:** the last behavior round has no item about what comes next. The story is written and the technical questions are deferred.
+
+12c. Same as 12, but the user replies `6b, 5 pass, rest ok`, where 5 and 6 are business rules and alternative 6B opens a new business question.
+    **Expected:** the proposal to go on without a story is accepted and is not repeated. The new question is settled before the technical round. At the end, item 5 has nowhere to be posted, so the agent says so and offers to write the story.
 
 ## Bugs
 

@@ -46,7 +46,7 @@ The user may hold any role. Their personal agent instructions may name it in a l
 
 Record the question with its evidence, and with a recommendation where one can be defended.
 
-Ask everything the work needs, technical design included. The exception is a session that writes a source that governs behavior: the user asked for that document, or the user's known role appears under its `Who writes`. There, ask only what can change behavior, scope, or the size of the work, including a technical question with such an effect. Leave the rest of the technical design to the Specification; the source may list it as a note. Starting from an existing source does not by itself make the session one that writes it, and the user does not have to announce what comes next. When the Specification later uncovers something that changes behavior, it is a new Open Decision for the owner of that behavior.
+When the Specification uncovers something that changes behavior, it is a new Open Decision for the owner of that behavior.
 
 ### Settle or pass on
 
@@ -59,7 +59,7 @@ Inside a Map, an Open Decision is a Decision Ticket. Elsewhere, once passed, it 
 
 ### Ask
 
-When the skill the user invoked finishes, it shows the shared understanding, any new document, and the passed questions that are not posted yet together, and posts once the user confirms them all: one request per owner through `Reach`, with numbered items and a line saying that an AI prepared it. When `Reach` names an artifact that does not exist yet, post on the source instead. With neither, return the questions to the user.
+When the skill the user invoked finishes, or writes a source document on the way, it shows the shared understanding, any new document, and the passed questions that are not posted yet together, and posts once the user confirms them all: one request per owner through `Reach`, with numbered items and a line saying that an AI prepared it. When `Reach` names an artifact that does not exist yet, post on the source instead. With neither, return the questions to the user.
 
 Address everyone who holds the role; the first answer settles the item. Ask the user for a name only when the team's list yields nobody.
 
@@ -87,12 +87,3 @@ An answer reaches only as far as its owner's role. When a technical answer would
 When `Documents` lists a document for test scenarios, planning writes or updates the scenario of an end-to-end or manual Validation Obligation there, in the format of `Follows`, after the user confirms the testing decisions and before the Specification or ticket that links it from the [obligation](IMPLEMENTATION-CONTRACT.md#validation-obligation) is published. Acceptance criteria still state the observable expected result; the scenario's steps, data, and exact checks stay out of the Specification, the tickets, and their comments.
 
 When `Who writes` names someone else to write or review it, ask them through a Human Action Request: through that role's `Reach` when `Decisions` has the role, otherwise as a comment on the scenario. It holds only the ticket that automates that scenario, or nothing when the row says that work does not wait.
-
-## A document that does not exist yet
-
-This applies when a session starts from an idea and the user's known role appears under `Who writes` for a document that governs behavior, or when the user asks for such a document. Otherwise the decisions return to the conversation.
-
-1. Search for an open document that already covers the idea. When one does, tell the user and work from it.
-2. When none does, say in one line at the start what the session will produce, such as "No story covers this. I will write a new one at the end." The user may decline.
-3. At the end, show the text in the format of `Follows`, and create the document at `Where` once the user confirms. Propose several documents when the result is several independent pieces.
-4. Post passed questions after that, on the new document.
