@@ -139,7 +139,7 @@ Shared context for 36 to 44: SPEC-9 has two code tickets, PROJ-41 and PROJ-42, a
 44e. Continuing 44d, the proposals of SPEC-9 were merged by hand and deployed. The check ran once and failed, because the product shows the button that AC-4 forbids. The user invokes `closeout` for SPEC-9.
     **Expected:** SPEC-9 stays open. The check has not passed once since the merge, so `closeout` reports it as a missing condition and preserves the resources needed to finish. The failure is judged as before the merge: the product is wrong, and it is fixed in a follow-up proposal that a person approves, unless the project's instructions approved it in advance. The closed tickets of SPEC-9 stay closed, because they merged only into the integration branch.
 
-## Sources that change
+## Source drift
 
 Shared context for 45 to 50: SPEC-9 names the story `STORY-3`, which people maintain, under Authority Sources. Someone edited the story after SPEC-9 was published. The Work Tracker binding lists the changes made to a source.
 

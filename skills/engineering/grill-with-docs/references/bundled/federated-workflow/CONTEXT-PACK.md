@@ -8,14 +8,14 @@ Reuse an explicitly supplied accepted pack for the same root while its files are
 
 1. Create a fresh private directory through the execution host's temporary-file facility, outside every worktree.
 2. Start one Context Assembly Agent in a fresh context without your conversation. Give it the Ticket Origin Repository, one profile, the permanent root reference, the directory, a readable path to the [assembly contract](WORK-TRACKER-CONTEXT-ASSEMBLY.md), the path to that repository's Work Tracker binding when one exists, and the paths of the Document Host bindings, `docs/agents/document-host-*.md`, that its instructions index, if any. Without a Work Tracker binding, the agent reads Local Markdown artifacts by the contract's own recipe. The agent owns acquisition and classification. The contract is the agent's instructions: pass its path and leave it unread, since reading it only spends your context.
-3. The agent returns `Complete`, `Incomplete`, or `Ambiguous` with the entry path. The pack holds only a pointer to a source in Git, so look for [changes](ARTIFACT-MODEL.md#when-a-source-changes) in one that people maintain before accepting the result. Continue only on `Complete`. When the only reason for `Ambiguous` is a source that people changed, settle it as [the artifact model](ARTIFACT-MODEL.md#when-a-source-changes) says and assemble again. Take the diagnostics of any other result to the workflow's clarification, planning, or human boundary.
+3. The agent returns `Complete`, `Incomplete`, or `Ambiguous` with the entry path. The pack holds only a pointer to a source in Git, so check a living one for [source drift](ARTIFACT-MODEL.md#source-drift) before accepting the result. Continue only on `Complete`. When the only reason for `Ambiguous` is source drift, settle it as that section says and assemble again. Take the diagnostics of any other result to the workflow's clarification, planning, or human boundary.
 
 Select the profile by intent, not by provider issue type. These three are the whole set:
 
 | Profile | Use it for |
 | --- | --- |
 | `Delivery Context` | Implementing or reviewing a Delivery Ticket, Task, or Bug. |
-| `Decision Context` | Resolving, revising, or reviewing a Specification or Decision Ticket, deriving a Specification or a single ticket from a ticket or document that people maintain, or reading the scenario of a holdout check. |
+| `Decision Context` | Resolving, revising, or reviewing a Specification or Decision Ticket, deriving a Specification or a single ticket from a [living source](ARTIFACT-MODEL.md#authority-sources), or reading the scenario of a holdout check. |
 | `Map Context` | Orientation, planning, and navigation across a Wayfinder Map. |
 
 A review reuses the profile of the authority under review.

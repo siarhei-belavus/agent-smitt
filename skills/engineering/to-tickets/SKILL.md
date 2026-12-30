@@ -21,7 +21,7 @@ Work from accepted authority already in the conversation, a supplied reference, 
 
 For a Work Tracker Specification, including a Map that is also the Specification, invoke the shared Context Assembly contract with the Ticket Origin Repository, `Decision Context`, and the Specification's permanent reference. For a local spec path, invoke the same shared contract with the repository, `Decision Context`, and its permanent Local Markdown reference. Accept only `Complete` and retain the returned file path unchanged. Use accepted planning Resolutions, Domain Model Deltas, and architecture decisions as authority rather than background summaries. Do not repeat provider reads. Return conflicts between conversation and durable authority to clarification instead of choosing one.
 
-For a small change, the reference may be a ticket or document that people maintain, such as a business story, on the Work Tracker or a Document Host. Load it the same way, with its own permanent reference, and publish nothing until it is ready under [source authority](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#source-authority). On its own it is a source for exactly one ticket, with the proposals the [composition invariants](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#composition-invariants) allow shown in step 4. When the work needs several tickets or a technical decision that nobody has settled, publish nothing and return it to planning or `to-spec`.
+For a small change, the reference may be a [living source](references/bundled/federated-workflow/ARTIFACT-MODEL.md#authority-sources), such as a business story, on the Work Tracker or a Document Host. Load it the same way, with its own permanent reference, and publish nothing until it is ready under [source authority](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#source-authority). On its own it is a source for exactly one ticket, with the proposals the [composition invariants](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#composition-invariants) allow shown in step 4. When the work needs several tickets or a technical decision that nobody has settled, publish nothing and return it to planning or `to-spec`.
 
 Context gathering is complete when every selected source is accepted authority and every requested Context Assembly gate has passed.
 
@@ -53,7 +53,7 @@ For each proposed slice, derive the complete executable contract from its source
 - narrow Context Scope without reducing any relevant Domain Model Delta; and
 - copy every created, changed, or materially relied-on cross-repository Settled Seam from Testing Decisions.
 
-Run the loaded Source authority and Composition invariants, including the neighbouring work search when `docs/agents/issue-tracker.md` exists, as a preflight. If either fails on anything but a step 1 proposal for a ticket made directly from a source that people maintain, return to clarification or planning instead of publishing the ticket.
+Run the loaded Source authority and Composition invariants, including the neighbouring work search when `docs/agents/issue-tracker.md` exists, as a preflight. If either fails on anything but a step 1 proposal for a ticket made directly from a living source, return to clarification or planning instead of publishing the ticket.
 
 Classify each proposed artifact through the confirmed provider mapping and validate it under the shared source-authority and composition contracts. Do not invent planning authority or relationships to make direct settled authority publishable.
 
@@ -99,7 +99,7 @@ Leave the parent issue open and unmodified.
 
 ## Authority Sources
 
-<permanent references to every governing Specification, Map, planning artifact, canonical source, or ticket or document that people maintain, or `None — this standalone Task or Bug is self-contained`>
+<permanent references to every governing Specification, Map, planning artifact, canonical source, or living source, or `None — this standalone Task or Bug is self-contained`>
 
 ## What to build
 

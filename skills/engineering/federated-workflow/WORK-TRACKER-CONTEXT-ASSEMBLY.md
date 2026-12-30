@@ -52,7 +52,7 @@ Keep readable reference content. Mark a missing or non-text reference descriptio
 
 A Decision Ticket's Decision Context always contains the Map Context of its one owning Map: no owning Map or an unreadable reference is `Incomplete`, and more than one owning Map is `Ambiguous`. A source-free Specification produces `Complete` Decision Context without Map Context only when its body passes the source-free check in the artifact model. A Map that is also the Specification is one artifact: include its body and comments once and keep both roles.
 
-A ticket or document that people maintain is also a compatible root, because a Specification or a single ticket may derive from it, or a holdout check may need its scenario. It needs no artifact role and no source-free check. Include its permanent identity, complete body, and human-visible comments; its ordinary links are reference material.
+A [living source](ARTIFACT-MODEL.md#authority-sources) is also a compatible root, because a Specification or a single ticket may derive from it, or a holdout check may need its scenario. It needs no artifact role and no source-free check. Include its permanent identity, complete body, and human-visible comments; its ordinary links are reference material.
 
 ### Delivery Context
 
@@ -77,7 +77,7 @@ Classify recognized Resolution succession before general missing-material checks
 - `Incomplete`: required material is missing, unreadable, unresolved, partly paginated, or too large to carry without loss, or no compatible root exists. This includes a named Document Host source whose Document Host ID has no supplied binding, that cannot be read, or whose version cannot be determined where its binding says it can.
 - `Ambiguous`: more than one root fits, authority conflicts, a recognized `Supersedes` or `Supplements` reference is broken or cyclic, succession has competing effective interpretations, or a claimed supplement conflicts with effective authority. Conflicting authority includes required sources that contradict each other and a Document Host source whose version read contradicts the change the artifact carries in content the artifact does not itself change; the work returns to preparation.
 
-Before returning `Complete`, look for [changes in a source](ARTIFACT-MODEL.md#when-a-source-changes) that people maintain and that the active artifact or its Specification names as an Authority Source, except one kept in Git, which the requesting workflow checks. When behavior changed, or it is unclear whether it did, the result is `Ambiguous`, and the assessment names the source, the change, and which of the two it is.
+Before returning `Complete`, check the living sources that the active artifact or its Specification names for [source drift](ARTIFACT-MODEL.md#source-drift), except one kept in Git, which the requesting workflow checks. When behavior changed, or it is unclear whether it did, the result is `Ambiguous`, and the assessment names the source, the change, and which of the two it is.
 
 For `Incomplete` and `Ambiguous`, keep all acquired input and name every known missing, unreadable, competing, or conflicting permanent reference in the assessment.
 

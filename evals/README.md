@@ -6,11 +6,11 @@ Run them after changing a skill they cover, and compare the answers with the **E
 
 | Set | Covers |
 | --- | --- |
-| [Delivery scenarios](delivery-scenarios.md) | `deliver-ticket`, `deliver-spec`, `closeout`, the reviewer and implementer roles inside a delivery, holdout checks, and sources that change |
+| [Delivery scenarios](delivery-scenarios.md) | `deliver-ticket`, `deliver-spec`, `closeout`, the reviewer and implementer roles inside a delivery, holdout checks, and source drift |
 | [Document Host scenarios](document-host-scenarios.md) | `setup-federated-workflow`, `to-spec`, `to-tickets`, Context Assembly as `deliver-ticket` requests it, and canonical writes by `deliver-ticket`, `deliver-spec`, `reintegrate`, and `closeout`, with Product Specifications in Git or on a Document Host; the team questions of setup |
 | [Standalone scenarios](standalone-scenarios.md) | `code-review`, `implement`, `tdd`, `codebase-design`, `to-tickets`, `prototype`, `closeout` in a repository with no workflow configuration |
 | [Grilling scenarios](grilling-scenarios.md) | `grilling`, directly and through `grill-with-docs` and `wayfinder`; use `skills/` as the skills root |
-| [Open decision scenarios](open-decision-scenarios.md) | `grill-with-docs`, `triage`, `to-spec`, `to-tickets`, `wayfinder`, `deliver-ticket`, and Context Assembly with and without a team file: who settles a question, how it reaches its owner, sources that people maintain, neighbouring work, and scenarios for people |
+| [Open decision scenarios](open-decision-scenarios.md) | `grill-with-docs`, `triage`, `to-spec`, `to-tickets`, `wayfinder`, `deliver-ticket`, and Context Assembly with and without a team file: who settles a question, how it reaches its owner, living sources, neighbouring work, and scenarios for people |
 | [Skill doctor scenarios](skill-doctor-scenarios.md) | `skill-doctor` checkups of a skill pack |
 | [Delivery history metrics](history/README.md) | Behavior in real Claude Code and Codex sessions over a time window, compared before and after a change |
 

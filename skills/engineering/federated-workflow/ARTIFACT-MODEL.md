@@ -9,7 +9,7 @@ Roles are independent of provider issue types. A binding may distinguish them wi
 - A **Map** is the durable index for one planning effort. It may also contain the complete Specification.
 - A **Decision Ticket** resolves one decision and belongs to exactly one Map through the configured relationship or fallback.
 - A **Specification** is durable solution-level planning authority. It may use zero or more Maps as sources.
-- A **Delivery Ticket** is executable work derived from planning authority. A binding may require a parent for this role; a ticket derived directly from a source that people maintain may use that source.
+- A **Delivery Ticket** is executable work derived from planning authority. A binding may require a parent for this role; a ticket derived directly from a [living source](#authority-sources) may use that source.
 - A **Task** or **Bug** may be standalone executable work. It needs no parent or planning source when its own content is self-contained.
 
 These shapes are equivalent:
@@ -29,7 +29,7 @@ A Map is optional. `grill-me` or `grill-with-docs` to `to-spec` to `to-tickets`,
 
 ## Authority Sources
 
-An **Authority Source** is an explicit permanent reference from an artifact to what governs it: the Specification, Map, other planning artifact, canonical repository document, or a ticket or document that people maintain. The configured native relationship may carry it. Titles, timestamps, authors, and textual similarity establish neither role nor provenance.
+An **Authority Source** is an explicit permanent reference from an artifact to what governs it: the Specification, Map, other planning artifact, canonical repository document, or living source. The configured native relationship may carry it. Titles, timestamps, authors, and textual similarity establish neither role nor provenance.
 
 Every artifact records its Authority Sources and preserves each as a permanent reference. A Decision Ticket's owning Map relationship is a required Authority Source. Two forms need none:
 
@@ -38,20 +38,20 @@ Every artifact records its Authority Sources and preserves each as a permanent r
 
 A `None` record never excuses omitting a source the artifact relies on.
 
-A ticket or document that people maintain, such as a business story, an issue, or a product page, may have any format and needs no artifact role. It keeps authority over the behavior it governs after artifacts are derived from it. An accepted answer applies at once, so source text that still shows the older rule is not a conflict of authority.
+A **living source** is a ticket or document that people, not this workflow, keep editing, such as a business story, an issue, or a product page. It may have any format and needs no artifact role. It keeps authority over the behavior it governs after artifacts are derived from it. An accepted answer applies at once, so source text that still shows the older rule is not a conflict of authority.
 
-### When a source changes
+### Source drift
 
-A delivery rereads each Authority Source that people maintain twice: when the context of a ticket is assembled, and before the result is handed to a person. Look for changes made after the artifact that names it was created, in the list that the binding or Git history gives, or by comparing the source with the artifact. A change the artifact already carries, or records as settled, counts as none. A document that Context Scope names follows the baseline rule for [Document Host sources](WORK-TRACKER-CONTEXT-ASSEMBLY.md#document-host-sources) instead.
+**Source drift** is a change in a living source that the artifact naming it as an Authority Source neither carries nor records as settled. A delivery checks for it twice: when the context of a ticket is assembled, and before the result is handed to a person. Look at the changes made after that artifact was created, in the list that the binding or Git history gives, or compare the two. A document that Context Scope names follows the baseline rule for [Document Host sources](WORK-TRACKER-CONTEXT-ASSEMBLY.md#document-host-sources) instead.
 
-The workflow that finds a change settles it:
+The workflow that finds drift settles it:
 
 - **Nothing or only the wording changed.** Say nothing.
 - **It is unclear whether behavior changed.** Ask the user.
 - **Behavior changed, and this artifact's code for it is not written yet.** [Reconcile](#reconcile-affected-work) the Specification and its tickets, and tell the user in one line. The behavior's owner has already decided, so ask for confirmation only when the change adds a writable repository or a ticket. A ticket claimed by this run, or by a coordinator it started, counts as unclaimed here and keeps its routing.
 - **Behavior changed, and this artifact's code for it is written,** in any of its tickets and for whichever version of the behavior. Ask the user one question before any rework: include the change here, or in a separate ticket. The answer to a question that this delivery asked belongs here and needs no such question. Reconcile accordingly.
 
-Record the user's answer in the artifact that names the source, so that the next reread finds it settled.
+Record the user's answer in the artifact that names the source, so that the next check finds it settled.
 
 ## Agent Brief
 
