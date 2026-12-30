@@ -1,0 +1,49 @@
+docs/workflow.md
+  s_8f61995d008b0e::t_358fa67f32ff3e 62-63
+evals/open-decision-scenarios.md
+  s_8f61995d008b0e::t_97d5eb4c8c71ed 39-40,42-44,46,48-57
+evals/results/2026-12-30-interview-parts.md
+  s_8f61995d008b0e::t_8a6108217e57ab 1-24
+skills/engineering/closeout/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8f61995d008b0e::t_208ef113e67ef2 49,62
+skills/engineering/deliver-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8f61995d008b0e::t_8dfd98cf847af3 49,62
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8f61995d008b0e::t_857581a0fba7fd 49,62
+skills/engineering/federated-workflow/OPEN-DECISIONS.md
+  s_8f61995d008b0e::t_fafcadad9969f2 49,62
+skills/engineering/grill-with-docs/SKILL.md
+  s_8f61995d008b0e::t_4950079add52f8 9-21
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8f61995d008b0e::t_3ea10ca9301ce3 49,62
+skills/engineering/reintegrate/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8f61995d008b0e::t_0dac7371874731 49,62
+skills/engineering/review-feedback/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8f61995d008b0e::t_f93b3bd193fb99 49,62
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8f61995d008b0e::t_a154985a7ac430 49,62
+skills/engineering/to-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8f61995d008b0e::t_390ac1d299482c 49,62
+skills/engineering/to-tickets/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8f61995d008b0e::t_71a53c080f0745 49,62
+skills/engineering/triage/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8f61995d008b0e::t_96eed2b123fb71 49,62
+skills/engineering/wayfinder/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8f61995d008b0e::t_2d28965390cff2 49,62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6225849548cc2bbe232f884b648f449a418b5427",
+  "prompts": {},
+  "sessions": {
+    "s_8f61995d008b0e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_8f61995d008b0e",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
