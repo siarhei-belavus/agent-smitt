@@ -65,4 +65,4 @@ When the behavior depends on a nondeterministic component, such as an LLM provid
 
 An obligation missing any required field is incomplete. Return it to its planning owner or the user before implementation; execution does not choose the values.
 
-A **Validation Source** is the exact repository revision or identified external harness or environment used to produce the evidence. An unchanged repository may be a read-only Validation Source. Creating or changing its validation entrypoint, assertions, or setup requires a Repository Scope entry for that repository.
+A **Validation Source** is the exact repository revision or identified external harness or environment used to produce the evidence. An unchanged repository may be a read-only Validation Source. Creating or changing its validation entrypoint, assertions, or setup requires a Repository Scope entry for that repository, except for a check that runs only after the merge, whose obligation authorizes those writes.

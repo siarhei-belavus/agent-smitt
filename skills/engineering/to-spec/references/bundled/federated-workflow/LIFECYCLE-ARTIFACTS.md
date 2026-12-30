@@ -12,7 +12,7 @@ An **Execution Checkpoint** is a complete snapshot of the Delivery Bundle. Write
 
 A **progress note** records what changed since the latest checkpoint inside one Execution Attempt, with its own ID, the checkpoint it extends, and only the changed facts. Append one where the workflow names it: a verified claim with its execution reference and trigger so a live claim is never mistaken for a standing claim, a prepared delivery with its branch and launch commit, published heads and proposals with the gate results bound to them, a pending merge or publication operation, a [Document Host write](#canonical-updates) with the document, its permanent reference and version, and whether the content is planned or effective, and a question asked in the session with its answer. A question and answer recorded this way are the Human Action Request and Human Response, and keep their IDs and status. The current state is the latest checkpoint plus the progress notes after it.
 
-Write what applies. A group or field with nothing to report is omitted, and its absence means none; do not add statements about what was left out. A field that is expected and not yet established is recorded as pending, never as an invented value. Pending and absent fields grant no permission.
+Write what applies. A group or field with nothing to report is omitted, and its absence means none. A field that is expected and not yet established is recorded as pending, never as an invented value. Pending and absent fields grant no permission.
 
 ## Writing a record
 
@@ -29,7 +29,7 @@ Before publishing, check that the opening agrees with the recorded evidence and 
 - Every record ID is unique, and every relationship resolves in both directions.
 - Successors are appended; history stays, and the current record is identifiable.
 - One current Execution Checkpoint has at most one active Human Action Request and one linked Human Response.
-- Evidence names the inputs it depends on, as [evidence](EVIDENCE.md#dependencies) defines. A mismatch with current state is stale evidence.
+- Evidence names the inputs it depends on, as [evidence](EVIDENCE.md#dependencies) defines.
 - Runtime termination evidence names the provider record, the [execution reference](EXECUTION-HOST.md#capabilities) and its scope when available, the checkpoint, and the observed outcome. A runtime reference supports liveness diagnosis only; it establishes neither a claim nor recovery authority.
 
 ## Execution Checkpoint
@@ -85,12 +85,12 @@ A canonical update a delivery owes is a route that [planning records in Context 
 
 Planned content carries the key of the delivery whose merge that is: a ticket that merges directly uses its own key, and a ticket that merges into a specification integration branch uses its Specification's key.
 
-In Git the owning ticket changes the document on its delivery branch. Review and merge do the rest, and no separate step exists.
+In Git the owning ticket changes the document on its delivery branch, and no separate step exists.
 
 On a Document Host the delivery may write planned content as part of its work, as it would edit a file. A page belongs to no Review Proposal, so nothing would catch a missed or stale update. Reconciliation, as the Document Host contract defines it, is therefore required at two points, whoever wrote first:
 
 1. **When the delivery's final Review Proposals are marked ready for human merge:** the handoff of a ticket that merges directly, and the final handoff of a Specification, which repeats each time a batch of corrections closes. The result is planned content. Without a declared marker this point writes nothing. A ticket whose automatic merge into the Base Branch is allowed skips it, because nothing waits for a human merge. A ticket that merges into a specification integration branch has no point of its own: the Specification's final handoff is that point, so the ticket's handoff writes nothing.
-2. **After the merge,** by `reintegrate`. The human runs it after merging by hand, the workflow that performed an automatic merge into the Base Branch runs it right after the confirmed merge, and `closeout` runs it when it has not run.
+2. **After the merge,** by `reintegrate`. The human runs it after merging by hand, a workflow that merged into the Base Branch itself runs it right after the confirmed merge, and `closeout` runs it when it has not run.
 
 Between these points, amendments of the Specification and corrections on the integration branch owe the Document Host nothing; the next reconciliation works from the authority as it then stands. The delivery whose merge makes the update effective is not complete until reintegration has run after its final proposals merged. A ticket inside a Specification completes without it.
 

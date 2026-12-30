@@ -3,7 +3,7 @@ name: code-review
 description: Review fixed Repository Targets. Use when the user asks to review a branch, PR, committed delivery, or worktree; asks for a multi-repository Delivery Bundle review; or asks for Standards-only or Spec-only review.
 ---
 
-Review committed or worktree changes since fixed points, without modifying the reviewed repositories or external collaboration state. An explicit direction from the user, such as a narrower scope or a skipped axis, outranks this skill's defaults.
+Review committed or worktree changes since fixed points, without modifying the reviewed repositories, publishing a branch, or changing a Review Proposal or Work Tracker state. An explicit direction from the user, such as a narrower scope or a skipped axis, outranks this skill's defaults.
 
 This skill has two readers. Decide which one you are before reading further.
 
@@ -62,8 +62,6 @@ Run reviewers concurrently where capacity permits. When the Spec axis has no sou
 
 Report each selected axis separately and keep the reviewers' findings, labels, and order as returned. Use one section per repository for Standards, `## Standards — <Repository ID>`, and one whole-bundle section for Spec, `## Spec — selected targets`. Include each result's Coverage receipt and the governing sources the reviewer used. End with Blocking and Advisory counts and the highest-severity finding of each result.
 
-Report findings and evidence only: this skill publishes no branch, creates or updates no Review Proposal, and changes no Work Tracker state.
-
 ## Evidence freshness
 
-Check freshness before starting reviewers and again before reporting. Every finding and pass result is bound to the captured Review heads, review bounds, authority, and, for WIP, the Worktree snapshot ID. [Evidence](references/bundled/federated-workflow/EVIDENCE.md) defines what a change invalidates. A relocated or reacquired pack with equivalent authority preserves results; when equivalence cannot be shown, refresh the affected review against a new fixed target.
+Check freshness before starting reviewers and again before reporting. [Evidence](references/bundled/federated-workflow/EVIDENCE.md) defines what each result depends on and what a change invalidates; refresh an affected review against a new fixed target.

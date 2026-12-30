@@ -33,7 +33,7 @@ A **Decision Owner** is the one role whose answer settles an Open Decision. A qu
 
 Either section may be absent. Without `Decisions`, the user settles every question.
 
-- **Owns.** Match a question to this cell, not to the role's name. When no role fits, or two fit equally, the default role owns it.
+- **Owns.** Match a question to this cell, not to the role's name. Whether a scenario is right is for whoever reviews that document. Otherwise, when no role fits, or two fit equally, the default role owns the question.
 - **Reach.** A channel where the question has a permanent reference and the agent can read the answer and see who gave it. It links to the place where the team lists who holds the role.
 - **Governs.** A document that governs something is an [Authority Source](ARTIFACT-MODEL.md#authority-sources) for it. One that governs nothing is derived and never overrides the Specification.
 - **Follows.** A template, a good example, or the project's own skill or instruction. It guides writing only: read a source in whatever form it has. Where such an instruction and the Specification disagree, the Specification wins.
@@ -87,4 +87,4 @@ An answer settles only the question it was given to. When a technical answer wou
 
 When `Documents` lists a document for test scenarios, planning writes or updates the scenario of an end-to-end or manual Validation Obligation there, in the format of `Follows`, after the user confirms the testing decisions and before the Specification or ticket that links it from the [obligation](IMPLEMENTATION-CONTRACT.md#validation-obligation) is published. Acceptance criteria still state the observable expected result; the scenario's steps, data, and exact checks stay out of the Specification, the tickets, and their comments.
 
-When `Who writes` names someone else to write or review it, ask them through a Human Action Request: through that role's `Reach` when `Decisions` has the role, otherwise as a comment on the scenario. It holds only the ticket that automates that scenario, or nothing when the row says that work does not wait.
+When `Who writes` names someone else to write or review it, ask them through a Human Action Request: through that role's `Reach` when `Decisions` has the role, otherwise as a comment on the scenario. It holds only the work that automates that scenario, or nothing when the row says that work does not wait.
