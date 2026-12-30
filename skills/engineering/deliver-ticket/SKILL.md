@@ -35,7 +35,12 @@ Select one ticket:
 
 For the selected ticket, read the dependencies, routing, assignee, coordination records, Review Feedback, and Code Host state needed to classify eligibility and recovery. Use the binding's coordination-log operation when it has one; page through all comments only when it has none. The ticket body and delivery authority come from Context Assembly in step 2.
 
-Classify what you found before any mutation, taking the first case that applies. A planning request is a Human Action Request that names no checkpoint and has no earlier claim note on the ticket. While one is active, the ticket is not eligible: skip it on the frontier, or report a named ticket to the caller with a link to the request, and claim and write nothing. If the owner has already replied, add that `grill-with-docs` or `triage` records the answer. Once closed, it and its response select no case.
+A question asked during planning may still be open on the ticket. Such a planning request is a Human Action Request that names no checkpoint and has no earlier claim note on the ticket.
+
+- **While it is active,** the ticket is not eligible. Skip it on the frontier, or report a named ticket to the caller with a link to the request. Claim and write nothing. If the owner has already replied, add that `grill-with-docs` or `triage` records the answer.
+- **Once it is closed,** ignore it and its response when classifying below: they are not traces of an earlier delivery.
+
+Classify what you found before any mutation, taking the first case that applies:
 
 1. **Matching terminal handoff.** A handoff matches provider state with no unresolved lifecycle record ([recovery](RECOVERY.md#terminal-handoff)), even if a human later assigned the ticket to themselves. Report it and return without mutation.
 2. **Assigned to the Workflow Identity, with lifecycle records or a recorded execution reference.** An earlier activation claimed the ticket. Read [runtime termination](RUNTIME-TERMINATION.md).
