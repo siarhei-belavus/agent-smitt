@@ -35,6 +35,11 @@ Select one ticket:
 
 For the selected ticket, read the dependencies, routing, assignee, coordination records, Review Feedback, and Code Host state needed to classify eligibility and recovery. Use the binding's coordination-log operation when it has one; page through all comments only when it has none. The ticket body and delivery authority come from Context Assembly in step 2.
 
+A question asked during planning may still be open on the ticket. Such a planning request is a Human Action Request that names no checkpoint and has no earlier claim note on the ticket.
+
+- **While it is active,** the ticket is not eligible. Skip it on the frontier, or report a named ticket to the caller with a link to the request. Claim and write nothing. If the owner has already replied, add that `grill-with-docs` or `triage` records the answer.
+- **Once it is closed,** ignore it and its response when classifying below: they are not traces of an earlier delivery.
+
 Classify what you found before any mutation, taking the first case that applies:
 
 1. **Matching terminal handoff.** A handoff matches provider state with no unresolved lifecycle record ([recovery](RECOVERY.md#terminal-handoff)), even if a human later assigned the ticket to themselves. Report it and return without mutation.
@@ -46,7 +51,7 @@ Classify what you found before any mutation, taking the first case that applies:
 
 A claim is verified when the ticket is open, unblocked, exactly `ready-for-agent`, and the Workflow Identity is its sole assignee. When the state changed before the claim, or the claim does not verify, a frontier activation recomputes the frontier from current state and tries again until one claim verifies. A named ticket goes to the human boundary instead.
 
-**Complete when:** a Capability Blocker was returned with nothing changed; the frontier is empty; recovery produced its terminal or resumable durable result; or one open, unblocked, exactly `ready-for-agent` ticket is solely assigned to the Workflow Identity through a claim verified in this activation.
+**Complete when:** a Capability Blocker or an active planning request was returned with nothing changed; the frontier is empty; recovery produced its terminal or resumable durable result; or one open, unblocked, exactly `ready-for-agent` ticket is solely assigned to the Workflow Identity through a claim verified in this activation.
 
 ## 2. Accept the prepared ticket
 

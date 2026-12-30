@@ -14,7 +14,7 @@ When the binding's procedure cannot produce the requested profile, return `Incom
 
 ## Assemble
 
-1. Resolve exactly one root compatible with the profile through the binding's artifact mapping. No compatible root is `Incomplete`; more than one is `Ambiguous`.
+1. Resolve exactly one root compatible with the [profile](#profiles), through the binding's artifact mapping unless the profile accepts a root without a role. No compatible root is `Incomplete`; more than one is `Ambiguous`.
 2. Read every required body and every human-visible comment. Follow every pagination mechanism to completion, including pagination of relationships, children, search results, and comments.
 3. Follow explicit Authority Sources and configured role relationships, keeping each permanent reference and the full payload it proves. For a canonical repository document, keep its pointer as described under [canonical repository pointers](#canonical-repository-pointers) without loading the document. Acquire each source on a Document Host that the active artifact's Context Scope names, as described under [Document Host sources](#document-host-sources).
 4. Resolve Resolution succession, then include every effective decision the profile requires, in full.
@@ -49,6 +49,8 @@ Keep readable reference content. Mark a missing or non-text reference descriptio
 - the Document Host sources its Context Scope names.
 
 A Decision Ticket's Decision Context always contains the Map Context of its one owning Map: no owning Map or an unreadable reference is `Incomplete`, and more than one owning Map is `Ambiguous`. A source-free Specification produces `Complete` Decision Context without Map Context only when its body passes the source-free check in the artifact model. A Map that is also the Specification is one artifact: include its body and comments once and keep both roles.
+
+A ticket or document that people maintain is also a compatible root, because a Specification or a single ticket may derive from it. It needs no artifact role and no source-free check. Include its permanent identity, complete body, and human-visible comments; its ordinary links are reference material.
 
 ### Delivery Context
 
@@ -89,13 +91,13 @@ The entry file contains, in order:
 
 Keep each artifact's full payload together in a linked Markdown file, or inline when the pack holds one small artifact. Preserve every acquired authoritative body, comment, relationship, permanent reference, effective Resolution, and required profile field without summarizing. Include acquisition time and the content revision or fingerprint of each source body when the binding supplies them, and always the permanent reference, version read, and acquisition time of a Document Host source; consumers bind their evidence to these identities. Index links resolve inside the directory; the index never substitutes for a payload.
 
-In the index, mark agent-authored lifecycle records, such as checkpoints, requests, resumption records, and handoffs, as coordination history, so consumers can tell them from requirements and human decisions without opening them.
+In the index, mark agent-authored lifecycle records, such as checkpoints, requests, resumption records, and handoffs, as coordination history, so consumers can tell them from requirements and human decisions without opening them. Index a planning request, one with no checkpoint and no earlier claim note on its ticket, as a question, and its owner's reply as a human decision.
 
 ## Local Markdown
 
 Local Markdown is a provider representation of the same contract. Use this recipe when no Work Tracker binding applies:
 
-1. Resolve the requested file to one permanent reference: portable Repository ID, repository-relative path, and heading anchor when the record is a section. Recognize a role only from the explicit document contract, role field, headings, and relationships written by the producing workflow. No compatible role is `Incomplete`; conflicting roles or roots are `Ambiguous`.
+1. Resolve the requested file to one permanent reference: portable Repository ID, repository-relative path, and heading anchor when the record is a section. Recognize a role only from the explicit document contract, role field, headings, and relationships written by the producing workflow. No compatible role is `Incomplete`, unless the profile accepts a root without one; conflicting roles or roots are `Ambiguous`.
 2. Read the entire root file and every required linked artifact file. Human-visible comments are the append-only comment sections or linked comment records an artifact declares; with none declared, the comment set is empty. An excerpt, cached copy, rendered preview, or search snippet is never a body or comment record.
 3. Follow every explicit Parent, Authority Sources, Blocked by, owning Map, child, Map-index, and canonical pointer reference. Enumerate every entry of a declared directory, index, or search result used as a relationship set; an incomplete enumeration is `Incomplete`, like unfinished pagination.
 4. Recognize an accepted Resolution only in a final `## Resolution` record written by the producing workflow, with a permanent file-and-anchor reference. A `## Resolution draft` is not accepted authority. Succession works as on a real tracker.
@@ -111,7 +113,7 @@ Do not read, copy, summarize, or test the availability of the document itself. T
 
 ## Document Host sources
 
-A pointer of the form `<Document Host ID>:<permanent reference>` in Context Scope names a source outside Git. Unlike a repository pointer, assembly reads it, because no checkout holds it. Resolve the Document Host ID to the supplied binding `docs/agents/document-host-<Document Host ID>.md`, and acquire the source through that binding's `## Document operations`. Read only what Context Scope names, with its full content in a linked file; never read a tree or follow a link on your own.
+A pointer of the form `<Document Host ID>:<permanent reference>` in Context Scope names a source outside Git. Unlike a repository pointer, assembly reads it, because no checkout holds it. Resolve the Document Host ID to the supplied binding `docs/agents/document-host-<Document Host ID>.md`, and acquire the source through that binding's `## Document operations`. Read a document the same way when it is the root or a named Authority Source, where no baseline version is needed. Read only these named documents, with their full content in a linked file; never read a tree or follow a link on your own.
 
 When the version read differs from the pointer's baseline version, say so in the assessment and judge whether the version read contradicts the change the artifact carries in content the artifact does not itself change. The artifact was prepared against the baseline, so content it changes is expected to differ from the page. Judge effective content only: where the binding's `## Content format` declares a planned marker, marked content is undelivered work, never current behavior, whoever it belongs to, so it cannot contradict the artifact as current behavior. Any other difference is recorded, and the remaining drift is reconciled when the delivery writes its canonical change, the way an advanced target branch is reconciled at the final handoff and not at every ticket.
 
