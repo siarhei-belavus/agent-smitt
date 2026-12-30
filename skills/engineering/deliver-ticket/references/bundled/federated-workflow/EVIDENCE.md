@@ -43,7 +43,7 @@ When a review finding or a later check fails, return the specific failure to the
 
 **Before a person accepts a change, an agent has used the product through the surface its users see,** such as a browser, a command line, or an API, because a journey that breaks between tested parts shows at the first use. After the reviews, an agent that wrote neither the code nor its checks makes this pass, even when the plan forgot it, along the scenarios, or the acceptance criteria without them, and any accepted prototype. An end-to-end check that passed on the same head through the same surface already covers its journey, unless the code's author wrote it. A change that users cannot notice needs no pass. A ticket that merges into a specification integration branch leaves it to the Specification, and Standalone `implement` to its caller.
 
-**What did not run is named before the decision.** When no environment can run the pass, the handoff still happens and says so. Before you merge into the Base Branch, name it again and merge only once the user explicitly skips it; a merge permission given earlier does not count.
+**What did not run is named before the decision.** When no environment can run the pass, the handoff still happens and says so. Before you merge into the Base Branch, name again every check and pass that was due before the merge and did not run, and merge only once the user explicitly skips them; a merge permission given earlier does not count. A check that can run only after the merge needs no skip.
 
 ## Correction rounds
 
