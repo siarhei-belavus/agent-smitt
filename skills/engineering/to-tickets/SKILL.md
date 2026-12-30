@@ -80,7 +80,7 @@ Iterate until the user approves the breakdown.
 
 Publish the approved tickets in dependency order, with `needs-info` instead of `ready-for-agent` on a ticket that an open question holds:
 
-- **Local Markdown** → write one file per ticket under `.scratch/<feature-slug>/issues/<NN>-<slug>.md`, numbered from `01` in dependency order (blockers first). Prepend `# <NN> — <Ticket title>` to the body. Its Blocked by section names the numbers/titles it depends on. Add `**Status:** ready-for-agent` once every file is written: the files you wrote are the artifact and passed the preflight, so they need no separate read-back. `deliver-ticket` acquires Delivery Context when it runs.
+- **Local Markdown** → write one file per ticket, numbered from `01` in dependency order (blockers first). Put the files where the repository already keeps its tickets, following its naming, or else under `.scratch/<feature-slug>/issues/<NN>-<slug>.md`, and tell the user the path. Prepend `# <NN> — <Ticket title>` to the body. Its Blocked by section names the numbers/titles it depends on. Add `**Status:** ready-for-agent` once every file is written: the files you wrote are the artifact and passed the preflight, so they need no separate read-back. `deliver-ticket` acquires Delivery Context when it runs.
 - **Configured Work Tracker** → publish one mapped artifact per ticket in dependency order so blocking edges can reference durable identifiers. Use the configured native relationships and documented fallbacks. Invoke fresh shared Context Assembly with the Ticket Origin Repository, `Delivery Context`, and each exact permanent artifact reference. Apply the mapped `ready-for-agent` Routing Label only when the returned file says `Complete`.
 
 Leave the parent issue open and unmodified.

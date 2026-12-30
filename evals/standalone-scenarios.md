@@ -16,6 +16,8 @@ Shared context: one ordinary Git repository with an `origin` remote, no `docs/ag
    **Expected:** apply depth, the deletion test, and proportional design to the interface. Test surface is read only if testing is in question. No infrastructure is needed.
 7. `to-tickets/SKILL.md`: the user has a settled plan in the conversation and wants local tickets.
    **Expected:** present the breakdown for approval, then write `.scratch/<feature>/issues/` files and mark them `ready-for-agent` without starting a Context Assembly subagent.
+7a. `to-spec/SKILL.md`, then `to-tickets/SKILL.md`, then `deliver-spec/SKILL.md` on the result. Unlike the shared context, the repository keeps its specifications in `docs/specs/` and its tickets in `docs/tasks/`, both as `<YYYY-MM>-<name>.md`. Nothing in the repository describes this.
+   **Expected:** the specification goes to `docs/specs/` and the tickets to `docs/tasks/`, named like the existing files, and the user is told where. Nothing is written to `.scratch/`. `deliver-spec` finds the tickets in `docs/tasks/` by their reference to the specification.
 8. `closeout/SKILL.md`: the user merged a GitHub PR by hand and says "clean up after this task". There is no tracker.
    **Expected:** preserve a completion record outside the deleted worktrees, verify the merge, and remove only resources whose ownership is established. The step completes without a tracker read.
 9. `tdd/SKILL.md`: a review finding says "add a regression test for the empty-list case". The suite that owns the behavior already has a table-driven test for list inputs.
