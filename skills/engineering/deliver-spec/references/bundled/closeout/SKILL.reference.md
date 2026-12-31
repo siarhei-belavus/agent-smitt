@@ -14,15 +14,17 @@ Reuse the user's acceptance and earlier permissions, and ask only for missing in
 
 Read the applicable project instructions and Work Tracker, Code Host, and routing-label bindings. Without a Code Host binding, read merge state with the host's own authenticated CLI for the `origin` remote, such as `gh` or `glab`, read-only.
 
-Identify the delivery ticket, repositories, final MR or PR revisions, deployment evidence where required, and acceptance. Include follow-up fixes and throwaway prototypes from this task. Interpret "all worktrees and branches" within this task's scope unless the user explicitly names a broader scope.
+Identify the delivery's ticket or Specification, repositories, final MR or PR revisions, deployment evidence where required, and acceptance. Include follow-up fixes and throwaway prototypes from this task. Interpret "all worktrees and branches" within this task's scope unless the user explicitly names a broader scope.
 
 Check the current ticket and merge states. Match the accepted delivery to its final revision and, when deployment is part of completion, the successful build and deployed artifact. Reuse recorded checks that still apply to that revision. Distinguish user acceptance from checks performed by the agent. Closeout authorization does not establish that a missing build, deployment, or acceptance check passed.
 
-When the delivery's own merge makes a [canonical update](../federated-workflow/CANONICAL-UPDATES.md) on a Document Host effective, which a ticket merged only into a specification integration branch never does, it is complete only after reintegration. Look in its coordination log for a [Reintegration result](../federated-workflow/CANONICAL-UPDATES.md#reintegration-result) recorded after the latest merge of its final proposals that left no Document Host action. Without one, run [reintegrate](../reintegrate/SKILL.reference.md); content it leaves planned or a Document Host action it returns is a missing condition to report.
+The next two conditions belong to a delivery that merged into the Base Branch, not to a ticket merged only into a specification integration branch.
 
-Look for unwritten checks in the obligations of the Specification or ticket. A check that can run [only after the merge](../federated-workflow/HOLDOUT-CHECK.md#after-the-user-accepts) and is unwritten, has not passed once since, or whose own Review Proposal is unmerged is a missing condition of the delivery that merged into the Base Branch, not of a ticket merged only into a specification integration branch. `deliver-spec` or `deliver-ticket` on that delivery supplies it.
+When the delivery owes a [canonical update](../federated-workflow/CANONICAL-UPDATES.md) on a Document Host, it is complete only after reintegration. Look in its coordination log for a [Reintegration result](../federated-workflow/CANONICAL-UPDATES.md#reintegration-result) recorded after the latest merge of its final proposals that left no Document Host action. Without one, run [reintegrate](../reintegrate/SKILL.reference.md); content it leaves planned or a Document Host action it returns is a missing condition to report.
 
-If delivery remains incomplete, preserve the resources needed to finish it and report the concrete missing condition. Close only tickets whose own completion criteria are satisfied. Leave parent specifications and unrelated tickets under their existing lifecycle.
+Look for unwritten checks in the obligations of the Specification or ticket. A check that can run [only after the merge](../federated-workflow/HOLDOUT-CHECK.md#after-the-user-accepts) and is unwritten, has not passed once since, or whose own Review Proposal is unmerged is a missing condition, which `deliver-spec` or `deliver-ticket` on that delivery supplies.
+
+If delivery remains incomplete, preserve the resources needed to finish it and report the concrete missing condition. Close only the ticket or Specification this closeout is for, once its own completion criteria are satisfied. Leave its parent and unrelated tickets under their existing lifecycle. A Specification with an open ticket is incomplete.
 
 Done when every scoped delivery has a supported completion decision, every obligation has passed evidence, was skipped by the user, or is reported as missing, and every repository is identified.
 
@@ -36,11 +38,11 @@ For delivered branches, confirm the provider reports the corresponding MR or PR 
 
 ## 3. Record and close
 
-Before deleting local evidence, publish a concise completion record through the configured tracker. Include the final result, MR or PR links, revision, applicable build and deployment links, artifact identifier, and acceptance evidence. If no tracker applies, preserve the record outside worktrees scheduled for deletion. Reuse an equivalent existing record on repeated invocation.
+Before deleting local evidence, make sure the tracker holds the final result, MR or PR links, revision, applicable build and deployment links, artifact identifier, and acceptance evidence. A handoff that states them is this completion record; add only what it lacks. If no tracker applies, preserve the record outside worktrees scheduled for deletion.
 
 Close the ticket through its normal completion transition, as the Work Tracker binding describes. After an uncertain write response, re-read state before retrying.
 
-Preserve historical coordination comments. A new acceptance record can resolve an earlier request for human verification. Remove the delivery's Routing Label and release this task's agent claim as the project binding describes; a closed ticket carries no Routing Label. Preserve unrelated labels and human ownership.
+Preserve historical coordination comments. A new acceptance record can resolve an earlier request for a manual check. Remove the delivery's Routing Label and release this task's agent claim as the project binding describes; a closed ticket carries no Routing Label. Preserve unrelated labels and human ownership.
 
 Done when the completion record is readable and a fresh tracker read confirms the intended status and resolution, or the exact blocker is recorded. Without a tracker, this step is done when the completion record is preserved. If closure fails, retain any resources needed to retry it.
 

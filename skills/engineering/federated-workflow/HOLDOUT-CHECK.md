@@ -1,8 +1,8 @@
 # Holdout check
 
-**Nobody confirms their own work,** because an author who checks it repeats their own reading of the Specification. An agent that wrote none of the work makes the [pass through the product](EVIDENCE.md#before-a-person-accepts), and an end-to-end check replaces that pass only when its author did not write the product code. Such a check is a **holdout**. A check that the implementer writes with the code is an ordinary test.
+An end-to-end check replaces the [pass through the product](EVIDENCE.md#before-a-person-accepts) only when its author did not write the product code. Such a check is a **holdout**. A check that the implementer writes with the code is an ordinary test.
 
-**A check is written when it can first give a signal.** One that can run before the merge is written beside the code, because it catches a misread requirement before the user looks. One whose only environment exists after the merge is written [after the user accepts](#after-the-user-accepts), because earlier its first run is expected to fail and every change of behavior rewrites it.
+A check that can run before the merge is written beside the code, because it catches a misread requirement before the user looks. One whose only environment exists after the merge is written [after the user accepts](#after-the-user-accepts), because earlier its first run is expected to fail and every change of behavior rewrites it.
 
 ## Plan
 
@@ -18,14 +18,14 @@ When the user asks for a holdout in other work, it first needs a Specification w
 
 ## Keep the sides apart
 
-Each side has its own assignment and its own agent. The check's reviewers, the agent that runs it, and the agent that makes the pass belong to the check's side: their assignments name this file and supply the scenario and the accepted pack.
+Each side has its own assignment and its own agent, whatever the size of the change. The check's reviewers, the agent that runs it, and the agent that makes the pass belong to the check's side: their assignments name this file and supply the scenario and the accepted pack.
 
 - **The author of the product code** receives the criteria, the seam, and the fact that a holdout check exists, with its location when known. They neither open nor run the check, exclude it from searches and, by the runner's own filter, from suite runs, and leave its linked scenario and a ticket written only for it unopened. When the runner has no filter, they run only the suites without the check and say so.
 - **The author of the check** receives the criteria, the seam, the scenario, and a running build, and leaves the product code and its diff unopened.
 
 Without a coordinator, the author of the product code starts the check's author. An agent that has seen the other side's work, or did both sides, says so, and that is recorded as a limitation of the check's evidence.
 
-When the scenario lives on a Work Tracker or Document Host, the coordinator acquires it as the root of its own `Decision Context`, and gives that pack only to the check's side.
+When the scenario lives on a Work Tracker or Document Host, the coordinator acquires it as the root of its own `Decision Context`, or reads it the way the binding names instead, and gives it only to the check's side.
 
 The check is reviewed on its own, in **Both** mode against its scenario, or against the criteria without one, and again on its own whenever it changes. No other review covers it, including the review of the assembled result, and no finding about product code is based on it.
 
@@ -41,8 +41,6 @@ When a correction changes the behavior, the scenario [changes first](ARTIFACT-MO
 
 ## After the user accepts
 
-Checks that can run only after the merge hold neither the handoff nor the merge of the product.
-
 1. The handoff names each one that is not written yet.
 2. The user accepts by closing a batch of corrections, asking to merge, which an Automatic merge permission for the Base Branch also does, or merging. The coordinator then starts the check's author, from the final scenarios, and records the execution reference in a progress note so that a later run continues that author instead of starting a second one. When the author is gone, a fresh one gets the same assignment and the branch that exists. When a person merged without telling the agent, the next run on that work starts here, once the proposals that the check needs are merged.
 3. The check gets a branch from its repository's Base Branch, its own review, and its own Review Proposal, recorded in a progress note. That proposal is not one of the delivery's final proposals, so [canonical updates](CANONICAL-UPDATES.md) do not wait for it.
@@ -54,7 +52,7 @@ Checks that can run only after the merge hold neither the handoff nor the merge 
 
 The coordinator compares a failure of the check or of the pass with the Specification and fixes neither side, because they know both:
 
-- **The product is wrong.** The code author receives the broken criterion, the expected result, and the actual one, in `deliver-spec` always as a Regular correction.
+- **The product is wrong.** The code author receives the broken criterion, the expected result, and the actual one, always as a Regular correction.
 - **The check is wrong:** it departs from the scenario, or expects more than the scenario and the Specification do. The failure goes to its author: after the ticket has closed, a fresh one with the obligation and the scenario. A defect that a reviewer finds in the check goes the same way.
 - **The scenario is wrong or contradicts the Specification.** This is an Open Decision for whoever [reviews that document](OPEN-DECISIONS.md#scenarios-for-people), or for the user when nobody does, and the check follows the corrected scenario.
 - **The Specification is unclear about which result is right.** A person decides.

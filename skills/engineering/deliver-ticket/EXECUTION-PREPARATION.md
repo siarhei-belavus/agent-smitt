@@ -16,7 +16,7 @@ Use an absolute destination supplied by the execution host. Otherwise resolve on
 
 The selected variable must hold an absolute path. A relative value, or a missing `HOME` when it is the one needed, is an [Environment Preparation Blocker](HUMAN-BOUNDARY.md), not a reason to fall through to the next option.
 
-Create the worktree at `<root>/<ticket-origin-key>/<ticket-key>/<repository-key>` and reuse that path across Execution Attempts; an attempt ID never enters it. Each key is `<slug>-<digest>` of its portable identity or canonical reference. The slug is the lowercased source with every run of characters outside `a-z0-9` replaced by `-`, trimmed of leading and trailing `-`, capped at 48 characters, and `item` when empty. The digest is the first 12 hexadecimal characters of the source's SHA-256.
+Create the worktree at `<root>/<ticket-origin-key>/<ticket-key>/<repository-key>` and reuse that path across Execution Attempts. Each key is `<slug>-<digest>` of its portable identity or canonical reference. The slug is the lowercased source with every run of characters outside `a-z0-9` replaced by `-`, trimmed of leading and trailing `-`, capped at 48 characters, and `item` when empty. The digest is the first 12 hexadecimal characters of the source's SHA-256.
 
 ## Before mutating a repository
 
@@ -28,7 +28,7 @@ A destination that holds unrelated content, an accidental branch collision, or u
 
 Fetching and registering a worktree may update a Repository Store's shared Git metadata. Everything else about the store stays as it was: its checked-out branch, index, tracked and untracked content, remotes, hooks, Git identity, and local and global Git configuration. The store is never switched, reset, cleaned, pruned, repaired, or used as a delivery workspace.
 
-For a new Repository Delivery, fetch the selected Target Branch, record its exact tip as the launch commit and initial Fixed Review Base, create the unique delivery branch, and create one persistent Execution Worktree at the destination. A missing or inaccessible target goes to the human boundary; it is neither created nor replaced by the configured Base Branch.
+For a new Repository Delivery, fetch the selected Target Branch, record its exact tip as the launch commit and initial Fixed Review Base, create the delivery branch, whose name contains the ticket's key in the form that the repository uses, and create one persistent Execution Worktree at the destination. A missing or inaccessible target goes to the human boundary; it is neither created nor replaced by the configured Base Branch.
 
 Reuse an existing worktree only when it passes the check in [recovery](RECOVERY.md#reconcile-merges-and-worktrees).
 
@@ -42,4 +42,4 @@ Resolve a validation-only source through the same Repository Store rules, read i
 
 ## When preparation fails
 
-Diagnose the failure and apply documented remediation before retrying. An unchanged command gets at most two more attempts. A documented remediation that materially changes the environment starts one new series of attempts. When recovery still needs a human, keep every safely prepared delivery and enter the human boundary with an Execution Checkpoint and one Environment Preparation Blocker request. Cleanup, disk reclamation, destructive repair, worktree pruning, and lock deletion belong to the execution host or a human.
+Diagnose the failure and apply documented remediation before retrying. An unchanged command gets one more attempt. A documented remediation that materially changes the environment starts one new series of attempts. When recovery still needs a human, keep every safely prepared delivery and enter the human boundary with an Execution Checkpoint and one Environment Preparation Blocker request. Cleanup, disk reclamation, destructive repair, worktree pruning, and lock deletion belong to the execution host or a human.

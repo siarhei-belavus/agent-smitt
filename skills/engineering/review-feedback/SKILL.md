@@ -16,7 +16,7 @@ Select the operations explicitly authorized by the human:
 
 - **Draft** formulates one or more supplied concerns without changing provider state.
 - **Publish** records approved drafts on one existing Review Proposal. Read [publish feedback](PUBLISH.md) before any mutation.
-- **Return for correction** completes the human review round and routes its delivery ticket back to agent work. Read [return for correction](RETURN-FOR-CORRECTION.md) before any Work Tracker mutation.
+- **Return for correction** completes the human review round and routes its delivery ticket back to agent work. Read [return for correction](RETURN-FOR-CORRECTION.md) before any Work Tracker mutation. Nothing is returned for the final proposals of a Specification: `deliver-spec` with its reference takes up the feedback.
 
 A single instruction may authorize Publish followed by Return for correction only when it explicitly says both to publish the named feedback and to finish the review round. Otherwise publication leaves the review round open and the ticket unchanged.
 

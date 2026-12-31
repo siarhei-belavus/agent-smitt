@@ -107,9 +107,9 @@ Nobody confirms their own work. When the work has several tickets under a specif
 
 A small change can skip the specification. Give `to-tickets` a reference to a story or issue whose behavior is settled, and it prepares one complete ticket from it. Work that needs several tickets or an open technical decision goes back to planning or `to-spec`.
 
-Configured trackers store the tickets using their established artifact mapping. Standalone Local Markdown tickets go where the repository already keeps its tickets, or else under `.scratch/<feature>/issues/`. On a configured tracker, readiness requires a complete Delivery Context read back from the published ticket; local tickets are ready once written. Tickets produced by `to-tickets` do not need to go through `triage` again.
+Configured trackers store the tickets using their established artifact mapping. Standalone Local Markdown tickets go where the repository already keeps its tickets, or else under `.scratch/<feature>/issues/`. Deliver them with `implement`, one at a time, or run `setup-federated-workflow` first: `deliver-ticket` and `deliver-spec` need a Work Tracker and a Code Host binding, and stop without them. On a configured tracker, readiness requires a complete Delivery Context read back from the published ticket; local tickets are ready once written. Tickets produced by `to-tickets` do not need to go through `triage` again.
 
-`triage` is the other entry point for incoming bugs and requests. It clarifies raw reports and prepares executable Agent Briefs before marking them ready.
+`triage` is the other entry point for incoming bugs and requests. It checks a report first, then recommends what to do with it and waits for your direction, and prepares an executable Agent Brief before marking it ready.
 
 ## Deliver a specification
 
@@ -129,14 +129,18 @@ When the agreed tickets are complete, `deliver-spec` verifies the assembled resu
 
 **The pass through the product.** Before you are asked to accept a change that users can notice, an agent that did not write it has used the product the way its users do, along the scenarios or the acceptance criteria. The handoff names everything that did not run, such as a pass without an environment, and the agent names it again before it merges. Only you can skip it.
 
-Resume with the same specification reference for interruptions or final-review feedback. Overall checkpoints live on the Specification; ticket recovery stays in ticket checkpoints. Work that changes no delivered code runs directly without opening a correction batch. In-scope corrections run in a batch, sized by blast radius: small localized changes are applied directly by the coordinator, regular corrections run through Standalone `implement` with a fresh review of both behavior and standards per correction, and only a new capability outside the goal of the specification, a broad refactor or dependency migration, or an additional repository is offered as a ticket of its own. A change of behavior within that goal is a regular correction, also when it changes or adds a criterion. After each change the coordinator makes sure that whatever you are inspecting reflects it. Corrections and amendments write nothing to a Document Host.
+Resume with the same specification reference for interruptions or final-review feedback. Overall checkpoints live on the Specification; ticket recovery stays in ticket checkpoints.
 
-- **A changed behavior is written down first,** in the text of the Specification and in its scenario, and then built.
+### Ask for corrections after the handoff
+
+The same [rules for corrections](../skills/engineering/federated-workflow/CORRECTIONS.md) apply after the handoff of a specification and of a ticket that merges into the base branch itself. Corrections run in a batch, sized by blast radius. The coordinator makes a small localized change itself. A regular correction runs through `implement`, with one fresh reviewer for both behavior and standards. Only a new capability outside the goal of the work, a broad refactor or dependency migration, or an additional repository is offered as a ticket of its own. A change of behavior within that goal is a regular correction, also when it changes or adds a criterion. After each change the coordinator makes sure that whatever you are inspecting reflects it. Corrections write nothing to a Document Host, and work that changes no delivered code opens no batch.
+
+- **A changed behavior is written down first,** in the text of the specification or ticket and in its scenario, and then built.
 - **The third fix of one behavior stops.** The coordinator lists the states of that behavior and what should happen in each, and agrees them with you before it changes code again.
-- **You close the batch** by saying that it is done, or by asking for the proposals to be marked ready or merged. The coordinator takes every commit since the last handoff from Git, reviews them together, runs the checks that they invalidated, and passes through the affected scenarios once. Then it updates the open proposals and refreshes the planned content.
-- **A check that can run only after the merge is written now,** because your acceptance settles its scenario. It holds neither the handoff nor the merge, and has a proposal of its own to merge. If you merged without telling the coordinator, invoke `deliver-spec` again and it writes the missing checks.
+- **You close the batch** by saying that it is done, or by asking for the proposals to be marked ready or merged. The coordinator takes every commit since the last handoff from Git, reviews what no review has covered, or everything together after several regular corrections, runs the checks that they invalidated, and passes through the affected scenarios once. It asks you about a change of behavior that no request explains. Then it updates the open proposals and refreshes the planned content.
+- **A check that can run only after the merge is written now,** because your acceptance settles its scenario. It holds neither the handoff nor the merge, and has a proposal of its own to merge. If you merged without telling the coordinator, invoke the same skill again and it writes the missing checks.
 
-For a new batch after a long conversation, start a new chat with `deliver-spec` and the same reference. It loads the rules fresh and takes the state from the records.
+For a new batch after a long conversation, start a new chat with the same skill and reference. It loads the rules fresh and takes the state from Git, the proposals, and the last handoff.
 
 Changes to requirements, writable repositories, or active execution choices require reconciliation. If an affected final proposal already merged, agree on a follow-up proposal while preserving its historical result.
 
@@ -164,14 +168,16 @@ The coordinator:
 2. Consumes the published executable contract and records the chosen targets and merge permission.
 3. Resolves the repositories needed for the next implementation, pins selected-target commits, and prepares their isolated worktrees. Read-only sources needed only for later validation are resolved at that stage.
 4. Starts `implement` for each ready repository delivery while independent preparation continues. Each receives the accepted Context Pack entry and linked sources, its own scope, and instruction pointers. The implementer reads applicable domain context and ADRs before decisions that depend on them.
-5. Reviews each changed head once cheap automated checks pass: Standards review per delivery (dropping a duplicate preliminary Spec pass when Bundle Spec follows soon after) and Bundle Spec review across the complete changed set, correcting in-scope blocking findings. A repeat review after a fix covers only the fix's diff, and two correction rounds are the limit before a loop that does not converge goes to the human.
+5. Reviews each changed head once cheap automated checks pass: Standards review per delivery (dropping a duplicate preliminary Spec pass when Bundle Spec follows soon after) and Bundle Spec review across the complete changed set, correcting in-scope blocking findings. One reviewer reviews a fix, and only its diff. Advisory findings need no extra round: they go into the handoff. Two correction rounds are the limit before a loop that does not converge goes to the human.
 6. Publishes each changed delivery branch with one draft PR or MR and verifies the remote revisions. A delivery that will be fast-forwarded into a specification integration branch needs no proposal of its own.
-7. Runs expensive automated checks and declared cross-repository validation against the reviewed heads, then has a fresh agent use the product as its users do, leaving planned human manual checks for last. A failure triggers a fix, fix reviews of its diff, and rerunning only the invalidated checks.
+7. Runs expensive automated checks and declared cross-repository validation against the reviewed heads, then has a fresh agent use the product as its users do, leaving planned human manual checks for last. A failure triggers a fix, one review of its diff, and rerunning only the invalidated checks. A check that can run only after the merge holds nothing here.
 8. Hands verified proposals to the human or completes authorized merges, records the result and remaining actions, changes the ticket to `ready-for-human`, and releases its claim. A product specification update the ticket owes on a Document Host follows the timing in [canonical updates](../skills/engineering/federated-workflow/CANONICAL-UPDATES.md).
 
-The coordinator stops for a human only at named boundaries: an environment it cannot prepare, contradictory or missing authority, a design alternative that would reopen a settled decision, a review loop that does not converge within two correction rounds, planned human verification, or durable state that contradicts itself. It records a full checkpoint where another context may have to take over, and short progress notes in between.
+When the ticket is one small change, the coordinator implements and validates it itself, and one fresh agent reviews it.
 
-After the handoff you can ask for a change or for the merge, in the same chat or in a new one. A change resumes the same ticket, and the rules for corrections of a specification apply: the changed behavior is written down first, repeated fixes of one behavior count together, and a check that can run only after the merge is written once you accept.
+The coordinator stops for a human only at named boundaries: an environment it cannot prepare, contradictory or missing authority, a design alternative that would reopen a settled decision, a review loop that does not converge within two correction rounds, a manual check due before the merge, or durable state that contradicts itself. It records a full checkpoint when it stops and at the handoff. In between it notes only what Git and the code host cannot show, such as its claim, or a question with its answer.
+
+After the handoff you can ask for a change or for the merge, in the same chat or in a new one. A change is a [correction](#ask-for-corrections-after-the-handoff): the ticket keeps its state, and nothing is claimed or resumed.
 
 The ticket stays open for acceptance and explicit `closeout`. All required checks and intermediate human checkpoints apply to both merge modes. Repositories used only for context or validation stay outside product write scope.
 
@@ -205,7 +211,7 @@ For Standards review, the reviewer discovers the applicable `CODING_STANDARDS.md
 
 Resume an interrupted delivery by invoking `deliver-ticket` with the same ticket reference. It inspects existing claims, checkpoints, proposals, feedback, and revision-bound evidence before deciding which work remains valid. An assignment carrying earlier lifecycle records or an execution reference is an interrupted activation, not a fresh claim; an assignment to the Workflow Identity with neither is a standing claim that the activation adopts and records with a short claim note.
 
-Resume first identifies the next action from durable execution state, restores recorded choices, and reconciles progress, including partial merges. It reacquires context only when that action needs unavailable authority. Review evidence records governing source content identity, so a new context-file path does not force another review. Changed or unverifiable dependencies require affected checks again. Matching terminal handoffs and missing final effects do not restart implementation. Conflicting instructions or feedback requiring changes to merged code need explicit reconciliation.
+Resume first identifies the next action from durable execution state, restores recorded choices, and reconciles progress, including partial merges. It reacquires context only when that action needs unavailable authority. Review evidence records governing source content identity, so a new context-file path does not force another review. Changed or unverifiable dependencies require affected checks again. Matching terminal handoffs and missing final effects do not restart implementation. Conflicting instructions need explicit reconciliation, and a change to merged code needs a follow-up proposal that you agree to or that the project approved in advance.
 
 Missing authority, a material design contradiction, or a persistent environment failure produces a recorded human action request. Safe work remains available. Planned manual verification also has an explicit request and evidence path. Resolve the stated boundary before resuming dependent work.
 
@@ -251,6 +257,6 @@ A checkup audits every skill as each role reads it, measures how agents used the
 
 ## Use a shorter route when appropriate
 
-For a small, settled task, invoke `implement` directly with clear authority, writable scope, expected behavior, and verification decisions. It implements and validates the authorized deliveries. Standalone publication and tracker changes require separate authority.
+For a small, settled task, invoke `implement` directly with clear authority, writable scope, expected behavior, and verification decisions. It implements and validates the authorized deliveries. A small change needs no agreement about test seams and gets one reviewer for both axes. The result says when no agent has used the product. Standalone publication and tracker changes require separate authority.
 
 Use `diagnosing-bugs` for investigation and `codebase-design` for module boundaries and test interfaces. For a large uncertain effort, `wayfinder` creates a map of decision tickets. Once decisions settle, return to `to-spec` and `to-tickets` before delivery.

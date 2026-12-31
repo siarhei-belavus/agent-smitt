@@ -39,7 +39,7 @@ The map is one item on the configured Work Tracker, carrying the configured `way
 
 The map is an **index**, not a store. Accepted content lives in recognized Resolution records, so the Map gists it and links through permanent references rather than restating it. Preserve historical and effective entries as the Resolution rules require.
 
-**Where the map, its child tickets, blocking, and frontier queries physically live is tracker-specific.** The Work Tracker binding should have been provided to you — run the applicable setup skill if not. Consult its "Wayfinding operations" section for how _this_ repository expresses them. If no binding has been provided and no configured federation is in play, preserve standalone behavior by using the local-Markdown tracker.
+**Where the map, its child tickets, blocking, and frontier queries physically live is tracker-specific.** Consult the "Wayfinding operations" section of the Work Tracker binding for how _this_ repository expresses them. Without a binding, keep the map and its tickets as Markdown files under `.scratch/<effort>/`, or where the repository keeps such files, with status, claim, and blockers in the first lines of each.
 
 ### The map body
 
@@ -81,7 +81,7 @@ Each ticket is a **child item** of the map; the Work Tracker's item id is its id
 
 Each ticket carries a `wayfinder:<type>` label — one of `research`, `prototype`, `grilling`, `task` (see [Ticket Types](#ticket-types)).
 
-A session **claims** a ticket by assigning it to the dev driving the map, **first**, before any work, so concurrent sessions skip it. That assignee _is_ the claim: an open, unassigned ticket is unclaimed.
+A session **claims** a ticket by assigning it to the Workflow Identity, **first**, before any work, so concurrent sessions skip it. That assignee _is_ the claim: an open, unassigned ticket is unclaimed.
 
 Blocking uses the Work Tracker's **native** dependency relationship — essential because it renders the frontier _visually_ in the tracker UI, so the human sees what's takeable without opening the map. Only a tracker that lacks native blocking falls back to its configured body convention. A ticket is **unblocked** when every ticket blocking it is closed; eligible children enter the Wayfinder frontier.
 
@@ -130,14 +130,14 @@ Input: a loose idea.
 3. **Create the map** (configured `wayfinder:map` label): Destination and Notes filled in, Decisions-so-far empty, the fog sketched into **Not yet specified**. Include configured Domain Federation orientation when relevant.
 4. **Create the tickets you can specify now.** Validate each proposed Decision Ticket against the planning artifact contracts, then create it. Wire blocking edges in a **second pass** because items need ids before they can reference each other. Wiring sorts them into the frontier and the blocked; everything you can't yet specify stays in the fog under **Not yet specified**.
 5. **Validate the wired Map.** Invoke fresh shared Context Assembly for `Map Context` at the Map's permanent reference once the children are wired, and proceed only when its returned file says `Complete`. One assembly after wiring covers the Map and its children's relationships; each ticket's own Decision Context is assembled when a session works or delegates it.
-6. **Claim frontier research.** Re-read the newly wired children and select only `research` tickets on the Wayfinder frontier: open, unblocked, and unassigned. Assign each selected ticket to the dev driving the map, then re-read and verify its claim and blocker state before starting one `research` subagent with a fresh context without the parent conversation. A failed or changed claim stays on the tracker and does not start. Start each assignment only after fresh shared Context Assembly returns `Complete` Decision Context for that ticket. Give the subagent a self-contained assignment and pass the accepted file path unchanged with all linked sources readable. The subagent reads that file instead of the provider, captures its findings as the configured linked asset, and finalizes that ticket's Resolution through the succession and reconciliation rules.
-7. Stop. Charting is one session's work; it hand-resolves nothing.
+6. **Claim frontier research.** Re-read the newly wired children and select only `research` tickets on the Wayfinder frontier: open, unblocked, and unassigned. Assign each selected ticket to the Workflow Identity, then re-read and verify its claim and blocker state before starting one `research` subagent with a fresh context without the parent conversation. A failed or changed claim stays on the tracker and does not start. Start each assignment only after fresh shared Context Assembly returns `Complete` Decision Context for that ticket. Give the subagent a self-contained assignment and pass the accepted file path unchanged with all linked sources readable. The subagent reads that file instead of the provider, captures its findings as the configured linked asset, and finalizes that ticket's Resolution through the succession and reconciliation rules.
+7. Stop once every started research ticket is resolved or its claim is released. Charting is one session's work; it hand-resolves nothing.
 
 ### Work through the map
 
 Input: a map (URL or number). A ticket is **optional** — without one, pick the next decision yourself rather than asking the user to choose.
 
-1. Choose the ticket from tracker metadata. If the user named one, use it. Otherwise take the first frontier ticket in order. **Claim it**: assign it to yourself before any work and verify the claim.
+1. Choose the ticket from tracker metadata. If the user named one, use it. Otherwise take the first frontier ticket in order. A ticket claimed by the same identity may be left over from an ended session: ask the user, and continue it from its `## Resolution draft` before you take a new one. **Claim it**: assign it to the Workflow Identity before any work and verify the claim.
 2. Invoke fresh shared Context Assembly for **Decision Context** at the ticket's permanent reference. Continue only with `Complete` and retain its file path. Use the Map content carried by that Decision Context for orientation.
 3. Resolve it, zooming into additional permanent sources when needed and invoking the skills named in the Map's `## Notes`. If in doubt, run a [Grilling](#ticket-types) conversation in the current session with the accepted Decision Context file path unchanged. Maintain the ticket's single complete `## Resolution draft` as decisions are confirmed, incorporating every returned Domain Model Delta without reduction.
 4. Record the Resolution. Apply the [succession procedure](references/bundled/federated-workflow/RESOLUTIONS.md#record-a-succession) through the configured binding while finalizing the active ticket's Workflow-Identity-owned draft, closing the ticket, and updating the Map index. Then start reconciliation for the accepted Resolution. Do not publish a competing summary Resolution.

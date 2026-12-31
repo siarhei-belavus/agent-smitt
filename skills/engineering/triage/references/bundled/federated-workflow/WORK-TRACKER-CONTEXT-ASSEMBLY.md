@@ -6,7 +6,7 @@ Artifact roles and Authority Sources follow the [planning artifact model](ARTIFA
 
 ## Input and result
 
-You receive the Ticket Origin Repository, one profile, one permanent root reference, a fresh private directory, and the paths of that repository's Document Host bindings, if any. Follow only that repository's Work Tracker binding and Document Host bindings. Write the pack into the directory and return exactly one result, `Complete`, `Incomplete`, or `Ambiguous`, with the path of the entry file. Mutate no Work Tracker or Document Host state: use only the read operations of a binding.
+You receive the Ticket Origin Repository, one profile, one permanent root reference, a fresh private directory, and the paths of that repository's bindings and of its team file, if any, which names the Decision Owners. Follow only that repository's Work Tracker binding and Document Host bindings. Write the pack into the directory and return exactly one result, `Complete`, `Incomplete`, or `Ambiguous`, with the path of the entry file. Mutate no Work Tracker or Document Host state: use only the read operations of a binding.
 
 The Work Tracker binding owns every provider-specific command, credential, relationship traversal, pagination rule, and authorized fallback. Its procedure acquires complete provider data and translates it deterministically into the records below, with exact bodies, permanent references, and technical diagnostics. The binding names the authorized procedure: a deterministic helper, a manual recipe, or both. You own semantic interpretation and the final classification, including whether a claimed `Supplements` Resolution conflicts with effective authority. A binding's acquisition report is your input, never your result.
 

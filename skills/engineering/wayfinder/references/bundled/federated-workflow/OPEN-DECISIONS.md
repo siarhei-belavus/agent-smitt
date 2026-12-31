@@ -28,7 +28,7 @@ A **Decision Owner** is the one role whose answer settles an Open Decision. A qu
 | Document | Where | Governs | Follows | Who writes |
 | --- | --- | --- | --- | --- |
 | Story | issue labeled `enhancement` | behavior being changed | <template link> | product |
-| Test scenario | test case in the tracker | nothing | <link to the testers' own skill> | the agent drafts, testers review |
+| Test scenario | test case in the tracker | nothing | <link to the testers' own skill> | the agent drafts, testers review, work does not wait |
 ```
 
 Either section may be absent. Without `Decisions`, the user settles every question.
@@ -37,7 +37,7 @@ Either section may be absent. Without `Decisions`, the user settles every questi
 - **Reach.** A channel where the question has a permanent reference and the agent can read the answer and see who gave it. It links to the place where the team lists who holds the role.
 - **Governs.** A document that governs something is an [Authority Source](ARTIFACT-MODEL.md#authority-sources) for it. One that governs nothing is derived and never overrides the Specification.
 - **Follows.** A template, a good example, or the project's own skill or instruction. It guides writing only: read a source in whatever form it has. Where such an instruction and the Specification disagree, the Specification wins.
-- **Who writes.** Who changes the document on their own initiative. It does not restrict [recording an owner's answer](#record).
+- **Who writes.** Who changes the document on their own initiative, and whether work waits for a reviewer named here, which it does unless the row says otherwise. It does not restrict [recording an owner's answer](#record).
 
 The user may hold any role. Their personal agent instructions may name it in a line such as `Role in <project>: product`.
 
@@ -74,7 +74,7 @@ In the channel, only the owner's decision settles an item. Follow up an unclear 
 
 ### Record
 
-A settled answer is accepted authority at once, and the Human Response to its request when one was posted. The run that receives the answer to a posted request records it at once, without waiting for the session's final confirmation. Any other answer is recorded after the confirmation that the skill itself asks for, if it asks for one:
+A settled answer is accepted authority at once, and the Human Response to its request when one was posted. The run that receives the answer to a posted request, in the tracker or from its owner in the chat, records it at once, without waiting for the session's final confirmation. Any other answer is recorded after the confirmation that the skill itself asks for, if it asks for one:
 
 1. Write down an answer given in the session with the name of the person who gave it: as a reply to its request when one was posted, otherwise in the artifact being written or in the source, as a note there when it changes no behavior. When neither exists, put it in the session's result.
 2. Change the source text the answer affects and link the reply there. A posted reply that changes no text there, as most technical ones, stays a reply until the Specification takes it over.

@@ -1,6 +1,6 @@
 # Human boundary
 
-The delivery stops here when it needs something only a human can supply: planned human verification, a fail-closed stop, or one of these named conditions.
+The delivery stops here when it needs something only a human can supply: a manual check due before the merge, a fail-closed stop, or one of these named conditions.
 
 - An **Environment Preparation Blocker** is a preparation failure that still needs human action after bounded recovery without destructive repair.
 - A **Specification Contradiction** is conflicting or missing authority that execution cannot resolve, including a Material contradiction returned by an Implementation Agent.
@@ -37,12 +37,12 @@ Keep every worktree and provider artifact, including unrelated valid work. Contr
 
 ## Record the request
 
-Create or refresh one [Execution Checkpoint](../federated-workflow/LIFECYCLE-ARTIFACTS.md#execution-checkpoint) that keeps the execution choices and each repository's merge state, including repositories that already merged. Reuse the active [Human Action Request](../federated-workflow/REQUESTS-AND-RESUMPTION.md#human-action-request) when it already asks for the required action, and create one only when none is active. State the exact obstacle, the evidence, the affected authority and deliveries, the required human action, and the next permissible step.
+Create or refresh one [Execution Checkpoint](../federated-workflow/LIFECYCLE-ARTIFACTS.md#execution-checkpoint) that keeps the execution choices and each repository's merge state, including repositories that already merged. Write one [Human Action Request](../federated-workflow/REQUESTS-AND-RESUMPTION.md#human-action-request) per accountable owner, reusing an active one that already asks for the required action. State the exact obstacle, the evidence, the affected authority and deliveries, the required human action, and the next permissible step.
 
-Planned human verification uses the complete request contract. When its response cannot decide the declared result after bounded diagnosis, complete and supersede that request, create one linked escalation that states the exact missing evidence and keeps the response as observed, and stay at this boundary. Inference never turns an undecided result into pass, fail, `continue`, or `replan`.
+A manual check uses the complete request contract. When its response cannot decide the declared result after bounded diagnosis, complete and supersede that request, create one linked escalation that states the exact missing evidence and keeps the response as observed, and stay at this boundary. Inference never turns an undecided result into pass or fail.
 
 ## Release
 
-Once every child is settled, read the final checkpoint and request back, transition the open ticket to exactly `ready-for-human`, release the Workflow Identity claim, verify that the ticket is unassigned, and end the Execution Attempt. A claim this activation did not acquire or adopt stays as it is: record the request, set the routing to `ready-for-human` so the ticket reaches a human, and leave the assignment unchanged.
+Once every child is settled, transition the open ticket to exactly `ready-for-human`, release the Workflow Identity claim, verify that the ticket is unassigned, and end the Execution Attempt. A claim this activation did not acquire or adopt stays as it is: record the request, set the routing to `ready-for-human` so the ticket reaches a human, and leave the assignment unchanged.
 
-**Complete when:** all dispatched children are terminal, one current checkpoint and exactly one active request are durable, safe work is preserved, and the ticket is open, unassigned, and exactly `ready-for-human`, or, for a claim this activation did not acquire or adopt, the ticket is `ready-for-human` with its assignment unchanged. Unknown child termination leaves an explicit ownership blocker, not a completed boundary.
+**Complete when:** all dispatched children are terminal, one current checkpoint and one active request per accountable owner are durable, safe work is preserved, and the ticket is open, unassigned, and exactly `ready-for-human`, or, for a claim this activation did not acquire or adopt, the ticket is `ready-for-human` with its assignment unchanged. Unknown child termination leaves an explicit ownership blocker, not a completed boundary.

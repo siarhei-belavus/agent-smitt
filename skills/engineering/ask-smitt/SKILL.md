@@ -24,7 +24,7 @@ The route most work travels. You have an idea and want it built. If the effort i
    - run **`prototype`**,
    - **`handoff`** back what you learned, and reference it from the original planning task.
 3. **Branch — is this a multi-task build?**
-   - **Yes** → **`to-spec`** (turn the conversation into a spec), then **`to-tickets`** to split it into tracer-bullet tickets, each declaring its **blocking edges**. On a local tracker that's one file per ticket under `.scratch/<feature>/issues/`; on a real tracker the edges become native blocking links. Use **`deliver-spec`** for the prepared specification's shared branches and final review, or **`deliver-ticket`** for one eligible ticket.
+   - **Yes** → **`to-spec`** (turn the conversation into a spec), then **`to-tickets`** to split it into tracer-bullet tickets, each declaring its **blocking edges**. On a local tracker that's one file per ticket under `.scratch/<feature>/issues/`; on a real tracker the edges become native blocking links. With a Work Tracker and a Code Host binding, use **`deliver-spec`** for the prepared specification's shared branches and final review, or **`deliver-ticket`** for one eligible ticket. Without them, use **`implement`** for one ticket at a time, or run `setup-federated-workflow` first.
    - **No** → **`implement`** right here, in the same task.
 
 ### Context hygiene
@@ -35,7 +35,7 @@ Implementation starts from complete ticket authority, whether the ticket changes
 
 ### Review, acceptance, and closeout
 
-`deliver-ticket` owns one eligible ticket per activation. It coordinates isolated repository deliveries, repository Standards reviews, publication, cross-repository validation, and whole-bundle Spec review. It hands the ticket back open and unassigned as `ready-for-human`, recording completed merges and remaining human actions.
+`deliver-ticket` owns one eligible ticket per activation. It coordinates isolated repository deliveries, repository Standards reviews, publication, cross-repository validation, and whole-bundle Spec review. It hands the ticket back open and unassigned as `ready-for-human`, recording completed merges and remaining human actions. Invoke it with the same ticket to ask for a change or for the merge.
 
 `deliver-spec` schedules prepared tickets in separate contexts, runs independent tickets in parallel, and closes each ticket only when its completion criteria pass. It retains shared branches and validates the assembled specification for final human review and merge. Resume it with the same Specification for interruptions or final-review corrections without a mandatory new ticket. Specification closeout remains explicit.
 

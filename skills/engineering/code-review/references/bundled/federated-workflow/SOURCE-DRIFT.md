@@ -7,6 +7,6 @@ The workflow that finds drift settles it. Under `deliver-spec`, a ticket coordin
 - **Nothing or only the wording changed.** Say nothing.
 - **It is unclear whether behavior changed.** Ask the user.
 - **Behavior changed, and this artifact's code for it is not written yet.** [Reconcile](RESOLUTIONS.md#reconcile-affected-work) the Specification and its tickets, and tell the user in one line. The behavior's owner has already decided, so ask for confirmation only when the change adds a writable repository or a ticket. A ticket claimed by this run, or by a coordinator it started, counts as unclaimed here and keeps its routing.
-- **Behavior changed, and this artifact's code for it is written,** in any of its tickets and for whichever version of the behavior. Ask the user one question before any rework: include the change here, or in a separate ticket. The answer to a question that this delivery asked belongs here and needs no such question. Reconcile accordingly.
+- **Behavior changed, and this artifact's code for it is written,** in any of its tickets and for whichever version of the behavior. Ask the user one question before any rework: include the change here, or in a separate ticket, which the user prepares with `to-tickets` and the handoff names until then. The answer to a question that this delivery asked belongs here and needs no such question. Reconcile accordingly.
 
 Record the user's answer in the artifact that names the source, so that the next check finds it settled.

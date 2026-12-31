@@ -1,6 +1,6 @@
 ---
 name: implement
-description: "Implement repository deliveries from authoritative specs or tickets. Use for standalone implementation and for one repository delivery narrowed by deliver-ticket."
+description: "Implement repository deliveries from authoritative specs or tickets. Use for standalone implementation and for one repository assigned by a delivery coordinator."
 ---
 
 Implement the work described by the user in the authoritative spec or tickets. An explicit direction from the user outranks this skill's defaults and procedures. When a specification or ticket supplies the authority, first read the [implementation contract](references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md), which defines the delivery records named below.
@@ -10,7 +10,7 @@ Implement the work described by the user in the authoritative spec or tickets. A
 Classify the assignment before any Context Assembly or checkout change.
 
 - When the user authorizes one or more writable Repository Deliveries directly, read [Standalone assignments](STANDALONE.md).
-- When a coordinator supplies one complete narrowing assignment for exactly one Repository Scope entry, read [Coordinator narrowing](COORDINATOR-NARROWED.md).
+- When a coordinator assigns exactly one repository, for a ticket, a correction, or a check, read [Coordinator narrowing](COORDINATOR-NARROWED.md).
 
 Every writable Repository Delivery supplies or resolves:
 
@@ -34,7 +34,7 @@ Use only the authorized isolated writable checkout. Classify existing changes ag
 
 ## Implement through TDD
 
-Treat each task as an increment to the application's accumulated invariants. Before removing or weakening behavior whose purpose is unclear, find the invariant it protects in surrounding code, tests, and commit history. Proceed when an accepted decision authorizes the change or evidence establishes an implementation error within scope. Otherwise keep the behavior and escalate with the evidence and the concrete tradeoff. Satisfying the new requirement alone does not justify erasing an existing invariant.
+Before removing or weakening behavior whose purpose is unclear, find the invariant it protects in surrounding code, tests, and commit history. Proceed when an accepted decision authorizes the change or evidence establishes an implementation error within scope. Otherwise keep the behavior and escalate with the evidence and the concrete tradeoff; the new requirement alone does not justify erasing it.
 
 Before the first slice, list the acceptance scenarios that prove every acceptance criterion in scope:
 
@@ -42,19 +42,19 @@ Before the first slice, list the acceptance scenarios that prove every acceptanc
 - each named exception; and
 - each mixed case where one call combines inputs with different outcomes, such as found and not-found items in one request.
 
-Map every scenario to the test that will prove it, new or existing, or to a Validation Obligation. Several scenarios of one rule can share one table-driven case set.
+Map every scenario to the test that will prove it, new or existing, or to a Validation Obligation.
 
 Work in vertical slices through the Settled Seams: one failing check, then only the code that passes it. A failing check is not always a new test. Extend the case that already proves the rule until it fails, and add a case only for a rule no case proves yet. Read [Test surface](references/bundled/codebase-design/TEST-SURFACE.md) before the first slice, and give the touched suites the shape it asks for before returning. Run focused tests and typechecking as you go. After each coherent green iteration, commit focused changes to the delivery's branch; a commit contains changes from one repository only.
 
-**Complete when:** every authorized outcome is implemented in committed green slices, classified unchanged, or represented by an exact blocker or Material contradiction.
+**Complete when:** every authorized outcome is implemented in committed green slices, except for checks that the ticket says stay red, classified unchanged, or represented by an exact blocker or Material contradiction.
 
 ## Validate the exact result
 
-Ad hoc validation is welcome. Keep one-off validation code, runners, and their configuration out of the committed delivery; a check that belongs in the MR or PR is written as a regular test under the repository's conventions.
+Keep one-off validation code, runners, and their configuration out of the committed delivery; a check that belongs in the MR or PR is written as a regular test under the repository's conventions.
 
 Establish a **Clean delivery state** before final validation: every assignment-owned change is committed and the worktree is clean. Validation from a dirty worktree is not attributable to `HEAD`, so isolate unrelated or uncommitted content safely or return a blocker with the exact status.
 
-Run the repository's cheap automated validation (focused and unit tests, lint, typecheck, fast builds) and fast repository-owned obligations, so review starts from a working result. When a coordinator owns the review, record expensive checks, such as browser automation, stand end-to-end, slow full-repository suites, and live-model runs, as deferred to it. Record every command, outcome, and relevant limitation against the exact commit it validated. For each changed test file, record whether it ran and its passed, failed, and skipped counts. A test skipped for a missing environment variable or prerequisite is unverified: record the missing prerequisite as a limitation. Name the CI job that runs each new suite, or record its absence as a limitation for review and handoff. Resolve the exact local `HEAD` and the clean-worktree status after validation; a changed head or worktree makes the earlier evidence stale and requires a refresh.
+Run the repository's cheap automated validation (focused and unit tests, lint, typecheck, fast builds) and fast repository-owned obligations, so review starts from a working result. When a coordinator owns the review, record expensive checks, such as browser automation, stand end-to-end, slow full-repository suites, and live-model runs, as deferred to it. Record every command, outcome, and relevant limitation against the exact commit it validated. For each changed test file, record whether it ran and its passed, failed, and skipped counts. A test skipped for a missing environment variable or prerequisite is unverified: record the missing prerequisite as a limitation. Name the CI job that runs each new suite, or record its absence as a limitation for review and handoff. Check the exact local `HEAD` and the clean worktree again after validation; a change requires a refresh.
 
 Return one **Repository Delivery result** for each writable entry with:
 

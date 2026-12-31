@@ -27,7 +27,7 @@ A **living source** is a ticket or document that people, not this workflow, keep
 
 ## The source changes first
 
-**When accepted behavior changes, its source changes first, and the code, scenarios, and checks follow it,** because they are all judged against that text. The source is the Specification, or the ticket without one. Change the text of the criterion itself: a comment beside superseded text leaves two versions in force. Give new behavior a criterion and its verification, or the reason for none. Change an existing scenario in the same step; when [someone else writes it](OPEN-DECISIONS.md#the-team-file), propose the text to them.
+**When accepted behavior changes, its source changes first, and the code, scenarios, and checks follow it,** because they are all judged against that text. The source is the Specification, or the ticket without one. For a triaged request it is the current [Agent Brief](#agent-brief): the agent that receives the accepted change, such as the coordinator of a delivery, posts a complete new one. Otherwise change the text of the criterion itself, because a comment beside superseded text leaves two versions in force. Give new behavior a criterion and its verification, or the reason for none. In the same step, change an existing scenario, and a [living source](#authority-sources) that still states the old behavior; when [someone else writes it](OPEN-DECISIONS.md#the-team-file), propose the text to them, and record the accepted change in the source, so that their older text counts as settled. A page on a Document Host that the delivery rewrites waits for its [canonical update](CANONICAL-UPDATES.md).
 
 ## Agent Brief
 

@@ -1,6 +1,6 @@
 # Implementation contract
 
-These records describe executable work. Planning writes them into tickets, a coordinator narrows them into assignments, and implementers and reviewers consume them. Module, Interface, and Seam follow the [module vocabulary](../codebase-design/MODULE-VOCABULARY.md).
+These records describe executable work, from the ticket to the review. Module, Interface, and Seam follow the [module vocabulary](../codebase-design/MODULE-VOCABULARY.md).
 
 ## Repository Reference
 
@@ -22,7 +22,7 @@ Every executable delivery artifact has a non-empty Repository Scope drawn from i
 
 A Repository Delivery is one repository's authorized unit of work, from a fixed base to an attributable exact head with its repository-owned validation evidence.
 
-- The **Target Branch** is the existing remote branch that supplies the launch commit and receives the Review Proposal. It defaults to the Base Branch.
+- The **Target Branch** is the existing remote branch that supplies the launch commit and receives the Review Proposal. It defaults to the branch that the ticket names as its target, or else to the Base Branch.
 - The **launch commit** is the exact commit where execution began. It never changes.
 - The **Fixed Review Base** is the exact commit that bounds the delivery diff. It starts as the launch commit and advances only when the target is synchronized into the delivery.
 - The **Execution Worktree** is the delivery's isolated writable Git worktree. The Repository Scope entry, not the worktree, grants write authority.
@@ -49,11 +49,13 @@ A cross-repository seam uses the same record with providers or consumers in diff
 
 ## Validation Obligation
 
-A Validation Obligation is an authority-backed behavior claim that one named owner must prove with reproducible evidence. It records the behavior to prove, its owner, affected Repository Deliveries, Validation Source, prerequisites, method, scenario, expected result, and required evidence. A cross-repository obligation uses the same record.
+A Validation Obligation is an authority-backed behavior claim that one named owner must prove with reproducible evidence. It records the behavior to prove, its owner, affected Repository Deliveries, Validation Source, prerequisites, method, scenario, expected result, and required evidence.
 
-When an obligation proves acceptance criteria, it names their source and criterion identifiers. The reference supplements the behavior claim, scenario, and expected result; it does not replace them. Only a scenario kept in a scenario document is linked instead of repeated, together with its expected result. The automated test then names the same reference, and work that changes the behavior updates both.
+When an obligation proves acceptance criteria, it names their source and criterion identifiers. The reference does not replace the behavior claim, scenario, and expected result. Only a scenario kept in a scenario document is linked instead of repeated, together with its expected result, and the automated test then names the same reference.
 
-An end-to-end check runs in the nearest environment that can prove the behavior. Its prerequisites also name what has to be real there, such as the database or an external service, and say when the only such environment exists after the merge into the Base Branch. Read [holdout check](HOLDOUT-CHECK.md) when your ticket or assignment marks an obligation `holdout` or says that a holdout check exists.
+An end-to-end check exercises the assembled product through the surface its users see. A test that runs one service of a larger product, with containers or stand-ins for the rest, is an ordinary test of that service, even when the repository calls it e2e.
+
+An end-to-end or manual check runs in the nearest environment that can prove the behavior. Its prerequisites also name what has to be real there, such as the database or an external service, and say when the only such environment exists after the merge into the Base Branch. Read [holdout check](HOLDOUT-CHECK.md) when your ticket or assignment marks an obligation `holdout` or says that a holdout check exists.
 
 When the behavior depends on a nondeterministic component, such as an LLM provider, the obligation also records:
 
