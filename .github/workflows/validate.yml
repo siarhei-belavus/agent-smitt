@@ -2,13 +2,14 @@ name: Validate
 
 on:
   push:
+    branches: [main]
   pull_request:
 
 permissions:
   contents: read
 
 jobs:
-  delivery-validator:
+  installer:
     strategy:
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]

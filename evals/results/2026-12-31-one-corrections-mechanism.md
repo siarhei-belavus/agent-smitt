@@ -33,6 +33,6 @@ The last fixes were covered by the 32 scenarios and not by a third review.
 
 ## Open
 
-- Open decision 4 still divides Sonnet: a technical question that also changes behavior is asked in full by one file and passed on in one line by another. It contradicted, matched, and matched in part over three runs.
+- Open decision 4 still divides Sonnet: a technical question that also changes behavior is asked in full by one file and passed on in one line by another. It contradicted, matched, and matched in part over three runs. Later the same day the cause turned out to be the scenario, see [open decision 4](2026-12-31-open-decision-4.md).
 - The text does not say who makes the pass through the product for a refactor branch without a Specification, or whether a batch review waits for the answer about an unexplained change.
 - No real delivery has run with these rules. The scenario runs test comprehension, not execution.
