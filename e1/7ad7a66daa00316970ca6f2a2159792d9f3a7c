@@ -1,0 +1,25 @@
+skills/engineering/deliver-spec/CHECKPOINT.md
+  s_c6ba7f0d742ace::t_5df3f7d5dd536d 1-15
+skills/engineering/deliver-spec/CORRECTIONS.md
+  s_c6ba7f0d742ace::t_e555f3bcb0790b 43,46-49
+skills/engineering/deliver-spec/RECOVERY.md
+  s_c6ba7f0d742ace::t_3206c159587613 5,22
+skills/engineering/deliver-spec/SKILL.md
+  s_c6ba7f0d742ace::t_c757b21bd3e2ab 17,30,36,42,46,61,65,67,69,85,93,97,99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e17ad7a66daa00316970ca6f2a2159792d9f3a7c",
+  "prompts": {},
+  "sessions": {
+    "s_c6ba7f0d742ace": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c6ba7f0d742ace",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
