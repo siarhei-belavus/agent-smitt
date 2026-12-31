@@ -1,0 +1,29 @@
+evals/delivery-scenarios.md
+  s_33788505e5b0eb::t_10bfd7e202714a 15,17,37
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/SKILL.reference.md
+  s_33788505e5b0eb::t_04977539b53d4b 15,42,66,94
+skills/engineering/deliver-spec/references/bundled/federated-workflow/CORRECTIONS.md
+  s_33788505e5b0eb::t_a5ea26371180ba 49,53,57
+skills/engineering/deliver-ticket/SKILL.md
+  s_33788505e5b0eb::t_c135bdd7ac8906 15,42,66,94
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/CORRECTIONS.md
+  s_33788505e5b0eb::t_f4b95f5e4ae817 49,53,57
+skills/engineering/federated-workflow/CORRECTIONS.md
+  s_33788505e5b0eb::t_9f0a8eba47487b 49,53,57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "beda4f786d7d9f268fc4ad4a8526b9a98ee53c40",
+  "prompts": {},
+  "sessions": {
+    "s_33788505e5b0eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_33788505e5b0eb",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
