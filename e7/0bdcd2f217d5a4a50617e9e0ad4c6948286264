@@ -1,0 +1,85 @@
+skills/engineering/closeout/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_d265e5a54d1f0d::t_ecc806661f4947 27,29,35
+skills/engineering/closeout/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_d265e5a54d1f0d::t_938040c55942a5 3,16
+skills/engineering/code-review/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_d265e5a54d1f0d::t_ca1b1490a7294e 27,29,35
+skills/engineering/code-review/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_d265e5a54d1f0d::t_22e9abac48c35a 3,16
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/AUTOMATIC-MERGE.md
+  s_d265e5a54d1f0d::t_a8c3d023e9a6be 43-44
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/EXECUTION-PREPARATION.md
+  s_d265e5a54d1f0d::t_c241fac23d414c 33
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/RECOVERY.md
+  s_d265e5a54d1f0d::t_4a45735f8c3527 47
+skills/engineering/deliver-spec/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_d265e5a54d1f0d::t_b11439bc30f2dd 27,29,35
+skills/engineering/deliver-spec/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_d265e5a54d1f0d::t_0a33d8dc036266 3,16
+skills/engineering/deliver-ticket/AUTOMATIC-MERGE.md
+  s_d265e5a54d1f0d::t_0489db74f5cc51 43-44
+skills/engineering/deliver-ticket/EXECUTION-PREPARATION.md
+  s_d265e5a54d1f0d::t_8b8fb783e84cf6 33
+skills/engineering/deliver-ticket/RECOVERY.md
+  s_d265e5a54d1f0d::t_7081895ad150c3 47
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_d265e5a54d1f0d::t_a0096c69f47eab 27,29,35
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_d265e5a54d1f0d::t_23075795c38f70 3,16
+skills/engineering/federated-workflow/CONTEXT-PACK.md
+  s_d265e5a54d1f0d::t_2c7df062355bb4 27,29,35
+skills/engineering/federated-workflow/CONTEXT-READING.md
+  s_d265e5a54d1f0d::t_b4cbd26415eb10 3,16
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_d265e5a54d1f0d::t_5ac8096fb0222f 27,29,35
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_d265e5a54d1f0d::t_302baa9dfb40f0 3,16
+skills/engineering/implement/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_d265e5a54d1f0d::t_6ac5bd2ed189b2 27,29,35
+skills/engineering/implement/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_d265e5a54d1f0d::t_739675e42747fb 3,16
+skills/engineering/reintegrate/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_d265e5a54d1f0d::t_b8fa10b379b93d 27,29,35
+skills/engineering/reintegrate/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_d265e5a54d1f0d::t_db1e01dcfd6934 3,16
+skills/engineering/review-feedback/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_d265e5a54d1f0d::t_da6d1e4aa299c4 27,29,35
+skills/engineering/review-feedback/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_d265e5a54d1f0d::t_03a9d7ab37b249 3,16
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_d265e5a54d1f0d::t_ed538292bd3a25 27,29,35
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_d265e5a54d1f0d::t_07c5650e133784 3,16
+skills/engineering/to-spec/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_d265e5a54d1f0d::t_809383a6e086ea 27,29,35
+skills/engineering/to-spec/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_d265e5a54d1f0d::t_7707686f17bfce 3,16
+skills/engineering/to-tickets/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_d265e5a54d1f0d::t_2fffc8e90cc02c 27,29,35
+skills/engineering/to-tickets/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_d265e5a54d1f0d::t_ab930625868c1f 3,16
+skills/engineering/triage/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_d265e5a54d1f0d::t_d693fd853e371d 27,29,35
+skills/engineering/triage/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_d265e5a54d1f0d::t_3c4814fbbde68d 3,16
+skills/engineering/wayfinder/references/bundled/federated-workflow/CONTEXT-PACK.md
+  s_d265e5a54d1f0d::t_d3852e6ba2e725 27,29,35
+skills/engineering/wayfinder/references/bundled/federated-workflow/CONTEXT-READING.md
+  s_d265e5a54d1f0d::t_dd7ca66b7ea6b0 3,16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e70bdcd2f217d5a4a50617e9e0ad4c6948286264",
+  "prompts": {},
+  "sessions": {
+    "s_d265e5a54d1f0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_d265e5a54d1f0d",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
