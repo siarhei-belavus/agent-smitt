@@ -1,6 +1,6 @@
 ---
 name: implement
-description: "Implement repository deliveries from authoritative specs or tickets. Use for standalone implementation and for one repository delivery narrowed by deliver-ticket."
+description: "Implement repository deliveries from authoritative specs or tickets. Use for standalone implementation and for one repository assigned by a delivery coordinator."
 ---
 
 Implement the work described by the user in the authoritative spec or tickets. An explicit direction from the user outranks this skill's defaults and procedures. When a specification or ticket supplies the authority, first read the [implementation contract](references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md), which defines the delivery records named below.
@@ -10,7 +10,7 @@ Implement the work described by the user in the authoritative spec or tickets. A
 Classify the assignment before any Context Assembly or checkout change.
 
 - When the user authorizes one or more writable Repository Deliveries directly, read [Standalone assignments](STANDALONE.md).
-- When a coordinator supplies one complete narrowing assignment for exactly one Repository Scope entry, read [Coordinator narrowing](COORDINATOR-NARROWED.md).
+- When a coordinator assigns exactly one repository, for a ticket, a correction, or a check, read [Coordinator narrowing](COORDINATOR-NARROWED.md).
 
 Every writable Repository Delivery supplies or resolves:
 

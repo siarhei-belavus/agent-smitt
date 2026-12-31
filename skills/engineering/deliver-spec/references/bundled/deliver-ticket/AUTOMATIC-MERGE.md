@@ -1,6 +1,6 @@
 # Automatic merge
 
-Use this branch only when the recorded Automatic merge permission is `allowed`.
+Use this branch only when the recorded Automatic merge permission is `allowed`, or when the user asks you to merge.
 
 ## How a delivery merges
 
@@ -30,7 +30,7 @@ Honor the declared merge order; without one, process repositories in stable Repo
 4. [Reconcile the outcome](#reconcile-the-outcome). A confirmed non-merge returns to preparation for an authorized retry. Move to the next repository only after a confirmed merge.
 5. Append a progress note with the confirmed result before the next repository.
 
-A target that moves before a guarded merge returns to preparation and evidence refresh. When that needs a new head for a ticket already handed off, the user's request resumes the delivery through the [Resume Gate](RECOVERY.md#resume-gate) as its completed Human Response.
+A target that moves before a guarded merge returns to preparation and evidence refresh. After a handoff, the user's request to merge is the authority for that, without a Resume Gate.
 
 **Complete when:** every changed delivery has a provider-confirmed merge into its selected target, with recorded source and result revisions and applicable evidence. Unchanged deliveries need no merge. An unresolved operation enters the human boundary instead of the final handoff.
 

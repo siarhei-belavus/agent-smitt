@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 Coordinate one published Specification and its prepared delivery tickets, given the Specification's permanent reference in its Ticket Origin Repository. This invocation authorizes specification integration branches and final proposals, ticket execution with automatic merge into those branches, ticket closeout when a ticket's own completion criteria pass, and the checks that the Specification owes after the merge. Merging the final proposals and closing the Specification are the human's decisions.
 
-You schedule and integrate. Each ticket is delivered by its own `deliver-ticket` coordinator, small corrections by you directly, regular corrections by Standalone `implement`, and independent review through `code-review`. These three skills must be available as invokable skills.
+You schedule and integrate. Each ticket is delivered by its own `deliver-ticket` coordinator, small corrections by you directly, regular corrections by `implement`, and independent review through `code-review`. These three skills must be available as invokable skills.
 
 ## Ground rules
 
@@ -17,7 +17,7 @@ These hold in every step.
 - **Records.** Specification progress lives in [specification checkpoints](CHECKPOINT.md) and the progress notes after the latest checkpoint on the Specification. Detailed ticket execution stays in the ticket's own records.
 - **Stops.** A blocker pauses the work that depends on it. Independent work continues, and newly unblocked tickets start at once, unless the human asks for a full stop. Requirements changed by anyone but the human, new tickets, or additional writable repositories need explicit reconciliation with the human before the affected work continues, except [source drift](references/bundled/federated-workflow/SOURCE-DRIFT.md) that needs no question.
 - **Evidence.** [Evidence](references/bundled/federated-workflow/EVIDENCE.md) defines what each validation and review result depends on and what a change invalidates.
-- **Long runs.** After a context compaction, in a new session, and before you change code, mark a proposal ready, or merge, read this skill and, after a handoff, [corrections](CORRECTIONS.md), unless they are in your context. A summary that names a skill does not carry its rules. Give the human one short update at each phase change: what finished, what is running, and what waits on whom.
+- **Long runs.** After a context compaction, in a new session, and before you change code, mark a proposal ready, or merge, read this skill and, after a handoff, [corrections](references/bundled/federated-workflow/CORRECTIONS.md), unless they are in your context. A summary that names a skill does not carry its rules. Give the human one short update at each phase change: what finished, what is running, and what waits on whom.
 
 ## 1. Establish authority and composition
 
@@ -80,7 +80,7 @@ Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#ve
 - **Expensive automated checks.** Run them, with every declared Validation Obligation, against that reviewed result. Give each obligation one evidence owner with its declared method, prerequisites, expected result, and exact influencing revisions. Reuse ticket evidence only when its complete dependencies still match: a clean set of ticket checks does not prove the combined result.
 - **Pass through the product.** Start a fresh agent for the [pass](references/bundled/federated-workflow/EVIDENCE.md#before-a-person-accepts) over the complete Specification.
 
-When a combined-result failure or Blocking finding needs an in-scope correction, make it as a [correction](CORRECTIONS.md#make-each-correction), within the [correction-round limit](references/bundled/federated-workflow/EVIDENCE.md#correction-rounds). Even a Small one gets its fix reviews here, because no batch close follows. A requirement or scope change goes to the human.
+When a combined-result failure or Blocking finding needs an in-scope correction, make it as a [correction](references/bundled/federated-workflow/CORRECTIONS.md#make-each-correction), within the [correction-round limit](references/bundled/federated-workflow/EVIDENCE.md#correction-rounds). Even a Small one gets its fix review here, because no batch close follows. A requirement or scope change goes to the human.
 
 **Complete when:** every criterion, every obligation due before the merge, and the pass through the product hold for one fixed combined result, a pass that no environment could run is recorded with its reason, and independent review has no Blocking finding.
 
@@ -92,8 +92,8 @@ When the Specification or its tickets owe a canonical update on a Document Host,
 
 Record a handoff checkpoint with the final proposals, validation and independent-review results, everything that did not run, each check not written yet, limitations, workflow friction, and otherwise what a ticket's [handoff](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#execution-checkpoint) lists, with review as the first human action.
 
-The Specification stays open, and its branches and worktrees are retained for feedback and recovery. When actionable final-review feedback or a later correction request arrives, follow [corrections](CORRECTIONS.md) for this same Specification.
+The Specification stays open, and its branches and worktrees are retained for feedback and recovery. When actionable final-review feedback or a later correction request arrives, follow [corrections](references/bundled/federated-workflow/CORRECTIONS.md) for this same Specification.
 
-The human merges the final proposals, or asks you to. In both cases, and when the human closes a batch, follow [merge on request](CORRECTIONS.md#merge-on-request).
+The human merges the final proposals, or asks you to. In both cases, and when the human closes a batch, follow [merge on request](references/bundled/federated-workflow/CORRECTIONS.md#merge-on-request).
 
 **Complete when:** every changed repository has a verified final proposal or a preserved confirmed merge, and the durable handoff matches current evidence and names what did not run and what the human does next.

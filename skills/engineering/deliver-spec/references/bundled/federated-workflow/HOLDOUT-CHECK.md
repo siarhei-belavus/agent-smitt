@@ -18,7 +18,7 @@ When the user asks for a holdout in other work, it first needs a Specification w
 
 ## Keep the sides apart
 
-Each side has its own assignment and its own agent. The check's reviewers, the agent that runs it, and the agent that makes the pass belong to the check's side: their assignments name this file and supply the scenario and the accepted pack.
+Each side has its own assignment and its own agent, whatever the size of the change. The check's reviewers, the agent that runs it, and the agent that makes the pass belong to the check's side: their assignments name this file and supply the scenario and the accepted pack.
 
 - **The author of the product code** receives the criteria, the seam, and the fact that a holdout check exists, with its location when known. They neither open nor run the check, exclude it from searches and, by the runner's own filter, from suite runs, and leave its linked scenario and a ticket written only for it unopened. When the runner has no filter, they run only the suites without the check and say so.
 - **The author of the check** receives the criteria, the seam, the scenario, and a running build, and leaves the product code and its diff unopened.
@@ -54,7 +54,7 @@ Checks that can run only after the merge hold neither the handoff nor the merge 
 
 The coordinator compares a failure of the check or of the pass with the Specification and fixes neither side, because they know both:
 
-- **The product is wrong.** The code author receives the broken criterion, the expected result, and the actual one, in `deliver-spec` always as a Regular correction.
+- **The product is wrong.** The code author receives the broken criterion, the expected result, and the actual one, always as a Regular correction.
 - **The check is wrong:** it departs from the scenario, or expects more than the scenario and the Specification do. The failure goes to its author: after the ticket has closed, a fresh one with the obligation and the scenario. A defect that a reviewer finds in the check goes the same way.
 - **The scenario is wrong or contradicts the Specification.** This is an Open Decision for whoever [reviews that document](OPEN-DECISIONS.md#scenarios-for-people), or for the user when nobody does, and the check follows the corrected scenario.
 - **The Specification is unclear about which result is right.** A person decides.

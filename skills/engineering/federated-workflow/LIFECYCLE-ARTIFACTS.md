@@ -4,6 +4,8 @@ Delivery state that must outlive a session is published to the Work Tracker coor
 
 A **Delivery Bundle** is one ticket's complete delivery state: its Repository Deliveries, any Published Delivery Heads, Review Proposals, and lifecycle records, current validation and review evidence, and handoff state.
 
+A **final delivery** is what merges into the Base Branch and is handed to a person: a Specification with its tickets, or a ticket that merges there itself. The pass through the product, the check for source drift before the handoff, corrections after it, checks that wait for the merge, and canonical updates belong to it. A ticket that merges into a specification integration branch leaves them to its Specification.
+
 An **Execution Attempt** is one interval of delivery work between activation or resumption and the next durable completion or human boundary.
 
 ## Snapshots and progress notes

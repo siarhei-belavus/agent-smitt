@@ -4,19 +4,14 @@ For a delivery that owes a canonical update on a Document Host, and for the bind
 
 ## When an update is due
 
-A canonical update a delivery owes is a route that [planning records in Context Scope](PLANNING-ARTIFACTS.md#context-scope). It becomes effective with the merge into the Base Branch that makes the described behavior true:
-
-- a ticket's merge, when the ticket merges into the Base Branch directly;
-- the merge of the Specification's final proposals, when its tickets merge into a specification integration branch. A ticket closed while its changes are only on an integration branch publishes nothing as effective.
-
-Planned content carries the key of the delivery whose merge that is: a ticket that merges directly uses its own key, and a ticket that merges into a specification integration branch uses its Specification's key.
+A canonical update a delivery owes is a route that [planning records in Context Scope](PLANNING-ARTIFACTS.md#context-scope). It belongs to the [final delivery](LIFECYCLE-ARTIFACTS.md), whose merge into the Base Branch makes the described behavior true and the update effective. Planned content carries the key of that delivery: the Specification's, or that of a ticket which merges into the Base Branch itself. A ticket that merges into a specification integration branch writes nothing of its own, at its handoff or its closeout.
 
 On a Document Host the delivery may write planned content as part of its work, as it would edit a file. A page belongs to no Review Proposal, so nothing would catch a missed or stale update. [Reconciliation](#reconciliation) is therefore required at two points, whoever wrote first:
 
-1. **When the delivery's final Review Proposals are marked ready for human merge:** the handoff of a ticket that merges directly, and the final handoff of a Specification, which repeats each time a batch of corrections closes. The result is planned content. Without a declared marker this point writes nothing. A ticket whose automatic merge into the Base Branch is allowed skips it, because nothing waits for a human merge. A ticket that merges into a specification integration branch has no point of its own: the Specification's final handoff is that point, so the ticket's handoff writes nothing.
+1. **When the final Review Proposals are marked ready for human merge,** at the handoff, which repeats each time a batch of corrections closes. The result is planned content. Without a declared marker this point writes nothing. A ticket whose automatic merge into the Base Branch is allowed skips it, because nothing waits for a human merge.
 2. **After the merge,** by `reintegrate`. The human runs it after merging by hand, a workflow that merged into the Base Branch itself runs it right after the confirmed merge, and `closeout` runs it when it has not run.
 
-Between these points, amendments of the Specification and corrections on the integration branch owe the Document Host nothing; the next reconciliation works from the authority as it then stands. The delivery whose merge makes the update effective is not complete until reintegration has run after its final proposals merged. A ticket inside a Specification completes without it.
+Between these points, amendments of the source and corrections owe the Document Host nothing; the next reconciliation works from the authority as it then stands. The final delivery is not complete until reintegration has run after its proposals merged.
 
 Record every Document Host write, because its version is the baseline of the next reconciliation: in a progress note during a delivery, and in the Reintegration result of a `reintegrate` run. A **Document Host action** is a required human action for one document. It arises when the binding's Workflow Identity permissions do not allow a write, or leave it to a person who publishes the document; it then names the document, its owner when the binding names one, and the content to publish. It also arises when reconciliation finds a conflict: the conflicting content stays unwritten, the rest is written, and the action names the document, the conflict, and the decision it needs. In a handoff it is a remaining human action; in `reintegrate` and `closeout` it is part of the reported result.
 
