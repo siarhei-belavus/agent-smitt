@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 Synthesize a specification from accepted planning authority and codebase understanding. Planning authority may be the current conversation, a supplied Wayfinder map, a [living source](references/bundled/federated-workflow/ARTIFACT-MODEL.md#authority-sources) such as a business story, or a combination. Do not interview the user; use only what the selected sources establish.
 
-Read [planning artifact contracts](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md) before producing the specification. Wherever a step invokes Context Assembly, run it through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md).
+Read [planning artifact contracts](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md) before producing the specification. Wherever a step assembles a context, continue only on `Complete`, and run it through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md).
 Use the configured Work Tracker and Domain Orientation when their bindings exist; preserve standalone behavior when they do not.
 
 When `docs/agents/team.md` exists, read [open decisions](references/bundled/federated-workflow/OPEN-DECISIONS.md) before step 1. A question this skill would return to planning or the user is then an Open Decision, which the user answers or passes to its owner.
@@ -16,9 +16,9 @@ When `docs/agents/team.md` exists, read [open decisions](references/bundled/fede
 1. Select and load the planning source:
 
    - With no Work Tracker or Document Host reference, use the accepted decisions and Domain Model Deltas in the current conversation. This path needs no Wayfinder Map.
-   - With a Wayfinder Map reference, invoke the shared Context Assembly contract with the Ticket Origin Repository, `Map Context`, and the Map's permanent reference. Accept only `Complete`. If the destination still has open decision tickets or material fog, return it to Wayfinder instead of guessing.
-   - With a Work Tracker or Document Host reference to a living source, invoke the shared contract with the Ticket Origin Repository, `Decision Context`, and its permanent reference. Accept only `Complete`, and start once the source is ready under [source authority](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#source-authority). The source keeps its own format; restate its criteria in this Specification.
-   - When revising or reviewing an existing Specification, invoke the shared contract with the Ticket Origin Repository, `Decision Context`, and that artifact's permanent reference. Accept only `Complete`.
+   - With a Wayfinder Map reference, assemble its `Map Context`. If the destination still has open decision tickets or material fog, return it to Wayfinder instead of guessing.
+   - With a Work Tracker or Document Host reference to a living source, assemble its `Decision Context`, and start once the source is ready under [source authority](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#source-authority). The source keeps its own format; restate its criteria in this Specification.
+   - When revising or reviewing an existing Specification, assemble its `Decision Context`.
    - When conversation and durable sources are both supplied, use the accepted Context Pack file unchanged as the baseline and add only explicitly accepted decisions from the current conversation. Do not repeat provider reads. Return contradictions to planning instead of choosing silently.
 
    Source selection is complete when every accepted conversation decision remains explicit in the session and every required Context Assembly gate has passed.
@@ -35,7 +35,7 @@ When materially different caller-facing ownership, interface, seam, or contract 
 
 6. Write the spec using the template below. Before publication, validate the complete settled payload against the planning artifact contracts and publish only when it passes. Use the confirmed artifact mapping to retain a selected Map as the Specification or publish a separate Specification with its selected Authority Sources. Without a Work Tracker binding, write it where the repository already keeps its specifications, following its naming, or else to `.scratch/<feature-slug>/spec.md`, and tell the user the path. A specification is planning authority, not an executable delivery ticket; do not apply an execution Routing Label solely because the specification was published.
 
-7. For a Specification published through a Work Tracker binding, invoke fresh shared Context Assembly with the Ticket Origin Repository, `Decision Context`, and the published artifact's permanent reference. Return a non-complete result to the source or publication step that caused it.
+7. For a Specification published through a Work Tracker binding, assemble its `Decision Context` afresh. Return a non-complete result to the source or publication step that caused it.
 
 <spec-template>
 

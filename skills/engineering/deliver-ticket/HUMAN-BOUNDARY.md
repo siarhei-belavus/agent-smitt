@@ -37,7 +37,7 @@ Keep every worktree and provider artifact, including unrelated valid work. Contr
 
 Create or refresh one [Execution Checkpoint](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#execution-checkpoint) that keeps the execution choices and each repository's merge state, including repositories that already merged. Reuse the active [Human Action Request](references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md#human-action-request) when it already asks for the required action, and create one only when none is active. State the exact obstacle, the evidence, the affected authority and deliveries, the required human action, and the next permissible step.
 
-Planned human verification uses the complete request contract. When its response cannot decide the declared result after bounded diagnosis, read [Validation Indeterminacy](VALIDATION-INDETERMINACY.md).
+Planned human verification uses the complete request contract. When its response cannot decide the declared result after bounded diagnosis, complete and supersede that request, create one linked escalation that states the exact missing evidence and keeps the response as observed, and stay at this boundary. Inference never turns an undecided result into pass, fail, `continue`, or `replan`.
 
 ## Release
 

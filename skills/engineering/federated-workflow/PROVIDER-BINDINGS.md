@@ -46,7 +46,7 @@ Validate capabilities through read-only metadata and documented operations. Reco
 
 ## Document Host
 
-A Document Host binding is optional and prose, one file per provider: `docs/agents/document-host-<Document Host ID>.md`. The Document Host ID is the file key, and a `<Document Host ID>:<permanent reference>` Context Pointer resolves through the binding with that key. A project that keeps every document in Git has no Document Host binding. Use this semantic structure:
+A Document Host binding is optional and prose, one file per provider: `docs/agents/document-host-<Document Host ID>.md`. The Document Host ID is the file key, and a `<Document Host ID>:<permanent reference>` Context Pointer resolves through the binding with that key. A project that keeps every document in Git has no Document Host binding. The Work Tracker stays the record of changes and is not a maintained description of the current product. Use this semantic structure:
 
 ```markdown
 # Document Host: <provider>
