@@ -17,12 +17,12 @@ A review of uncommitted work also depends on its Worktree snapshot ID.
 
 ## What a change invalidates
 
-- A changed delivery head invalidates that repository's validation and Standards review, every cross-repository result it influences, and the Spec review.
+- A changed delivery head invalidates that repository's validation and Standards review, every cross-repository result it influences, and the Spec review. A commit that changes only wording, comments, or documentation and no behavior, or that follows an Advisory finding within the lines it names, invalidates only the validation.
 - A changed Fixed Review Base invalidates the affected Standards review and the Spec review. Synchronizing a target into a delivery also changes its head.
 - A changed Validation Source commit invalidates the cross-repository results that used it and the Spec review.
 - Changed governing authority invalidates the reviews that depend on it, and validation only where an obligation's meaning changed.
 - Target advancement alone changes merge readiness. It is neither a new delivery head nor proof of integration.
-- A **fix review** reviews only a fix's diff, from the previously reviewed head to the changed head, against the same Fixed Review Base, the same authority, and the earlier result of that axis with its findings and dispositions. It refreshes that axis's result for the changed head. When the base or the authority changed, or the earlier result is no longer valid, review the complete diff instead.
+- A **fix review** reviews only a fix's diff, from the previously reviewed head to the changed head, against the same Fixed Review Base, the same authority, and the earlier results with their findings and dispositions. One reviewer covers every axis that reviewed the earlier head and refreshes those results for the changed head. When the base or the authority changed, or an earlier result is no longer valid, review the complete diff instead.
 
 When a dependency cannot be established, refresh the result instead of assuming it still holds. A refresh never erases implementation, publication, or a confirmed merge.
 
@@ -36,7 +36,7 @@ Order verification by cost so defects are caught before expensive harnesses run:
 4. **[Pass through the product](#before-a-person-accepts).**
 5. **Human manual checklist** last, on the final reviewed and verified head.
 
-When a review finding or a later check fails, return the specific failure to the implementer; when a holdout check or a pass along its scenario failed, [judge the failure](HOLDOUT-CHECK.md#judge-a-failure) first. After the fix, run cheap automated checks on the changed head, a fix review of each affected axis, and only the checks invalidated by the fix. After a manual failure is fixed, the human re-checks only the affected checklist items.
+When a review finds something Blocking or a later check fails, return the specific failure to the implementer; when a holdout check or a pass along its scenario failed, [judge the failure](HOLDOUT-CHECK.md#judge-a-failure) first. After the fix, run cheap automated checks on the changed head, one fix review, and only the checks invalidated by the fix. Advisory findings open no round: a fix may take them along, and the rest go into the handoff. After a manual failure is fixed, the human re-checks only the affected checklist items.
 
 ## Size
 
@@ -52,7 +52,7 @@ Whoever holds the work makes a Small change directly, runs fast checks for the t
 
 ## Correction rounds
 
-A **correction round** is one fix and the checks and fix reviews that follow it. Allow two rounds for the same finding, failing check, or behavior, counted together across reviews, checks, and separate corrections. When a third would be needed, or each fix raises a new finding, the loop is not converging: nobody has thought that behavior through as a whole. Before code changes again, list its states with the expected result of each, and take the list, the open findings, the attempted fixes, and the implementer's and reviewer's positions to the user who leads the delivery, with a recommendation: accept a finding as Advisory follow-up, direct a specific fix, or change the approach.
+A **correction round** is one fix and the checks and fix review that follow it. An unchanged check may be repeated once without a fix, and a pass after a failure is reported with that failure. Allow two rounds for the same finding, failing check, or behavior, counted together across reviews, checks, and separate corrections. When a third would be needed, or each fix raises a new finding, the loop is not converging: nobody has thought that behavior through as a whole. Before code changes again, list its states with the expected result of each, and take the list, the open findings, the attempted fixes, and the implementer's and reviewer's positions to the user who leads the delivery, with a recommendation: accept a finding as Advisory follow-up, direct a specific fix, or change the approach.
 
 ## Authority identity
 

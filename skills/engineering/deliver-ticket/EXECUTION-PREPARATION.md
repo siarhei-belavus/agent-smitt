@@ -42,4 +42,4 @@ Resolve a validation-only source through the same Repository Store rules, read i
 
 ## When preparation fails
 
-Diagnose the failure and apply documented remediation before retrying. An unchanged command gets at most two more attempts. A documented remediation that materially changes the environment starts one new series of attempts. When recovery still needs a human, keep every safely prepared delivery and enter the human boundary with an Execution Checkpoint and one Environment Preparation Blocker request. Cleanup, disk reclamation, destructive repair, worktree pruning, and lock deletion belong to the execution host or a human.
+Diagnose the failure and apply documented remediation before retrying. An unchanged command gets one more attempt. A documented remediation that materially changes the environment starts one new series of attempts. When recovery still needs a human, keep every safely prepared delivery and enter the human boundary with an Execution Checkpoint and one Environment Preparation Blocker request. Cleanup, disk reclamation, destructive repair, worktree pruning, and lock deletion belong to the execution host or a human.

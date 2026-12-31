@@ -7,7 +7,7 @@ Review committed or worktree changes since fixed points, without modifying the r
 
 This skill has two readers. Decide which one you are before reading further.
 
-- **Reviewer.** Your assignment makes you the Standards or Spec reviewer of supplied targets. Read your role file, [Standards reviewer](STANDARDS-REVIEWER.md) or [Spec reviewer](SPEC-REVIEWER.md), perform that review yourself, and return your result. The rest of this file is for the caller.
+- **Reviewer.** Your assignment makes you the Standards reviewer, the Spec reviewer, or both, of supplied targets. Read each role file, [Standards reviewer](STANDARDS-REVIEWER.md) or [Spec reviewer](SPEC-REVIEWER.md), perform the review yourself, and return your result. The rest of this file is for the caller.
 - **Caller.** A user asked for a review, or a delivery workflow told you to run one. You pin the targets, start the reviewers, and aggregate their results as described below. When a user asked and no workflow supplied the targets, also read [review on request](ON-REQUEST.md).
 
 A review runs in a fresh context because a reviewer that has seen the author's reasoning tends to follow it. The caller therefore starts each selected reviewer as a fresh agent, without the caller's conversation, and does not perform a selected axis itself. When the host cannot start a fresh context, review in place and state in the result that the review was not independent.
@@ -47,6 +47,7 @@ Start each reviewer, including every repeat review, as a fresh agent, or review 
 
 - **Standards:** one reviewer per selected Repository Target, with [Standards reviewer](STANDARDS-REVIEWER.md). Supply the captured target, commit list, seam context, Authority input, and validation claims. The reviewer discovers the repository's standards and chooses its own design reading.
 - **Spec:** one reviewer over the complete selected target set, with [Spec reviewer](SPEC-REVIEWER.md). Supply all captured targets and diffs, Authority inputs, authoritative sources, Settled Seams, and repository and cross-repository validation evidence. Say so when expensive Validation Obligations are scheduled after review under [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order) and have no evidence yet.
+- **One reviewer for every selected axis** in a fix review, in the review of one correction, and for [Small](references/bundled/federated-workflow/EVIDENCE.md#size) changes. Give it the role file of each axis and every affected target; it returns the axes separately.
 
 Refer to repository rules by path instead of restating them in the assignment; a paraphrase can drift from the rule. For a repeat review after a fix, run a [fix review](references/bundled/federated-workflow/EVIDENCE.md#what-a-change-invalidates) when its conditions hold: supply the earlier result with its findings and dispositions and the fix's diff from the previously reviewed head. Otherwise supply the earlier findings with the complete diff.
 

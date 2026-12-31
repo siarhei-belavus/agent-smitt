@@ -86,7 +86,7 @@ You are the caller of `code-review`: pin each target and start its reviewers as 
 
 Follow [verification order](../federated-workflow/EVIDENCE.md#verification-order). For each changed delivery, check its diff from the Fixed Review Base and confirm that the cheap checks pass at the exact head, or record what could not run. Run **Standards only** for each delivery as it finishes, because step 8 runs Bundle Spec soon after; for a single-repository delivery with no cross-repository obligation that runs before the merge, run **Both** mode here. Review a [holdout check](../federated-workflow/HOLDOUT-CHECK.md#keep-the-sides-apart) on its own.
 
-Each Repository Target carries the Authority input from step 2, seams, evidence, and acceptance scenarios. Record Advisory findings and route each attributable in-scope Blocking finding to the delivery's Implementation Agent. After a fix, rerun cheap checks and run a Standards fix review, within the [correction-round limit](../federated-workflow/EVIDENCE.md#correction-rounds); a loop that reaches it is a Non-converging Review at the human boundary.
+Each Repository Target carries the Authority input from step 2, seams, evidence, and acceptance scenarios. Record Advisory findings and route each attributable in-scope Blocking finding to the delivery's Implementation Agent. Correct them as verification order says, within the [correction-round limit](../federated-workflow/EVIDENCE.md#correction-rounds); a loop that reaches it is a Non-converging Review at the human boundary.
 
 **Complete when:** every changed exact head has passing cheap checks and a fresh Standards result with no Blocking finding (and Spec when run here), or an authority boundary applies.
 
