@@ -1,0 +1,59 @@
+evals/delivery-scenarios.md
+  s_ad10d0abcafced::t_42f7962a06556a 87,221,223,236-237
+skills/engineering/closeout/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_ad10d0abcafced::t_b22236488c9328 25
+skills/engineering/code-review/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_ad10d0abcafced::t_45540291a2b0a6 25
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/SKILL.reference.md
+  s_ad10d0abcafced::t_f1216143d4ce0c 8
+skills/engineering/deliver-spec/references/bundled/federated-workflow/CORRECTIONS.md
+  s_ad10d0abcafced::t_49b31f84e58eca 43,49
+skills/engineering/deliver-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_ad10d0abcafced::t_56e53eaddc963c 25
+skills/engineering/deliver-ticket/SKILL.md
+  s_ad10d0abcafced::t_b7cd2897eafd20 8
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/CORRECTIONS.md
+  s_ad10d0abcafced::t_8f4ea61fd7f2d5 43,49
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_ad10d0abcafced::t_2b1d3f710398a5 25
+skills/engineering/federated-workflow/CORRECTIONS.md
+  s_ad10d0abcafced::t_d1771d510fe421 43,49
+skills/engineering/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_ad10d0abcafced::t_32d8baaa3f7e3d 25
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_ad10d0abcafced::t_2dc23036042dd2 25
+skills/engineering/implement/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_ad10d0abcafced::t_3a9e2c4900ec42 25
+skills/engineering/reintegrate/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_ad10d0abcafced::t_a8121d4a035ff2 25
+skills/engineering/review-feedback/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_ad10d0abcafced::t_25163facdeafcd 25
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_ad10d0abcafced::t_f0ee7c38d31b8f 25
+skills/engineering/to-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_ad10d0abcafced::t_2f6af7fafd3a12 25
+skills/engineering/to-tickets/SKILL.md
+  s_ad10d0abcafced::t_20c93b3988b9f4 60
+skills/engineering/to-tickets/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_ad10d0abcafced::t_96150108a19797 25
+skills/engineering/triage/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_ad10d0abcafced::t_caf44b9c070e49 25
+skills/engineering/wayfinder/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_ad10d0abcafced::t_2c8fd4f66fb785 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4f34a6504650bd4c7a48a52a2a300bab721ee4ae",
+  "prompts": {},
+  "sessions": {
+    "s_ad10d0abcafced": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_ad10d0abcafced",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
