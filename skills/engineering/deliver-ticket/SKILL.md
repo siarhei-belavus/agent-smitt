@@ -45,6 +45,8 @@ A **claim note** is a progress note with this activation's execution reference, 
 
 Acquire or reuse `Complete` Delivery Context for the claimed ticket through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md). Its entry path is the **Authority input** of this execution; pass it unchanged to every consumer. Read the active ticket and the accepted decisions that apply to it, as [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md) describes, and confirm that they identify the assignments you will make.
 
+When the ticket carries Validation Obligations, read [what each one must state](references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md#validation-obligation).
+
 Resolve the execution options against the complete Repository Scope. Each override names one writable Repository ID and one branch on its declared remote; ambiguous or out-of-scope instructions go to the human boundary.
 
 Run steps 3 through 5 for each Repository Delivery as soon as its prerequisites are available. A shared seam or a source that affects its implementation is one; a repository used only for later validation is not.

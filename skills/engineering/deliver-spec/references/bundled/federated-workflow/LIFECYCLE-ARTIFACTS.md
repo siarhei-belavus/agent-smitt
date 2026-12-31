@@ -49,7 +49,7 @@ Open with where work stopped, why, what was verified and preserved, and what per
 | --- | --- |
 | Identity and authority | Checkpoint and ticket references, trigger, authority identity, and human decisions accepted during the attempt with their source. |
 | Execution choices | Target Branch per writable Repository ID, configured Base Branch, Automatic merge permission as `allowed` or `disabled`, and the instruction or response authorizing them. |
-| Repository state | Each delivery's launch commit, current Fixed Review Base, source branch, exact Published Delivery Head, Review Proposal, preserved worktree state, and outcome. |
+| Repository state | Each delivery's launch commit, current Fixed Review Base, source branch, exact Published Delivery Head, Review Proposal, preserved worktree state, and outcome. Each Document Host document written, with its permanent reference, version, and planned or effective result. |
 | Merge state | Only when automatic merge is allowed or a merge exists. Per repository: unattempted, pending or unconfirmed, failed, or confirmed merged; the exact source and target pair with its proposal, and the operation reference when available. A confirmed merge also records its provider reference and exact result revision. |
 | Evidence | Exact Validation Source commits; repository, Standards, cross-repository, and Spec results with their dependencies; preserved, invalidated, and pending evidence. |
 | Continuation | Affected and preserved deliveries, the active request ID, local-only exclusions, the runtime execution reference and scope when available, limitations, and the next permissible step with its prerequisites. |

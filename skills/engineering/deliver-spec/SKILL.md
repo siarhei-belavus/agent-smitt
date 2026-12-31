@@ -47,7 +47,7 @@ Dispatch a ticket once its shared targets are remotely readable, while you prepa
 
 ## 3. Execute and close eligible tickets
 
-Select only eligible tickets of the agreed set under the tracker's current dependency rules, and check their state again before dispatch. For a ticket that a planning question holds, read the replies to its request. The claim note of a ticket shows who runs it. Reconcile an uncertain launch through that note and the runtime's lookup before any retry. On resume, continue the execution it names instead of starting a new coordinator.
+Select only eligible tickets of the agreed set under the tracker's current dependency rules, and check their state again before dispatch. For a ticket that a planning question holds, read the replies to its request. The claim note of a ticket shows who runs it. Reconcile an uncertain launch through that note and the runtime's lookup before any retry, and judge a silent coordinator by [execution host liveness](references/bundled/federated-workflow/EXECUTION-HOST.md#liveness-and-termination). On resume, continue the execution it names instead of starting a new coordinator.
 
 Start each new ticket coordinator in a fresh context without your conversation and have it run `deliver-ticket`. Its assignment contains:
 

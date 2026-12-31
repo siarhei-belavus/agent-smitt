@@ -44,7 +44,7 @@ Before the first slice, list the acceptance scenarios that prove every acceptanc
 
 Map every scenario to the test that will prove it, new or existing, or to a Validation Obligation.
 
-Work in vertical slices through the Settled Seams: one failing check, then only the code that passes it. A failing check is not always a new test. Extend the case that already proves the rule until it fails, and add a case only for a rule no case proves yet. Before returning, shape the touched suites as [Test surface](references/bundled/codebase-design/TEST-SURFACE.md#suite-shape) says. Run focused tests and typechecking as you go. After each coherent green iteration, commit focused changes to the delivery's branch; a commit contains changes from one repository only.
+Work in vertical slices through the Settled Seams: one failing check, then only the code that passes it. A failing check is not always a new test. Extend the case that already proves the rule until it fails, and add a case only for a rule no case proves yet. Read [Test surface](references/bundled/codebase-design/TEST-SURFACE.md) before the first slice, and give the touched suites the shape it asks for before returning. Run focused tests and typechecking as you go. After each coherent green iteration, commit focused changes to the delivery's branch; a commit contains changes from one repository only.
 
 **Complete when:** every authorized outcome is implemented in committed green slices, except for checks that the ticket says stay red, classified unchanged, or represented by an exact blocker or Material contradiction.
 
