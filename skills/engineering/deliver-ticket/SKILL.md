@@ -17,7 +17,7 @@ These hold in every step, so the steps do not repeat them.
 - **Human directions.** An explicit direction from the user outranks this skill's defaults and procedures, within the authority the user holds and within the Limits below. Record it with its source in the next lifecycle record, so a resumed attempt or a parent coordinator sees it.
 - **Provider state.** Every provider operation goes through the owning repository's bindings, under the read-before-deciding and read-back-after-writing rule in [provider concepts](references/bundled/federated-workflow/PROVIDER-CONCEPTS.md).
 - **Delegation.** Context Assembly, implementation, validation, and review each run in an agent you start as your direct child, in a fresh context without this conversation, which also keeps your own context small enough for a long delivery. Give each agent a self-contained assignment with readable paths to its sources and role file, and point to repository rules by path instead of restating them. The Context Assembly Agent is the only delegate that reads the tracker. Every other delegate works from the files you give it: it does not query providers, assemble context, or start agents of its own. All delegates bring questions to you instead of to the human. Ask each one to return, with its result, any [workflow friction](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#execution-checkpoint) it hit, with evidence, and record it in the checkpoint. Keep each started agent's execution reference and scope in execution-host state.
-- **Durable state.** Before writing your first record, read [lifecycle records](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md). Write a full Execution Checkpoint where another context may have to take over, and short progress notes in between. Records carry portable identities and exact revisions, never local paths, credentials, or account identity.
+- **Durable state.** Before writing your first record, read [lifecycle records](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md).
 - **Evidence.** [Evidence](references/bundled/federated-workflow/EVIDENCE.md) defines what each validation and review result depends on and what a change invalidates; refresh exactly that.
 - **Limits.** A protected branch changes only through a Review Proposal. A merge or fast-forward into a Target Branch happens only through [automatic merge](AUTOMATIC-MERGE.md) when it is allowed. The delivery ends with the ticket open and its worktrees and branches in place; closing the ticket, closeout, and cleanup belong to the human and `closeout`.
 - **Long runs.** After a context compaction, in a new session, and before you change code, mark a proposal ready, or merge, read this skill and the files your current step links to, unless they are in your context. A summary that names a skill does not carry its rules. Give the human one short update at each phase change, saying what finished, what is running, and what waits on whom, instead of narrating tool calls.
@@ -35,10 +35,7 @@ Select one ticket:
 
 For the selected ticket, read the dependencies, routing, assignee, coordination records, Review Feedback, and Code Host state needed to classify eligibility and recovery. Use the binding's coordination-log operation when it has one; page through all comments only when it has none. The ticket body and delivery authority come from Context Assembly in step 2.
 
-A question asked during planning may still be open on the ticket. Such a planning request is a Human Action Request that names no checkpoint and has no earlier claim note on the ticket.
-
-- **While it is active,** the ticket is not eligible. Skip it on the frontier, or report a named ticket to the caller with a link to the request. Claim and write nothing. If the owner has already replied, add that the skill that asked, such as `grill-with-docs` or `to-tickets`, records the answer.
-- **Once it is closed,** ignore it and its response when classifying below: they are not traces of an earlier delivery.
+A Human Action Request that names no checkpoint, on a ticket with no earlier claim note, comes from planning: neither it nor its response is a trace of a delivery. While it is active, the ticket is not eligible: skip it on the frontier, or report a named ticket with a link to it, and write nothing. The skill that asked, such as `to-tickets`, records the answer.
 
 Classify what you found before any mutation, taking the first case that applies:
 
@@ -51,35 +48,25 @@ Classify what you found before any mutation, taking the first case that applies:
 
 A claim is verified when the ticket is open, unblocked, exactly `ready-for-agent`, and the Workflow Identity is its sole assignee. When the state changed before the claim, or the claim does not verify, a frontier activation recomputes the frontier from current state and tries again until one claim verifies. A named ticket goes to the human boundary instead.
 
-**Complete when:** a Capability Blocker or an active planning request was returned with nothing changed; the frontier is empty; recovery produced its terminal or resumable durable result; or one open, unblocked, exactly `ready-for-agent` ticket is solely assigned to the Workflow Identity through a claim verified in this activation.
-
 ## 2. Accept the prepared ticket
 
-Acquire or reuse `Complete` Delivery Context for the claimed ticket through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md). Its entry path is the **Authority input** of this execution; pass it unchanged to every consumer. Read the active ticket and the accepted decisions that apply to it, as [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md) describes. An `Incomplete` or `Ambiguous` result goes to the human boundary with the claim and safe state preserved, except [source drift](references/bundled/federated-workflow/SOURCE-DRIFT.md) that needs no question. Under `deliver-spec`, report source drift to that coordinator instead.
+Acquire or reuse `Complete` Delivery Context for the claimed ticket through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md). Its entry path is the **Authority input** of this execution; pass it unchanged to every consumer. Read the active ticket and the accepted decisions that apply to it, as [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md) describes.
 
-The ticket is a prepared contract whose records the [implementation contract](references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md) defines. Confirm that its Repository Scope, outcomes, criteria, seams, and Validation Obligations identify the assignments you will make, and take a discovered gap or contradiction to the human boundary.
+The ticket is a prepared contract. Confirm that its Repository Scope, outcomes, criteria, seams, and Validation Obligations identify the assignments you will make.
 
 Resolve the execution options against the complete writable Repository Scope. Each override names exactly one writable Repository ID and one branch on its declared remote; ambiguous or out-of-scope instructions go to the human boundary. Then publish the initial Execution Checkpoint with the resolved choices, the instruction that authorizes them, and the authority identity.
-
-**Complete when:** the ticket has accepted authority and executable assignments, and the resolved choices are in a verified checkpoint; or the delivery entered the human boundary before any repository mutation.
 
 Run steps 3 through 5 for each independent Repository Delivery as its prerequisites become available, and start a prepared delivery while other preparation continues. A shared seam or a source that affects its implementation is a prerequisite; a repository used only for later validation is not.
 
 ## 3. Resolve repository references
 
-Read [execution preparation](EXECUTION-PREPARATION.md) before preparing the first delivery, and follow it through steps 3 and 4.
+Read [execution preparation](EXECUTION-PREPARATION.md) before preparing the first delivery, and follow it through steps 3 and 4. Validation-only references are resolved in step 8. Domain reading belongs to `implement`: pass it the domain routing and Context Scope pointers.
 
-Bind the delivery's writable repository, and any read-only source its implementation needs from the start, to a validated Repository Store. Validation-only references are resolved in step 8. Read the repository instructions and setup sources that preparation needs. Domain reading belongs to `implement`: pass it the domain routing and Context Scope pointers.
-
-Verify that the selected Target Branch exists and is readable through its binding. When automatic merge is allowed, also establish how each changed repository would merge, as [automatic merge](AUTOMATIC-MERGE.md#how-a-delivery-merges) defines. When any of them has no available operation, automatic merge is unavailable for the whole ticket: append a progress note that records the permission as `disabled` with that reason, tell the caller, and continue to an ordinary human handoff. Live proposal checks, approvals, and mergeability are read at publication and merge.
-
-**Complete when:** this delivery's repository and immediate sources are resolved and its target is readable, or the affected work entered the human boundary.
+When automatic merge is allowed, establish how each changed repository would merge, as [automatic merge](AUTOMATIC-MERGE.md#how-a-delivery-merges) defines. When any of them has no available operation, automatic merge is unavailable for the whole ticket: append a progress note that records the permission as `disabled` with that reason, tell the caller, and continue to an ordinary human handoff.
 
 ## 4. Prepare repository deliveries
 
 Pin the selected Target Branch's exact tip as the launch commit and initial Fixed Review Base, and prepare or reuse one clean Execution Worktree on a unique delivery branch. A delivery later classified as no-change stays at its pins. Before dispatch, append a progress note with the delivery's branch, launch commit, and review base, so a later attempt can verify the worktree's provenance.
-
-**Complete when:** the delivery has a provenance-verified worktree at its branch and fixed base and its bootstrap succeeded, or safe work is preserved at the human boundary.
 
 ## 5. Execute one flat attempt
 
@@ -91,7 +78,7 @@ When the ticket marks an obligation `holdout` or says that a holdout check exist
 
 Each agent returns one Repository Delivery result. Verify it against the assigned worktree and base; an expected change with no diff is an unchanged delivery. Record validation-only and no-change deliveries yourself.
 
-**Complete when:** every scope entry has exactly one attributable result, every holdout check has an author who did not write the product code, and every changed worktree is clean at its exact local head with cheap repository validation bound to that head; or a contradiction entered the human boundary with dependent work paused.
+**Complete when:** every scope entry has exactly one attributable result, and every changed worktree is clean at its exact local head with cheap repository validation bound to that head.
 
 ## 6. Review exact heads
 
@@ -107,17 +94,15 @@ Each Repository Target carries the Authority input from step 2, seams, evidence,
 
 Through each changed repository's Code Host binding, publish the delivery branch and verify its remote exact head. Create or update its single Draft Review Proposal to the selected Target Branch, except for a delivery that will merge by fast-forward publication, which needs no proposal of its own. Unchanged deliveries publish nothing. On resumed work, update only open proposals. Append a progress note with the published heads and proposals.
 
-**Complete when:** each changed delivery has a verified Published Delivery Head and, where one applies, one Draft Review Proposal, and no Target Branch changed.
-
 ## 8. Validate the bundle
 
-Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order): run `code-review` in **Spec only** mode over the complete changed target set, without holdout checks, once every delivery passes Standards (unless step 6 already ran Spec on a single-repository bundle), then the expensive automated checks, then the [pass through the product](references/bundled/federated-workflow/EVIDENCE.md#before-a-person-accepts) by a fresh agent, and last the planned human manual checks.
+Continue [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order) once every delivery passes Standards. Unless step 6 already ran Spec, run `code-review` in **Spec only** mode over the complete changed target set, without holdout checks. Then run the expensive checks, and have a fresh agent make the [pass through the product](references/bundled/federated-workflow/EVIDENCE.md#before-a-person-accepts).
 
-Prepare any deferred validation-only sources ([execution preparation](EXECUTION-PREPARATION.md#validation-sources)) and record their exact commits in a progress note before dispatch. Assign every expensive automated and cross-repository Validation Obligation to a Validation Agent against the stable Published Delivery Heads and recorded Validation Source commits; obligations share an agent only when they share one Validation Source commit with coherent setup and evidence ownership. Supply the Authority input with [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md). Each agent produces evidence, changes no product code, and makes no whole-ticket Spec judgment. Keep one-off validation code out of committed deliveries. The check of a ticket written only for it runs in `deliver-spec`, not here.
+Prepare any deferred validation-only sources ([execution preparation](EXECUTION-PREPARATION.md#validation-sources)) and record their exact commits in a progress note before dispatch. Assign every expensive automated and cross-repository Validation Obligation to a Validation Agent against the stable Published Delivery Heads and recorded Validation Source commits; obligations share an agent only when they share one Validation Source commit with coherent setup and evidence ownership. Supply the Authority input with [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md). Each agent produces evidence, changes no product code, and makes no whole-ticket Spec judgment. The check of a ticket written only for it runs in `deliver-spec`, not here.
 
 When a review or later check fails, correct it as [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order) says and republish as in step 7.
 
-**Complete when:** every obligation this ticket runs before the merge, the fresh Bundle Spec result, and an owed pass through the product succeed against one current set of exact delivery heads, Validation Source commits, and accepted authority, except a pass that no environment could run, recorded with its reason; or planned human verification entered the human boundary.
+**Complete when:** every obligation this ticket runs before the merge, the Spec result, and an owed pass through the product hold for one current set of delivery heads, Validation Source commits, and accepted authority, and a pass that no environment could run is recorded with its reason.
 
 ## 9. Hand off idempotently
 
@@ -127,7 +112,7 @@ When the ticket merges into the Base Branch and owes a canonical update on a Doc
 
 A handoff matches when its ticket, per-repository exact heads, execution choices, proposal states, and evidence equal the current ones and no lifecycle record is unresolved. Reuse a matching handoff. Otherwise append one final Execution Checkpoint as the handoff, with everything that did not run, each check not written yet, the Advisory findings, the human decisions taken during the delivery, and the remaining human actions in their required order. Then apply only the missing final effects, in order: replace `ready-for-agent` with exactly `ready-for-human`, release the Workflow Identity claim, and read both back.
 
-**Complete when:** exactly one matching handoff exists and names what did not run; the ticket is open, unassigned, and exactly `ready-for-human`; every changed delivery is ready for review or, with automatic merge allowed, confirmed merged; and an owed Document Host update has its result.
+**Complete when:** exactly one matching handoff exists and names what did not run, and the ticket is open, unassigned, and exactly `ready-for-human`.
 
 Report the ticket, worktree disposition, bases and heads, validation, what did not run, proposals, Document Host documents written, review outcomes, and final Work Tracker state, for a reader who has not followed the run.
 
