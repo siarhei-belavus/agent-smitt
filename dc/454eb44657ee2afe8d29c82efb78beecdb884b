@@ -1,0 +1,21 @@
+evals/standalone-scenarios.md
+  s_8cf2c7171bd4b6::t_91edf1b218adc0 26
+skills/engineering/wayfinder/SKILL.md
+  s_8cf2c7171bd4b6::t_7f88f0f6a2f9f7 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dc454eb44657ee2afe8d29c82efb78beecdb884b",
+  "prompts": {},
+  "sessions": {
+    "s_8cf2c7171bd4b6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_8cf2c7171bd4b6",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
