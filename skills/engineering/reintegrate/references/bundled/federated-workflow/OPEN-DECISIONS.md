@@ -28,7 +28,7 @@ A **Decision Owner** is the one role whose answer settles an Open Decision. A qu
 | Document | Where | Governs | Follows | Who writes |
 | --- | --- | --- | --- | --- |
 | Story | issue labeled `enhancement` | behavior being changed | <template link> | product |
-| Test scenario | test case in the tracker | nothing | <link to the testers' own skill> | the agent drafts, testers review |
+| Test scenario | test case in the tracker | nothing | <link to the testers' own skill> | the agent drafts, testers review, work does not wait |
 ```
 
 Either section may be absent. Without `Decisions`, the user settles every question.
@@ -37,7 +37,7 @@ Either section may be absent. Without `Decisions`, the user settles every questi
 - **Reach.** A channel where the question has a permanent reference and the agent can read the answer and see who gave it. It links to the place where the team lists who holds the role.
 - **Governs.** A document that governs something is an [Authority Source](ARTIFACT-MODEL.md#authority-sources) for it. One that governs nothing is derived and never overrides the Specification.
 - **Follows.** A template, a good example, or the project's own skill or instruction. It guides writing only: read a source in whatever form it has. Where such an instruction and the Specification disagree, the Specification wins.
-- **Who writes.** Who changes the document on their own initiative. It does not restrict [recording an owner's answer](#record).
+- **Who writes.** Who changes the document on their own initiative, and whether work waits for a reviewer named here, which it does unless the row says otherwise. It does not restrict [recording an owner's answer](#record).
 
 The user may hold any role. Their personal agent instructions may name it in a line such as `Role in <project>: product`.
 

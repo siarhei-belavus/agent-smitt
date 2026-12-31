@@ -12,7 +12,7 @@ Planning may write a request before any delivery exists, for a question passed t
 
 An escalation also records its trigger, observed evidence, affected decisions and deliveries, authoritative pointers, and the reconciliation required.
 
-A planned verification also records prerequisites, reproducible steps, pass and fail criteria, and expected evidence, and keeps the complete procedure in the opening, or links the scenario document that holds it. Derive it from the applicable [acceptance criteria](PLANNING-ARTIFACTS.md#acceptance-criteria) and settled Validation Obligations, keeping source references and criterion identifiers. Carry the declared manual procedure and expected results into the request, add verified build and environment details where the method needs them, and link supplied QA cases. A missing prerequisite stays a visible limitation; it is not invented setup or changed acceptance behavior.
+A request for a manual check also records prerequisites, reproducible steps, pass and fail criteria, and expected evidence, and keeps the complete procedure in the opening, or links the scenario document that holds it. Derive it from the applicable [acceptance criteria](PLANNING-ARTIFACTS.md#acceptance-criteria) and settled Validation Obligations, keeping source references and criterion identifiers. Carry the declared manual procedure and expected results into the request, add verified build and environment details where the method needs them, and link supplied QA cases. A missing prerequisite stays a visible limitation; it is not invented setup or changed acceptance behavior.
 
 ## Human Response
 

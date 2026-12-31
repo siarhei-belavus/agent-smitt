@@ -53,7 +53,9 @@ A Validation Obligation is an authority-backed behavior claim that one named own
 
 When an obligation proves acceptance criteria, it names their source and criterion identifiers. The reference supplements the behavior claim, scenario, and expected result; it does not replace them. Only a scenario kept in a scenario document is linked instead of repeated, together with its expected result. The automated test then names the same reference, and work that changes the behavior updates both.
 
-An end-to-end check runs in the nearest environment that can prove the behavior. Its prerequisites also name what has to be real there, such as the database or an external service, and say when the only such environment exists after the merge into the Base Branch. Read [holdout check](HOLDOUT-CHECK.md) when your ticket or assignment marks an obligation `holdout` or says that a holdout check exists.
+An end-to-end check exercises the assembled product through the surface its users see. A test that runs one service of a larger product, with containers or stand-ins for the rest, is an ordinary test of that service, even when the repository calls it e2e.
+
+An end-to-end or manual check runs in the nearest environment that can prove the behavior. Its prerequisites also name what has to be real there, such as the database or an external service, and say when the only such environment exists after the merge into the Base Branch. Read [holdout check](HOLDOUT-CHECK.md) when your ticket or assignment marks an obligation `holdout` or says that a holdout check exists.
 
 When the behavior depends on a nondeterministic component, such as an LLM provider, the obligation also records:
 

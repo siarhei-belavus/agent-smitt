@@ -42,7 +42,7 @@ Before deleting local evidence, make sure the tracker holds the final result, MR
 
 Close the ticket through its normal completion transition, as the Work Tracker binding describes. After an uncertain write response, re-read state before retrying.
 
-Preserve historical coordination comments. A new acceptance record can resolve an earlier request for human verification. Remove the delivery's Routing Label and release this task's agent claim as the project binding describes; a closed ticket carries no Routing Label. Preserve unrelated labels and human ownership.
+Preserve historical coordination comments. A new acceptance record can resolve an earlier request for a manual check. Remove the delivery's Routing Label and release this task's agent claim as the project binding describes; a closed ticket carries no Routing Label. Preserve unrelated labels and human ownership.
 
 Done when the completion record is readable and a fresh tracker read confirms the intended status and resolution, or the exact blocker is recorded. Without a tracker, this step is done when the completion record is preserved. If closure fails, retain any resources needed to retry it.
 

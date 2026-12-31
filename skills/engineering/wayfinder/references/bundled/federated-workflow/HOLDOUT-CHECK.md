@@ -1,8 +1,8 @@
 # Holdout check
 
-**Nobody confirms their own work,** because an author who checks it repeats their own reading of the Specification. An agent that wrote none of the work makes the [pass through the product](EVIDENCE.md#before-a-person-accepts), and an end-to-end check replaces that pass only when its author did not write the product code. Such a check is a **holdout**. A check that the implementer writes with the code is an ordinary test.
+An end-to-end check replaces the [pass through the product](EVIDENCE.md#before-a-person-accepts) only when its author did not write the product code. Such a check is a **holdout**. A check that the implementer writes with the code is an ordinary test.
 
-**A check is written when it can first give a signal.** One that can run before the merge is written beside the code, because it catches a misread requirement before the user looks. One whose only environment exists after the merge is written [after the user accepts](#after-the-user-accepts), because earlier its first run is expected to fail and every change of behavior rewrites it.
+A check that can run before the merge is written beside the code, because it catches a misread requirement before the user looks. One whose only environment exists after the merge is written [after the user accepts](#after-the-user-accepts), because earlier its first run is expected to fail and every change of behavior rewrites it.
 
 ## Plan
 
@@ -41,7 +41,6 @@ When a correction changes the behavior, the scenario [changes first](ARTIFACT-MO
 
 ## After the user accepts
 
-Checks that can run only after the merge hold neither the handoff nor the merge of the product.
 
 1. The handoff names each one that is not written yet.
 2. The user accepts by closing a batch of corrections, asking to merge, which an Automatic merge permission for the Base Branch also does, or merging. The coordinator then starts the check's author, from the final scenarios, and records the execution reference in a progress note so that a later run continues that author instead of starting a second one. When the author is gone, a fresh one gets the same assignment and the branch that exists. When a person merged without telling the agent, the next run on that work starts here, once the proposals that the check needs are merged.

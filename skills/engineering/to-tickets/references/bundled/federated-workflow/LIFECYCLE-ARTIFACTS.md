@@ -38,7 +38,7 @@ Before publishing, check that the opening agrees with the recorded evidence and 
 
 - Every record ID is unique, and every relationship resolves in both directions.
 - Successors are appended; history stays, and the current record is identifiable.
-- One current Execution Checkpoint has at most one active Human Action Request and one linked Human Response.
+- One current Execution Checkpoint has at most one active Human Action Request, with its Human Response, per accountable owner.
 - Evidence names the inputs it depends on, as [evidence](EVIDENCE.md#dependencies) defines.
 
 ## Execution Checkpoint

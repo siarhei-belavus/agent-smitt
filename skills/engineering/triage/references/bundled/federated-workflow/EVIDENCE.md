@@ -28,15 +28,17 @@ When a dependency cannot be established, refresh the result instead of assuming 
 
 ## Verification order
 
-Order verification by cost so defects are caught before expensive harnesses run:
+**Nobody confirms their own work,** because an author who checks it repeats their own reading of the Specification. Order verification by cost so defects are caught before expensive harnesses run:
 
 1. **Cheap automated checks:** focused and unit tests, linting, typechecking, and fast builds, so every review starts from a working result.
 2. **Independent review** (`code-review`). **A review judges the behavior and the whole of what changed,** on both the Spec and the Standards axis, because many defects come from an earlier fix. Drop a preliminary Spec pass when a full Spec review follows soon after.
-3. **Expensive automated checks** after review passes: browser automation, computer use, end-to-end suites on a stand, slow full-repository suites, and live-model runs. A check that can run only after the merge is written and run [after the user accepts](HOLDOUT-CHECK.md#after-the-user-accepts).
+3. **Expensive automated checks** after review passes: browser automation, computer use, end-to-end suites on a stand, slow full-repository suites, and live-model runs. They use the access that the obligation or the project's instructions name. Access that fails is reported and not replaced, because another credential may prove another role.
 4. **[Pass through the product](#before-a-person-accepts).**
-5. **Human manual checklist** last, on the final reviewed and verified head.
+5. **Manual checks,** the obligations that a person owns, last, on the final reviewed and verified head.
 
-When a review finds something Blocking or a later check fails, return the specific failure to the implementer; when a holdout check or a pass along its scenario failed, [judge the failure](HOLDOUT-CHECK.md#judge-a-failure) first. After the fix, run cheap automated checks on the changed head, one fix review, and only the checks invalidated by the fix. Advisory findings open no round: a fix may take them along, and the rest go into the handoff. After a manual failure is fixed, the human re-checks only the affected checklist items.
+A check that can run only after the merge, by an agent or a person, holds neither the handoff nor the merge: the handoff names it, and `closeout` waits for it. An automated one is written [after the user accepts](HOLDOUT-CHECK.md#after-the-user-accepts).
+
+When a review finds something Blocking or a later check fails, return the specific failure to the implementer; when a holdout check or a pass along its scenario failed, [judge the failure](HOLDOUT-CHECK.md#judge-a-failure) first. After the fix, run cheap automated checks on the changed head, one fix review, and only the checks invalidated by the fix. Advisory findings open no round: a fix may take them along, and the rest go into the handoff. After a failed manual check is fixed, the person repeats only the affected items.
 
 ## Size
 
@@ -46,9 +48,9 @@ Whoever holds the work makes a Small change directly, runs fast checks for the t
 
 ## Before a person accepts
 
-**Before a person accepts a change, an agent has used the product through the surface its users see,** such as a browser, a command line, or an API, because a journey that breaks between tested parts shows at the first use. After the reviews, an agent that wrote neither the code nor its checks makes this pass, even when the plan forgot it, along the scenarios, or the acceptance criteria without them, and any accepted prototype. An end-to-end check that passed on the same head through the same surface already covers its journey, unless the code's author wrote it. A change that users cannot notice needs no pass. The pass belongs to the [final delivery](LIFECYCLE-ARTIFACTS.md), so an implementer leaves it to the coordinator.
+**Before a person accepts a change, an agent has used the product through the surface its users see,** such as a browser, a command line, or an API, because a journey that breaks between tested parts shows at the first use. After the reviews, an agent that wrote neither the code nor its checks makes this pass, even when the plan forgot it, along the scenarios that planning wrote, or the acceptance criteria without them, and any accepted prototype. An end-to-end check that passed on the same head through the same surface already covers its journey, unless the code's author wrote it. A change that users cannot notice needs no pass. The pass belongs to the [final delivery](LIFECYCLE-ARTIFACTS.md), so an implementer leaves it to the coordinator.
 
-**What did not run is named before the decision.** When no environment can run the pass, the handoff still happens and says so. Before you merge into the Base Branch, name again every check and pass that was due before the merge and did not run, and merge only once the user explicitly skips them; a merge permission given earlier does not count. A check that can run only after the merge needs no skip.
+**What did not run is named before the decision.** When no environment can run the pass, the handoff still happens and says so. Before you merge into the Base Branch, name again every check and pass that was due before the merge and did not run, and merge only once the user explicitly skips them; a merge permission given earlier does not count.
 
 ## Correction rounds
 

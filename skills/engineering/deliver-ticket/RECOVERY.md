@@ -32,11 +32,11 @@ When the delivery results are complete and only the handoff note or its final ef
 
 The Resume Gate proves that exactly one durable source authorizes the next Execution Attempt:
 
-- an Execution Checkpoint plus a completed Human Response;
+- an Execution Checkpoint plus the completed Human Response to each of its requests;
 - [actionable Review Feedback](REVIEW-FEEDBACK.md) after a completed review round; or
 - [runtime-proven termination](RUNTIME-TERMINATION.md) plus a reconstructed Execution Checkpoint.
 
-For the last two, read the linked branch to qualify the source, then continue here. An unresolved escalation request takes precedence over any other source, except when runtime termination recovers a session that ended with an unanswered in-session question: resume through runtime termination and settle that question through the [human boundary](HUMAN-BOUNDARY.md#ask-in-the-session-first). Mixed sources, multiple active requests, incomplete chains, contradictory revisions, missing records, or unreconciled local-only work go to the human boundary.
+For the last two, read the linked branch to qualify the source, then continue here. An unresolved escalation request takes precedence over any other source, except when runtime termination recovers a session that ended with an unanswered in-session question: resume through runtime termination and settle that question through the [human boundary](HUMAN-BOUNDARY.md#ask-in-the-session-first). Mixed sources, a request still without its answer, incomplete chains, contradictory revisions, missing records, or unreconciled local-only work go to the human boundary.
 
 The ticket must be open and explicitly returned to exactly `ready-for-agent`; a person who starts this skill for the ticket after the answer, or a `deliver-spec` run that resumes it with that answer, returns it by doing so. Keep a claim this activation already acquired and verified; otherwise require the ticket unassigned, then acquire and verify the Workflow Identity claim. A foreign or interrupted claim qualifies only through runtime termination.
 
