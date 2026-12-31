@@ -22,15 +22,14 @@ Every executable delivery artifact has a non-empty Repository Scope drawn from i
 
 A Repository Delivery is one repository's authorized unit of work, from a fixed base to an attributable exact head with its repository-owned validation evidence.
 
-- The **Target Branch** is the existing remote branch selected for the delivery. It supplies the launch commit and receives the Review Proposal. It defaults to the Base Branch; selecting another branch changes neither the Repository Reference nor the scope.
+- The **Target Branch** is the existing remote branch that supplies the launch commit and receives the Review Proposal. It defaults to the Base Branch.
 - The **launch commit** is the exact commit where execution began. It never changes.
-- The **Fixed Review Base** is the exact commit that bounds the delivery diff. It starts as the launch commit and advances only when the target is synchronized into the delivery, which makes review evidence for the earlier bounds stale.
-- The **Execution Worktree** is the isolated writable Git worktree assigned to the delivery across its attempts. It persists until explicit cleanup. Its path is host state; the Repository Scope entry, not the worktree, grants write authority.
-- A **Repository Store** is the validated checkout that supplies Git storage for worktrees. Preparation may fetch into it and register worktrees. Its checked-out branch, index, files, remotes, hooks, and configuration stay as they were, and it is never a delivery workspace.
+- The **Fixed Review Base** is the exact commit that bounds the delivery diff. It starts as the launch commit and advances only when the target is synchronized into the delivery.
+- The **Execution Worktree** is the delivery's isolated writable Git worktree. The Repository Scope entry, not the worktree, grants write authority.
 
 ## Authority input
 
-Authority input names the authority that governs an assignment or review. For Work Tracker-backed work it is the entry path of one accepted `Complete` Context Pack; consume it through [Context reading](CONTEXT-READING.md). Otherwise it is the supplied specification or user direction. The path locates the snapshot; the requirements are identified by their content.
+Authority input names the authority that governs an assignment or review. For Work Tracker-backed work it is the entry path of one accepted `Complete` Context Pack; consume it through [Context reading](CONTEXT-READING.md). Otherwise it is the supplied specification or user direction.
 
 ## Settled Seam
 

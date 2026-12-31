@@ -2,7 +2,7 @@
 
 Recovery classifies an existing delivery from its durable records and current provider state. It ends by reporting the delivery terminal or by authorizing exactly one next Execution Attempt. Recovery consumes prepared authority; revised planning belongs to the workflow that accepts the revision.
 
-Read [lifecycle records](../federated-workflow/LIFECYCLE-ARTIFACTS.md) first.
+Read [lifecycle records](../federated-workflow/LIFECYCLE-ARTIFACTS.md) and [requests and resumption](../federated-workflow/REQUESTS-AND-RESUMPTION.md) first.
 
 ## Read the recorded execution
 
@@ -14,7 +14,7 @@ Durable provider state must suffice for a fresh context; memory of an earlier se
 
 Before applying invocation defaults or classifying a handoff, restore the selected targets, launch commits, current Fixed Review Bases, and merge permission from the latest complete checkpoint and the progress notes after it, so a later note's branch, launch commit, or `disabled` merge permission wins. Omitted arguments keep those choices. Conflicting arguments go to the [human boundary](HUMAN-BOUNDARY.md) and change nothing: only a Human Response, with a Resumption Plan when one is required, authorizes a change. A request to merge after the handoff is such a response.
 
-A checkpoint whose option resolution is pending keeps its supplied instructions. After the Resume Gate resolves its authority boundary, finish resolving them against the accepted ticket scope before preparation; they are not legacy defaults. A legacy record without choices keeps its historical configured target and disabled merge permission only when proposal targets and recorded provenance agree. Missing or contradictory historical target evidence needs reconciliation, not a guess from today's configuration.
+A checkpoint whose option resolution is pending keeps its supplied instructions. After the Resume Gate resolves its authority boundary, finish resolving them against the accepted ticket scope before preparation.
 
 ## Reconcile merges and worktrees
 
@@ -26,7 +26,7 @@ An accessible Execution Worktree is reusable host state, not recovery authority.
 
 Classify an existing handoff before runtime termination and before the Resume Gate. The delivery is terminal when the handoff matches: its ticket, per-repository exact source heads, execution choices, proposal states, and evidence equal provider state, and no lifecycle record is unresolved. With automatic merge allowed, it also requires every changed delivery's confirmed merge result. Compare recorded source and result revisions, not the current target tip. With merge disabled, a matching handoff stays terminal after a human merges its proposals or assigns the ticket to themselves for review. For a terminal delivery, report the existing handoff and return: no new request, claim, Resume Gate, or mutation. What the user asks for or the delivery owes [after the handoff](SKILL.reference.md#after-the-handoff) goes on from there.
 
-When the delivery results are complete and only the handoff note or its final effects are missing, continue through the Resume Gate, normally with runtime termination as its source, and then read [handoff-only recovery](HANDOFF-ONLY.md). A contradictory handoff goes to the human boundary.
+When the delivery results are complete and only the handoff note or its final effects are missing, continue through the Resume Gate, normally with runtime termination as its source, and then run an Execution Attempt without Implementation Agents that applies only the missing effects of [step 9](SKILL.reference.md#9-hand-off-idempotently). Evidence that recovery invalidated returns the work to its earliest prerequisite first. A contradictory handoff goes to the human boundary.
 
 ## Resume Gate
 
@@ -44,12 +44,12 @@ Review Feedback and runtime termination resume as `continue`. A completed Human 
 
 ## Decide what is still valid
 
-Compare every recorded result's dependencies with current provider revisions under [evidence](../federated-workflow/EVIDENCE.md), and refresh exactly what a change invalidated. For the mechanical part of that comparison, the optional [delivery validator](../federated-workflow/MECHANICAL-VALIDATION.md) can help; it does not authorize a Resume Gate. Confirmed merged repositories follow its merged-results rules: they are preserved through partial success, which grants neither rollback authority nor whole-bundle completion. A moved target before an outstanding automatic merge returns to target synchronization and evidence refresh.
+Compare every recorded result's dependencies with current provider revisions under [evidence](../federated-workflow/EVIDENCE.md), and refresh exactly what a change invalidated. Confirmed merged repositories stay merged, as [reconcile the outcome](AUTOMATIC-MERGE.md#reconcile-the-outcome) says; partial success grants neither rollback authority nor whole-bundle completion. A moved target before an outstanding automatic merge returns to target synchronization and evidence refresh.
 
 Authority follows [Context Pack freshness](../federated-workflow/CONTEXT-PACK.md#freshness): reuse a usable accepted pack, or acquire one once when the next action needs it. A human response, Review Feedback, or a new chat does not by itself invalidate authority, and a terminal handoff or handoff-only continuation does not require rebuilding planning history.
 
 ## Resume
 
-Publish the [Resumption Record](../federated-workflow/LIFECYCLE-ARTIFACTS.md#resumption-record) before any new Execution Attempt or downstream mutation. Continue at its next permissible step, the earliest invalidated prerequisite. Validate the repository identity, worktree provenance, instructions, and binding that step needs, and consult changed domain sources before the decisions they affect. Reuse preparation, implementation, publication, and evidence whose dependencies still hold. An unchanged prepared contract needs no new planning audit, and a deferred validation environment is checked when validation resumes.
+Publish the [Resumption Record](../federated-workflow/REQUESTS-AND-RESUMPTION.md#resumption-record) before any new Execution Attempt or downstream mutation. Continue at its next permissible step, the earliest invalidated prerequisite. Validate the repository identity, worktree provenance, instructions, and binding that step needs, and consult changed domain sources before the decisions they affect. Reuse preparation, implementation, publication, and evidence whose dependencies still hold. An unchanged prepared contract needs no new planning audit, and a deferred validation environment is checked when validation resumes.
 
 **Complete when:** the matching handoff is proven terminal; or exactly one source and its allowed disposition are proven, the claim and launch heads match provider state, the next action has its required authority and evidence, and the Resumption Record precedes the next attempt.

@@ -167,7 +167,7 @@ The coordinator:
 5. Reviews each changed head once cheap automated checks pass: Standards review per delivery (dropping a duplicate preliminary Spec pass when Bundle Spec follows soon after) and Bundle Spec review across the complete changed set, correcting in-scope blocking findings. A repeat review after a fix covers only the fix's diff, and two correction rounds are the limit before a loop that does not converge goes to the human.
 6. Publishes each changed delivery branch with one draft PR or MR and verifies the remote revisions. A delivery that will be fast-forwarded into a specification integration branch needs no proposal of its own.
 7. Runs expensive automated checks and declared cross-repository validation against the reviewed heads, then has a fresh agent use the product as its users do, leaving planned human manual checks for last. A failure triggers a fix, fix reviews of its diff, and rerunning only the invalidated checks.
-8. Hands verified proposals to the human or completes authorized merges, records the result and remaining actions, changes the ticket to `ready-for-human`, and releases its claim. A product specification update the ticket owes on a Document Host follows the timing in [canonical updates](../skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates).
+8. Hands verified proposals to the human or completes authorized merges, records the result and remaining actions, changes the ticket to `ready-for-human`, and releases its claim. A product specification update the ticket owes on a Document Host follows the timing in [canonical updates](../skills/engineering/federated-workflow/CANONICAL-UPDATES.md).
 
 The coordinator stops for a human only at named boundaries: an environment it cannot prepare, contradictory or missing authority, a design alternative that would reopen a settled decision, a review loop that does not converge within two correction rounds, planned human verification, or durable state that contradicts itself. It records a full checkpoint where another context may have to take over, and short progress notes in between.
 
@@ -177,11 +177,11 @@ The ticket stays open for acceptance and explicit `closeout`. All required check
 
 The same startup applies to direct calls and specification assignments. Keep context snapshots outside worktrees and immutable while consumers use them. Reuse explicitly passed matching packs; independent runs need no shared cache. Acquisition can preserve the full related source set without placing every body in every agent's context. Read current tracker and Code Host state before claims, publication, and merge; a local snapshot does not replace those checks.
 
-### Role-specific instructions and mechanical checks
+### Role-specific instructions
 
 The coordinator owns pack acquisition and retention, provider operations, lifecycle state, and freshness decisions. Implementers read the implementation contract and consumer reading rules. Standards and Spec reviewers are started with their own role file and captured inputs and perform the review themselves; the Standards reviewer discovers the repository's standards and reads the `codebase-design` principles for every code change. The review caller pins the targets, checks freshness, and aggregates. Validation agents receive their assigned obligations and the consumer reading rules. Every consumer still reads the active artifact and applicable accepted decisions in full, together with required repository instructions, domain sources, and ADRs.
 
-One [evidence contract](../skills/engineering/federated-workflow/EVIDENCE.md) defines what each validation and review result depends on and what a change invalidates; every skill refers to it. The optional [delivery validator](../skills/engineering/federated-workflow/MECHANICAL-VALIDATION.md) can compare recorded dependencies with current observations using Python 3.10 or later, with no packages or provider connection. The coordinator still establishes scope, complete dependency coverage, accepted authority, provider state, and the next authorized action, and a reported mismatch must be resolved whether or not the helper is used.
+One [evidence contract](../skills/engineering/federated-workflow/EVIDENCE.md) defines what each validation and review result depends on and what a change invalidates; every skill refers to it.
 
 ### Example across repositories
 

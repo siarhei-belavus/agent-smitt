@@ -21,7 +21,7 @@ Every comment or request posted to the Work Tracker during triage starts with th
 ## Reference docs
 
 - Read [AGENT-BRIEF.md](AGENT-BRIEF.md) when drafting or validating a brief.
-- Read [OUT-OF-SCOPE.md](OUT-OF-SCOPE.md) when matching or recording a rejected concept.
+- Read [OUT-OF-SCOPE.md](OUT-OF-SCOPE.md) when recording or changing a rejected concept.
 
 ## Roles
 
@@ -78,7 +78,7 @@ Show counts and a one-line summary per item. Let the maintainer pick.
    Run these checks before completing context gathering:
 
    - **Redundancy.** Search the codebase for an existing implementation by domain concept, not just the request's wording, and report where you looked. If found, classify it as already-implemented `wontfix` in step 5.
-   - **Prior rejection.** Run [out-of-scope matching](OUT-OF-SCOPE.md#match-a-record).
+   - **Prior rejection.** When `.out-of-scope/` exists, match the request against its files by concept, not keyword. Show the maintainer a match with its recorded reason, and ask whether the decision still holds. If it does, take the Rejected (enhancement) outcome. If it is reconsidered, change the record as [out-of-scope records](OUT-OF-SCOPE.md) says and continue.
    - **Neighbouring work.** When `docs/agents/issue-tracker.md` exists, run the search in the [composition invariants](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#composition-invariants).
 
 2. **Recommend.** Tell the maintainer your category and state recommendation with reasoning, plus a brief codebase summary relevant to the request — including whether it's already implemented. Wait for direction.

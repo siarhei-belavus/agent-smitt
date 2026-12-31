@@ -1,6 +1,6 @@
 # Provider bindings
 
-When configuring a Work Tracker binding, read the [planning artifact model](ARTIFACT-MODEL.md) for artifact roles, Resolution succession, and reconciliation, and [Work Tracker context assembly](WORK-TRACKER-CONTEXT-ASSEMBLY.md) for what an authority read must acquire. When the repository being configured has `docs/agents/team.md`, also read [open decisions](OPEN-DECISIONS.md) for the requests to people that the binding has to make findable.
+When configuring a Work Tracker binding, read the [planning artifact model](ARTIFACT-MODEL.md) for artifact roles, [Resolutions](RESOLUTIONS.md) for succession and reconciliation, and [Work Tracker context assembly](WORK-TRACKER-CONTEXT-ASSEMBLY.md) for what an authority read must acquire. When the repository being configured has `docs/agents/team.md`, also read [open decisions](OPEN-DECISIONS.md) for the requests to people that the binding has to make findable.
 
 Every configured Git repository owns `docs/agents/code-host.md`. Only a human-confirmed Ticket Origin Repository owns `docs/agents/issue-tracker.md`, `docs/agents/triage-labels.md`, and the [Document Host](#document-host) bindings its tickets read, because a workflow acquiring a ticket's authority knows only that repository before it reads the ticket. `AGENTS.md` or `CLAUDE.md` indexes every binding the repository owns, and only those.
 
@@ -46,7 +46,7 @@ Validate capabilities through read-only metadata and documented operations. Reco
 
 ## Document Host
 
-A Document Host binding is optional and prose, one file per provider: `docs/agents/document-host-<Document Host ID>.md`. The Document Host ID is the file key, and a `<Document Host ID>:<permanent reference>` Context Pointer resolves through the binding with that key. A project that keeps every document in Git has no Document Host binding. Use this semantic structure:
+A Document Host binding is optional and prose, one file per provider: `docs/agents/document-host-<Document Host ID>.md`. The Document Host ID is the file key, and a `<Document Host ID>:<permanent reference>` Context Pointer resolves through the binding with that key. A project that keeps every document in Git has no Document Host binding. The Work Tracker stays the record of changes and is not a maintained description of the current product. Use this semantic structure:
 
 ```markdown
 # Document Host: <provider>
@@ -71,45 +71,9 @@ These sections are the fixed questions the workflow asks a Document Host. Each a
   - read back the result of a write.
 
   It also states what acquisition attaches to a named document, such as linked documents to a stated depth or attachments, and the known gaps. Record each operation or kind of content the binding cannot handle, such as attachments or transcluded content, as an explicit gap; no consumer invents another access path. A deterministic helper is optional; when one exists, the binding names its exact invocation.
-- `## Content format` records the markup, the planned marker if the binding declares one, and links to project templates and style pages instead of restating them.
+- `## Content format` records the markup, the [planned marker](CANONICAL-UPDATES.md#planned-and-effective-content) if the binding declares one, and links to project templates and style pages instead of restating them.
 - `## Workflow Identity permissions` states whether and how the Workflow Identity writes, including who publishes when a person owns the document. It records no credentials.
 - `## Binding validation` reads the locator and a representative document through non-destructive operations and records unverified capabilities as gaps.
-
-### Planned and effective content
-
-Unmarked content of a Canonical Source describes behavior merged to the Base Branch. The skill pack fixes this meaning; no binding configures it. It makes no claim about release or deployment.
-
-In Git the rule holds by construction: undelivered canonical changes stay on the delivery branch and merge with the code.
-
-A Document Host is a source Git does not manage. A write to a Document Host is a [reconciliation](#reconciliation) of the named sections with the delivery's accepted authority. **Reintegration** is the merge for a source Git does not manage: after the delivery's final proposals merge, it makes the planned content effective.
-
-A binding may declare one planned marker: a form that marks undelivered content and carries the Work Tracker key of the delivery that will deliver it. Without a declared marker, the source is effective-only: nothing is written before merge, and reintegration performs the whole write. Where a marker is declared:
-
-- content marked with a delivery's key, or with the key of one of its Authority Sources, belongs to that delivery;
-- content marked with any other key is someone else's undelivered work;
-- marked content is never read as current behavior, whoever it belongs to;
-- a delivery writes its own canonical change before merge as planned content carrying its key, so the change is reviewed in place, and may rewrite it any number of times before merge;
-- reintegration makes that content effective after merge.
-
-People and agents therefore work the same way, and the order of work is not configured.
-
-### Reconciliation
-
-Git-hosted canonical changes follow the delivery branch and Review Proposal. A write to a Document Host is a reconciliation, not the publication of a text prepared earlier: the agent brings the sections the canonical update names into agreement with the delivery's current accepted authority. The same operation serves a page nobody has written yet, a page an analyst wrote before implementation, and a page the delivery wrote before its authority was amended. Content that belongs to the delivery, including unmarked content the accepted authority assigns to it, is rewritten in place, so the page never gains a second description of the same behavior. Reconciliation is repeatable: when the page already agrees, it changes nothing.
-
-Perform every write through the binding's `## Document operations`:
-
-1. Read the current version immediately before the update.
-2. Compare it with the baseline: the version the delivery last wrote and recorded, or, before its first write, the baseline version of the Context Pointer. When the source changed since then, keep every compatible change, inside the sections the delivery rewrites as well as outside them. A change that contradicts the accepted authority is a conflict unless the authority itself decides it, as an amendment accepted after the change does. Leave conflicting content as it is and return the conflict to the owning decision, normally the human who accepted the authority. Never replace a newer document with an older whole-document snapshot.
-3. Write only the accepted scope: the named sections, as the delivery's accepted authority decides them.
-4. Read the result back and record its permanent reference and version. A successful transport response alone proves nothing.
-
-The result depends on the merge state of the delivery as a whole, not of one repository or criterion, because behavior that spans several repositories is true only when all of them are merged:
-
-- **While any final proposal is unmerged,** the result is planned: the delivery's content carries its key, and no marker is removed. Without a declared marker nothing is written.
-- **Once every final proposal is confirmed merged into the Base Branch,** the result is effective: the delivery's markers are removed and the text it supersedes is replaced. Without a declared marker this is the whole write.
-
-Authorization follows what the write claims. Planned content is marked, keyed, and reviewed in place, so a delivery writes it without a separate confirmation when the binding's `## Workflow Identity permissions` allow it. Making content effective is authorized by the merge it describes: a human merge, or an automatic merge the human allowed. When the permissions do not allow a write, or name a person who publishes the document, the agent leaves the write to that person, or otherwise to the human who receives the workflow's result, instead of performing it.
 
 ## Work Tracker
 
@@ -156,4 +120,4 @@ Base every provider decision on an authoritative re-read. Context Assembly fresh
 
 Use native provider mechanisms when they preserve the shared semantics. Durable body and comment conventions are valid fallbacks. Reject a mapping that cannot implement the shared read and mutation contracts. Create no probe artifact.
 
-Local Markdown is a provider representation governed by the shared [read recipe](WORK-TRACKER-CONTEXT-ASSEMBLY.md#local-markdown). Define no consumer-specific substitute.
+Local Markdown is a provider representation governed by the shared [read recipe](LOCAL-MARKDOWN.md). Define no consumer-specific substitute.

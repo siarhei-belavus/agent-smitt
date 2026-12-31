@@ -20,18 +20,7 @@ In the result, name the design sources you read.
 
 Apply the repository standards, your design reading, and this smell baseline from Fowler's *Refactoring*, chapter 3, unless an authoritative source or documented repository standard overrides it. A smell is a judgement call, never automatically a violation.
 
-- **Mysterious Name**: a name does not reveal what it does or holds.
-- **Duplicated Code**: the same logic shape appears in more than one changed place.
-- **Feature Envy**: behavior reaches into another object's data more than its own.
-- **Data Clumps**: the same fields or parameters repeatedly travel together.
-- **Primitive Obsession**: a primitive stands in for a domain concept.
-- **Repeated Switches**: repeated conditional dispatch uses the same discriminator.
-- **Shotgun Surgery**: one logical change requires scattered edits.
-- **Divergent Change**: one module changes for unrelated reasons.
-- **Speculative Generality**: unused abstraction or compatibility machinery has no required behavior.
-- **Message Chains**: callers navigate through a long object chain.
-- **Middle Man**: a module mostly delegates without adding depth.
-- **Refused Bequest**: an inheritor ignores most of its inherited contract.
+Mysterious Name, Duplicated Code, Feature Envy, Data Clumps, Primitive Obsession, Repeated Switches, Shotgun Surgery, Divergent Change, Speculative Generality, Message Chains, Middle Man, Refused Bequest.
 
 Apply the test-surface smells to changed tests. A test that cannot fail for the behavior it claims to verify is **Blocking**, and its validation claim is unverified. A test that spends real time without an admissible `Real time:` note is **Blocking**.
 

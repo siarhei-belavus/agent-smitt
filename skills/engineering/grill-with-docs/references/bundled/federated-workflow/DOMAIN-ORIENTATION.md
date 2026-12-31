@@ -8,6 +8,8 @@ An External System is an independently owned system outside the mapped product b
 
 A **Canonical Source** is a maintained document or section assigned as the owner of a class of facts. It is hosted in Git or on a Document Host and holds the same role in either place, including for domain language and architecture decisions. A **Product Specification** is the Canonical Source for the behavior of a product area, unlike a Specification, which plans a change. Supporting material such as meeting notes, research, and prototypes is not normative unless assigned. A project may have no Product Specification.
 
+A **Document Host** is an optional configured provider of maintained documents outside Git, such as Confluence or Figma. It owns document revisions, not authority.
+
 A Context Pointer identifies a canonical document or section in one of two forms:
 
 - `<Repository ID>:<repo-relative path>`, a Repository-qualified Context Pointer. The Repository ID is the repository's portable identity from its Code Host binding; resolve it through that configuration, never through a local path.
