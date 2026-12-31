@@ -1,0 +1,89 @@
+skills/engineering/closeout/SKILL.md
+  s_2665985c96fa98::t_b218408c2de506 11,15,41
+skills/engineering/closeout/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_29f776ead73cbf 11-12
+skills/engineering/closeout/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_2665985c96fa98::t_c777d2f267fc14 7
+skills/engineering/code-review/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_b3ab770f336f42 11-12
+skills/engineering/codebase-design/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_beb78358504f8c 11-12
+skills/engineering/deliver-spec/references/bundled/closeout/SKILL.reference.md
+  s_2665985c96fa98::t_86a2c8e65d8c98 11,15,41
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/HUMAN-BOUNDARY.md
+  s_2665985c96fa98::t_88b6b1ec50919b 40
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/RECOVERY.md
+  s_2665985c96fa98::t_0f975d09b0707f 29
+skills/engineering/deliver-spec/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_f61bac63a60d5c 11-12
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_2665985c96fa98::t_c6303b27899c02 7
+skills/engineering/deliver-ticket/HUMAN-BOUNDARY.md
+  s_2665985c96fa98::t_d18bd8555d5b9a 40
+skills/engineering/deliver-ticket/RECOVERY.md
+  s_2665985c96fa98::t_65854ec85f29b3 29
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_723694dfeb5f12 11-12
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_2665985c96fa98::t_50e1a62970743e 7
+skills/engineering/domain-modeling/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_06f83f6d9a5ed1 11-12
+skills/engineering/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_37133ed2b2ef90 11-12
+skills/engineering/federated-workflow/PROVIDER-BINDINGS.md
+  s_2665985c96fa98::t_280a92403e1b83 49
+skills/engineering/federated-workflow/PROVIDER-CONCEPTS.md
+  s_2665985c96fa98::t_279ac5b0115172 7
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_ce0af37903ef53 11-12
+skills/engineering/implement/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_45decfa940b5fc 11-12
+skills/engineering/implement/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_2665985c96fa98::t_706288ac535c08 7
+skills/engineering/reintegrate/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_5979bcc1a8d847 11-12
+skills/engineering/reintegrate/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_2665985c96fa98::t_bce556d3c398ad 7
+skills/engineering/retro/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_2665985c96fa98::t_0223da8b296717 7
+skills/engineering/review-feedback/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_9fbe1178ea6f98 11-12
+skills/engineering/review-feedback/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_2665985c96fa98::t_d9b49bf3d9a39d 7
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_247fc35be8285a 11-12
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_2665985c96fa98::t_5d7bcba490c1f3 49
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_2665985c96fa98::t_a9e01ff9c86b5a 7
+skills/engineering/skill-doctor/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_2665985c96fa98::t_738ade54f9ef33 7
+skills/engineering/to-spec/SKILL.md
+  s_2665985c96fa98::t_da7136aa65c150 9,19-21,38
+skills/engineering/to-spec/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_ad4559a6a0f155 11-12
+skills/engineering/to-tickets/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_a805462dee2b43 11-12
+skills/engineering/triage/SKILL.md
+  s_2665985c96fa98::t_70c52e76844a57 24,81
+skills/engineering/triage/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_54330ea85b27f3 11-12
+skills/engineering/wayfinder/references/bundled/federated-workflow/DOMAIN-ORIENTATION.md
+  s_2665985c96fa98::t_359b2cf1338efb 11-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "563df872f5b92d1d778fac1e21765bbce99f8383",
+  "prompts": {},
+  "sessions": {
+    "s_2665985c96fa98": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_2665985c96fa98",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
