@@ -22,7 +22,7 @@ Every executable delivery artifact has a non-empty Repository Scope drawn from i
 
 A Repository Delivery is one repository's authorized unit of work, from a fixed base to an attributable exact head with its repository-owned validation evidence.
 
-- The **Target Branch** is the existing remote branch that supplies the launch commit and receives the Review Proposal. It defaults to the Base Branch.
+- The **Target Branch** is the existing remote branch that supplies the launch commit and receives the Review Proposal. It defaults to the branch that the ticket names as its target, or else to the Base Branch.
 - The **launch commit** is the exact commit where execution began. It never changes.
 - The **Fixed Review Base** is the exact commit that bounds the delivery diff. It starts as the launch commit and advances only when the target is synchronized into the delivery.
 - The **Execution Worktree** is the delivery's isolated writable Git worktree. The Repository Scope entry, not the worktree, grants write authority.

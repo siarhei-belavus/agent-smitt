@@ -5,7 +5,7 @@ description: "Deliver or resume one prepared ticket through implementation, revi
 
 Coordinate one prepared ticket from claim to human handoff. `/deliver-ticket [<ticket reference>]` selects or resumes at most one ticket and owns only a claim it acquired or adopted and verified itself.
 
-**Execution options** may name a Target Branch per writable Repository ID and an Automatic merge permission, `allowed` or `disabled`. A new delivery defaults to the Base Branch and `disabled`; an existing one restores its recorded choices through [recovery](RECOVERY.md). They change neither planning artifacts nor Repository Scope. Permission replaces only the final wait for human review and merge, not an earlier human boundary or host policy.
+**Execution options** may name a Target Branch per writable Repository ID and an Automatic merge permission, `allowed` or `disabled`. A new delivery defaults to the target that the ticket names, or else the Base Branch, and to `disabled`; an existing one restores its recorded choices through [recovery](RECOVERY.md). They change neither planning artifacts nor Repository Scope. Permission replaces only the final wait for human review and merge, not an earlier human boundary or host policy.
 
 ## Ground rules
 
