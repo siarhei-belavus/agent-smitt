@@ -9,8 +9,6 @@ Load the shared [test-surface contract](../codebase-design/TEST-SURFACE.md), the
 
 When exploring the codebase, read `CONTEXT.md` (if it exists) so test names and interface vocabulary match the project's domain language, and respect ADRs in the area you're touching.
 
-Use [tests.md](tests.md) as examples. Load [mocking.md](mocking.md) only when choosing or designing a test double.
-
 ## Seams — where tests go
 
 Use the test seams and approaches recorded in the supplied specification, ticket, resolved design decision, or composed authority. Do not ask the user to reconfirm them.

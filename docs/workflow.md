@@ -177,11 +177,11 @@ The ticket stays open for acceptance and explicit `closeout`. All required check
 
 The same startup applies to direct calls and specification assignments. Keep context snapshots outside worktrees and immutable while consumers use them. Reuse explicitly passed matching packs; independent runs need no shared cache. Acquisition can preserve the full related source set without placing every body in every agent's context. Read current tracker and Code Host state before claims, publication, and merge; a local snapshot does not replace those checks.
 
-### Role-specific instructions and mechanical checks
+### Role-specific instructions
 
 The coordinator owns pack acquisition and retention, provider operations, lifecycle state, and freshness decisions. Implementers read the implementation contract and consumer reading rules. Standards and Spec reviewers are started with their own role file and captured inputs and perform the review themselves; the Standards reviewer discovers the repository's standards and reads the `codebase-design` principles for every code change. The review caller pins the targets, checks freshness, and aggregates. Validation agents receive their assigned obligations and the consumer reading rules. Every consumer still reads the active artifact and applicable accepted decisions in full, together with required repository instructions, domain sources, and ADRs.
 
-One [evidence contract](../skills/engineering/federated-workflow/EVIDENCE.md) defines what each validation and review result depends on and what a change invalidates; every skill refers to it. The optional [delivery validator](../skills/engineering/federated-workflow/MECHANICAL-VALIDATION.md) can compare recorded dependencies with current observations using Python 3.10 or later, with no packages or provider connection. The coordinator still establishes scope, complete dependency coverage, accepted authority, provider state, and the next authorized action, and a reported mismatch must be resolved whether or not the helper is used.
+One [evidence contract](../skills/engineering/federated-workflow/EVIDENCE.md) defines what each validation and review result depends on and what a change invalidates; every skill refers to it.
 
 ### Example across repositories
 
