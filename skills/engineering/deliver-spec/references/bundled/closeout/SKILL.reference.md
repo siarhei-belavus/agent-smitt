@@ -14,7 +14,7 @@ Reuse the user's acceptance and earlier permissions, and ask only for missing in
 
 Read the applicable project instructions and Work Tracker, Code Host, and routing-label bindings. Without a Code Host binding, read merge state with the host's own authenticated CLI for the `origin` remote, such as `gh` or `glab`, read-only.
 
-Identify the delivery ticket, repositories, final MR or PR revisions, deployment evidence where required, and acceptance. Include follow-up fixes and throwaway prototypes from this task. Interpret "all worktrees and branches" within this task's scope unless the user explicitly names a broader scope.
+Identify the delivery's ticket or Specification, repositories, final MR or PR revisions, deployment evidence where required, and acceptance. Include follow-up fixes and throwaway prototypes from this task. Interpret "all worktrees and branches" within this task's scope unless the user explicitly names a broader scope.
 
 Check the current ticket and merge states. Match the accepted delivery to its final revision and, when deployment is part of completion, the successful build and deployed artifact. Reuse recorded checks that still apply to that revision. Distinguish user acceptance from checks performed by the agent. Closeout authorization does not establish that a missing build, deployment, or acceptance check passed.
 
@@ -24,7 +24,7 @@ When the delivery owes a [canonical update](../federated-workflow/CANONICAL-UPDA
 
 Look for unwritten checks in the obligations of the Specification or ticket. A check that can run [only after the merge](../federated-workflow/HOLDOUT-CHECK.md#after-the-user-accepts) and is unwritten, has not passed once since, or whose own Review Proposal is unmerged is a missing condition, which `deliver-spec` or `deliver-ticket` on that delivery supplies.
 
-If delivery remains incomplete, preserve the resources needed to finish it and report the concrete missing condition. Close only tickets whose own completion criteria are satisfied. Leave parent specifications and unrelated tickets under their existing lifecycle.
+If delivery remains incomplete, preserve the resources needed to finish it and report the concrete missing condition. Close only the ticket or Specification this closeout is for, once its own completion criteria are satisfied. Leave its parent and unrelated tickets under their existing lifecycle. A Specification with an open ticket is incomplete.
 
 Done when every scoped delivery has a supported completion decision, every obligation has passed evidence, was skipped by the user, or is reported as missing, and every repository is identified.
 

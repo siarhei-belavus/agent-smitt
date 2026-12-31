@@ -24,7 +24,7 @@ The route most work travels. You have an idea and want it built. If the effort i
    - run **`prototype`**,
    - **`handoff`** back what you learned, and reference it from the original planning task.
 3. **Branch — is this a multi-task build?**
-   - **Yes** → **`to-spec`** (turn the conversation into a spec), then **`to-tickets`** to split it into tracer-bullet tickets, each declaring its **blocking edges**. On a local tracker that's one file per ticket under `.scratch/<feature>/issues/`; on a real tracker the edges become native blocking links. Use **`deliver-spec`** for the prepared specification's shared branches and final review, or **`deliver-ticket`** for one eligible ticket.
+   - **Yes** → **`to-spec`** (turn the conversation into a spec), then **`to-tickets`** to split it into tracer-bullet tickets, each declaring its **blocking edges**. On a local tracker that's one file per ticket under `.scratch/<feature>/issues/`; on a real tracker the edges become native blocking links. With a Work Tracker and a Code Host binding, use **`deliver-spec`** for the prepared specification's shared branches and final review, or **`deliver-ticket`** for one eligible ticket. Without them, use **`implement`** for one ticket at a time, or run `setup-federated-workflow` first.
    - **No** → **`implement`** right here, in the same task.
 
 ### Context hygiene

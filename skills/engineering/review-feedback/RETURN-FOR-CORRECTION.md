@@ -16,14 +16,14 @@ Require all of the following before mutation:
 - one matching completed Delivery Bundle handoff relates the ticket to every affected Review Proposal;
 - every affected proposal remains open and unmerged at the exact head recorded by that handoff;
 - at least one attributable feedback item is unresolved or explicitly actionable and has a permanent provider ID;
-- the ticket is open, unassigned, and carries exactly `ready-for-human` among Routing Labels;
+- the ticket is open, unassigned or assigned to the person who gives this instruction, and carries exactly `ready-for-human` among Routing Labels;
 - its dependencies remain resolved and no unresolved lifecycle record or competing recovery source exists.
 
-An existing assignee is a recovery condition, not permission to unassign that identity. Preserve the state and report the conflict. Do the same for a changed proposal head, contradictory handoff, ambiguous feedback attribution, active request, or changed dependency.
+Any other assignee is a recovery condition, not permission to unassign that identity. Preserve the state and report the conflict. Do the same for a changed proposal head, contradictory handoff, ambiguous feedback attribution, active request, or changed dependency.
 
-Feedback on a merged proposal can still be recorded, but this operation cannot return it for correction through the same proposal. Preserve the accepted result and report that an explicit follow-up plan is required.
+Feedback on a merged proposal can still be recorded, but this operation cannot return it for correction through the same proposal. Preserve the accepted result and report that it needs a follow-up proposal: `deliver-ticket` with the ticket's reference takes that up as a correction.
 
-Through the Work Tracker binding, replace `ready-for-human` with exactly `ready-for-agent`. Change no other label or field. Re-read the ticket, dependencies, routing, and assignee after mutation. Re-read the affected feedback so the completed round is proven by current state rather than the mutation responses.
+Through the Work Tracker binding, replace `ready-for-human` with exactly `ready-for-agent`, and remove that person's assignment. Change no other label or field. Re-read the ticket, dependencies, routing, and assignee after mutation. Re-read the affected feedback so the completed round is proven by current state rather than the mutation responses.
 
 Do not write a Resumption Record. The resumed delivery workflow owns the Resume Gate and its lifecycle records. Do not claim the ticket, change a Review Proposal, resolve feedback, or invoke delivery work.
 

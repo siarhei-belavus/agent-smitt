@@ -15,19 +15,19 @@ These hold in every step.
 - **User directions.** An explicit direction from the user outranks this skill's defaults, within the authority the user holds. Record it on the Specification and pass it to the ticket coordinators it affects.
 - **Provider state.** Every provider operation goes through repository-owned bindings, under the read-before-deciding and read-back-after-writing rule in [provider concepts](references/bundled/federated-workflow/PROVIDER-CONCEPTS.md). Host protections, unrelated work, and intermediate human decisions are preserved.
 - **Records.** Specification progress lives in [specification checkpoints](CHECKPOINT.md) and the progress notes after the latest checkpoint on the Specification. Detailed ticket execution stays in the ticket's own records.
-- **Stops.** A blocker pauses the work that depends on it. Independent work continues, and newly unblocked tickets start at once, unless the human asks for a full stop. Requirements changed by anyone but the human, new tickets, or additional writable repositories need explicit reconciliation with the human before the affected work continues, except [source drift](references/bundled/federated-workflow/SOURCE-DRIFT.md) that needs no question.
+- **Stops.** A blocker pauses the work that depends on it. Independent work continues, and newly unblocked tickets start at once, unless the human asks for a full stop. Requirements changed by anyone but the human, new tickets, or additional writable repositories need explicit reconciliation with the human before the affected work continues, except [source drift](references/bundled/federated-workflow/SOURCE-DRIFT.md) that needs no question. You write no tickets and record no answers to planning questions. When a ticket is missing, or the owner of a question that holds one has replied, tell the human which skill does it: `to-tickets`, or the skill that asked.
 - **Evidence.** [Evidence](references/bundled/federated-workflow/EVIDENCE.md) defines what each validation and review result depends on and what a change invalidates.
 - **Long runs.** After a context compaction, in a new session, and before you change code, mark a proposal ready, or merge, read this skill and, after a handoff, [corrections](references/bundled/federated-workflow/CORRECTIONS.md), unless they are in your context. A summary that names a skill does not carry its rules. Give the human one short update at each phase change: what finished, what is running, and what waits on whom.
 
 ## 1. Establish authority and composition
 
-Read the Ticket Origin Repository's instructions and its Work Tracker and routing bindings. On an existing execution, use [recovery](RECOVERY.md) to determine the next action before acquiring context.
+Read the Ticket Origin Repository's instructions and its Work Tracker and routing bindings. Unless both a Work Tracker and a Code Host binding exist, stop before any change and name the two ways on: `setup-federated-workflow`, or `implement` for one ticket at a time. On an existing execution, use [recovery](RECOVERY.md) to determine the next action before acquiring context.
 
 For scheduling or validation, obtain or reuse `Complete` Decision Context for the exact Specification reference through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md). Read the Specification and the accepted changes that apply, and keep the entry path for consumers. Publication owns planning validation; a discovered gap or changed authority is reconciled before affected work continues.
 
-Discover the complete set of delivery tickets explicitly related to the Specification through the configured relationship procedure, including every page. Decision Context supplies authority, not a scheduler snapshot. For Local Markdown, enumerate a declared ticket index or an explicitly supplied relationship directory, and otherwise the place where the Ticket Origin Repository already keeps its tickets together with the `.scratch/*/issues/*.md` layout; select the tickets whose Parent or Authority Sources name this Specification by permanent reference. Directory proximity establishes no relationship. Missing relationships or an unavailable provider procedure need clarification, not guessed tickets.
+Discover the complete set of delivery tickets explicitly related to the Specification through the configured relationship procedure, including every page. Decision Context supplies authority, not a scheduler snapshot. Missing relationships or an unavailable provider procedure need clarification, not guessed tickets.
 
-Read each related ticket's relationship fields, Repository References, and writable Repository Scope, with its current dependency, claim, routing, and completion state. Each ticket's own Delivery Context is acquired by its `deliver-ticket` execution, and no ticket is re-audited here. A Specification's Repository References alone grant no writes. Missing or contradictory scheduling records stop the affected scheduling and return to their owner; this skill creates no substitute tickets.
+Read each related ticket's relationship fields, Repository References, and writable Repository Scope, with its current dependency, claim, routing, and completion state. Each ticket's own Delivery Context is acquired by its `deliver-ticket` execution, and no ticket is re-audited here. A Specification's Repository References alone grant no writes. Missing or contradictory scheduling records stop the affected scheduling and return to their owner.
 
 Record the agreed ticket set, effective authority references, writable repository union with the branch names chosen in step 2, and supplied execution directions in a specification checkpoint.
 
@@ -47,14 +47,14 @@ Dispatch a ticket once its shared targets are durable and remotely readable, whi
 
 ## 3. Execute and close eligible tickets
 
-Select only eligible tickets of the agreed set under the tracker's current dependency rules, and check their state again before dispatch. The claim note of a ticket shows who runs it. Reconcile an uncertain launch through that note and the runtime's lookup before any retry. On resume, continue the execution it names instead of starting a new coordinator.
+Select only eligible tickets of the agreed set under the tracker's current dependency rules, and check their state again before dispatch. For a ticket that a planning question holds, read the replies to its request. The claim note of a ticket shows who runs it. Reconcile an uncertain launch through that note and the runtime's lookup before any retry. On resume, continue the execution it names instead of starting a new coordinator.
 
 Start each new ticket coordinator in a fresh context without your conversation and have it run `deliver-ticket`. Its assignment contains:
 
 - the explicit ticket reference and the Ticket Origin Repository;
 - `Automatic merge: allowed`;
 - a `Target Branch` entry for each repository in that ticket's published Repository Scope, naming the recorded specification integration branch and identifying it as one;
-- relevant orchestration decisions, human directions, and resource ownership;
+- relevant orchestration decisions, human directions, resource ownership, and, on a resume, the evidence that the earlier coordinator's session ended;
 - the human-question mode: when a human is reachable here, state that you relay questions and continue the coordinator with the answer; when nobody is watching, state that nobody is reachable so it must use the durable boundary; and
 - a request to report back to you when its activation ends, at a handoff, human boundary, or blocker.
 
@@ -62,7 +62,7 @@ Pass an already accepted matching ticket pack with its complete directory when y
 
 Observe or continue running executions through their recorded references. When a ticket coordinator sends a relayed question while a human is reachable here, surface it to the human and continue that coordinator with the answer; no routing change or Resume Gate is needed. When it reports source drift, settle that once for the Specification and all its tickets, then continue it. When a ticket reaches a durable human boundary, keep the ticket's request as the response location, link it from the Specification, and surface the required action; once answered, resume the ticket through `deliver-ticket` so its Resume Gate validates the response. A specification-level question belongs on the Specification, with the affected work, required decision, owner, response location, and completion condition.
 
-After a ticket's handoff with confirmed merges, fast-forward publications, or valid no-change results, check that ticket's actual completion criteria. When they pass, apply the [closeout procedure](references/bundled/closeout/SKILL.reference.md) with exact revision evidence, scoped to that ticket's disposable resources; the specification integration branches and worktrees are retained shared resources.
+After a ticket's handoff with confirmed merges, fast-forward publications, or valid no-change results, check its criteria, its obligations due before the final merge, and any deployment or check by a person that the ticket itself asks for before then. Acceptance belongs to the Specification. When they pass, apply the [closeout procedure](references/bundled/closeout/SKILL.reference.md) with exact revision evidence, scoped to that ticket's disposable resources; the specification integration branches and worktrees are retained shared resources.
 
 After confirmed tracker closure, start the dependents that became eligible without waiting for the final specification merge. Recover missing effects through their owner.
 
@@ -82,11 +82,11 @@ Follow [verification order](references/bundled/federated-workflow/EVIDENCE.md#ve
 
 When a combined-result failure or Blocking finding needs an in-scope correction, make it as a [correction](references/bundled/federated-workflow/CORRECTIONS.md#make-each-correction), within the [correction-round limit](references/bundled/federated-workflow/EVIDENCE.md#correction-rounds). Even a Small one gets its fix review here, because no batch close follows. A requirement or scope change goes to the human.
 
-**Complete when:** every criterion, every obligation due before the merge, and the pass through the product hold for one fixed combined result, a pass that no environment could run is recorded with its reason, and independent review has no Blocking finding.
+**Complete when:** every criterion, every obligation due before the merge, and an owed pass through the product hold for one fixed combined result, a check or pass that no environment could run is recorded with its reason, and independent review has no Blocking finding.
 
 ## 5. Publish the final human handoff
 
-For each unmerged changed repository, publish the specification branch through its binding and create or update its one final Review Proposal to the recorded final target, reconciling existing proposals first. Read the source, target, remote head, draft state, feedback, and host checks; anything stale returns to the earliest invalidated prerequisite. When the Specification names, as an Authority Source, a ticket or document that people keep editing, also check it for [source drift](references/bundled/federated-workflow/SOURCE-DRIFT.md) and settle that as the file says. Mark verified proposals ready for human review.
+For each unmerged changed repository, publish the specification branch through its binding and create or update its one final Review Proposal to the recorded final target, reconciling existing proposals first. Read the source, target, remote head, draft state, feedback, and host checks; anything stale returns to the earliest invalidated prerequisite. A final target that only advanced invalidates nothing: name it in the handoff, unless the host reports a conflict. When the Specification names, as an Authority Source, a ticket or document that people keep editing, also check it for [source drift](references/bundled/federated-workflow/SOURCE-DRIFT.md) and settle that as the file says. Mark verified proposals ready for human review.
 
 When the Specification or its tickets owe a canonical update on a Document Host, then reconcile it as [canonical updates](references/bundled/federated-workflow/CANONICAL-UPDATES.md) says for this handoff.
 

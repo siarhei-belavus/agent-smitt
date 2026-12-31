@@ -1,6 +1,6 @@
 # Standalone assignments
 
-A Standalone assignment accepts one or more writable Repository Scope entries. When the user supplies only the current repository and no federated ticket contract, that repository is the single Repository Delivery and the supplied spec, ticket, or conversation is the authority.
+A Standalone assignment accepts one or more writable Repository Scope entries. When the user supplies only the current repository and no federated ticket contract, that repository is the single Repository Delivery and the supplied spec, ticket, or conversation is the authority. A Domain Model Delta accepted there is part of the outcome: write it to its routed document.
 
 When authority includes Work Tracker work, reuse the supplied pack or acquire it through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md) with the Ticket Origin Repository and the exact permanent root: `Delivery Context` for a Delivery Ticket, Task, or Bug, and `Decision Context` for a Specification. Report any result other than `Complete` at the applicable clarification, planning, or human boundary.
 

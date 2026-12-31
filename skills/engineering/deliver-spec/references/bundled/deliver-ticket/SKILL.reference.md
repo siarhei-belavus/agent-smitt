@@ -26,7 +26,7 @@ These hold in every step, so the steps do not repeat them.
 
 Confirm first that this context has a tool that starts delegated contexts. Without one, return a [Capability Blocker](../federated-workflow/EXECUTION-HOST.md#delegated-contexts) and stop before any claim or change.
 
-Tickets resolve only through the configured Ticket Origin Repository. Read its agent instructions (`AGENTS.md` or `CLAUDE.md`) and its Work Tracker and Routing Label bindings before selecting a ticket. Load repository preparation, domain, and Code Host instructions when the next action needs them.
+Tickets resolve only through the configured Ticket Origin Repository. Read its agent instructions (`AGENTS.md` or `CLAUDE.md`) and its Work Tracker and Routing Label bindings before selecting a ticket. Unless both a Work Tracker and a Code Host binding exist, stop before any change and name the two ways on: `setup-federated-workflow`, or `implement` for the ticket as it is. Load repository preparation, domain, and Code Host instructions when the next action needs them.
 
 Select one ticket:
 
@@ -35,7 +35,7 @@ Select one ticket:
 
 For the selected ticket, read the dependencies, routing, assignee, coordination records, Review Feedback, and Code Host state needed to classify eligibility and recovery. Use the binding's coordination-log operation when it has one; page through all comments only when it has none. The ticket body and delivery authority come from Context Assembly in step 2.
 
-A Human Action Request that names no checkpoint, on a ticket with no earlier claim note, comes from planning: neither it nor its response is a trace of a delivery. While it is active, the ticket is not eligible: skip it on the frontier, or report a named ticket with a link to it, and write nothing. The skill that asked, such as `to-tickets`, records the answer.
+A question asked during planning may still hold the ticket. Its Human Action Request is on the ticket, or on the source or Specification when the ticket names the question as open; it names no checkpoint, and the ticket has no earlier claim note. Neither it nor its response is a trace of a delivery. While it is active, the ticket is not eligible: skip it on the frontier, or report a named ticket with a link to it, and write nothing. The skill that asked, such as `to-tickets`, records the answer.
 
 Classify what you found before any mutation, taking the first case that applies:
 
@@ -88,7 +88,7 @@ Follow [verification order](../federated-workflow/EVIDENCE.md#verification-order
 
 Each Repository Target carries the Authority input from step 2, seams, evidence, and acceptance scenarios. Record Advisory findings and route each attributable in-scope Blocking finding to the delivery's Implementation Agent. Correct them as verification order says, within the [correction-round limit](../federated-workflow/EVIDENCE.md#correction-rounds); a loop that reaches it is a Non-converging Review at the human boundary.
 
-**Complete when:** every changed exact head has passing cheap checks and a fresh Standards result with no Blocking finding (and Spec when run here), or an authority boundary applies.
+**Complete when:** every changed exact head has passing cheap checks, except those that the ticket says stay red, and a fresh Standards result with no Blocking finding (and Spec when run here), or an authority boundary applies.
 
 ## 7. Publish Review Proposals
 
@@ -102,11 +102,11 @@ Prepare any deferred validation-only sources ([execution preparation](EXECUTION-
 
 When a review or later check fails, correct it as [verification order](../federated-workflow/EVIDENCE.md#verification-order) says and republish as in step 7.
 
-**Complete when:** every obligation this ticket runs before the merge, the Spec result, and an owed pass through the product hold for one current set of delivery heads, Validation Source commits, and accepted authority, and a pass that no environment could run is recorded with its reason.
+**Complete when:** every obligation this ticket runs before the merge, the Spec result, and an owed pass through the product hold for one current set of delivery heads, Validation Source commits, and accepted authority, and a check or pass that no environment could run is recorded with its reason.
 
 ## 9. Hand off idempotently
 
-Read the ticket, claim, heads, proposals, feedback, and evidence once more. A change makes the evidence that relied on it stale and returns the work to its earliest invalidated step. Unless the ticket merges into a specification integration branch, also check for [source drift](../federated-workflow/SOURCE-DRIFT.md) when the ticket or its Specification names, as an Authority Source, a ticket or document that people keep editing, and settle it as that file says. With Automatic merge allowed, complete [automatic merge](AUTOMATIC-MERGE.md) before the handoff. When the pass is owed and could not run, a merge into the Base Branch waits for the user: record the permission as `disabled` with that reason. Without automatic merge, mark every verified open proposal ready.
+Read the ticket, claim, heads, proposals, feedback, and evidence once more. A change makes the evidence that relied on it stale and returns the work to its earliest invalidated step. Unless the ticket merges into a specification integration branch, also check for [source drift](../federated-workflow/SOURCE-DRIFT.md) when the ticket or its Specification names, as an Authority Source, a ticket or document that people keep editing, and settle it as that file says. With Automatic merge allowed, complete [automatic merge](AUTOMATIC-MERGE.md) before the handoff. When a check or pass that was due before the merge could not run and the user has not skipped it, a merge into the Base Branch waits for the user: record the permission as `disabled` with that reason. Without automatic merge, mark every verified open proposal ready.
 
 When the ticket merges into the Base Branch and owes a canonical update on a Document Host, handle it before the handoff as [canonical updates](../federated-workflow/CANONICAL-UPDATES.md) says: planned content for a human merge, or [reintegrate](../reintegrate/SKILL.reference.md) with this execution's Authority input after a confirmed automatic merge.
 
