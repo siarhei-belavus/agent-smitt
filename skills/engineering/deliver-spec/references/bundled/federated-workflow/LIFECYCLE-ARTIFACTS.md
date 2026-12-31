@@ -14,8 +14,9 @@ An **Execution Checkpoint** is a complete snapshot of the Delivery Bundle. Write
 
 A **progress note** records, with its own ID, a fact that Git and the Code Host cannot give back:
 
-- a verified claim, as a **claim note** with its execution reference, trigger, and execution options, so a live claim is never mistaken for a standing claim;
+- a verified claim, as a **claim note** with its execution reference and scope, trigger, and execution options, so a live claim is never mistaken for a standing claim;
 - a later change of those options;
+- the review and check results of a delivery that merges without a Review Proposal, with its branch and the exact revisions they cover;
 - a [Document Host write](CANONICAL-UPDATES.md) with the document, its permanent reference and version, and whether the content is planned or effective;
 - the author and the proposal of a [check that waits for the merge](HOLDOUT-CHECK.md#after-the-user-accepts); and
 - a question asked in the session with its answer, which are then the Human Action Request and Human Response, and keep their IDs and status.

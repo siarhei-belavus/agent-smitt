@@ -25,7 +25,7 @@ Each side has its own assignment and its own agent, whatever the size of the cha
 
 Without a coordinator, the author of the product code starts the check's author. An agent that has seen the other side's work, or did both sides, says so, and that is recorded as a limitation of the check's evidence.
 
-When the scenario lives on a Work Tracker or Document Host, the coordinator acquires it as the root of its own `Decision Context`, and gives that pack only to the check's side.
+When the scenario lives on a Work Tracker or Document Host, the coordinator acquires it as the root of its own `Decision Context`, or reads it the way the binding names instead, and gives it only to the check's side.
 
 The check is reviewed on its own, in **Both** mode against its scenario, or against the criteria without one, and again on its own whenever it changes. No other review covers it, including the review of the assembled result, and no finding about product code is based on it.
 

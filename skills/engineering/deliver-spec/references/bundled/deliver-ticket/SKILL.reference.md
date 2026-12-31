@@ -34,12 +34,12 @@ Classify what you found before any mutation, taking the first case that applies:
 
 1. **Matching handoff on a ticket that is not `ready-for-agent`.** The handoff matches provider state ([recovery](RECOVERY.md#terminal-handoff)), even if a human later assigned the ticket to themselves, or differs from it only by an open [batch of corrections](../federated-workflow/CORRECTIONS.md). Report it, with an open batch, and return without mutation, unless something from [after the handoff](#after-the-handoff) is asked for or owed.
 2. **Assigned to the Workflow Identity, with lifecycle records or a recorded execution reference.** An earlier activation claimed the ticket. Read [runtime termination](RUNTIME-TERMINATION.md).
-3. **Assigned to the Workflow Identity, with neither.** A standing claim, for example by a human on the same account who names this ticket. Adopt it without reassigning: verify it, append a claim note, and continue with step 2.
+3. **Assigned to the Workflow Identity, with neither, and named in the invocation.** A standing claim, for example by a human on the same account. Adopt it without reassigning: verify it, append a claim note, and continue with step 2.
 4. **Unassigned, with an earlier checkpoint, request, response, Resumption Record, Review Proposal, or handoff.** Read [recovery](RECOVERY.md).
 5. **Unassigned and eligible, with none of these.** Claim the ticket: resolve the Workflow Identity, recheck Routing Labels, assignees, and dependencies immediately before claiming, assign only the Workflow Identity, read back, and append a claim note.
 6. **Anything else,** such as an assignment to another identity or an ineligible ticket with no earlier record. A named ticket takes the human boundary.
 
-A **claim note** is a progress note with this activation's execution reference, trigger, and execution options, and the instruction that authorizes them. A claim is verified when the ticket is open, unblocked, exactly `ready-for-agent`, and the Workflow Identity is its sole assignee. When it does not verify, or the state changed before it, a frontier activation recomputes the frontier and tries again until one claim verifies; a named ticket goes to the human boundary.
+A **claim note** is a progress note with this activation's execution reference and its scope, trigger, and execution options, and the instruction that authorizes them. Read the coordination log back after it: when another activation's claim note for the same claim came first, that activation holds the ticket. Then withdraw your note, leave the assignment, and stop, or recompute the frontier. A claim is verified when the ticket is open, unblocked, exactly `ready-for-agent`, and the Workflow Identity is its sole assignee. When it does not verify, or the state changed before it, a frontier activation recomputes the frontier and tries again until one claim verifies; a named ticket goes to the human boundary.
 
 ## 2. Accept the prepared ticket
 
@@ -59,11 +59,11 @@ When automatic merge is allowed, first establish [how each changed repository wo
 
 ## 4. Prepare repository deliveries
 
-Prepare or reuse one clean Execution Worktree per delivery, on a unique branch from the selected Target Branch's exact tip, which is the launch commit and initial Fixed Review Base. A delivery later classified as no-change stays at its pins.
+Prepare or reuse one clean Execution Worktree per delivery, on a branch that carries the ticket's key, from the selected Target Branch's exact tip, which is the launch commit and initial Fixed Review Base. A delivery later classified as no-change stays at its pins.
 
 ## 5. Execute one flat attempt
 
-Start exactly one Implementation Agent for each delivery that requires changes, and have it run `implement`. Continue that agent while it remains available, and only for corrections, answers to its questions, or changed authority.
+Unless the ticket is one Small change, start exactly one Implementation Agent for each delivery that requires changes, and have it run `implement`. Continue that agent while it remains available, and only for corrections, answers to its questions, or changed authority.
 
 Its assignment narrows the ticket to one Repository Scope entry: the Repository ID and Reference, Execution Worktree, branch, Fixed Review Base, the Authority input, the repository-specific outcome, the Settled Seams with their test approaches, the Validation Obligations, and pointers to domain routing, Context Scope, repository instructions, and validation sources. A correction adds the findings or Review Feedback to address, each under a stable identifier, which for Review Feedback is its permanent provider ID, and requires an attributable disposition for every item.
 
@@ -91,7 +91,7 @@ Continue verification order once every delivery passes Standards. Unless step 6 
 
 Prepare any deferred [validation-only sources](EXECUTION-PREPARATION.md#validation-sources) and pin their exact commits before dispatch. Assign every expensive automated and cross-repository Validation Obligation to a Validation Agent against the stable Published Delivery Heads and pinned Validation Source commits; obligations share an agent only when they share one Validation Source commit, setup, and evidence owner. Each agent produces evidence, changes no product code, and makes no whole-ticket Spec judgment.
 
-After a correction, republish as in step 7.
+After a correction, republish as in step 7. Before step 9, bring each proposal's description up to date with the results of steps 6 to 8, the heads, review bases, and authority they cover, and the Advisory findings, so that another activation can go on from them. A delivery without a proposal gets them in a progress note.
 
 **Complete when:** every obligation this ticket runs before the merge, the Spec result, and an owed pass hold for one current set of delivery heads, Validation Source commits, and accepted authority, and a check or pass that no environment could run is recorded with its reason.
 

@@ -28,7 +28,7 @@ A destination that holds unrelated content, an accidental branch collision, or u
 
 Fetching and registering a worktree may update a Repository Store's shared Git metadata. Everything else about the store stays as it was: its checked-out branch, index, tracked and untracked content, remotes, hooks, Git identity, and local and global Git configuration. The store is never switched, reset, cleaned, pruned, repaired, or used as a delivery workspace.
 
-For a new Repository Delivery, fetch the selected Target Branch, record its exact tip as the launch commit and initial Fixed Review Base, create the unique delivery branch, and create one persistent Execution Worktree at the destination. A missing or inaccessible target goes to the human boundary; it is neither created nor replaced by the configured Base Branch.
+For a new Repository Delivery, fetch the selected Target Branch, record its exact tip as the launch commit and initial Fixed Review Base, create the delivery branch, whose name contains the ticket's key in the form that the repository uses, and create one persistent Execution Worktree at the destination. A missing or inaccessible target goes to the human boundary; it is neither created nor replaced by the configured Base Branch.
 
 Reuse an existing worktree only when it passes the check in [recovery](RECOVERY.md#reconcile-merges-and-worktrees).
 

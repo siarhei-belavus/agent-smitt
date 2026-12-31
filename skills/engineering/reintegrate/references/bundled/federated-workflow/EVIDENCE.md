@@ -32,7 +32,7 @@ When a dependency cannot be established, refresh the result. A refresh never era
 
 1. **Cheap automated checks:** focused and unit tests, linting, typechecking, and fast builds, so every review starts from a working result.
 2. **Independent review** (`code-review`). **A review judges the behavior and the whole of what changed,** on both the Spec and the Standards axis, because many defects come from an earlier fix.
-3. **Expensive automated checks** after review passes: browser automation, computer use, end-to-end suites on a stand, slow full-repository suites, and live-model runs. They use the access that the obligation or the project's instructions name. Access that fails is reported and not replaced, because another credential may prove another role.
+3. **Expensive automated checks** after review passes: browser automation, computer use, end-to-end suites on a stand, slow full-repository suites, and live-model runs. They use the access that the obligation or the project's instructions name. Access that fails is reported and not replaced, because another credential may prove another role. The check then counts as not run, and other work goes on.
 4. **[Pass through the product](#before-a-person-accepts).**
 5. **Manual checks,** the obligations that a person owns, last, on the final reviewed and verified head.
 
