@@ -69,11 +69,11 @@ Show counts and a one-line summary per item. Let the maintainer pick.
 
 ## Triage a specific request or Review Proposal
 
-1. **Gather context.** For Work Tracker delivery work, invoke the shared Context Assembly contract with the Ticket Origin Repository, `Delivery Context`, and the exact request's permanent reference. Retain the returned file path unchanged. At this clarification boundary, use the diagnostics in an `Incomplete` file only to diagnose, reject, or repair the request. It may end in `needs-info` or `wontfix`, but it cannot enter an execution-ready state until a fresh post-brief assembly passes. `Ambiguous` stops for maintainer direction. Triage does not repeat provider reads outside the binding-directed assembly.
+1. **Gather context.** Read the request, its comments, and the sources it links through the binding's read operations. A raw request is not a contract yet, so Context Assembly runs once, after the brief.
 
    For a Review Proposal, read its full body, comments, review state, and diff through the configured request surface. Resolve the exact authority under review through an explicit permanent reference and invoke shared Context Assembly for the contract-selected review profile. Follow any non-complete result at this triage boundary. Retain the selected profile and root for outcome validation.
 
-   Parse prior triage notes so you don't re-ask resolved questions. After the applicable Context Assembly gate, perform configured Domain Orientation before exploring canonical contexts, accepted Domain Model Deltas, ADRs, and code in the referenced repositories.
+   Parse prior triage notes so you don't re-ask resolved questions. Perform configured Domain Orientation before exploring canonical contexts, accepted Domain Model Deltas, ADRs, and code in the referenced repositories.
 
    Run these checks before completing context gathering:
 
@@ -81,15 +81,15 @@ Show counts and a one-line summary per item. Let the maintainer pick.
    - **Prior rejection.** When `.out-of-scope/` exists, match the request against its files by concept, not keyword. Show the maintainer a match with its recorded reason, and ask whether the decision still holds. If it does, take the Rejected (enhancement) outcome. If it is reconsidered, change the record as [out-of-scope records](OUT-OF-SCOPE.md) says and continue.
    - **Neighbouring work.** When `docs/agents/issue-tracker.md` exists, run the search in the [composition invariants](references/bundled/federated-workflow/PLANNING-ARTIFACTS.md#composition-invariants).
 
-2. **Recommend.** Tell the maintainer your category and state recommendation with reasoning, plus a brief codebase summary relevant to the request — including whether it's already implemented. Wait for direction.
+2. **Verify the claim.** Skip this when step 1 found the request implemented or rejected. Otherwise check that the claim holds up. For a bug, reproduce it from the reporter's steps. When `docs/agents/team.md` exists, the bug's expected result is an Open Decision without a source or its owner's answer, which a reporter from another role cannot give. An evident failure, such as a crash, needs neither to be a bug, but what should happen instead does, unless an existing pattern in the product decides it. For a Review Proposal, confirm the diff does what it claims — check it out, run the relevant tests or commands. Report what happened: confirmed (with code path), failed, or insufficient detail (a strong `needs-info` signal). A confirmed verification makes a much stronger agent brief.
 
-3. **Verify the claim.** Before any grilling, check that the claim holds up. For a bug, reproduce it from the reporter's steps. When `docs/agents/team.md` exists, the bug's expected result is an Open Decision without a source or its owner's answer, which a reporter from another role cannot give. An evident failure, such as a crash, needs neither to be a bug, but what should happen instead does, unless an existing pattern in the product decides it. For a Review Proposal, confirm the diff does what it claims — check it out, run the relevant tests or commands. Report what happened: confirmed (with code path), failed, or insufficient detail (a strong `needs-info` signal). A confirmed verification makes a much stronger agent brief.
+3. **Recommend.** Tell the maintainer your category and state recommendation with the result of the check, plus a brief codebase summary relevant to the request. Wait for direction before you grill, post, or close anything. The direction may include starting `deliver-ticket` once the brief is ready.
 
 4. **Grill (if needed).** If the request needs fleshing out, run a `grilling` session with the `domain-modeling` skill in output-only mode. Keep returned Domain Model Deltas in the current triage context. Before a cross-session `needs-info` pause, move confirmed deltas into the established-so-far triage notes; before `ready-for-agent`, move relevant deltas into the Agent Brief.
 
 5. **Apply the outcome:**
    - `ready-for-agent` — post and validate an Agent Brief through [AGENT-BRIEF.md](AGENT-BRIEF.md), then finish by request surface:
-     - For a Work Tracker request, invoke fresh shared Context Assembly for Delivery Context at that exact permanent reference after the complete Agent Brief is public. This new file must show that every material gap named by the initial `Incomplete` result is repaired.
+     - For a Work Tracker request, invoke fresh shared Context Assembly for Delivery Context at that exact permanent reference after the complete Agent Brief is public.
      - For a Review Proposal, re-read the proposal and invoke fresh shared Context Assembly for the same selected profile and permanent authority root. Use Decision Context for a Decision Ticket or Specification and Delivery Context for delivered work.
 
      Enforce the planning readiness invariant and apply the mapped Routing Label only when the selected branch's Context Assembly gate passes. A settled cross-repository or standalone request may go directly here; cross-repository scope alone does not require a Specification or Wayfinder Map.
@@ -107,7 +107,7 @@ An execution-ready outcome is complete when the Agent Brief validates, the appli
 
 ## Quick state override
 
-A maintainer's direct `ready-for-agent` request selects that outcome and skips step 4 only. It does not skip the initial diagnostic read, Agent Brief validation, or the post-brief Delivery Context rebuild. If settled information cannot repair the initial assembly diagnostics, use `needs-info` instead of applying `ready-for-agent`.
+A maintainer's direct `ready-for-agent` request selects that outcome and skips step 4 only. It does not skip the first read, Agent Brief validation, or the Delivery Context after the brief. If settled information cannot complete the brief, use `needs-info` instead of applying `ready-for-agent`.
 
 ## Needs-info template
 
