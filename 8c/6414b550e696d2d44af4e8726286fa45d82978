@@ -1,0 +1,19 @@
+evals/results/2026-12-31-one-corrections-mechanism.md
+  s_c25cd85c8a2edd::t_7505a36d1e1b10 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8c6414b550e696d2d44af4e8726286fa45d82978",
+  "prompts": {},
+  "sessions": {
+    "s_c25cd85c8a2edd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c25cd85c8a2edd",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
