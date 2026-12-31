@@ -1,0 +1,25 @@
+docs/skills.md
+  s_b7ff53a3cf5a1d::t_bfd0c9120009b1 59
+docs/workflow.md
+  s_b7ff53a3cf5a1d::t_32877b73bc8a59 180,184
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/RECOVERY.md
+  s_b7ff53a3cf5a1d::t_64885329513e04 17,47
+skills/engineering/deliver-ticket/RECOVERY.md
+  s_b7ff53a3cf5a1d::t_fffec3034bd835 17,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7080b5266f54838669ad42d64f087294d23ee1b3",
+  "prompts": {},
+  "sessions": {
+    "s_b7ff53a3cf5a1d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_b7ff53a3cf5a1d",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
