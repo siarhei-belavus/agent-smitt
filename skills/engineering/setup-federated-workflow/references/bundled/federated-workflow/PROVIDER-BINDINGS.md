@@ -1,6 +1,6 @@
 # Provider bindings
 
-When configuring a Work Tracker binding, read the [planning artifact model](ARTIFACT-MODEL.md) for artifact roles, Resolution succession, and reconciliation, and [Work Tracker context assembly](WORK-TRACKER-CONTEXT-ASSEMBLY.md) for what an authority read must acquire. When the repository being configured has `docs/agents/team.md`, also read [open decisions](OPEN-DECISIONS.md) for the requests to people that the binding has to make findable.
+When configuring a Work Tracker binding, read the [planning artifact model](ARTIFACT-MODEL.md) for artifact roles, [Resolutions](RESOLUTIONS.md) for succession and reconciliation, and [Work Tracker context assembly](WORK-TRACKER-CONTEXT-ASSEMBLY.md) for what an authority read must acquire. When the repository being configured has `docs/agents/team.md`, also read [open decisions](OPEN-DECISIONS.md) for the requests to people that the binding has to make findable.
 
 Every configured Git repository owns `docs/agents/code-host.md`. Only a human-confirmed Ticket Origin Repository owns `docs/agents/issue-tracker.md`, `docs/agents/triage-labels.md`, and the [Document Host](#document-host) bindings its tickets read, because a workflow acquiring a ticket's authority knows only that repository before it reads the ticket. `AGENTS.md` or `CLAUDE.md` indexes every binding the repository owns, and only those.
 
@@ -120,4 +120,4 @@ Base every provider decision on an authoritative re-read. Context Assembly fresh
 
 Use native provider mechanisms when they preserve the shared semantics. Durable body and comment conventions are valid fallbacks. Reject a mapping that cannot implement the shared read and mutation contracts. Create no probe artifact.
 
-Local Markdown is a provider representation governed by the shared [read recipe](WORK-TRACKER-CONTEXT-ASSEMBLY.md#local-markdown). Define no consumer-specific substitute.
+Local Markdown is a provider representation governed by the shared [read recipe](LOCAL-MARKDOWN.md). Define no consumer-specific substitute.

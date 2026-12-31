@@ -1,6 +1,6 @@
 # Planning artifact contracts
 
-What a published Specification, executable ticket, or Agent Brief must contain. Before authoring one, read the [planning artifact model](ARTIFACT-MODEL.md) for artifact roles, Authority Sources, and Resolutions, and the [implementation contract](IMPLEMENTATION-CONTRACT.md) for Repository References, Repository Scope, Settled Seams, and Validation Obligations.
+What a published Specification, executable ticket, or Agent Brief must contain. Before authoring one, read the [planning artifact model](ARTIFACT-MODEL.md) for artifact roles and Authority Sources, and the [implementation contract](IMPLEMENTATION-CONTRACT.md) for Repository References, Repository Scope, Settled Seams, and Validation Obligations.
 
 Every record must be verifiable from the published artifact and the resulting Work Tracker state. Prior chat, hidden invocation history, checkout layout, and private prompt structure are not authority.
 
@@ -60,4 +60,4 @@ A dependency is a durable Work Tracker reference represented through the configu
 
 The publishing or revising workflow owns the readiness proof. Before publication or revision, check preservation in both directions: account for every applicable source fact in the output, and ground every output requirement and decision in accepted authority. Concise stories and summaries do not replace complete criteria or technical records. Use effective decisions, keep their provenance and history, and reconcile superseded wording only within the authorized revision scope. This check produces no extra published artifact or coverage matrix.
 
-Execution then works from the prepared contract. It checks current eligibility and the prerequisites of its next action without repeating this audit, and it still reports any missing requirement, conflicting authority, or unsafe state it discovers. The workflow that accepts changed authority owns [reconciliation](ARTIFACT-MODEL.md#reconcile-affected-work) and the removal of stale readiness before affected execution continues.
+Execution then works from the prepared contract. It checks current eligibility and the prerequisites of its next action without repeating this audit, and it still reports any missing requirement, conflicting authority, or unsafe state it discovers. The workflow that accepts changed authority owns [reconciliation](RESOLUTIONS.md#reconcile-affected-work) and the removal of stale readiness before affected execution continues.
