@@ -29,14 +29,14 @@ Resolve the delivery's final Review Proposals, including agreed follow-up propos
 Take each canonical update route in turn. With no route, nothing remains to do.
 
 - **In Git.** Nothing remains to do: the document changed on the delivery branch and merges with the code. Report that.
-- **On a Document Host.** Reconcile each named section with the accepted authority, following [reconciliation](references/bundled/federated-workflow/PROVIDER-BINDINGS.md#reconciliation). While any final proposal is unmerged, the result stays planned: report which merges are missing. Once every final proposal is confirmed merged into the Base Branch, the result is effective.
+- **On a Document Host.** Reconcile each named section with the accepted authority, following [reconciliation](references/bundled/federated-workflow/CANONICAL-UPDATES.md#reconciliation). While any final proposal is unmerged, the result stays planned: report which merges are missing. Once every final proposal is confirmed merged into the Base Branch, the result is effective.
 
-Report every change made beyond removing markers. Return to the human only a conflict the accepted authority does not decide, such as a concurrent edit that contradicts it, and any write the binding leaves to a person, each as a [Document Host action](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#canonical-updates).
+Report every change made beyond removing markers. Return to the human only a conflict the accepted authority does not decide, such as a concurrent edit that contradicts it, and any write the binding leaves to a person, each as a [Document Host action](references/bundled/federated-workflow/CANONICAL-UPDATES.md#when-an-update-is-due).
 
 **Complete when:** every route has a reported result: for Git, that nothing remains to do; for a Document Host, each named section read back at its recorded version as planned, effective, or unchanged, or handed to the human as a Document Host action, with a binding that declares no marker reported as not yet written while a final proposal is unmerged.
 
 ## 3. Record the result
 
-Append a [Reintegration result](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#reintegration-result) to the coordination log of the ticket or Specification and read it back.
+Append a [Reintegration result](references/bundled/federated-workflow/CANONICAL-UPDATES.md#reintegration-result) to the coordination log of the ticket or Specification and read it back.
 
 **Complete when:** the record is readable through the coordination log, and the human has the result: what became effective, what remains planned and which merges it waits for, and any Document Host action.

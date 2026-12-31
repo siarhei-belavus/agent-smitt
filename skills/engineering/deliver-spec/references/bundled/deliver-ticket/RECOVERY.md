@@ -2,7 +2,7 @@
 
 Recovery classifies an existing delivery from its durable records and current provider state. It ends by reporting the delivery terminal or by authorizing exactly one next Execution Attempt. Recovery consumes prepared authority; revised planning belongs to the workflow that accepts the revision.
 
-Read [lifecycle records](../federated-workflow/LIFECYCLE-ARTIFACTS.md) first.
+Read [lifecycle records](../federated-workflow/LIFECYCLE-ARTIFACTS.md) and [requests and resumption](../federated-workflow/REQUESTS-AND-RESUMPTION.md) first.
 
 ## Read the recorded execution
 
@@ -50,6 +50,6 @@ Authority follows [Context Pack freshness](../federated-workflow/CONTEXT-PACK.md
 
 ## Resume
 
-Publish the [Resumption Record](../federated-workflow/LIFECYCLE-ARTIFACTS.md#resumption-record) before any new Execution Attempt or downstream mutation. Continue at its next permissible step, the earliest invalidated prerequisite. Validate the repository identity, worktree provenance, instructions, and binding that step needs, and consult changed domain sources before the decisions they affect. Reuse preparation, implementation, publication, and evidence whose dependencies still hold. An unchanged prepared contract needs no new planning audit, and a deferred validation environment is checked when validation resumes.
+Publish the [Resumption Record](../federated-workflow/REQUESTS-AND-RESUMPTION.md#resumption-record) before any new Execution Attempt or downstream mutation. Continue at its next permissible step, the earliest invalidated prerequisite. Validate the repository identity, worktree provenance, instructions, and binding that step needs, and consult changed domain sources before the decisions they affect. Reuse preparation, implementation, publication, and evidence whose dependencies still hold. An unchanged prepared contract needs no new planning audit, and a deferred validation environment is checked when validation resumes.
 
 **Complete when:** the matching handoff is proven terminal; or exactly one source and its allowed disposition are proven, the claim and launch heads match provider state, the next action has its required authority and evidence, and the Resumption Record precedes the next attempt.

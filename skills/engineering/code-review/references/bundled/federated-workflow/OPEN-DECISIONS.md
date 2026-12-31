@@ -56,7 +56,7 @@ When the Specification uncovers something that changes behavior, it is a new Ope
 
 The user may answer any item, whoever owns it. A passed item is a deferred branch: items that depend on it wait, and the rest of the work continues.
 
-Inside a Map, an Open Decision is a Decision Ticket. Elsewhere, once passed, it becomes a [Human Action Request](LIFECYCLE-ARTIFACTS.md#human-action-request).
+Inside a Map, an Open Decision is a Decision Ticket. Elsewhere, once passed, it becomes a [Human Action Request](REQUESTS-AND-RESUMPTION.md#human-action-request).
 
 ### Ask
 
@@ -78,7 +78,7 @@ A settled answer is accepted authority at once, and the Human Response to its re
 
 1. Write down an answer given in the session with the name of the person who gave it: as a reply to its request when one was posted, otherwise in the artifact being written or in the source, as a note there when it changes no behavior. When neither exists, put it in the session's result.
 2. Change the source text the answer affects and link the reply there. A posted reply that changes no text there, as most technical ones, stays a reply until the Specification takes it over.
-3. When every item of the request is settled or superseded, record the outcome as [Human Response](LIFECYCLE-ARTIFACTS.md#human-response) says. Requests to other owners keep their marks.
+3. When every item of the request is settled or superseded, record the outcome as [Human Response](REQUESTS-AND-RESUMPTION.md#human-response) says. Requests to other owners keep their marks.
 4. [Reconcile](ARTIFACT-MODEL.md#reconcile-affected-work) a Specification or tickets that already exist. A ticket that only this answer held then becomes ready after its [readiness proof](PLANNING-ARTIFACTS.md#readiness-is-proven-at-publication) and a fresh `Complete` Delivery Context through [Context Pack ownership](CONTEXT-PACK.md).
 
 An answer settles only the question it was given to. When a technical answer would change behavior that another role owns, leave the text as it is and raise a new Open Decision for that role. It supersedes the item.

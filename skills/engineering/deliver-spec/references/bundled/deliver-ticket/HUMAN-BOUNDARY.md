@@ -17,7 +17,7 @@ When a human is reachable, ask there before ending the attempt: state the obstac
 
 If the session ends before the answer arrives and no durable response was posted, the resumed activation re-asks the question (reusing the active request) when a human is reachable, or takes the durable boundary below when nobody is reachable. The answer to the re-asked question is the single Human Response that completes the request and unblocks continuation.
 
-Use the durable boundary below when nobody is reachable, when the human asks to pause or passes the question to its owner, or when the session will end before the answer arrives. Before writing a checkpoint or request, read [lifecycle records](../federated-workflow/LIFECYCLE-ARTIFACTS.md).
+Use the durable boundary below when nobody is reachable, when the human asks to pause or passes the question to its owner, or when the session will end before the answer arrives. Before writing a checkpoint or request, read [lifecycle records](../federated-workflow/LIFECYCLE-ARTIFACTS.md) and [requests to people](../federated-workflow/REQUESTS-AND-RESUMPTION.md).
 
 ## Settle delegated work
 
@@ -35,7 +35,7 @@ Keep every worktree and provider artifact, including unrelated valid work. Contr
 
 ## Record the request
 
-Create or refresh one [Execution Checkpoint](../federated-workflow/LIFECYCLE-ARTIFACTS.md#execution-checkpoint) that keeps the execution choices and each repository's merge state, including repositories that already merged. Reuse the active [Human Action Request](../federated-workflow/LIFECYCLE-ARTIFACTS.md#human-action-request) when it already asks for the required action, and create one only when none is active. State the exact obstacle, the evidence, the affected authority and deliveries, the required human action, and the next permissible step.
+Create or refresh one [Execution Checkpoint](../federated-workflow/LIFECYCLE-ARTIFACTS.md#execution-checkpoint) that keeps the execution choices and each repository's merge state, including repositories that already merged. Reuse the active [Human Action Request](../federated-workflow/REQUESTS-AND-RESUMPTION.md#human-action-request) when it already asks for the required action, and create one only when none is active. State the exact obstacle, the evidence, the affected authority and deliveries, the required human action, and the next permissible step.
 
 Planned human verification uses the complete request contract. When its response cannot decide the declared result after bounded diagnosis, read [Validation Indeterminacy](VALIDATION-INDETERMINACY.md).
 
