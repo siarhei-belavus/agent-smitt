@@ -24,14 +24,14 @@ A review of uncommitted work also depends on its Worktree snapshot ID.
 - Target advancement alone changes merge readiness. It is neither a new delivery head nor proof of integration.
 - A **fix review** reviews only a fix's diff, from the previously reviewed head to the changed head, against the same Fixed Review Base, the same authority, and the earlier results with their findings and dispositions. One reviewer covers every axis that reviewed the earlier head and refreshes those results for the changed head. When the base or the authority changed, or an earlier result is no longer valid, review the complete diff instead.
 
-When a dependency cannot be established, refresh the result instead of assuming it still holds. A refresh never erases implementation, publication, or a confirmed merge.
+When a dependency cannot be established, refresh the result. A refresh never erases implementation, publication, or a confirmed merge.
 
 ## Verification order
 
 **Nobody confirms their own work,** because an author who checks it repeats their own reading of the Specification. Order verification by cost so defects are caught before expensive harnesses run:
 
 1. **Cheap automated checks:** focused and unit tests, linting, typechecking, and fast builds, so every review starts from a working result.
-2. **Independent review** (`code-review`). **A review judges the behavior and the whole of what changed,** on both the Spec and the Standards axis, because many defects come from an earlier fix. Drop a preliminary Spec pass when a full Spec review follows soon after.
+2. **Independent review** (`code-review`). **A review judges the behavior and the whole of what changed,** on both the Spec and the Standards axis, because many defects come from an earlier fix.
 3. **Expensive automated checks** after review passes: browser automation, computer use, end-to-end suites on a stand, slow full-repository suites, and live-model runs. They use the access that the obligation or the project's instructions name. Access that fails is reported and not replaced, because another credential may prove another role.
 4. **[Pass through the product](#before-a-person-accepts).**
 5. **Manual checks,** the obligations that a person owns, last, on the final reviewed and verified head.
@@ -44,7 +44,7 @@ When a review finds something Blocking or a later check fails, return the specif
 
 Judge a change by blast radius, not line count. A **Small** change is localized in one repository and leaves interfaces, contracts, Settled Seams, accepted criteria, persisted data, and dependencies as they are, such as wording, configuration, visual polish, dead-code removal, or an evident local defect. The human may also call a change small. A change of unclear size is not Small.
 
-Whoever holds the work makes a Small change directly, runs fast checks for the touched files (focused tests, lint, typecheck), and asks nothing about seams. One fresh agent reviews it on both axes and makes the [pass through the product](#before-a-person-accepts) when one is owed. The close of a batch takes the place of that review.
+Whoever holds the work makes a Small change directly, runs the cheap checks for the touched files, and asks nothing about seams. One fresh agent reviews it on both axes and makes an owed [pass through the product](#before-a-person-accepts). The close of a batch takes the place of that review.
 
 ## Before a person accepts
 
@@ -60,6 +60,4 @@ A **correction round** is one fix and the checks and fix review that follow it. 
 
 Authority is identified by content, not location. Identify each governing source and effective Resolution by its permanent reference and the content revision or fingerprint that the Context Pack records for it, together with the profile and permanent root. Add accepted human directions and the revisions of repository instructions, canonical context, and ADRs a result used. Use the identities the pack supplies; do not compute your own, because a fingerprint taken over a different extent of the source silently disagrees with every other record.
 
-When the pack supplies no content identity for a source, say so in the record. Reusing a result across a reacquisition then requires comparing the governing bodies directly, or refreshing the result.
-
-A different Context Pack path or acquisition time changes nothing. Routing, claim state, and lifecycle records are not requirements. Check new or edited comments for accepted decisions or actionable feedback before setting them aside.
+When the pack supplies no content identity for a source, say so in the record. Reusing a result across a reacquisition then requires comparing the governing bodies directly. A different Context Pack path or acquisition time changes nothing. Routing, claim state, and lifecycle records are not requirements. Check new or edited comments for accepted decisions or actionable feedback before setting them aside.

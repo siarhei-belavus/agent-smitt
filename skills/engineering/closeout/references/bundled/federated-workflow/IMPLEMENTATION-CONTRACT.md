@@ -1,6 +1,6 @@
 # Implementation contract
 
-These records describe executable work. Planning writes them into tickets, a coordinator narrows them into assignments, and implementers and reviewers consume them. Module, Interface, and Seam follow the [module vocabulary](../codebase-design/MODULE-VOCABULARY.md).
+These records describe executable work, from the ticket to the review. Module, Interface, and Seam follow the [module vocabulary](../codebase-design/MODULE-VOCABULARY.md).
 
 ## Repository Reference
 
@@ -49,9 +49,9 @@ A cross-repository seam uses the same record with providers or consumers in diff
 
 ## Validation Obligation
 
-A Validation Obligation is an authority-backed behavior claim that one named owner must prove with reproducible evidence. It records the behavior to prove, its owner, affected Repository Deliveries, Validation Source, prerequisites, method, scenario, expected result, and required evidence. A cross-repository obligation uses the same record.
+A Validation Obligation is an authority-backed behavior claim that one named owner must prove with reproducible evidence. It records the behavior to prove, its owner, affected Repository Deliveries, Validation Source, prerequisites, method, scenario, expected result, and required evidence.
 
-When an obligation proves acceptance criteria, it names their source and criterion identifiers. The reference supplements the behavior claim, scenario, and expected result; it does not replace them. Only a scenario kept in a scenario document is linked instead of repeated, together with its expected result. The automated test then names the same reference, and work that changes the behavior updates both.
+When an obligation proves acceptance criteria, it names their source and criterion identifiers. The reference does not replace the behavior claim, scenario, and expected result. Only a scenario kept in a scenario document is linked instead of repeated, together with its expected result, and the automated test then names the same reference.
 
 An end-to-end check exercises the assembled product through the surface its users see. A test that runs one service of a larger product, with containers or stand-ins for the rest, is an ordinary test of that service, even when the repository calls it e2e.
 
