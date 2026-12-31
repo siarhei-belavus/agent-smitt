@@ -44,7 +44,7 @@ Review Feedback and runtime termination resume as `continue`. A completed Human 
 
 ## Decide what is still valid
 
-Compare every recorded result's dependencies with current provider revisions under [evidence](../federated-workflow/EVIDENCE.md), and refresh exactly what a change invalidated. Confirmed merged repositories follow its merged-results rules: they are preserved through partial success, which grants neither rollback authority nor whole-bundle completion. A moved target before an outstanding automatic merge returns to target synchronization and evidence refresh.
+Compare every recorded result's dependencies with current provider revisions under [evidence](../federated-workflow/EVIDENCE.md), and refresh exactly what a change invalidated. Confirmed merged repositories stay merged, as [reconcile the outcome](AUTOMATIC-MERGE.md#reconcile-the-outcome) says; partial success grants neither rollback authority nor whole-bundle completion. A moved target before an outstanding automatic merge returns to target synchronization and evidence refresh.
 
 Authority follows [Context Pack freshness](../federated-workflow/CONTEXT-PACK.md#freshness): reuse a usable accepted pack, or acquire one once when the next action needs it. A human response, Review Feedback, or a new chat does not by itself invalidate authority, and a terminal handoff or handoff-only continuation does not require rebuilding planning history.
 

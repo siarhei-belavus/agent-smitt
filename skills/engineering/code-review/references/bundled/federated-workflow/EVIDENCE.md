@@ -23,7 +23,6 @@ A review of uncommitted work also depends on its Worktree snapshot ID.
 - Changed governing authority invalidates the reviews that depend on it, and validation only where an obligation's meaning changed.
 - Target advancement alone changes merge readiness. It is neither a new delivery head nor proof of integration.
 - A **fix review** reviews only a fix's diff, from the previously reviewed head to the changed head, against the same Fixed Review Base, the same authority, and the earlier result of that axis with its findings and dispositions. It refreshes that axis's result for the changed head. When the base or the authority changed, or the earlier result is no longer valid, review the complete diff instead.
-- The review of one correction after a handoff covers that correction's diff. The review at batch close covers the complete batch and replaces the results that the batch invalidated.
 
 When a dependency cannot be established, refresh the result instead of assuming it still holds. A refresh never erases implementation, publication, or a confirmed merge.
 
@@ -56,9 +55,3 @@ Authority is identified by content, not location. Identify each governing source
 When the pack supplies no content identity for a source, say so in the record. Reusing a result across a reacquisition then requires comparing the governing bodies directly, or refreshing the result.
 
 A different Context Pack path or acquisition time changes nothing. Routing, claim state, and lifecycle records are not requirements. Check new or edited comments for accepted decisions or actionable feedback before setting them aside.
-
-## Merged results
-
-A confirmed merge keeps its exact source revision and its provider-confirmed result revision as history. Squash and rebase change commit IDs without changing validated content: show that the result matches the combination that was validated and reviewed. When that relationship cannot be shown, a human decides.
-
-Merges across repositories are not atomic. A merged repository stays merged: its revisions remain available for read-only checks and reviews, and it is never re-implemented, republished, or merged again. Completing a bundle by changing merged code needs an explicit human-approved follow-up; a project's instructions may give that approval in advance.

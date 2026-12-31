@@ -24,12 +24,12 @@ A review reuses the profile of the authority under review.
 
 Pass the entry path unchanged to every consumer, and supply [Context reading](CONTEXT-READING.md) to delegated ones.
 
-Keep packs outside worktrees and out of durable records. Parallel coordinators may read an explicitly shared pack; each owns any acquisition it starts. Acquire a ticket's pack when the ticket becomes eligible, without delaying work that is already ready.
+Keep packs outside worktrees and out of durable records.
 
-Retain the directory until its last consumer finishes, including a paused coordinator that can still resume. The acquiring workflow cleans it up; borrowers leave shared files alone. To use a pack on another host, copy the complete directory unchanged and pass that host's entry path. A lost directory is simply reacquired from its permanent sources and consumers receive the new entry path, while results bound to unchanged content identities stay valid; inside a live activation that is not a recovery event and needs no Resumption Record.
+Retain the directory until its last consumer finishes, including a paused coordinator that can still resume. The acquiring workflow cleans it up; borrowers leave shared files alone. A lost directory is simply reacquired from its permanent sources and consumers receive the new entry path, while results bound to unchanged content identities stay valid; inside a live activation that is not a recovery event and needs no Resumption Record.
 
 ## Freshness
 
 A pack never changes after a consumer receives it. When authority is known to have changed, reconcile it and acquire a new pack in a new directory for the affected work. Tracker unavailability may leave independent local implementation usable; it never waives a live check that an action requires.
 
-On resume, identify the next action from durable execution state first. Reacquire authority only when that action needs it and no usable pack remains: continuing implementation, validation, or review needs the full active contract, while reporting a terminal state or completing missing handoff effects can rely on recorded authority and evidence once current observations show their prerequisites unchanged. Whether earlier results survive a reacquisition follows [evidence](EVIDENCE.md#authority-identity).
+On resume, reacquire authority only when the next action needs it and no usable pack remains. Whether earlier results survive a reacquisition follows [evidence](EVIDENCE.md#authority-identity).

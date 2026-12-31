@@ -22,8 +22,6 @@ Create the worktree at `<root>/<ticket-origin-key>/<ticket-key>/<repository-key>
 
 Check the delivery's preparation prerequisites: its Repository Store and remote, the selected Target Branch's existence and access, destination availability, known branch conflicts, worktree provenance, and immediate bootstrap requirements. Surface a known prohibition that prevents the requested delivery at once.
 
-Prepare independent deliveries as their prerequisites become available. Resolve a read-only context source before the implementation decision that needs it, and resolve and bootstrap a validation-only source before its validation. Future environment readiness is not a prerequisite for unrelated implementation.
-
 A destination that holds unrelated content, an accidental branch collision, or unknown dirty or untracked state is preserved and goes to the human boundary. Do not pick a replacement location. Concurrent preparation relies on Git's own locking: retry lock contention within the retry rule below, and leave every foreign lock, worktree registration, and checkout intact.
 
 ## Create or reuse the worktree
@@ -32,7 +30,7 @@ Fetching and registering a worktree may update a Repository Store's shared Git m
 
 For a new Repository Delivery, fetch the selected Target Branch, record its exact tip as the launch commit and initial Fixed Review Base, create the unique delivery branch, and create one persistent Execution Worktree at the destination. A missing or inaccessible target goes to the human boundary; it is neither created nor replaced by the configured Base Branch.
 
-Reuse an existing worktree only when its Repository Reference, selected target, delivery branch, launch commit, and current review base match provenance from the current context, an Execution Checkpoint, a handoff, a completed Human Response, or a Resumption Record. Unknown state is preserved for human reconciliation.
+Reuse an existing worktree only when it passes the check in [recovery](RECOVERY.md#reconcile-merges-and-worktrees).
 
 ## Bootstrap
 

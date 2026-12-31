@@ -40,4 +40,6 @@ Read the provider's current state for the recorded proposal and operation. A que
 
 For a confirmed merge, verify that its source and target match the recorded pair and obtain the exact result revision. For merge, squash, or rebase alike, show that the resulting tree matches the combination whose validation and reviews passed before the merge. Retrieval after the merge verifies that evidence; it never supplies a missing pre-merge check or review. A discrepancy goes to the human boundary, and a merge that already happened is preserved.
 
+Merges across repositories are not atomic. A merged repository stays merged: its revisions remain available for read-only checks and reviews, and it is never re-implemented, republished, or merged again. Completing a bundle by changing merged code needs an explicit human-approved follow-up; a project's instructions may give that approval in advance.
+
 **Complete when:** the operation is confirmed merged with its revisions and evidence, or confirmed not merged with no pending operation. Only the latter may return to preparation for a separately authorized retry. An indeterminate outcome stays at the human boundary.
