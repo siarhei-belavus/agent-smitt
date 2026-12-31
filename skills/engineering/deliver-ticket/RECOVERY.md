@@ -12,15 +12,15 @@ Durable provider state must suffice for a fresh context; memory of an earlier se
 
 ## Restore execution choices
 
-Before applying invocation defaults or classifying a handoff, restore the selected targets, launch commits, current Fixed Review Bases, and merge permission from the latest complete checkpoint and the progress notes after it, so a later note's branch, launch commit, or `disabled` merge permission wins. Omitted arguments keep those choices. Conflicting arguments go to the [human boundary](HUMAN-BOUNDARY.md) and change nothing: only a Human Response, with a Resumption Plan when one is required, authorizes a change. A request to merge after the handoff is such a response.
+Before applying invocation defaults or classifying a handoff, restore the selected targets and merge permission from the latest checkpoint and the progress notes after it, where the latest one wins. The current Fixed Review Base is the merge base of the delivery branch with its target. Omitted arguments keep those choices. Conflicting arguments go to the [human boundary](HUMAN-BOUNDARY.md) and change nothing: only a Human Response authorizes a change. A request to merge after the handoff is such a response.
 
-A checkpoint whose option resolution is pending keeps its supplied instructions. After the Resume Gate resolves its authority boundary, finish resolving them against the accepted ticket scope before preparation.
+A record whose option resolution is pending keeps its supplied instructions. After the Resume Gate resolves its authority boundary, finish resolving them against the accepted ticket scope before preparation.
 
 ## Reconcile merges and worktrees
 
-Reconcile every proposal's merge state against the provider before any retry or handoff. For a recorded merge operation, use only [outcome reconciliation](AUTOMATIC-MERGE.md#reconcile-the-outcome) with its operation reference. A merge that the provider confirms and no record mentions keeps its exact source, target, result revision, and evidence; repair the missing record after the Resume Gate. An observed merge without recorded permission does not authorize automatic merge retroactively.
+Reconcile every proposal's merge state against the provider before any retry or handoff. For a merge that may have been submitted, use only [outcome reconciliation](AUTOMATIC-MERGE.md#reconcile-the-outcome). A confirmed merge keeps its exact source, target, result revision, and evidence. An observed merge without recorded permission does not authorize automatic merge retroactively.
 
-An accessible Execution Worktree is reusable host state, not recovery authority. Verify its Repository Reference, selected target, delivery branch, launch commit, current Fixed Review Base, current head, and provenance from the current context, an Execution Checkpoint, a handoff, a completed Human Response, or a Resumption Record. An identity mismatch or unknown dirty state is preserved and goes to the human boundary. When the worktree is absent, reconstruct it from its latest Published Delivery Head, the provider-retained source revision of a merged proposal, or the recorded launch commit; the old local path is not required state.
+An accessible Execution Worktree is reusable host state, not recovery authority. Verify its Repository Reference, selected target, delivery branch, current Fixed Review Base, current head, and provenance from the current context, an Execution Checkpoint, a handoff, a completed Human Response, a Resumption Record, or, at this ticket's own worktree path, its claim note. An identity mismatch or unknown dirty state is preserved and goes to the human boundary. When the worktree is absent, reconstruct it from its latest Published Delivery Head, the provider-retained source revision of a merged proposal, or the current target tip when nothing was published; the old local path is not required state.
 
 ## Terminal handoff
 
@@ -40,7 +40,7 @@ For the last two, read the linked branch to qualify the source, then continue he
 
 The ticket must be open and explicitly returned to exactly `ready-for-agent`; a person who starts this skill for the ticket after the answer returns it by doing so. Keep a claim this activation already acquired and verified; otherwise require the ticket unassigned, then acquire and verify the Workflow Identity claim. A foreign or interrupted claim qualifies only through runtime termination.
 
-Review Feedback and runtime termination resume as `continue`. A completed Human Response resumes as `continue` or `replan`; `replan` requires an execution-ready Resumption Plan that is human-produced or explicitly delegated.
+When the answer changes what is built, [the source changes first](references/bundled/federated-workflow/ARTIFACT-MODEL.md#the-source-changes-first), and fresh authority is acquired.
 
 ## Decide what is still valid
 
@@ -52,4 +52,4 @@ Authority follows [Context Pack freshness](references/bundled/federated-workflow
 
 Publish the [Resumption Record](references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md#resumption-record) before any new Execution Attempt or downstream mutation. Continue at its next permissible step, the earliest invalidated prerequisite. Validate the repository identity, worktree provenance, instructions, and binding that step needs, and consult changed domain sources before the decisions they affect. Reuse preparation, implementation, publication, and evidence whose dependencies still hold. An unchanged prepared contract needs no new planning audit, and a deferred validation environment is checked when validation resumes.
 
-**Complete when:** the matching handoff is proven terminal; or exactly one source and its allowed disposition are proven, the claim and launch heads match provider state, the next action has its required authority and evidence, and the Resumption Record precedes the next attempt.
+**Complete when:** the matching handoff is proven terminal; or exactly one source is proven, the claim and launch heads match provider state, the next action has its required authority and evidence, and the Resumption Record precedes the next attempt.

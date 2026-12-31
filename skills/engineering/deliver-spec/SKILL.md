@@ -29,13 +29,13 @@ Discover the complete set of delivery tickets explicitly related to the Specific
 
 Read each related ticket's relationship fields, Repository References, and writable Repository Scope, with its current dependency, claim, routing, and completion state. Each ticket's own Delivery Context is acquired by its `deliver-ticket` execution, and no ticket is re-audited here. A Specification's Repository References alone grant no writes. Missing or contradictory scheduling records stop the affected scheduling and return to their owner; this skill creates no substitute tickets.
 
-Record the agreed ticket set, effective authority references, writable repository union, and supplied execution directions in a specification checkpoint.
+Record the agreed ticket set, effective authority references, writable repository union with the branch names chosen in step 2, and supplied execution directions in a specification checkpoint.
 
 ## 2. Prepare shared branches and execution contexts
 
 Prepare shared targets for eligible tickets as capacity becomes available. Resolve the needed repositories against their Repository IDs, declared remotes, selected final targets, Git identities, and Code Host bindings, and read the instructions that branch preparation needs. A matching known checkout serves as a Git store while its checked-out branch, index, files, and configuration stay as they were.
 
-Record one **specification integration branch** and one final Target Branch per writable repository; the final target is normally the configured Base Branch. For each repository the next launch needs, pin the final target's exact commit, verify that the intended branch name is unused and the target exists, create the integration branch from that commit, publish it through the binding, and verify the remote revision before dispatching its ticket. A colliding branch needs ownership proof or reconciliation, never an overwrite. Persist branch choices before creation and verified revisions afterward; preparation of other repositories stays explicitly pending.
+Choose one **specification integration branch** and one final Target Branch per writable repository; the final target is normally the configured Base Branch. For each repository the next launch needs, pin the final target's exact commit, verify that the intended branch name is unused and the target exists, create the integration branch from that commit, publish it through the binding, and verify the remote revision before dispatching its ticket. A colliding branch needs ownership proof or reconciliation, never an overwrite.
 
 Reuse attributable branches and suitable isolated specification worktrees. Create a worktree only when validation or corrections need writable local state, following the repository's bootstrap instructions. Place it at `<root>/<ticket-origin-key>/<specification-key>/<repository-key>`, with the root and keys derived as in `deliver-ticket`'s [execution preparation](references/bundled/deliver-ticket/EXECUTION-PREPARATION.md#worktree-location), so a later conversation finds the same worktree. Record its ownership separately from ticket worktrees. Read-only repositories stay outside the writable union, and mutable validation output stays out of their stores.
 
@@ -47,7 +47,7 @@ Dispatch a ticket once its shared targets are durable and remotely readable, whi
 
 ## 3. Execute and close eligible tickets
 
-Select only eligible tickets of the agreed set under the tracker's current dependency rules, and check their state again before dispatch. Record the launch intent and its ticket before starting a coordinator, and record the returned execution reference afterward. Reconcile an uncertain launch through the runtime's lookup before any retry. On resume, continue the recorded execution instead of starting a new coordinator.
+Select only eligible tickets of the agreed set under the tracker's current dependency rules, and check their state again before dispatch. The claim note of a ticket shows who runs it. Reconcile an uncertain launch through that note and the runtime's lookup before any retry. On resume, continue the execution it names instead of starting a new coordinator.
 
 Start each new ticket coordinator in a fresh context without your conversation and have it run `deliver-ticket`. Its assignment contains:
 
@@ -64,7 +64,7 @@ Observe or continue running executions through their recorded references. When a
 
 After a ticket's handoff with confirmed merges, fast-forward publications, or valid no-change results, check that ticket's actual completion criteria. When they pass, apply the [closeout procedure](references/bundled/closeout/SKILL.reference.md) with exact revision evidence, scoped to that ticket's disposable resources; the specification integration branches and worktrees are retained shared resources.
 
-After confirmed tracker closure, start the dependents that became eligible without waiting for the final specification merge. Recover missing effects through their owner and update the specification checkpoint.
+After confirmed tracker closure, start the dependents that became eligible without waiting for the final specification merge. Recover missing effects through their owner.
 
 **Complete when:** every agreed ticket has confirmed completion, or each remaining ticket has an attributable active execution, dependency wait, or human boundary.
 

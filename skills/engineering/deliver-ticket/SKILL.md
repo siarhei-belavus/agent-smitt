@@ -41,12 +41,12 @@ Classify what you found before any mutation, taking the first case that applies:
 
 1. **Matching terminal handoff.** A handoff matches provider state with no unresolved lifecycle record ([recovery](RECOVERY.md#terminal-handoff)), even if a human later assigned the ticket to themselves, or differs from it only by an open [batch of corrections](references/bundled/federated-workflow/CORRECTIONS.md). Report it, with an open batch, and return without mutation, unless something from [after the handoff](#after-the-handoff) is asked for or owed.
 2. **Assigned to the Workflow Identity, with lifecycle records or a recorded execution reference.** An earlier activation claimed the ticket. Read [runtime termination](RUNTIME-TERMINATION.md).
-3. **Assigned to the Workflow Identity, with neither.** A standing claim (for example, a human on the same account naming this ticket). Adopt it without reassigning: verify the claim below, append a short claim progress note with this activation's execution reference and trigger so it is not mistaken for a standing claim again, and continue with step 2.
+3. **Assigned to the Workflow Identity, with neither.** A standing claim (for example, a human on the same account naming this ticket). Adopt it without reassigning: verify the claim below, append a claim note so it is not mistaken for a standing claim again, and continue with step 2.
 4. **Unassigned, with an earlier checkpoint, request, response, Resumption Record, Review Proposal, or handoff.** Read [recovery](RECOVERY.md).
-5. **Unassigned and eligible, with none of these.** Claim the ticket: resolve the Workflow Identity, recheck Routing Labels, assignees, and dependencies immediately before claiming, assign only the Workflow Identity, read back, and append a short claim progress note with this activation's execution reference and trigger.
+5. **Unassigned and eligible, with none of these.** Claim the ticket: resolve the Workflow Identity, recheck Routing Labels, assignees, and dependencies immediately before claiming, assign only the Workflow Identity, read back, and append a claim note.
 6. **Anything else,** such as an assignment to another identity without a matching terminal handoff, or an ineligible ticket with no earlier record. A named ticket takes the human boundary.
 
-A claim is verified when the ticket is open, unblocked, exactly `ready-for-agent`, and the Workflow Identity is its sole assignee. When the state changed before the claim, or the claim does not verify, a frontier activation recomputes the frontier from current state and tries again until one claim verifies. A named ticket goes to the human boundary instead.
+The claim note is a progress note with this activation's execution reference, trigger, and execution options, with the instruction that authorizes them. A claim is verified when the ticket is open, unblocked, exactly `ready-for-agent`, and the Workflow Identity is its sole assignee. When the state changed before the claim, or the claim does not verify, a frontier activation recomputes the frontier from current state and tries again until one claim verifies. A named ticket goes to the human boundary instead.
 
 ## 2. Accept the prepared ticket
 
@@ -54,7 +54,7 @@ Acquire or reuse `Complete` Delivery Context for the claimed ticket through [Con
 
 The ticket is a prepared contract. Confirm that its Repository Scope, outcomes, criteria, seams, and Validation Obligations identify the assignments you will make.
 
-Resolve the execution options against the complete writable Repository Scope. Each override names exactly one writable Repository ID and one branch on its declared remote; ambiguous or out-of-scope instructions go to the human boundary. Then publish the initial Execution Checkpoint with the resolved choices, the instruction that authorizes them, and the authority identity.
+Resolve the execution options against the complete writable Repository Scope. Each override names exactly one writable Repository ID and one branch on its declared remote; ambiguous or out-of-scope instructions go to the human boundary.
 
 Run steps 3 through 5 for each independent Repository Delivery as its prerequisites become available, and start a prepared delivery while other preparation continues. A shared seam or a source that affects its implementation is a prerequisite; a repository used only for later validation is not.
 
@@ -66,7 +66,7 @@ When automatic merge is allowed, establish how each changed repository would mer
 
 ## 4. Prepare repository deliveries
 
-Pin the selected Target Branch's exact tip as the launch commit and initial Fixed Review Base, and prepare or reuse one clean Execution Worktree on a unique delivery branch. A delivery later classified as no-change stays at its pins. Before dispatch, append a progress note with the delivery's branch, launch commit, and review base, so a later attempt can verify the worktree's provenance.
+Pin the selected Target Branch's exact tip as the launch commit and initial Fixed Review Base, and prepare or reuse one clean Execution Worktree on a unique delivery branch. A delivery later classified as no-change stays at its pins.
 
 ## 5. Execute one flat attempt
 
@@ -92,13 +92,13 @@ Each Repository Target carries the Authority input from step 2, seams, evidence,
 
 ## 7. Publish Review Proposals
 
-Through each changed repository's Code Host binding, publish the delivery branch and verify its remote exact head. Create or update its single Draft Review Proposal to the selected Target Branch, except for a delivery that will merge by fast-forward publication, which needs no proposal of its own. Unchanged deliveries publish nothing. On resumed work, update only open proposals. Append a progress note with the published heads and proposals.
+Through each changed repository's Code Host binding, publish the delivery branch and verify its remote exact head. Create or update its single Draft Review Proposal to the selected Target Branch, except for a delivery that will merge by fast-forward publication, which needs no proposal of its own. Unchanged deliveries publish nothing. On resumed work, update only open proposals. Put the review and check results, with the head they cover, into the proposal's description.
 
 ## 8. Validate the bundle
 
 Continue [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order) once every delivery passes Standards. Unless step 6 already ran Spec, run `code-review` in **Spec only** mode over the complete changed target set, without holdout checks. Then run the expensive checks, and have a fresh agent make the [pass through the product](references/bundled/federated-workflow/EVIDENCE.md#before-a-person-accepts).
 
-Prepare any deferred validation-only sources ([execution preparation](EXECUTION-PREPARATION.md#validation-sources)) and record their exact commits in a progress note before dispatch. Assign every expensive automated and cross-repository Validation Obligation to a Validation Agent against the stable Published Delivery Heads and recorded Validation Source commits; obligations share an agent only when they share one Validation Source commit with coherent setup and evidence ownership. Supply the Authority input with [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md). Each agent produces evidence, changes no product code, and makes no whole-ticket Spec judgment. The check of a ticket written only for it runs in `deliver-spec`, not here.
+Prepare any deferred validation-only sources ([execution preparation](EXECUTION-PREPARATION.md#validation-sources)) and pin their exact commits before dispatch. Assign every expensive automated and cross-repository Validation Obligation to a Validation Agent against the stable Published Delivery Heads and recorded Validation Source commits; obligations share an agent only when they share one Validation Source commit with coherent setup and evidence ownership. Supply the Authority input with [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md). Each agent produces evidence, changes no product code, and makes no whole-ticket Spec judgment. The check of a ticket written only for it runs in `deliver-spec`, not here.
 
 When a review or later check fails, correct it as [verification order](references/bundled/federated-workflow/EVIDENCE.md#verification-order) says and republish as in step 7.
 

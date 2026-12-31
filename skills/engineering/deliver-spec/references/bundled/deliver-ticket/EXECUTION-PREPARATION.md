@@ -16,7 +16,7 @@ Use an absolute destination supplied by the execution host. Otherwise resolve on
 
 The selected variable must hold an absolute path. A relative value, or a missing `HOME` when it is the one needed, is an [Environment Preparation Blocker](HUMAN-BOUNDARY.md), not a reason to fall through to the next option.
 
-Create the worktree at `<root>/<ticket-origin-key>/<ticket-key>/<repository-key>` and reuse that path across Execution Attempts; an attempt ID never enters it. Each key is `<slug>-<digest>` of its portable identity or canonical reference. The slug is the lowercased source with every run of characters outside `a-z0-9` replaced by `-`, trimmed of leading and trailing `-`, capped at 48 characters, and `item` when empty. The digest is the first 12 hexadecimal characters of the source's SHA-256.
+Create the worktree at `<root>/<ticket-origin-key>/<ticket-key>/<repository-key>` and reuse that path across Execution Attempts. Each key is `<slug>-<digest>` of its portable identity or canonical reference. The slug is the lowercased source with every run of characters outside `a-z0-9` replaced by `-`, trimmed of leading and trailing `-`, capped at 48 characters, and `item` when empty. The digest is the first 12 hexadecimal characters of the source's SHA-256.
 
 ## Before mutating a repository
 

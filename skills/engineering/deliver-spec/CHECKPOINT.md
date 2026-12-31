@@ -1,8 +1,8 @@
 # Specification checkpoint
 
-Store checkpoints in the Specification's configured coordination log. With Local Markdown, declare an append-only coordination section or linked comment file on the Specification and keep it outside disposable worktrees. Write them as [lifecycle records](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#writing-a-record): a human-readable opening, then recovery details, read back after publishing.
+Store checkpoints in the Specification's configured coordination log. With Local Markdown, declare an append-only coordination section or linked comment file on the Specification and keep it outside disposable worktrees. Write them as [lifecycle records](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md#writing-a-record): a human-readable opening, then recovery details.
 
-A specification checkpoint is an orchestration snapshot, not a ticket Execution Checkpoint. Append one when another context may have to take over: when the ticket set and branches are agreed, at a specification-level human boundary, and at the final handoff. In between, a short progress note records one change, such as a launch reference, a closed ticket, or a pending operation. Reuse an equivalent existing snapshot when nothing material changed, and reconcile an uncertain write before retrying it. Omit what does not apply and mark expected facts that are not yet established as pending.
+A specification checkpoint is an orchestration snapshot, not a ticket Execution Checkpoint. Append one when another context may have to take over: when the ticket set and branches are agreed, at a specification-level human boundary, and at the final handoff. In between, a progress note records only what the tickets, Git, and the Code Host do not show, such as a human direction. Reuse an equivalent existing snapshot when nothing material changed, and reconcile an uncertain write before retrying it. Omit what does not apply and mark expected facts that are not yet established as pending.
 
 | Group | Contents |
 | --- | --- |

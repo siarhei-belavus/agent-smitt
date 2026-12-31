@@ -38,7 +38,7 @@ For delivered branches, confirm the provider reports the corresponding MR or PR 
 
 ## 3. Record and close
 
-Before deleting local evidence, publish a concise completion record through the configured tracker. Include the final result, MR or PR links, revision, applicable build and deployment links, artifact identifier, and acceptance evidence. If no tracker applies, preserve the record outside worktrees scheduled for deletion. Reuse an equivalent existing record on repeated invocation.
+Before deleting local evidence, make sure the tracker holds the final result, MR or PR links, revision, applicable build and deployment links, artifact identifier, and acceptance evidence. A handoff that states them is this completion record; add only what it lacks. If no tracker applies, preserve the record outside worktrees scheduled for deletion.
 
 Close the ticket through its normal completion transition, as the Work Tracker binding describes. After an uncertain write response, re-read state before retrying.
 
