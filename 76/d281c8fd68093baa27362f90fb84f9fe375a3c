@@ -1,0 +1,19 @@
+.github/workflows/validate.yml
+  s_b057814d258d72::t_d2cc63770d5a52 5,12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "76d281c8fd68093baa27362f90fb84f9fe375a3c",
+  "prompts": {},
+  "sessions": {
+    "s_b057814d258d72": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_b057814d258d72",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
