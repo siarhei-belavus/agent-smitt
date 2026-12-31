@@ -35,7 +35,7 @@ Implementation starts from complete ticket authority, whether the ticket changes
 
 ### Review, acceptance, and closeout
 
-`deliver-ticket` owns one eligible ticket per activation. It coordinates isolated repository deliveries, repository Standards reviews, publication, cross-repository validation, and whole-bundle Spec review. It hands the ticket back open and unassigned as `ready-for-human`, recording completed merges and remaining human actions.
+`deliver-ticket` owns one eligible ticket per activation. It coordinates isolated repository deliveries, repository Standards reviews, publication, cross-repository validation, and whole-bundle Spec review. It hands the ticket back open and unassigned as `ready-for-human`, recording completed merges and remaining human actions. Invoke it with the same ticket to ask for a change or for the merge.
 
 `deliver-spec` schedules prepared tickets in separate contexts, runs independent tickets in parallel, and closes each ticket only when its completion criteria pass. It retains shared branches and validates the assembled specification for final human review and merge. Resume it with the same Specification for interruptions or final-review corrections without a mandatory new ticket. Specification closeout remains explicit.
 

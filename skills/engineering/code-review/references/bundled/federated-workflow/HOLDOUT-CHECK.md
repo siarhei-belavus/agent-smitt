@@ -41,7 +41,6 @@ When a correction changes the behavior, the scenario [changes first](ARTIFACT-MO
 
 ## After the user accepts
 
-
 1. The handoff names each one that is not written yet.
 2. The user accepts by closing a batch of corrections, asking to merge, which an Automatic merge permission for the Base Branch also does, or merging. The coordinator then starts the check's author, from the final scenarios, and records the execution reference in a progress note so that a later run continues that author instead of starting a second one. When the author is gone, a fresh one gets the same assignment and the branch that exists. When a person merged without telling the agent, the next run on that work starts here, once the proposals that the check needs are merged.
 3. The check gets a branch from its repository's Base Branch, its own review, and its own Review Proposal, recorded in a progress note. That proposal is not one of the delivery's final proposals, so [canonical updates](CANONICAL-UPDATES.md) do not wait for it.
