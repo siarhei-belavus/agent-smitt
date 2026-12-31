@@ -1,0 +1,63 @@
+skills/engineering/triage/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_40f39107c2d17e::t_b5431dfb573ced 42
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/HUMAN-BOUNDARY.md
+  s_40f39107c2d17e::t_48ba73c9da7de1 12-13,22
+skills/engineering/implement/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_40f39107c2d17e::t_42ef3ca75a7454 42
+skills/engineering/deliver-ticket/SKILL.md
+  s_40f39107c2d17e::t_3867ec46329c4f 55
+evals/delivery-scenarios.md
+  s_40f39107c2d17e::t_9a065aa47436da 55
+skills/engineering/deliver-ticket/HUMAN-BOUNDARY.md
+  s_40f39107c2d17e::t_516e1dc56cfcaa 12-13,22
+skills/engineering/implement/SKILL.md
+  s_40f39107c2d17e::t_2e06db56ba1ebc 47
+skills/engineering/deliver-spec/SKILL.md
+  s_40f39107c2d17e::t_927d706b9f7a4d 50
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_40f39107c2d17e::t_d2ed8363324e34 42
+skills/engineering/wayfinder/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_40f39107c2d17e::t_f09e0d8aa23887 42
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_40f39107c2d17e::t_e685adad64e912 42
+evals/results/2026-12-31-smaller-delivery.md
+  s_40f39107c2d17e::t_f535b5ca2738d3 1-49
+skills/engineering/to-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_40f39107c2d17e::t_beab0557abd93a 42
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_40f39107c2d17e::t_33c4bc10bbe5ac 42
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/SKILL.reference.md
+  s_40f39107c2d17e::t_81d1288b2ebda9 55
+skills/engineering/to-tickets/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_40f39107c2d17e::t_34de22e466b110 42
+skills/engineering/code-review/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_40f39107c2d17e::t_11f810ab882d3c 42
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_40f39107c2d17e::t_8fd3a484c724d6 42
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_40f39107c2d17e::t_5e617892013401 42
+skills/engineering/closeout/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_40f39107c2d17e::t_d50cfa1a0b79a2 42
+skills/engineering/reintegrate/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_40f39107c2d17e::t_a8b96cdfce3221 42
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_40f39107c2d17e::t_d98282dabb7b60 42
+skills/engineering/code-review/ON-REQUEST.md
+  s_40f39107c2d17e::t_f2cdd16923a58f 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8a86465271299f89d93c5d72a7503c8352ef9a57",
+  "prompts": {},
+  "sessions": {
+    "s_40f39107c2d17e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_40f39107c2d17e",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
