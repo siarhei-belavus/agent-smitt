@@ -1,0 +1,21 @@
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/SKILL.reference.md
+  s_746e29ba5c5c7b::t_3a68609825c932 20,38,53,55,63,65,81,99,101,105,115
+skills/engineering/deliver-ticket/SKILL.md
+  s_746e29ba5c5c7b::t_68bab7cebc4a2f 20,38,53,55,63,65,81,99,101,105,115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0785e42eeacc18f972665c9324e56f5f1f96fabc",
+  "prompts": {},
+  "sessions": {
+    "s_746e29ba5c5c7b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_746e29ba5c5c7b",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
