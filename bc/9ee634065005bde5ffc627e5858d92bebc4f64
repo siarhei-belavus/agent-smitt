@@ -1,0 +1,149 @@
+skills/engineering/closeout/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_4646a653e2e216::t_5894be07bb99da 30
+skills/engineering/closeout/references/bundled/federated-workflow/EVIDENCE.md
+  s_4646a653e2e216::t_3faf77c9844e99 35
+skills/engineering/closeout/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4646a653e2e216::t_89977004dcc565 28
+skills/engineering/closeout/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4646a653e2e216::t_09967721e79c16 17,19
+skills/engineering/code-review/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_4646a653e2e216::t_4bace51f4ec17d 30
+skills/engineering/code-review/references/bundled/federated-workflow/EVIDENCE.md
+  s_4646a653e2e216::t_8e2b05ae5fe0e6 35
+skills/engineering/code-review/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4646a653e2e216::t_c58042ebe19778 28
+skills/engineering/code-review/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4646a653e2e216::t_a26091ffe0e382 17,19
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/EXECUTION-PREPARATION.md
+  s_4646a653e2e216::t_be1caac732c475 31
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/RECOVERY.md
+  s_4646a653e2e216::t_bf394d3aa74e83 23
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/SKILL.reference.md
+  s_4646a653e2e216::t_62e887c4a67dd9 37,42,62,66,94
+skills/engineering/deliver-spec/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_4646a653e2e216::t_05d5e8d5acb4bf 30
+skills/engineering/deliver-spec/references/bundled/federated-workflow/CORRECTIONS.md
+  s_4646a653e2e216::t_abac4575b1e141 3,17,23,25,29,49-51,57
+skills/engineering/deliver-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_4646a653e2e216::t_d4ee5ee01cf4a9 35
+skills/engineering/deliver-spec/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4646a653e2e216::t_17bdda4cbcb0c3 28
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4646a653e2e216::t_645f671bd8bed3 17,19
+skills/engineering/deliver-ticket/EXECUTION-PREPARATION.md
+  s_4646a653e2e216::t_199cb12054ffed 31
+skills/engineering/deliver-ticket/RECOVERY.md
+  s_4646a653e2e216::t_55016c3541c77c 23
+skills/engineering/deliver-ticket/SKILL.md
+  s_4646a653e2e216::t_ed8cbd8f33407a 37,42,62,66,94
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_4646a653e2e216::t_7c00e34e0f689d 30
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/CORRECTIONS.md
+  s_4646a653e2e216::t_81d4a860997d79 3,17,23,25,29,49-51,57
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/EVIDENCE.md
+  s_4646a653e2e216::t_8e1095f9a525ef 35
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4646a653e2e216::t_81437a07ab048a 28
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4646a653e2e216::t_10f748efcf81ec 17,19
+skills/engineering/federated-workflow/ARTIFACT-MODEL.md
+  s_4646a653e2e216::t_7a31ebd1274cb0 30
+skills/engineering/federated-workflow/CORRECTIONS.md
+  s_4646a653e2e216::t_30cf4d8ad29fe0 3,17,23,25,29,49-51,57
+skills/engineering/federated-workflow/EVIDENCE.md
+  s_4646a653e2e216::t_9f417ff8411164 35
+skills/engineering/federated-workflow/HOLDOUT-CHECK.md
+  s_4646a653e2e216::t_9e4955ab30163f 28
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4646a653e2e216::t_5756e549b33ae6 17,19
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_4646a653e2e216::t_cf59fb88fe17f2 30
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/EVIDENCE.md
+  s_4646a653e2e216::t_77720c8fcadfe1 35
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4646a653e2e216::t_fc869fce3a63cd 28
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4646a653e2e216::t_5e407b7da630eb 17,19
+skills/engineering/implement/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_4646a653e2e216::t_6d5c083490ee0b 30
+skills/engineering/implement/references/bundled/federated-workflow/EVIDENCE.md
+  s_4646a653e2e216::t_d1295d8bf18d77 35
+skills/engineering/implement/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4646a653e2e216::t_83a026c9f256d8 28
+skills/engineering/implement/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4646a653e2e216::t_17d67abc50e5f4 17,19
+skills/engineering/reintegrate/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_4646a653e2e216::t_a16278b85a34a9 30
+skills/engineering/reintegrate/references/bundled/federated-workflow/EVIDENCE.md
+  s_4646a653e2e216::t_c37f0db0ddd9b2 35
+skills/engineering/reintegrate/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4646a653e2e216::t_10b5763d9e6dd4 28
+skills/engineering/reintegrate/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4646a653e2e216::t_c3c8fbbbbe151c 17,19
+skills/engineering/review-feedback/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_4646a653e2e216::t_172eb75ea06d2c 30
+skills/engineering/review-feedback/references/bundled/federated-workflow/EVIDENCE.md
+  s_4646a653e2e216::t_872fc1d99c3f55 35
+skills/engineering/review-feedback/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4646a653e2e216::t_c461a21f0aec27 28
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4646a653e2e216::t_6c59c281c3ed29 17,19
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_4646a653e2e216::t_89a17305c3c1d6 30
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/EVIDENCE.md
+  s_4646a653e2e216::t_d047d9b907bc4f 35
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4646a653e2e216::t_9d36fbd45e8991 28
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4646a653e2e216::t_45277ddd82822d 17,19
+skills/engineering/to-spec/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_4646a653e2e216::t_42f6a960a0aff3 30
+skills/engineering/to-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_4646a653e2e216::t_ab07b6e7037992 35
+skills/engineering/to-spec/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4646a653e2e216::t_9c88996e0066aa 28
+skills/engineering/to-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4646a653e2e216::t_b102bd05bac8ff 17,19
+skills/engineering/to-tickets/SKILL.md
+  s_4646a653e2e216::t_1acf6cbe958a5b 22,87
+skills/engineering/to-tickets/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_4646a653e2e216::t_39a456eb628eae 30
+skills/engineering/to-tickets/references/bundled/federated-workflow/EVIDENCE.md
+  s_4646a653e2e216::t_1b7e1b92ed8127 35
+skills/engineering/to-tickets/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4646a653e2e216::t_942b04a4fe444f 28
+skills/engineering/to-tickets/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4646a653e2e216::t_b4e43fbfa10cb8 17,19
+skills/engineering/triage/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_4646a653e2e216::t_87ae8b0556e60e 30
+skills/engineering/triage/references/bundled/federated-workflow/EVIDENCE.md
+  s_4646a653e2e216::t_50c334931a4516 35
+skills/engineering/triage/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4646a653e2e216::t_c03045c34bc36e 28
+skills/engineering/triage/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4646a653e2e216::t_c28e900ea34d79 17,19
+skills/engineering/wayfinder/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_4646a653e2e216::t_5547ebd4627b5e 30
+skills/engineering/wayfinder/references/bundled/federated-workflow/EVIDENCE.md
+  s_4646a653e2e216::t_03c437734149fd 35
+skills/engineering/wayfinder/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_4646a653e2e216::t_78f2f8483b9e84 28
+skills/engineering/wayfinder/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_4646a653e2e216::t_b2a7078c1a2492 17,19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bc9ee634065005bde5ffc627e5858d92bebc4f64",
+  "prompts": {},
+  "sessions": {
+    "s_4646a653e2e216": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_4646a653e2e216",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
