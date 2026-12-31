@@ -8,7 +8,7 @@ Run them after changing a skill they cover, and compare the answers with the **E
 | --- | --- |
 | [Delivery scenarios](delivery-scenarios.md) | `deliver-ticket`, `deliver-spec`, `closeout`, the reviewer and implementer roles inside a delivery, holdout checks, source drift, and the corrections, merge, and checks that follow a handoff |
 | [Document Host scenarios](document-host-scenarios.md) | `setup-federated-workflow`, `to-spec`, `to-tickets`, Context Assembly as `deliver-ticket` requests it, and canonical writes by `deliver-ticket`, `deliver-spec`, `reintegrate`, and `closeout`, with Product Specifications in Git or on a Document Host; the team questions of setup |
-| [Standalone scenarios](standalone-scenarios.md) | `code-review`, `implement`, `tdd`, `codebase-design`, `to-tickets`, `prototype`, `closeout` in a repository with no workflow configuration |
+| [Standalone scenarios](standalone-scenarios.md) | `code-review`, `implement`, `tdd`, `codebase-design`, `to-tickets`, `prototype`, `closeout` in a repository with no workflow configuration, and where `deliver-ticket`, `deliver-spec`, and `wayfinder` stop there |
 | [Grilling scenarios](grilling-scenarios.md) | `grilling`, directly and through `grill-with-docs` and `wayfinder`; use `skills/` as the skills root |
 | [Open decision scenarios](open-decision-scenarios.md) | `grill-with-docs`, `triage`, `to-spec`, `to-tickets`, `wayfinder`, `deliver-ticket`, and Context Assembly with and without a team file: who settles a question, how it reaches its owner, living sources, neighbouring work, and scenarios for people |
 | [Skill doctor scenarios](skill-doctor-scenarios.md) | `skill-doctor` checkups of a skill pack |
