@@ -1,0 +1,21 @@
+skills/engineering/code-review/ON-REQUEST.md
+  s_713dbc87341f6d::t_edf6af411cb7f6 1-8
+skills/engineering/code-review/SKILL.md
+  s_713dbc87341f6d::t_04297a602233d9 11,26,40,51,53,59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "86a63ef576adef21c7b619525158038e0aa57e10",
+  "prompts": {},
+  "sessions": {
+    "s_713dbc87341f6d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_713dbc87341f6d",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
