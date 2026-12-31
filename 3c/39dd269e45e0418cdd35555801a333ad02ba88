@@ -1,0 +1,59 @@
+skills/engineering/closeout/references/bundled/federated-workflow/EVIDENCE.md
+  s_a7317b16effcf9::t_a226a549dd2f93 20,25,39,55
+skills/engineering/code-review/REVIEWER-CONTRACT.md
+  s_a7317b16effcf9::t_4f8f6badf49d0b 3,9
+skills/engineering/code-review/SKILL.md
+  s_a7317b16effcf9::t_5e6002fac6f08a 10,50
+skills/engineering/code-review/references/bundled/federated-workflow/EVIDENCE.md
+  s_a7317b16effcf9::t_ad9f4264ba6b36 20,25,39,55
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/EXECUTION-PREPARATION.md
+  s_a7317b16effcf9::t_766306c91652da 45
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/SKILL.reference.md
+  s_a7317b16effcf9::t_bb98fe9addea5b 89
+skills/engineering/deliver-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_a7317b16effcf9::t_1f2b033892057c 20,25,39,55
+skills/engineering/deliver-ticket/EXECUTION-PREPARATION.md
+  s_a7317b16effcf9::t_7780bfcdc8e382 45
+skills/engineering/deliver-ticket/SKILL.md
+  s_a7317b16effcf9::t_e6c5dc0580edb9 89
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/EVIDENCE.md
+  s_a7317b16effcf9::t_74a5ba7beb9c4b 20,25,39,55
+skills/engineering/federated-workflow/EVIDENCE.md
+  s_a7317b16effcf9::t_fa1fc6a498b5c1 20,25,39,55
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/EVIDENCE.md
+  s_a7317b16effcf9::t_46c6767d08619e 20,25,39,55
+skills/engineering/implement/STANDALONE.md
+  s_a7317b16effcf9::t_d6658b7432c287 15
+skills/engineering/implement/references/bundled/federated-workflow/EVIDENCE.md
+  s_a7317b16effcf9::t_bf3cf0ccfba3a1 20,25,39,55
+skills/engineering/reintegrate/references/bundled/federated-workflow/EVIDENCE.md
+  s_a7317b16effcf9::t_d620655dffd3f4 20,25,39,55
+skills/engineering/review-feedback/references/bundled/federated-workflow/EVIDENCE.md
+  s_a7317b16effcf9::t_f8676aebd30a33 20,25,39,55
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/EVIDENCE.md
+  s_a7317b16effcf9::t_7a4d8d59c66c86 20,25,39,55
+skills/engineering/to-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_a7317b16effcf9::t_cedd30757ca16a 20,25,39,55
+skills/engineering/to-tickets/references/bundled/federated-workflow/EVIDENCE.md
+  s_a7317b16effcf9::t_36184968ef84c8 20,25,39,55
+skills/engineering/triage/references/bundled/federated-workflow/EVIDENCE.md
+  s_a7317b16effcf9::t_7310de0a5df24c 20,25,39,55
+skills/engineering/wayfinder/references/bundled/federated-workflow/EVIDENCE.md
+  s_a7317b16effcf9::t_bb94e51e677f45 20,25,39,55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3c39dd269e45e0418cdd35555801a333ad02ba88",
+  "prompts": {},
+  "sessions": {
+    "s_a7317b16effcf9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_a7317b16effcf9",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
