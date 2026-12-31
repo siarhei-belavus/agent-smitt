@@ -74,7 +74,7 @@ In the channel, only the owner's decision settles an item. Follow up an unclear 
 
 ### Record
 
-A settled answer is accepted authority at once, and the Human Response to its request when one was posted. The run that receives the answer to a posted request records it at once, without waiting for the session's final confirmation. Any other answer is recorded after the confirmation that the skill itself asks for, if it asks for one:
+A settled answer is accepted authority at once, and the Human Response to its request when one was posted. The run that receives the answer to a posted request, in the tracker or from its owner in the chat, records it at once, without waiting for the session's final confirmation. Any other answer is recorded after the confirmation that the skill itself asks for, if it asks for one:
 
 1. Write down an answer given in the session with the name of the person who gave it: as a reply to its request when one was posted, otherwise in the artifact being written or in the source, as a note there when it changes no behavior. When neither exists, put it in the session's result.
 2. Change the source text the answer affects and link the reply there. A posted reply that changes no text there, as most technical ones, stays a reply until the Specification takes it over.
