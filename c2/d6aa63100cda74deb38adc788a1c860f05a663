@@ -1,0 +1,23 @@
+skills/engineering/code-review/references/bundled/domain-modeling/SKILL.reference.md
+  s_dae1ef7ce49767::t_36faeef2f1f72e 12
+skills/engineering/codebase-design/references/bundled/domain-modeling/SKILL.reference.md
+  s_dae1ef7ce49767::t_27151565061fdc 12
+skills/engineering/domain-modeling/SKILL.md
+  s_dae1ef7ce49767::t_c756717a429dcd 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c2d6aa63100cda74deb38adc788a1c860f05a663",
+  "prompts": {},
+  "sessions": {
+    "s_dae1ef7ce49767": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_dae1ef7ce49767",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
