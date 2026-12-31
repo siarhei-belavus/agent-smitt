@@ -1,0 +1,237 @@
+skills/engineering/closeout/SKILL.md
+  s_687fd37e5045e7::t_1dfb7abf89ab06 45
+skills/engineering/closeout/references/bundled/federated-workflow/EVIDENCE.md
+  s_687fd37e5045e7::t_09750737f22f6a 31,35,37,39-41,51,53
+skills/engineering/closeout/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_687fd37e5045e7::t_3e5edad37d569c 3,5
+skills/engineering/closeout/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_687fd37e5045e7::t_d438212c33a502 56-58
+skills/engineering/closeout/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_687fd37e5045e7::t_747e19fe8fbc91 41
+skills/engineering/closeout/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_687fd37e5045e7::t_21c01782822398 31,40
+skills/engineering/closeout/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_687fd37e5045e7::t_951d237a0d2b3c 55-56
+skills/engineering/closeout/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_687fd37e5045e7::t_c196f58b6edbfc 15
+skills/engineering/code-review/references/bundled/federated-workflow/EVIDENCE.md
+  s_687fd37e5045e7::t_ef5e9a5bfa74e7 31,35,37,39-41,51,53
+skills/engineering/code-review/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_687fd37e5045e7::t_62100765bea449 3,5
+skills/engineering/code-review/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_687fd37e5045e7::t_d4b8f6e2c459a7 56-58
+skills/engineering/code-review/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_687fd37e5045e7::t_ba7d3a1d8c6c4d 41
+skills/engineering/code-review/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_687fd37e5045e7::t_0781e2ff458e35 31,40
+skills/engineering/code-review/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_687fd37e5045e7::t_c5c78f999cc234 55-56
+skills/engineering/code-review/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_687fd37e5045e7::t_5ef6708bf6b89e 15
+skills/engineering/deliver-spec/SKILL.md
+  s_687fd37e5045e7::t_e7c60dfc343893 63,80-81
+skills/engineering/deliver-spec/references/bundled/closeout/SKILL.reference.md
+  s_687fd37e5045e7::t_7f00fd751d3e11 45
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/HUMAN-BOUNDARY.md
+  s_687fd37e5045e7::t_3a209ed2e6c257 3,38,40,46
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/RECOVERY.md
+  s_687fd37e5045e7::t_e194ebc1a59670 35,39
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/SKILL.reference.md
+  s_687fd37e5045e7::t_6a658d4dccdbd1 16
+skills/engineering/deliver-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_687fd37e5045e7::t_4d650e5d6f8a62 31,35,37,39-41,51,53
+skills/engineering/deliver-spec/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_687fd37e5045e7::t_ef0ffa2b9ae3f9 3,5
+skills/engineering/deliver-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_687fd37e5045e7::t_2805b434bb3917 56-58
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_687fd37e5045e7::t_8c50bf75cc20a1 41
+skills/engineering/deliver-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_687fd37e5045e7::t_f4458032d88ca6 31,40
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_687fd37e5045e7::t_551bd24aa48eb2 55-56
+skills/engineering/deliver-spec/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_687fd37e5045e7::t_77fe32535994be 15
+skills/engineering/deliver-ticket/HUMAN-BOUNDARY.md
+  s_687fd37e5045e7::t_de9b14eacb6b0d 3,38,40,46
+skills/engineering/deliver-ticket/RECOVERY.md
+  s_687fd37e5045e7::t_45729a04cd5fe4 35,39
+skills/engineering/deliver-ticket/SKILL.md
+  s_687fd37e5045e7::t_8be0ad167d6902 16
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/EVIDENCE.md
+  s_687fd37e5045e7::t_56d5ec829d00ea 31,35,37,39-41,51,53
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_687fd37e5045e7::t_33a09bf6b1db1d 3,5
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_687fd37e5045e7::t_225c799e4f3a1b 56-58
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_687fd37e5045e7::t_b09078dffeeead 41
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_687fd37e5045e7::t_3e3509d35c318b 31,40
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_687fd37e5045e7::t_084ce8e078d1a5 55-56
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_687fd37e5045e7::t_9ded23d7129cf0 15
+skills/engineering/federated-workflow/EVIDENCE.md
+  s_687fd37e5045e7::t_b62c96303e206e 31,35,37,39-41,51,53
+skills/engineering/federated-workflow/HOLDOUT-CHECK.md
+  s_687fd37e5045e7::t_95b747d13cdbf7 3,5
+skills/engineering/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_687fd37e5045e7::t_b662e7e58eb822 56-58
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_687fd37e5045e7::t_98ef6135653f01 41
+skills/engineering/federated-workflow/OPEN-DECISIONS.md
+  s_687fd37e5045e7::t_6366939112ab19 31,40
+skills/engineering/federated-workflow/PLANNING-ARTIFACTS.md
+  s_687fd37e5045e7::t_c7f9729f5ce612 55-56
+skills/engineering/federated-workflow/PROVIDER-BINDINGS.md
+  s_687fd37e5045e7::t_ff55114bc1b67b 113
+skills/engineering/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_687fd37e5045e7::t_fa0b2bd0345153 15
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/EVIDENCE.md
+  s_687fd37e5045e7::t_c800feea026475 31,35,37,39-41,51,53
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_687fd37e5045e7::t_0eb887148112b9 3,5
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_687fd37e5045e7::t_d7e52019677e9e 56-58
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_687fd37e5045e7::t_7d60987051ced9 41
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_687fd37e5045e7::t_5328dd73abbf13 31,40
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_687fd37e5045e7::t_8cd169e6c7efa3 55-56
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_687fd37e5045e7::t_9143be71b69c57 15
+skills/engineering/implement/STANDALONE.md
+  s_687fd37e5045e7::t_a5316f76621be0 15
+skills/engineering/implement/references/bundled/federated-workflow/EVIDENCE.md
+  s_687fd37e5045e7::t_7f4faeb6319b61 31,35,37,39-41,51,53
+skills/engineering/implement/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_687fd37e5045e7::t_df95c3d9afe87c 3,5
+skills/engineering/implement/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_687fd37e5045e7::t_5361fe5fc2f7ba 56-58
+skills/engineering/implement/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_687fd37e5045e7::t_f2799655f2f6e7 41
+skills/engineering/implement/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_687fd37e5045e7::t_f727aeaff26a1b 31,40
+skills/engineering/implement/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_687fd37e5045e7::t_d1a4e040109fd3 55-56
+skills/engineering/implement/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_687fd37e5045e7::t_50f046acd08f7d 15
+skills/engineering/reintegrate/references/bundled/federated-workflow/EVIDENCE.md
+  s_687fd37e5045e7::t_76bda7b1264520 31,35,37,39-41,51,53
+skills/engineering/reintegrate/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_687fd37e5045e7::t_31ea07648e3a84 3,5
+skills/engineering/reintegrate/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_687fd37e5045e7::t_d9e5552918cc0c 56-58
+skills/engineering/reintegrate/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_687fd37e5045e7::t_f4e339eea92647 41
+skills/engineering/reintegrate/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_687fd37e5045e7::t_8de4c86027f016 31,40
+skills/engineering/reintegrate/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_687fd37e5045e7::t_3c0f4f490ecb92 55-56
+skills/engineering/reintegrate/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_687fd37e5045e7::t_ea1770ebabce60 15
+skills/engineering/review-feedback/references/bundled/federated-workflow/EVIDENCE.md
+  s_687fd37e5045e7::t_e4372852480e9c 31,35,37,39-41,51,53
+skills/engineering/review-feedback/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_687fd37e5045e7::t_1132007da7a108 3,5
+skills/engineering/review-feedback/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_687fd37e5045e7::t_47fb4fd7edbd37 56-58
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_687fd37e5045e7::t_87a52dd1edfbaa 41
+skills/engineering/review-feedback/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_687fd37e5045e7::t_16de5eafcb0788 31,40
+skills/engineering/review-feedback/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_687fd37e5045e7::t_6ab408577b1525 55-56
+skills/engineering/review-feedback/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_687fd37e5045e7::t_9a414d25ebfcab 15
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/EVIDENCE.md
+  s_687fd37e5045e7::t_192d4c23eff73d 31,35,37,39-41,51,53
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_687fd37e5045e7::t_01d11158d967e0 3,5
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_687fd37e5045e7::t_00864ceb588bf5 56-58
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_687fd37e5045e7::t_f183b23b686dde 41
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_687fd37e5045e7::t_1a4015c237587a 31,40
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_687fd37e5045e7::t_1072448f1ce42e 55-56
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_687fd37e5045e7::t_e851cffab34fa3 113
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_687fd37e5045e7::t_4eaf41d3495b43 15
+skills/engineering/to-spec/references/bundled/federated-workflow/EVIDENCE.md
+  s_687fd37e5045e7::t_cadafac5a0ced4 31,35,37,39-41,51,53
+skills/engineering/to-spec/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_687fd37e5045e7::t_780dd49d39259b 3,5
+skills/engineering/to-spec/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_687fd37e5045e7::t_5d1cf61a34cc6a 56-58
+skills/engineering/to-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_687fd37e5045e7::t_81cb9e8b03aacb 41
+skills/engineering/to-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_687fd37e5045e7::t_08887c481f0214 31,40
+skills/engineering/to-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_687fd37e5045e7::t_6de62a8e653d51 55-56
+skills/engineering/to-spec/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_687fd37e5045e7::t_28bb16b15b1871 15
+skills/engineering/to-tickets/references/bundled/federated-workflow/EVIDENCE.md
+  s_687fd37e5045e7::t_dda50b04aab91a 31,35,37,39-41,51,53
+skills/engineering/to-tickets/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_687fd37e5045e7::t_31bb835d2f60cf 3,5
+skills/engineering/to-tickets/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_687fd37e5045e7::t_e8eafbfa605a7f 56-58
+skills/engineering/to-tickets/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_687fd37e5045e7::t_ce63494a13d1ee 41
+skills/engineering/to-tickets/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_687fd37e5045e7::t_ea052d9fa9e544 31,40
+skills/engineering/to-tickets/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_687fd37e5045e7::t_cc9b8e555ba5ce 55-56
+skills/engineering/to-tickets/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_687fd37e5045e7::t_3d4b93cec1a8ec 15
+skills/engineering/triage/references/bundled/federated-workflow/EVIDENCE.md
+  s_687fd37e5045e7::t_72fb8705533937 31,35,37,39-41,51,53
+skills/engineering/triage/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_687fd37e5045e7::t_f971b778c05624 3,5
+skills/engineering/triage/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_687fd37e5045e7::t_58b5ce84dd7bce 56-58
+skills/engineering/triage/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_687fd37e5045e7::t_8554956cdeb96a 41
+skills/engineering/triage/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_687fd37e5045e7::t_146c28881780c4 31,40
+skills/engineering/triage/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_687fd37e5045e7::t_6067880cee138a 55-56
+skills/engineering/triage/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_687fd37e5045e7::t_a54424b170d215 15
+skills/engineering/wayfinder/references/bundled/federated-workflow/EVIDENCE.md
+  s_687fd37e5045e7::t_1aa0c6c499ae67 31,35,37,39-41,51,53
+skills/engineering/wayfinder/references/bundled/federated-workflow/HOLDOUT-CHECK.md
+  s_687fd37e5045e7::t_0805d6ec97cd9c 3,5
+skills/engineering/wayfinder/references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md
+  s_687fd37e5045e7::t_ad9839ff4cf4ba 56-58
+skills/engineering/wayfinder/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_687fd37e5045e7::t_fdab3e37225987 41
+skills/engineering/wayfinder/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_687fd37e5045e7::t_16f4388a204e0e 31,40
+skills/engineering/wayfinder/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_687fd37e5045e7::t_22b2e603ebf8ee 55-56
+skills/engineering/wayfinder/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_687fd37e5045e7::t_0c7049a1322acf 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8a305e2127863faa2b75729cf3dad0179eca1dd6",
+  "prompts": {},
+  "sessions": {
+    "s_687fd37e5045e7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_687fd37e5045e7",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
