@@ -39,7 +39,7 @@ The map is one item on the configured Work Tracker, carrying the configured `way
 
 The map is an **index**, not a store. Accepted content lives in recognized Resolution records, so the Map gists it and links through permanent references rather than restating it. Preserve historical and effective entries as the Resolution rules require.
 
-**Where the map, its child tickets, blocking, and frontier queries physically live is tracker-specific.** Consult the "Wayfinding operations" section of the Work Tracker binding for how _this_ repository expresses them. Without a binding, stop before any change and send the user to `setup-federated-workflow`, which can bind local files as the tracker.
+**Where the map, its child tickets, blocking, and frontier queries physically live is tracker-specific.** Consult the "Wayfinding operations" section of the Work Tracker binding for how _this_ repository expresses them. Without a binding, keep the map and its tickets as Markdown files under `.scratch/<effort>/`, or where the repository keeps such files, with status, claim, and blockers in the first lines of each.
 
 ### The map body
 

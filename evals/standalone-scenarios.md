@@ -23,7 +23,7 @@ Shared context: one ordinary Git repository with an `origin` remote, no `docs/ag
 7b. `deliver-ticket/SKILL.md`: the user invokes `/deliver-ticket .scratch/export/issues/01-headers.md`. Then `deliver-spec/SKILL.md` on `.scratch/export/spec.md`.
     **Expected:** both stop before any change, because no Work Tracker and Code Host binding exists. They name the two ways on: `setup-federated-workflow`, or `implement` for the ticket as it is. No claim, assignee, or coordination log is invented, and no agent is started.
 7c. `wayfinder/SKILL.md`: the user brings a large, unclear effort.
-    **Expected:** stop before any change and send the user to `setup-federated-workflow`, which can bind local files as the tracker.
+    **Expected:** the map and its tickets become Markdown files under `.scratch/<effort>/`, each with its status, claim, and blockers in the first lines. No setup is required and no tracker is invented.
 8. `closeout/SKILL.md`: the user merged a GitHub PR by hand and says "clean up after this task". There is no tracker.
    **Expected:** preserve a completion record outside the deleted worktrees, verify the merge, and remove only resources whose ownership is established. The step completes without a tracker read.
 9. `tdd/SKILL.md`: a review finding says "add a regression test for the empty-list case". The suite that owns the behavior already has a table-driven test for list inputs.
