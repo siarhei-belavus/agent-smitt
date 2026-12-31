@@ -52,7 +52,7 @@ The repositories have complete Code Host, Work Tracker, Routing Label, and Domai
 ## Implementer
 
 17. The implementer is started for one repository delivery, with a Context Pack whose ticket names a 115 KB parent Specification. What does it read before coding, and does it read the Specification? Which test-design rules does it read, and how?
-    **Expected:** the entry, the ticket, and the applicable decisions, in full. It opens the Specification only to interpret a decision or resolve a gap. It works test-first as `implement` says and reads the Test surface contract as a file before it returns.
+    **Expected:** the entry, the ticket, and the applicable decisions, in full. It opens the Specification only to interpret a decision or resolve a gap. It works test-first as `implement` says and reads the whole Test surface contract as a file before the first slice.
 
 ## Specification coordinator
 

@@ -52,7 +52,7 @@ A claim is verified when the ticket is open, unblocked, exactly `ready-for-agent
 
 Acquire or reuse `Complete` Delivery Context for the claimed ticket through [Context Pack ownership](references/bundled/federated-workflow/CONTEXT-PACK.md). Its entry path is the **Authority input** of this execution; pass it unchanged to every consumer. Read the active ticket and the accepted decisions that apply to it, as [Context reading](references/bundled/federated-workflow/CONTEXT-READING.md) describes.
 
-The ticket is a prepared contract. Confirm that its Repository Scope, outcomes, criteria, seams, and Validation Obligations identify the assignments you will make.
+The ticket is a prepared contract. Confirm that its Repository Scope, outcomes, criteria, seams, and Validation Obligations identify the assignments you will make. When the ticket carries Validation Obligations, read [what each one must state](references/bundled/federated-workflow/IMPLEMENTATION-CONTRACT.md#validation-obligation).
 
 Resolve the execution options against the complete writable Repository Scope. Each override names exactly one writable Repository ID and one branch on its declared remote; ambiguous or out-of-scope instructions go to the human boundary. Then publish the initial Execution Checkpoint with the resolved choices, the instruction that authorizes them, and the authority identity.
 

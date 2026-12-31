@@ -9,6 +9,8 @@ The delivery stops here when it needs something only a human can supply: planned
 
 Automatic merge permission never waives this boundary or a planned manual check.
 
+Before writing a request, a response, or a checkpoint, read [lifecycle records](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md) and [requests to people](references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md).
+
 ## Ask in the session first
 
 A human is reachable in this session when a person started this activation in the current conversation, or when a coordinator started it and relays your questions to that person. Nobody is reachable when the activation was started by a scheduler, a CI job, or another unattended host, including any host the repository describes in `docs/agents/execution-host.md`, or when the invocation says that no one is watching. In that case go straight to the durable boundary below.
@@ -17,7 +19,7 @@ When a human is reachable, ask there before ending the attempt: state the obstac
 
 If the session ends before the answer arrives and no durable response was posted, the resumed activation re-asks the question (reusing the active request) when a human is reachable, or takes the durable boundary below when nobody is reachable. The answer to the re-asked question is the single Human Response that completes the request and unblocks continuation.
 
-Use the durable boundary below when nobody is reachable, when the human asks to pause or passes the question to its owner, or when the session will end before the answer arrives. Before writing a checkpoint or request, read [lifecycle records](references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md) and [requests to people](references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md).
+Use the durable boundary below when nobody is reachable, when the human asks to pause or passes the question to its owner, or when the session will end before the answer arrives.
 
 ## Settle delegated work
 
