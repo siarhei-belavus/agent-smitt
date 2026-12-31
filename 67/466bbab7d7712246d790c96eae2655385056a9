@@ -1,0 +1,21 @@
+docs/workflow.md
+  s_157244a460b375::t_0d22cb6180c2b2 110,112,132,134-138,140-141,143,171,173,176-178,180,214,260
+skills/engineering/ask-smitt/SKILL.md
+  s_157244a460b375::t_e652eb33742bdc 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "67466bbab7d7712246d790c96eae2655385056a9",
+  "prompts": {},
+  "sessions": {
+    "s_157244a460b375": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_157244a460b375",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
