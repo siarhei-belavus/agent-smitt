@@ -21,36 +21,6 @@ Module, Interface, and Seam are used as the [module vocabulary](MODULE-VOCABULAR
 
 **Locality** — what maintainers get from depth: change, bugs, knowledge, and verification concentrate in one place rather than spreading across callers. Fix once, fixed everywhere.
 
-## Deep vs shallow
-
-**Deep module** = small interface + lots of implementation:
-
-```
-┌─────────────────────┐
-│   Small Interface   │  ← Few methods, simple params
-├─────────────────────┤
-│                     │
-│  Deep Implementation│  ← Complex logic hidden
-│                     │
-└─────────────────────┘
-```
-
-**Shallow module** = large interface + little implementation (avoid):
-
-```
-┌─────────────────────────────────┐
-│       Large Interface           │  ← Many methods, complex params
-├─────────────────────────────────┤
-│  Thin Implementation            │  ← Just passes through
-└─────────────────────────────────┘
-```
-
-When designing an interface, ask:
-
-- Can I reduce the number of methods?
-- Can I simplify the parameters?
-- Can I hide more complexity inside?
-
 ## Principles
 
 - **Depth is a property of the interface, not the implementation.** A deep module can be internally composed of cohesive private parts — they just aren't part of the interface. A module can have **internal seams** where its implementation genuinely varies, but physical file boundaries do not create seams.
@@ -67,15 +37,13 @@ Every added mechanism must name the acceptance criterion or established invarian
 
 ### Final state
 
-Leave every affected current-truth artifact in **final-state** form: code, tests, configuration, schemas, examples, plans, skills, and durable design docs describe the intended system directly, using its current names, owners, statuses, contracts, layout, validation expectations, and vocabulary. Prefer one clear model over artifacts that teach superseded and current shapes together.
+Leave every affected current-truth artifact in **final-state** form: code, tests, configuration, schemas, examples, plans, skills, and durable design docs describe the intended system directly, in its current names, owners, contracts, and vocabulary, as if the correct behavior had been designed from the start. Repave the affected area into one coherent implementation, without a change-shaped layer or an artifact that teaches superseded and current shapes together. History artifacts, such as change logs, review findings, commits, and superseded ADRs, keep their chronology; notes appended to a file do not make it one.
 
-Repave the affected area: reshape the affected logic into one coherent current implementation, scoped to the smallest coherent area, so the repair leaves no change-shaped layer. The resulting code should be explained entirely by the domain model and current invariants, as if the correct behavior had been designed from the start.
+The area to repave is the smallest coherent one: the full peer set within the same logical owner and abstraction, not only the item the issue names. Comparable peers get comparable structure, tests, documentation, and emphasis. Prefer one shared mechanism and an exhaustive table when peers follow the same invariant, and give every remaining difference a present-state domain reason.
 
-After a change, run a recency audit: identify every current-truth artifact affected by the changed behavior or contract, including artifacts outside the diff, then reread that full set as a whole without the diff. Integrate new behavior as if it had always existed. Add tests, invariants, files, types, helpers, interface methods, headings, examples, or test groupings wherever the domain model calls for them, but name and organize them by current ownership and behavior rather than by the change that introduced them. Each construct must independently pass proportional design and logical ownership. If the change order explains the grouping, naming, or prominence better than the domain model, reshape the result. Complete the audit when every construct has a present-state domain reason and the result reads naturally to someone who does not know the change history.
+After a change, reread the full set of affected artifacts as a whole, including those outside the diff and without the diff. Each construct must pass proportional design and logical ownership on its own. When the order of changes explains a grouping, a name, or an emphasis better than the domain model does, reshape it. The audit is complete when nothing in the result reveals which change or which peer triggered the work.
 
-Treat the smallest coherent area as the full peer set within the same logical owner and abstraction, not merely the item named in the issue. Identify those peers by present-state domain role and invariant significance, then give comparable peers proportionate structural treatment and emphasis. Make treatment identical when their present-state domain role, invariant significance, and credible risk are equivalent. When one peer gains focused validation, tests, documentation, examples, or proof, audit the whole set at that abstraction level. Prefer one shared mechanism and an exhaustive table or matrix when the peers follow the same invariant; otherwise justify every difference with a present-state domain reason. Reshape uneven coverage when the difference lacks such a reason. Do not equalize treatment merely because one peer changed, and do not give the changed peer additional prominence merely because it triggered the work. Complete the peer audit when coverage, naming, grouping, and emphasis no longer reveal which peer triggered the change.
-
-Keep current-truth documentation proportional to its purpose and audience. Select its document role as well as its repository owner:
+Keep current-truth documentation proportional to its audience, each part in the document whose role it is:
 
 - `CONTEXT.md` describes the domain model through [CONTEXT-FORMAT.md](references/bundled/domain-modeling/CONTEXT-FORMAT.md).
 - `README.md` gives a repository overview, essential usage, and navigation to detail.
@@ -83,19 +51,15 @@ Keep current-truth documentation proportional to its purpose and audience. Selec
 - Architectural rationale follows [domain-modeling's ADR selection](references/bundled/domain-modeling/SKILL.reference.md#architecture-decisions). Apply it to each decision the change settles beyond its assignment and the existing documents, such as a human redirect or a discovered external constraint, and record a warranted ADR as part of the change, because repaving removes the rejected approach from code. This audit grants canonical capture for that ADR in the changed repository.
 - Necessary feature and mechanism details belong in module or API documentation when code and tests do not already explain them adequately.
 
-Read each affected overview as a whole. Its emphasis must reflect the significance of the system's responsibilities, not which feature changed most recently. Complete the documentation audit when each document serves its role and each overview remains representative of its full scope. Keep detailed documents discoverable through existing navigation without copying their contents into the overview. Update affected knowledge without requiring a new section or document for every delivery; keep delivery narration and one-off validation evidence in delivery records.
-
-Artifact role decides whether chronology belongs. A current-truth artifact answers what is intended now; an intentional history artifact answers how decisions or understanding evolved. Change logs, review findings, issue history, commits, Git history, and explicitly superseded ADRs or learning records may preserve chronology. A file does not become a history artifact merely because notes were appended to it.
+An overview reflects the weight of the system's responsibilities, not the latest change, and points to detail instead of copying it. Update affected knowledge where it lives; a delivery needs no section or document of its own, and its narration and one-off evidence stay in delivery records.
 
 ### Clean breaks
 
-Backward compatibility is a rare, exceptional, deliberately approved mechanism, not a default design requirement or a precaution to add just in case. Only explicit human approval makes it an acceptance criterion.
+Backward compatibility is an exception, not a precaution to add just in case. Only explicit human approval makes it an acceptance criterion.
 
-An internal contract change is a **clean break**: establish one current contract, update every producer and consumer under the same change authority, and remove the superseded form in the completed change. Aliases, shims, dual reads or writes, legacy payload handling, compatibility wrappers, and deprecated fallbacks are added mechanisms; internal migration convenience is not an acceptance criterion.
+An internal contract change is a **clean break**: establish one current contract, update every producer and consumer under the same change authority, and remove the superseded form in the completed change. Aliases, shims, dual reads or writes, legacy payload handling, compatibility wrappers, and deprecated fallbacks are added mechanisms; internal migration convenience does not justify them.
 
-A contract crosses a real external boundary when existing consumers outside the service's change authority depend on it, including public HTTP, RPC, webhook, CLI, UI, event, file, protocol, integration, persisted, or published contracts. At that boundary, stop and ask whether backward compatibility is required. Only explicit human approval makes compatibility an acceptance criterion; otherwise make the clean break. When approved, define the supported transition and the condition that removes the old contract.
-
-When uninterrupted operation requires explicitly approved temporary coexistence, treat it as traffic management during repaving, not as final architecture. Isolate the transition at the external seam, translate immediately into one current internal contract, give the transition an owner and observable removal trigger, and remove it when the trigger is met.
+A contract crosses a real external boundary when existing consumers outside the service's change authority depend on it, including public HTTP, RPC, webhook, CLI, UI, event, file, protocol, integration, persisted, or published contracts. At that boundary, stop and ask whether compatibility is required. Without approval, make the clean break. When it is approved, isolate the transition at the external seam, translate immediately into the one current internal contract, and give the transition an owner and an observable removal trigger.
 
 ## Logical ownership and physical decomposition
 
@@ -105,44 +69,9 @@ Before adding behavior to a module whose implementation contains independently c
 
 ## Designing for testability
 
-Good interfaces make testing natural:
-
-1. **Accept dependencies, don't create them.**
-
-   ```typescript
-   // Testable
-   function processOrder(order, paymentGateway) {}
-
-   // Hard to test
-   function processOrder(order) {
-     const gateway = new StripeGateway();
-   }
-   ```
-
-2. **Make observable behavior explicit.** Return results when the module's purpose is computation. When its domain purpose is an effect, make that effect explicit in the interface contract and observable at its declared external boundary.
-
-   ```typescript
-   // Testable
-   function calculateDiscount(cart): Discount {}
-
-   // Hard to test
-   function applyDiscount(cart): void {
-     cart.total -= discount;
-   }
-   ```
-
-3. **Small surface area.** Fewer interface elements reduce the number of surface combinations and simplify test setup.
-
-## Relationships
-
-- A **Module** has exactly one **Interface** (the surface it presents to callers and tests).
-- **Depth** is a property of a **Module**, measured against its **Interface**.
-- An **Adapter** sits at a **Seam** and satisfies the **Interface**.
-- **Depth** produces **Leverage** for callers and **Locality** for maintainers.
-
-## Rejected framings
-
-- **Depth as ratio of implementation-lines to interface-lines** (Ousterhout): rewards padding the implementation. We use depth-as-leverage instead.
+- **Accept dependencies, don't create them.**
+- **Make observable behavior explicit.** Return results when the module's purpose is computation. When its domain purpose is an effect, make that effect explicit in the interface contract and observable at its declared external boundary.
+- **Keep the surface small.** Fewer interface elements mean fewer combinations to test.
 
 ## Going deeper
 
