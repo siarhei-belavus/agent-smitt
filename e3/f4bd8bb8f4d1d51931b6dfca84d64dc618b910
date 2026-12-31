@@ -1,0 +1,19 @@
+skills/engineering/deliver-spec/RECOVERY.md
+  s_f015cf0be91129::t_a84f7c0558df4e 12,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e3f4bd8bb8f4d1d51931b6dfca84d64dc618b910",
+  "prompts": {},
+  "sessions": {
+    "s_f015cf0be91129": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_f015cf0be91129",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
