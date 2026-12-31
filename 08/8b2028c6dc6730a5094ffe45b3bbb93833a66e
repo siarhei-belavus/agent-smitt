@@ -1,0 +1,123 @@
+skills/engineering/closeout/SKILL.md
+  s_34201af3f315d4::t_6cfe5f2e751690 41
+skills/engineering/closeout/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_34201af3f315d4::t_f09de22ce1a5b1 13,15-23,35,50,58
+skills/engineering/closeout/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_34201af3f315d4::t_d21258ee422dfd 19
+skills/engineering/closeout/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_34201af3f315d4::t_981d3c8cf50894 23,25
+skills/engineering/code-review/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_34201af3f315d4::t_aae00dd246b5c3 13,15-23,35,50,58
+skills/engineering/code-review/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_34201af3f315d4::t_63c4e2bba4157b 23,25
+skills/engineering/deliver-spec/CHECKPOINT.md
+  s_34201af3f315d4::t_596de06c8aeb7a 3,5
+skills/engineering/deliver-spec/RECOVERY.md
+  s_34201af3f315d4::t_276f3877e4c4e3 16,19
+skills/engineering/deliver-spec/SKILL.md
+  s_34201af3f315d4::t_83ed0b78216d66 32,38,50,67
+skills/engineering/deliver-spec/references/bundled/closeout/SKILL.reference.md
+  s_34201af3f315d4::t_09e07cb87649ad 41
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/AUTOMATIC-MERGE.md
+  s_34201af3f315d4::t_5395cfbef90ac2 28-29,37,39
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/EXECUTION-PREPARATION.md
+  s_34201af3f315d4::t_fa3b28f4f6e119 19
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/HUMAN-BOUNDARY.md
+  s_34201af3f315d4::t_8f64cc71956d19 40,44
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/RECOVERY.md
+  s_34201af3f315d4::t_1ce7b9c0ffe6d7 15,17,21,23,43,55
+skills/engineering/deliver-spec/references/bundled/deliver-ticket/SKILL.reference.md
+  s_34201af3f315d4::t_b1e7827dfb7a44 44,46,49,57,69,95,101
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_34201af3f315d4::t_faade7e7d32701 13,15-23,35,50,58
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_34201af3f315d4::t_aedadc4a53ad5d 19
+skills/engineering/deliver-spec/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_34201af3f315d4::t_3aa3ddab32ac55 23,25
+skills/engineering/deliver-ticket/AUTOMATIC-MERGE.md
+  s_34201af3f315d4::t_bd9d16f11b0d1a 28-29,37,39
+skills/engineering/deliver-ticket/EXECUTION-PREPARATION.md
+  s_34201af3f315d4::t_42fb8051b82055 19
+skills/engineering/deliver-ticket/HUMAN-BOUNDARY.md
+  s_34201af3f315d4::t_91da55c0af44ae 40,44
+skills/engineering/deliver-ticket/RECOVERY.md
+  s_34201af3f315d4::t_5b09adb735c6df 15,17,21,23,43,55
+skills/engineering/deliver-ticket/SKILL.md
+  s_34201af3f315d4::t_12d5ffd6d20cff 44,46,49,57,69,95,101
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_34201af3f315d4::t_0ec5285367db20 13,15-23,35,50,58
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_34201af3f315d4::t_8840a2daf8fb6b 19
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_34201af3f315d4::t_621b9deb918319 23,25
+skills/engineering/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_34201af3f315d4::t_68e66932728b9a 13,15-23,35,50,58
+skills/engineering/federated-workflow/PROVIDER-CONCEPTS.md
+  s_34201af3f315d4::t_77dfbb16f19a0f 19
+skills/engineering/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_34201af3f315d4::t_36de35bf71b052 23,25
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_34201af3f315d4::t_f9a36c08979215 13,15-23,35,50,58
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_34201af3f315d4::t_d07fbc9054c4f2 23,25
+skills/engineering/implement/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_34201af3f315d4::t_1b2188f224ab23 13,15-23,35,50,58
+skills/engineering/implement/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_34201af3f315d4::t_2d263ec8d20e45 19
+skills/engineering/implement/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_34201af3f315d4::t_23a7a0209fcd64 23,25
+skills/engineering/reintegrate/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_34201af3f315d4::t_d7477d467ed77e 13,15-23,35,50,58
+skills/engineering/reintegrate/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_34201af3f315d4::t_9b16650eda6016 19
+skills/engineering/reintegrate/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_34201af3f315d4::t_6e2505a9e83ad3 23,25
+skills/engineering/retro/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_34201af3f315d4::t_1f95fa4b690bc2 19
+skills/engineering/review-feedback/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_34201af3f315d4::t_94dfd4bfefc0ce 13,15-23,35,50,58
+skills/engineering/review-feedback/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_34201af3f315d4::t_f9af4c3cb677fc 19
+skills/engineering/review-feedback/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_34201af3f315d4::t_2c520d096f5805 23,25
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_34201af3f315d4::t_3843004af70187 13,15-23,35,50,58
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_34201af3f315d4::t_16591507b3a72d 19
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_34201af3f315d4::t_a05d2f41f4a392 23,25
+skills/engineering/skill-doctor/references/bundled/federated-workflow/PROVIDER-CONCEPTS.md
+  s_34201af3f315d4::t_009e52a3c78cd6 19
+skills/engineering/to-spec/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_34201af3f315d4::t_07fe0d5b18e169 13,15-23,35,50,58
+skills/engineering/to-spec/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_34201af3f315d4::t_405937d1ce83d7 23,25
+skills/engineering/to-tickets/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_34201af3f315d4::t_ebf3ad72b2e094 13,15-23,35,50,58
+skills/engineering/to-tickets/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_34201af3f315d4::t_7da330d8eddeee 23,25
+skills/engineering/triage/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_34201af3f315d4::t_9391713625161b 13,15-23,35,50,58
+skills/engineering/triage/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_34201af3f315d4::t_4bd9c1a49269af 23,25
+skills/engineering/wayfinder/references/bundled/federated-workflow/LIFECYCLE-ARTIFACTS.md
+  s_34201af3f315d4::t_b3d40a1ca0aec8 13,15-23,35,50,58
+skills/engineering/wayfinder/references/bundled/federated-workflow/REQUESTS-AND-RESUMPTION.md
+  s_34201af3f315d4::t_c64d9d32ec49e3 23,25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "088b2028c6dc6730a5094ffe45b3bbb93833a66e",
+  "prompts": {},
+  "sessions": {
+    "s_34201af3f315d4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_34201af3f315d4",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
