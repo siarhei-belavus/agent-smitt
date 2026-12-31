@@ -1,0 +1,19 @@
+evals/delivery-scenarios.md
+  s_a81d6c0e18705d::t_a4155655ca1ebb 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7876023e93d7b59a0e72719cfa5077425880b857",
+  "prompts": {},
+  "sessions": {
+    "s_a81d6c0e18705d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_a81d6c0e18705d",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
