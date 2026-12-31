@@ -1,0 +1,73 @@
+skills/engineering/closeout/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8b857ee3dfabda::t_1370447fb15140 30
+skills/engineering/closeout/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8b857ee3dfabda::t_e9a5d1d3ffb50b 77
+skills/engineering/code-review/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8b857ee3dfabda::t_4154ea533f1b87 30
+skills/engineering/code-review/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8b857ee3dfabda::t_7f2293761c4691 77
+skills/engineering/deliver-spec/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8b857ee3dfabda::t_78b579227a1bf1 30
+skills/engineering/deliver-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8b857ee3dfabda::t_e3e8daea9707b6 77
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8b857ee3dfabda::t_56c3f317339a31 30
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8b857ee3dfabda::t_6e5650b6d21660 77
+skills/engineering/federated-workflow/ARTIFACT-MODEL.md
+  s_8b857ee3dfabda::t_03155788944a33 30
+skills/engineering/federated-workflow/OPEN-DECISIONS.md
+  s_8b857ee3dfabda::t_ba131a8f9002bc 77
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8b857ee3dfabda::t_017248d6301396 30
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8b857ee3dfabda::t_0676010425dfdd 77
+skills/engineering/implement/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8b857ee3dfabda::t_dc434c4e3bf763 30
+skills/engineering/implement/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8b857ee3dfabda::t_d5d833ad7f20ab 77
+skills/engineering/reintegrate/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8b857ee3dfabda::t_ff21bce0d7f242 30
+skills/engineering/reintegrate/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8b857ee3dfabda::t_a850ccbc1e2b44 77
+skills/engineering/review-feedback/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8b857ee3dfabda::t_3eea995d303f76 30
+skills/engineering/review-feedback/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8b857ee3dfabda::t_8af93ea3db7ac8 77
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8b857ee3dfabda::t_88f885f66e8758 30
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8b857ee3dfabda::t_96011c3a8e40c1 77
+skills/engineering/to-spec/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8b857ee3dfabda::t_3cde8bce8430bc 30
+skills/engineering/to-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8b857ee3dfabda::t_79a5693003b690 77
+skills/engineering/to-tickets/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8b857ee3dfabda::t_87ada23b96048a 30
+skills/engineering/to-tickets/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8b857ee3dfabda::t_f8a2c1be744050 77
+skills/engineering/triage/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8b857ee3dfabda::t_ca597236296a45 30
+skills/engineering/triage/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8b857ee3dfabda::t_e3975459b137e3 77
+skills/engineering/wayfinder/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_8b857ee3dfabda::t_0a35d6cd379023 30
+skills/engineering/wayfinder/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_8b857ee3dfabda::t_9bb7b3df251b1a 77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "52df74f8f91ca7f2b5ae0324848afabc26a150c4",
+  "prompts": {},
+  "sessions": {
+    "s_8b857ee3dfabda": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_8b857ee3dfabda",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
