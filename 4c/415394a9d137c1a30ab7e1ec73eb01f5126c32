@@ -1,0 +1,19 @@
+skills/engineering/triage/SKILL.md
+  s_4d0791d2b6daee::t_fcc735e54d05c0 72,76,84,86,92,110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4c415394a9d137c1a30ab7e1ec73eb01f5126c32",
+  "prompts": {},
+  "sessions": {
+    "s_4d0791d2b6daee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_4d0791d2b6daee",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
