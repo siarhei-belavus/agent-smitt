@@ -1,0 +1,247 @@
+skills/engineering/closeout/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_09da69b22a1f7b::t_24235ff2d50307 26
+skills/engineering/closeout/references/bundled/federated-workflow/DOCUMENT-HOST-SOURCES.md
+  s_09da69b22a1f7b::t_1dbaea0896ff4b 1-7
+skills/engineering/closeout/references/bundled/federated-workflow/LOCAL-MARKDOWN.md
+  s_09da69b22a1f7b::t_b64a177626f283 1-11
+skills/engineering/closeout/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_09da69b22a1f7b::t_a3e3161f956a24 82
+skills/engineering/closeout/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_09da69b22a1f7b::t_5b72be6a622b19 3,63
+skills/engineering/closeout/references/bundled/federated-workflow/RESOLUTIONS.md
+  s_09da69b22a1f7b::t_3200c6bddaf805 1-33
+skills/engineering/closeout/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_09da69b22a1f7b::t_b6a8b422fd4535 3,9
+skills/engineering/closeout/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_09da69b22a1f7b::t_e9dd18cbe8404d 5,13,19
+skills/engineering/code-review/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_09da69b22a1f7b::t_50a055bfa1f5fd 26
+skills/engineering/code-review/references/bundled/federated-workflow/DOCUMENT-HOST-SOURCES.md
+  s_09da69b22a1f7b::t_1a7b33013b7fad 1-7
+skills/engineering/code-review/references/bundled/federated-workflow/LOCAL-MARKDOWN.md
+  s_09da69b22a1f7b::t_3d0b9d0c93acf5 1-11
+skills/engineering/code-review/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_09da69b22a1f7b::t_081d9ab8e3d246 82
+skills/engineering/code-review/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_09da69b22a1f7b::t_f0e1ca242190a4 3,63
+skills/engineering/code-review/references/bundled/federated-workflow/RESOLUTIONS.md
+  s_09da69b22a1f7b::t_ce254497a4db2c 1-33
+skills/engineering/code-review/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_09da69b22a1f7b::t_e7cd2df957c992 3,9
+skills/engineering/code-review/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_09da69b22a1f7b::t_3d4170fc8a5e80 5,13,19
+skills/engineering/deliver-spec/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_09da69b22a1f7b::t_34fbbac89ecad9 26
+skills/engineering/deliver-spec/references/bundled/federated-workflow/DOCUMENT-HOST-SOURCES.md
+  s_09da69b22a1f7b::t_f74b3c8e2125af 1-7
+skills/engineering/deliver-spec/references/bundled/federated-workflow/LOCAL-MARKDOWN.md
+  s_09da69b22a1f7b::t_f2c21ddeb65662 1-11
+skills/engineering/deliver-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_09da69b22a1f7b::t_ac4e5d4c0c0703 82
+skills/engineering/deliver-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_09da69b22a1f7b::t_430a080e71e19f 3,63
+skills/engineering/deliver-spec/references/bundled/federated-workflow/RESOLUTIONS.md
+  s_09da69b22a1f7b::t_5840fabb0e686e 1-33
+skills/engineering/deliver-spec/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_09da69b22a1f7b::t_0f1ff0a53235b3 3,9
+skills/engineering/deliver-spec/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_09da69b22a1f7b::t_d75dc20712ca39 5,13,19
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_09da69b22a1f7b::t_f444df9140b249 26
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/DOCUMENT-HOST-SOURCES.md
+  s_09da69b22a1f7b::t_ae9c7759b7484e 1-7
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/LOCAL-MARKDOWN.md
+  s_09da69b22a1f7b::t_d4183883f9921f 1-11
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_09da69b22a1f7b::t_55a37125a1a690 82
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_09da69b22a1f7b::t_bf40f9845de847 3,63
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/RESOLUTIONS.md
+  s_09da69b22a1f7b::t_ca7975b10733c3 1-33
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_09da69b22a1f7b::t_37cfd6848db53b 3,9
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_09da69b22a1f7b::t_25a73b0a04d6e2 5,13,19
+skills/engineering/federated-workflow/ARTIFACT-MODEL.md
+  s_09da69b22a1f7b::t_1b0e71ab1fc7ff 26
+skills/engineering/federated-workflow/DOCUMENT-HOST-SOURCES.md
+  s_09da69b22a1f7b::t_ad7cdaad11c6ca 1-7
+skills/engineering/federated-workflow/LOCAL-MARKDOWN.md
+  s_09da69b22a1f7b::t_a43a460f648cfe 1-11
+skills/engineering/federated-workflow/OPEN-DECISIONS.md
+  s_09da69b22a1f7b::t_453d6f5499d863 82
+skills/engineering/federated-workflow/PLANNING-ARTIFACTS.md
+  s_09da69b22a1f7b::t_21df04eceddf9f 3,63
+skills/engineering/federated-workflow/PROVIDER-BINDINGS.md
+  s_09da69b22a1f7b::t_d8a9f418a0f0af 3,123
+skills/engineering/federated-workflow/RESOLUTIONS.md
+  s_09da69b22a1f7b::t_3d25f106b0e119 1-33
+skills/engineering/federated-workflow/SOURCE-DRIFT.md
+  s_09da69b22a1f7b::t_70ec5c6a53b1ee 3,9
+skills/engineering/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_09da69b22a1f7b::t_fca36679b2a42b 5,13,19
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_09da69b22a1f7b::t_c56ef4a4b4b633 26
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/DOCUMENT-HOST-SOURCES.md
+  s_09da69b22a1f7b::t_17407aea311a37 1-7
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/LOCAL-MARKDOWN.md
+  s_09da69b22a1f7b::t_dfa555e78ec032 1-11
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_09da69b22a1f7b::t_85d3b188d0119a 82
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_09da69b22a1f7b::t_9ae73cafbe0ffd 3,63
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/RESOLUTIONS.md
+  s_09da69b22a1f7b::t_71072abbb444aa 1-33
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_09da69b22a1f7b::t_f10e62dc182d7a 3,9
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_09da69b22a1f7b::t_856601a7a7c91a 5,13,19
+skills/engineering/implement/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_09da69b22a1f7b::t_8433e0fa239477 26
+skills/engineering/implement/references/bundled/federated-workflow/DOCUMENT-HOST-SOURCES.md
+  s_09da69b22a1f7b::t_23af25bafcbd78 1-7
+skills/engineering/implement/references/bundled/federated-workflow/LOCAL-MARKDOWN.md
+  s_09da69b22a1f7b::t_2219f7062bb6ce 1-11
+skills/engineering/implement/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_09da69b22a1f7b::t_30a4fecd742a64 82
+skills/engineering/implement/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_09da69b22a1f7b::t_7b4faeb1f545fc 3,63
+skills/engineering/implement/references/bundled/federated-workflow/RESOLUTIONS.md
+  s_09da69b22a1f7b::t_29c11322e5294d 1-33
+skills/engineering/implement/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_09da69b22a1f7b::t_5b10f6f62d0f49 3,9
+skills/engineering/implement/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_09da69b22a1f7b::t_36ed417286471d 5,13,19
+skills/engineering/reintegrate/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_09da69b22a1f7b::t_dfd78a32a5a25c 26
+skills/engineering/reintegrate/references/bundled/federated-workflow/DOCUMENT-HOST-SOURCES.md
+  s_09da69b22a1f7b::t_0b52b3e58f1dde 1-7
+skills/engineering/reintegrate/references/bundled/federated-workflow/LOCAL-MARKDOWN.md
+  s_09da69b22a1f7b::t_dcfd4ad3416181 1-11
+skills/engineering/reintegrate/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_09da69b22a1f7b::t_f68b50baa029d7 82
+skills/engineering/reintegrate/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_09da69b22a1f7b::t_f918d28592a4f9 3,63
+skills/engineering/reintegrate/references/bundled/federated-workflow/RESOLUTIONS.md
+  s_09da69b22a1f7b::t_1443e7c7299875 1-33
+skills/engineering/reintegrate/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_09da69b22a1f7b::t_88a392ae157bdb 3,9
+skills/engineering/reintegrate/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_09da69b22a1f7b::t_85b968e4bff26e 5,13,19
+skills/engineering/review-feedback/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_09da69b22a1f7b::t_f42c818d206096 26
+skills/engineering/review-feedback/references/bundled/federated-workflow/DOCUMENT-HOST-SOURCES.md
+  s_09da69b22a1f7b::t_7735a73479b9f3 1-7
+skills/engineering/review-feedback/references/bundled/federated-workflow/LOCAL-MARKDOWN.md
+  s_09da69b22a1f7b::t_d9eedb108e6ac0 1-11
+skills/engineering/review-feedback/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_09da69b22a1f7b::t_e55ced3c79533b 82
+skills/engineering/review-feedback/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_09da69b22a1f7b::t_65fea90d852060 3,63
+skills/engineering/review-feedback/references/bundled/federated-workflow/RESOLUTIONS.md
+  s_09da69b22a1f7b::t_cda374a7b8e3bc 1-33
+skills/engineering/review-feedback/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_09da69b22a1f7b::t_0b02d8acce62ad 3,9
+skills/engineering/review-feedback/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_09da69b22a1f7b::t_c35f98fa77adf9 5,13,19
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_09da69b22a1f7b::t_d4633d4b276b9a 26
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/DOCUMENT-HOST-SOURCES.md
+  s_09da69b22a1f7b::t_17aa535ff1a979 1-7
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/LOCAL-MARKDOWN.md
+  s_09da69b22a1f7b::t_d11b8624acb3d9 1-11
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_09da69b22a1f7b::t_83e7b4c020ab23 82
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_09da69b22a1f7b::t_85522f380548be 3,63
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/PROVIDER-BINDINGS.md
+  s_09da69b22a1f7b::t_2079342c3ead67 3,123
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/RESOLUTIONS.md
+  s_09da69b22a1f7b::t_22b97c7663244a 1-33
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_09da69b22a1f7b::t_913b21223c236b 3,9
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_09da69b22a1f7b::t_7ced672b1db88e 5,13,19
+skills/engineering/to-spec/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_09da69b22a1f7b::t_fc81f570bc924d 26
+skills/engineering/to-spec/references/bundled/federated-workflow/DOCUMENT-HOST-SOURCES.md
+  s_09da69b22a1f7b::t_a090a86ed41ea4 1-7
+skills/engineering/to-spec/references/bundled/federated-workflow/LOCAL-MARKDOWN.md
+  s_09da69b22a1f7b::t_a47d792040112e 1-11
+skills/engineering/to-spec/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_09da69b22a1f7b::t_4194ec53141c36 82
+skills/engineering/to-spec/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_09da69b22a1f7b::t_49ad7f1c8c5d52 3,63
+skills/engineering/to-spec/references/bundled/federated-workflow/RESOLUTIONS.md
+  s_09da69b22a1f7b::t_f685a1028a7df1 1-33
+skills/engineering/to-spec/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_09da69b22a1f7b::t_e64ec1eca7f1dd 3,9
+skills/engineering/to-spec/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_09da69b22a1f7b::t_4c2d7256f95127 5,13,19
+skills/engineering/to-tickets/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_09da69b22a1f7b::t_a138eef0929517 26
+skills/engineering/to-tickets/references/bundled/federated-workflow/DOCUMENT-HOST-SOURCES.md
+  s_09da69b22a1f7b::t_8442de18bffef3 1-7
+skills/engineering/to-tickets/references/bundled/federated-workflow/LOCAL-MARKDOWN.md
+  s_09da69b22a1f7b::t_d73a81b574342e 1-11
+skills/engineering/to-tickets/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_09da69b22a1f7b::t_0cc1474c07c380 82
+skills/engineering/to-tickets/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_09da69b22a1f7b::t_cecefcf1a979c0 3,63
+skills/engineering/to-tickets/references/bundled/federated-workflow/RESOLUTIONS.md
+  s_09da69b22a1f7b::t_2d91b18bba5ea7 1-33
+skills/engineering/to-tickets/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_09da69b22a1f7b::t_e8ee8ff9332a02 3,9
+skills/engineering/to-tickets/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_09da69b22a1f7b::t_d0b5604b7783ce 5,13,19
+skills/engineering/triage/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_09da69b22a1f7b::t_98817a65aa967b 26
+skills/engineering/triage/references/bundled/federated-workflow/DOCUMENT-HOST-SOURCES.md
+  s_09da69b22a1f7b::t_7794be114bfd06 1-7
+skills/engineering/triage/references/bundled/federated-workflow/LOCAL-MARKDOWN.md
+  s_09da69b22a1f7b::t_0cdc725bb19275 1-11
+skills/engineering/triage/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_09da69b22a1f7b::t_3f4c240e9fb857 82
+skills/engineering/triage/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_09da69b22a1f7b::t_f87113239b7a23 3,63
+skills/engineering/triage/references/bundled/federated-workflow/RESOLUTIONS.md
+  s_09da69b22a1f7b::t_c4bf9b382e4c44 1-33
+skills/engineering/triage/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_09da69b22a1f7b::t_161ccd3890a8c0 3,9
+skills/engineering/triage/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_09da69b22a1f7b::t_794b02474977c6 5,13,19
+skills/engineering/wayfinder/SKILL.md
+  s_09da69b22a1f7b::t_4f3b26097d152e 7,40,133,143,145
+skills/engineering/wayfinder/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_09da69b22a1f7b::t_ef0a8bbba7adb8 26
+skills/engineering/wayfinder/references/bundled/federated-workflow/DOCUMENT-HOST-SOURCES.md
+  s_09da69b22a1f7b::t_7af87a644fa7ea 1-7
+skills/engineering/wayfinder/references/bundled/federated-workflow/LOCAL-MARKDOWN.md
+  s_09da69b22a1f7b::t_2f69bf15a7e0dd 1-11
+skills/engineering/wayfinder/references/bundled/federated-workflow/OPEN-DECISIONS.md
+  s_09da69b22a1f7b::t_0d5027788a429b 82
+skills/engineering/wayfinder/references/bundled/federated-workflow/PLANNING-ARTIFACTS.md
+  s_09da69b22a1f7b::t_1547aa1cd90b3f 3,63
+skills/engineering/wayfinder/references/bundled/federated-workflow/RESOLUTIONS.md
+  s_09da69b22a1f7b::t_7d4ba9713c3641 1-33
+skills/engineering/wayfinder/references/bundled/federated-workflow/SOURCE-DRIFT.md
+  s_09da69b22a1f7b::t_5a2b5cd53ce3b1 3,9
+skills/engineering/wayfinder/references/bundled/federated-workflow/WORK-TRACKER-CONTEXT-ASSEMBLY.md
+  s_09da69b22a1f7b::t_a96689fa869f30 5,13,19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "009226b3494efbee20cf24919e3b11ec0c968891",
+  "prompts": {},
+  "sessions": {
+    "s_09da69b22a1f7b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_09da69b22a1f7b",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
