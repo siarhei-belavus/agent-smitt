@@ -1,0 +1,47 @@
+evals/delivery-scenarios.md
+  s_833e2cbb9f6ba8::t_f35a6d06ca43b7 87,240
+skills/engineering/closeout/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_833e2cbb9f6ba8::t_73a0115f771c4d 30
+skills/engineering/code-review/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_833e2cbb9f6ba8::t_8d1dc63d632a99 30
+skills/engineering/deliver-spec/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_833e2cbb9f6ba8::t_632768d2494477 30
+skills/engineering/deliver-ticket/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_833e2cbb9f6ba8::t_a70233eacb211d 30
+skills/engineering/federated-workflow/ARTIFACT-MODEL.md
+  s_833e2cbb9f6ba8::t_c05feb2e89e3fd 30
+skills/engineering/grill-with-docs/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_833e2cbb9f6ba8::t_34b374c3eca6c0 30
+skills/engineering/implement/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_833e2cbb9f6ba8::t_57fdfb74b4efd6 30
+skills/engineering/reintegrate/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_833e2cbb9f6ba8::t_27570f292435ee 30
+skills/engineering/review-feedback/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_833e2cbb9f6ba8::t_cb622f94421e3a 30
+skills/engineering/setup-federated-workflow/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_833e2cbb9f6ba8::t_992337057acaf6 30
+skills/engineering/to-spec/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_833e2cbb9f6ba8::t_61e9432377586d 30
+skills/engineering/to-tickets/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_833e2cbb9f6ba8::t_c8aacd16b7ae5e 30
+skills/engineering/triage/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_833e2cbb9f6ba8::t_4d0db72baae184 30
+skills/engineering/wayfinder/references/bundled/federated-workflow/ARTIFACT-MODEL.md
+  s_833e2cbb9f6ba8::t_d449cbd18dca28 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "acdc53baa9178672f01c819568856ab3b6c910f3",
+  "prompts": {},
+  "sessions": {
+    "s_833e2cbb9f6ba8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_833e2cbb9f6ba8",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
