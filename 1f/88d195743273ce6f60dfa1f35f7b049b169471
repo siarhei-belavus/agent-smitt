@@ -1,0 +1,23 @@
+evals/open-decision-scenarios.md
+  s_73c301a8d5a670::t_1c99904e1a2fce 28
+evals/results/2026-12-31-one-corrections-mechanism.md
+  s_73c301a8d5a670::t_3a20e46d4405ef 36
+evals/results/2026-12-31-open-decision-4.md
+  s_73c301a8d5a670::t_370853eb4d675f 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1f88d195743273ce6f60dfa1f35f7b049b169471",
+  "prompts": {},
+  "sessions": {
+    "s_73c301a8d5a670": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_73c301a8d5a670",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
