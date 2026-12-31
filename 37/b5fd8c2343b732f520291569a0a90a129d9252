@@ -1,0 +1,23 @@
+skills/engineering/code-review/STANDARDS-REVIEWER.md
+  s_5a4454e34dd9e2::t_c456bbc2937fef 23
+skills/engineering/code-review/references/bundled/codebase-design/SKILL.reference.md
+  s_5a4454e34dd9e2::t_02eef483468a5f 40,42,44,46,54,58,60,62,72-74
+skills/engineering/codebase-design/SKILL.md
+  s_5a4454e34dd9e2::t_0352da2dd6bb32 40,42,44,46,54,58,60,62,72-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "37b5fd8c2343b732f520291569a0a90a129d9252",
+  "prompts": {},
+  "sessions": {
+    "s_5a4454e34dd9e2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_5a4454e34dd9e2",
+        "model": "unknown"
+      },
+      "human_author": "Siarhei Belavus <Siarhei_Belavus@epam.com>"
+    }
+  }
+}
